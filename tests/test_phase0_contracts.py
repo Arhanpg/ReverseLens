@@ -61,3 +61,28 @@ def test_invalid_engine_status_is_rejected():
     }
 
     assert validation_messages(instance, schema)
+
+
+def test_dossier_annotation_schema_requires_review_for_confirmed_findings():
+    import json
+
+    schema = json.loads((ROOT / "schemas/dossier-annotation.schema.json").read_text())
+    fixture = json.loads((ROOT / "tests/fixtures/example-dossier-annotation.json").read_text())
+    assert validation_messages(fixture, schema) == []
+
+    confirmed = {
+        **fixture,
+        "claim_type": "finding",
+        "validation_status": "confirmed",
+        "severity": "high",
+        "notes": "",
+        "reviewer": "",
+    }
+    assert validation_messages(confirmed, schema)
+
+    reviewed = {
+        **confirmed,
+        "notes": "Reproduced on the authorized fixture and cross-checked against raw evidence.",
+        "reviewer": "reviewer-demo",
+    }
+    assert validation_messages(reviewed, schema) == []

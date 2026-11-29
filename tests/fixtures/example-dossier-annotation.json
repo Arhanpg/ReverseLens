@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "annotation_id": "annotation-demo-001",
+  "run_id": "run-demo-android-001",
+  "engine_id": "jadx",
+  "evidence_path": "engines/jadx/raw/summary.txt",
+  "evidence_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "claim_type": "observation",
+  "severity": "not_assessed",
+  "title": "Illustrative package metadata observation",
+  "notes": "Fixture data only; not a finding about a real application.",
+  "confidence": "high",
+  "validation_status": "unreviewed",
+  "reviewer": "fixture",
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z"
+}

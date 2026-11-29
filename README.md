@@ -1,3 +1,9 @@
+## Phase 5 — Architecture Explorer and Professional Dossier
+
+Phase 5 adds a run-scoped workspace at `/runs/{runId}` with read-only Monaco artifact viewing, default secret masking, Cytoscape graph inspection, React Flow architecture views, links to hash-verified evidence, observation search and filtering, same-target build comparison, analyst annotations and JSON/Markdown/SARIF 2.1.0 dossier exports. SARIF includes only analyst-confirmed findings whose evidence hash is still valid. The editor remains read-only; reconstructed code and static graph edges are not treated as original source or runtime traces.
+
+See [Phase 5 implementation](docs/phase-5/IMPLEMENTATION.md), [API](docs/phase-5/API.md), [testing](docs/phase-5/TESTING.md), and [review checklist](docs/PHASE_5_CHECKLIST.md).
+
 # ReverseLens
 
 **Unified Android & Web Reverse Engineering Workbench**

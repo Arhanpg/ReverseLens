@@ -106,7 +106,7 @@ export default function Home() {
             <p className="muted">{x.toolVersion||"Waiting"} · {x.durationMs??"—"} ms · {x.outputBytes?bytes(x.outputBytes):"—"}</p>
             {x.errorSummary&&<p className="error">{x.errorSummary}</p>}
           </div>)}
-          <a href={`${API}/runs/${run.id}/files`} target="_blank" rel="noreferrer" className="muted">Open file inventory API</a>
+          <div className="row"><a href={`/runs/${run.id}`} className="muted">Open Phase 5 workspace dossier</a><a href={`${API}/runs/${run.id}/files`} target="_blank" rel="noreferrer" className="muted">Open file inventory API</a></div>
         </div>)}
       </section>
     </div>

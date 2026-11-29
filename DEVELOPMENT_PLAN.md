@@ -417,9 +417,11 @@ Exit: runtimes dispatch only to compatible specialists; unsupported analysis is 
 ### Phase 5 — Architecture explorer and professional dossier
 **Estimate:** 2–3 weeks / 30–45 hours
 
-Deliverables: Monaco code/result explorer; Cytoscape call/dependency graph; React Flow architecture view; links from graph nodes to evidence; build/version comparison; SARIF and evidence-rich reports; analyst annotations/confidence/validation; search and filters.
+**Current milestone:** run workspace at `/runs/{runId}` with Monaco read-only artifact preview, default secret masking, Cytoscape graph exploration, React Flow architecture view, evidence-linked node/edge navigation, normalized-observation search/filters, same-target build comparison, persistent analyst annotations, JSON/Markdown dossier and SARIF 2.1.0 export. Dossier annotation schema and fixture are part of Phase 0 contract validation. See [Phase 5 implementation](docs/phase-5/IMPLEMENTATION.md), [API](docs/phase-5/API.md), [testing](docs/phase-5/TESTING.md) and [checklist](docs/PHASE_5_CHECKLIST.md).
 
-Exit: a user can navigate from summary to raw evidence; graph edges are evidence-backed; reports distinguish observations, hypotheses and verified findings.
+**Boundaries:** editor is read-only; comparisons are file-hash/size and normalized-observation inventory diffs, not source-semantic diffs; graph topology is emitted by the selected engines, not synthesized; SARIF exports only analyst-confirmed findings whose current evidence hash still matches. Manual validation on a real multi-engine workspace remains an acceptance item.
+
+Exit: users can navigate from run summary to raw evidence; graph edges resolve to hash-verified evidence; comparisons are same-target only; annotations bind to the actual run artifact; reports keep observations, hypotheses and confirmed findings separate.
 
 ### Phase 6 — Hardening, reproducibility and release
 **Estimate:** 2–3 weeks / 30–45 hours
