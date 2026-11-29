@@ -192,6 +192,23 @@ final class WebTargetValidation {
     }
 }
 
+final class WebCaptureLifecycle {
+    private static final Set<String> REQUESTED = Set.of("running", "succeeded", "partial", "failed", "cancelled");
+    private static final Set<String> TERMINAL = Set.of("succeeded", "partial", "failed", "cancelled");
+
+    private WebCaptureLifecycle() {}
+
+    static String workerTransition(String current, String requested) {
+        if (requested == null || !REQUESTED.contains(requested)) {
+            throw new IllegalArgumentException("Invalid web capture worker status.");
+        }
+        if ("cancel_requested".equals(current)) return "cancelled";
+        if ("queued".equals(current) && "running".equals(requested)) return "running";
+        if (Set.of("queued", "running").contains(current) && TERMINAL.contains(requested)) return requested;
+        throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
+    }
+}
+
 @Service
 class WebTargetService {
     private final JdbcTemplate jdbc;
@@ -409,20 +426,14 @@ class WebTargetService {
     }
 
     void updateCapture(UUID id, WebCaptureWorkerUpdate update) throws JsonProcessingException {
-        if (update == null || !Set.of("running", "succeeded", "partial", "failed", "cancelled").contains(update.status())) {
-            throw new IllegalArgumentException("Invalid web capture worker status.");
-        }
+        if (update == null) throw new IllegalArgumentException("Invalid web capture worker status.");
         String current;
         try {
             current = jdbc.queryForObject("SELECT status FROM web_capture_runs WHERE id=?", String.class, id);
         } catch (EmptyResultDataAccessException exc) {
             throw new IllegalArgumentException("Web capture run not found.");
         }
-        String effectiveStatus = "cancel_requested".equals(current) ? "cancelled" : update.status();
-        boolean starting = "running".equals(effectiveStatus) && "queued".equals(current);
-        boolean terminal = Set.of("succeeded", "partial", "failed", "cancelled").contains(effectiveStatus)
-            && Set.of("queued", "running", "cancel_requested").contains(current);
-        if (!starting && !terminal) throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
+        String effectiveStatus = WebCaptureLifecycle.workerTransition(current, update.status());
         String manifest = mapper.writeValueAsString(update.manifest() == null ? Map.of() : update.manifest());
         String error = truncate(update.errorSummary());
         if ("cancelled".equals(effectiveStatus) && (error == null || error.isBlank())) {
