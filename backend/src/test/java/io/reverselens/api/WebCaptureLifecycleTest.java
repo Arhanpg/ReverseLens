@@ -29,6 +29,11 @@ class WebCaptureLifecycleTest {
     }
 
     @Test
+    void cancellationAcknowledgementIsIdempotent() {
+        assertEquals("cancelled", WebCaptureLifecycle.workerTransition("cancelled", "cancelled"));
+    }
+
+    @Test
     void terminalRunCannotBeReopened() {
         assertThrows(IllegalArgumentException.class,
             () -> WebCaptureLifecycle.workerTransition("cancelled", "running"));
