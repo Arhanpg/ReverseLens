@@ -1,0 +1,17 @@
+{
+  "case_id": "conduit-mini",
+  "source_revision": "phase8-source-known-fixture-v1",
+  "expected": {
+    "routes": ["/", "/articles", "/login"],
+    "scripts": ["/assets/main.js"],
+    "modules": ["./api.js"],
+    "api_paths": ["/api/articles", "/api/users/login"],
+    "dom_ids": ["app"],
+    "known_secret_values": []
+  },
+  "limitations": [
+    "This is a small fictional source-known fixture, not a full RealWorld implementation.",
+    "The login function is static client code and does not make a request during fixture build or analysis.",
+    "It contains no credentials, API keys, production hostnames or third-party package bundles."
+  ]
+}
