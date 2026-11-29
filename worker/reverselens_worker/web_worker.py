@@ -31,6 +31,24 @@ def control_state(api_url: str, token: str, run_id: str) -> dict:
     return payload
 
 
+def make_cancellation_check(api_url: str, token: str, run_id: str, interval_seconds: float = 1.0):
+    """Return a throttled, fail-closed control poll for one active capture."""
+    last_check = 0.0
+    last_cancelled = False
+
+    def should_cancel() -> bool:
+        nonlocal last_check, last_cancelled
+        now = time.monotonic()
+        if last_check and now - last_check < interval_seconds:
+            return last_cancelled
+        state = control_state(api_url, token, run_id)
+        last_check = now
+        last_cancelled = bool(state["cancelled"])
+        return last_cancelled
+
+    return should_cancel
+
+
 def report(api_url: str, token: str, run_id: str, payload: dict) -> None:
     response = requests.put(
         f"{api_url.rstrip('/')}/internal/v1/web-captures/{run_id}",
@@ -71,18 +89,7 @@ def main() -> None:
                     log.info("Skipping cancelled capture run=%s reason=%s", run_id, initial_control.get("reason"))
                     continue
 
-                last_control_check = 0.0
-                last_cancelled = False
-
-                def cancellation_check() -> bool:
-                    nonlocal last_control_check, last_cancelled
-                    now = time.monotonic()
-                    if now - last_control_check < 1.0:
-                        return last_cancelled
-                    current = control_state(api_url, token, run_id)
-                    last_control_check = now
-                    last_cancelled = bool(current["cancelled"])
-                    return last_cancelled
+                cancellation_check = make_cancellation_check(api_url, token, run_id)
 
                 report(api_url, token, run_id, {"status": "running", "manifest": {}, "errorSummary": None})
                 result = capture_web(job, root, cancellation_check=cancellation_check)
