@@ -59,7 +59,9 @@ def redact_har_document(document: dict) -> dict:
         if not isinstance(page, dict):
             continue
         safe_page = {k: v for k, v in page.items() if k not in {"comment"} and not k.startswith("_")}
-        safe_page["title"] = _redact_text(str(safe_page.get("title", "")))[:500]
+        safe_page["title"] = redact_text(str(safe_page.get("title", "")))[:500]
+        if "url" in safe_page:
+            safe_page["url"] = _safe_url(str(safe_page.get("url", "")))
         safe_page["startedDateTime"] = str(safe_page.get("startedDateTime", ""))[:64]
         safe_log["pages"].append(safe_page)
 
