@@ -21,12 +21,15 @@
 - [ ] Add target disable/revoke and active-job cancel controls.
 - [x] Keep the Compose web-capture worker opt-in and on the internal-only backend network (local lab services only).
 - [ ] Deploy production browser-worker egress firewall/network policy before remote capture.
-- [ ] Safe HAR export with header/cookie redaction and explicit opt-in.
-- [ ] Web-Check and Wappalyzergo adapters.
-- [ ] Webcrack, Wakaru and Oxc adapters with pinned runtimes and fixtures.
-- [ ] Retire.js and Lighthouse adapters against local fixtures.
+- [x] Safe redacted HAR export with explicit opt-in; all request/response header values, cookies, query strings, request bodies and response bodies are omitted.
+- [ ] Web-Check adapter (deferred; requires a separately controlled network-enabled integration).
+- [x] Wappalyzergo adapter for already-captured page HTML and response headers (offline only).
+- [x] Webcrack, Wakaru and Oxc adapters with pinned runtimes, local-only input routing and source-known JS fixture.
+- [x] Retire.js adapter with pinned local signature database.
+- [ ] Lighthouse adapter (deferred; measurement requires a controlled browser/network profile).
 - [x] Evidence-backed route/dependency/network graph extraction from browser observations (heuristic library matches remain unverified).
-- [ ] Source-known Juice Shop and RealWorld benchmark fixtures with hashes/licenses.
+- [x] Initial fictional Conduit Mini source-known web fixture with repository license and expected client-visible structures.
+- [ ] Full Juice Shop and RealWorld benchmark fixtures with exact upstream commits, builds, hashes and separate redistribution review.
 - [ ] End-to-end authorized local web app test in an isolated Compose lab and verify the internal-only network boundary.
 - [ ] Expanded redirect/DNS rebinding/cancellation/quota threat tests.
 
