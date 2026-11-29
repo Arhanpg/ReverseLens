@@ -18,7 +18,7 @@
 - [x] Persist web authorization basis/reference/expiry, exact host/path/port scope and web-target registration API.
 - [x] Queue capture jobs through Redis after DB commit; clamp job duration to authorization expiry and recheck expiry before navigation.
 - [x] Persist worker status and manifest through the token-protected internal API.
-- [ ] Add target disable/revoke and active-job cancel controls.
+- [x] Add target disable/revoke and active-job cancel controls, including durable cancel_requested/cancelled transitions and worker acknowledgement.
 - [x] Keep the Compose web-capture worker opt-in and on the internal-only backend network (local lab services only).
 - [ ] Deploy production browser-worker egress firewall/network policy before remote capture.
 - [x] Safe redacted HAR export with explicit opt-in; all request/response header values, cookies, query strings, request bodies and response bodies are omitted.
@@ -30,7 +30,8 @@
 - [x] Evidence-backed route/dependency/network graph extraction from browser observations (heuristic library matches remain unverified).
 - [x] Initial fictional Conduit Mini source-known web fixture with repository license and expected client-visible structures.
 - [ ] Full Juice Shop and RealWorld benchmark fixtures with exact upstream commits, builds, hashes and separate redistribution review.
-- [ ] End-to-end authorized local web app test in an isolated Compose lab and verify the internal-only network boundary.
-- [ ] Expanded redirect/DNS rebinding/cancellation/quota threat tests.
+- [x] Add an end-to-end authorized local web app smoke script and isolated internal-only Compose fixture for capture, HAR, offline analysis and cancellation (CI execution must pass on the PR head).
+- [x] Add cancellation transition, worker-poll and slow-route in-flight cancellation tests.
+- [ ] Complete expanded DNS rebinding/redirect/quota threat tests for all supported deployment platforms.
 
-Manual acceptance requires a disposable local fixture or documented authorization. A passing unit test is not proof that container egress policy is deployed.
+Manual acceptance still requires production firewall policy and maintainer deployment evidence. CI now exercises the disposable Compose fixture; a passing CI job is not proof that a cloud egress firewall is deployed.
