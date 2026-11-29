@@ -342,6 +342,10 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
                     (engine / "metadata" / (key + ".json")).write_text(
                         json.dumps(page_record, indent=2), encoding="utf-8"
                     )
+                except CaptureCancelled:
+                    # Cancellation is a control-flow outcome, not an ordinary page
+                    # failure. Let the outer handler close the browser and scrub HAR.
+                    raise
                 except Exception as exc:
                     # A cancellation may abort an in-flight route/navigation. Recheck
                     # before classifying that browser exception as an ordinary page failure.
