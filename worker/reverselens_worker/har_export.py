@@ -7,13 +7,6 @@ from urllib.parse import urlsplit, urlunsplit
 from .web_capture import redact_text
 
 
-SECRET_HEADERS = {
-    "authorization", "proxy-authorization", "cookie", "cookie2",
-    "set-cookie", "set-cookie2", "x-api-key", "x-auth-token",
-    "x-csrf-token", "x-xsrf-token",
-}
-
-
 def _safe_url(value: str) -> str:
     try:
         parsed = urlsplit(value)
@@ -27,18 +20,6 @@ def _safe_url(value: str) -> str:
     except ValueError:
         return ""
 
-
-def _headers(rows: object) -> list[dict]:
-    cleaned = []
-    if not isinstance(rows, list):
-        return cleaned
-    for item in rows:
-        if not isinstance(item, dict) or not isinstance(item.get("name"), str):
-            continue
-        name = item["name"][:256]
-        value = "[REDACTED]" if name.lower() in SECRET_HEADERS else redact_text(str(item.get("value", "")))
-        cleaned.append({"name": name, "value": value[:4096]})
-    return cleaned
 
 
 def redact_har_document(document: dict) -> dict:
