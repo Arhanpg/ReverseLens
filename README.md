@@ -18,11 +18,17 @@ Phase 7 adds readiness-contract validation, safe static/local Compose smoke chec
 
 See [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md), [operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md), [acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md) and [Phase 7 checklist](docs/PHASE_7_CHECKLIST.md).
 
-## Phase 8 — Web intelligence and benchmark foundation (implementation in progress)
+## Phase 8 — Web intelligence and benchmark foundation
 
-The first Phase 8 increment adds explicit opt-in redacted HAR download, offline analysis of already-captured web assets (Wappalyzergo, Retire.js, Webcrack, Wakaru and Oxc), a fictional source-known web fixture, and repeated-run summary tooling with uncertainty and stability statistics. The offline analyzers never receive a target URL. The downloadable HAR is intentionally lossy: headers, cookies, query values and request/response bodies are omitted.
+The first Phase 8 increment adds explicit opt-in lossy redacted HAR, local-only analysis of captured web assets (Wappalyzergo, Retire.js, Webcrack, Wakaru and Oxc), the fictional Conduit Mini source-known fixture, and repeated-run summary statistics. No analyzer is given a target URL.
 
-See [Phase 8 implementation](docs/phase-8/IMPLEMENTATION.md), [benchmark protocol](docs/phase-8/BENCHMARK_PROTOCOL.md), [testing guide](docs/phase-8/TESTING.md) and [Phase 8 checklist](docs/PHASE_8_CHECKLIST.md). Full Juice Shop/RealWorld and Android corpus curation, Web-Check/Lighthouse, controlled cold/warm and cross-machine experiments, and end-to-end isolated lab acceptance remain open; see [the master plan](DEVELOPMENT_PLAN.md).
+See [Phase 8 implementation](docs/phase-8/IMPLEMENTATION.md), [benchmark protocol](docs/phase-8/BENCHMARK_PROTOCOL.md), [testing guide](docs/phase-8/TESTING.md) and [Phase 8 checklist](docs/PHASE_8_CHECKLIST.md).
+
+## Phase 9 — End-to-end integration and remaining-work closure
+
+Phase 9 adds durable browser-capture cancellation, target-revocation propagation, worker polling and quota accounting while cancellation is pending. It also adds an internal-only Compose Conduit Mini fixture and an automated smoke script covering local capture, offline analysis, redacted HAR and cancellation during a slow route.
+
+See [Phase 9 implementation](docs/phase-9/IMPLEMENTATION.md), [testing guide](docs/phase-9/TESTING.md), [Phase 9 checklist](docs/PHASE_9_CHECKLIST.md) and the [pinned source/license catalog](benchmarks/catalog/README.md). Full external corpus materialization, independently reviewed ground truth, Web-Check/Lighthouse, cloud firewall and VM acceptance, legal review, backup/restore and cross-machine benchmarking remain maintainer gates.
 
 
 
@@ -48,7 +54,7 @@ ReverseLens is not another wrapper around one decompiler. It is a multi-engine w
 
 ## Project status
 
-**Phases 0–6 are merged into `main`. Phase 7 — End-to-end operational readiness — is in progress on a dedicated PR branch. Phase 8 — product expansion and research-grade benchmark corpus — is planned.** Phase 1 includes the Spring Boot API, PostgreSQL/Flyway, Redis queue, isolated Python worker, independent JADX/Apktool/Androguard/APKiD jobs, bundletool AAB/APKS handling, SHA-256 artifact storage and the starter Next.js dashboard. The Phase 1 implementation and testing docs are [here](docs/phase-1/IMPLEMENTATION.md).
+**Phases 0–8 are merged into `main`. Phase 9 — end-to-end integration and remaining-work closure — is under review.** The Phase 9 increment adds web-capture cancellation/revocation propagation, an internal-only Compose source-known target, an end-to-end local smoke test, and a pinned upstream-source/license catalog. Production firewall, VM, legal, representative APK and independently reviewed ground-truth acceptance remain maintainer tasks. Phase 1 includes the Spring Boot API, PostgreSQL/Flyway, Redis queue, isolated Python worker, independent JADX/Apktool/Androguard/APKiD jobs, bundletool AAB/APKS handling, SHA-256 artifact storage and the starter Next.js dashboard. The Phase 1 implementation and testing docs are [here](docs/phase-1/IMPLEMENTATION.md).
 
 **Phase 2 — Benchmark engine and Android evidence reports — is merged into `main`.** It adds dataset/profile/ground-truth management, repeated independent engine experiments, capability-aware scoring, hashed normalized evidence, host/resource provenance, unique/shared recovery comparison, and JSON/Markdown/HTML reports. Open the [Phase 2 implementation](docs/phase-2/IMPLEMENTATION.md), [API guide](docs/phase-2/API.md), [testing guide](docs/phase-2/TESTING.md) and [review checklist](docs/PHASE_2_CHECKLIST.md).
 
@@ -60,7 +66,7 @@ No engine integration is complete until it meets the Definition of Done in the d
 
 ## Phase 3 — Web capture milestone
 
-Phase 3 now includes database-backed web-target registration with explicit authorization basis/reference/expiry and exact scope, expiry-bounded Redis capture jobs, worker status/manifest callbacks, and a Next.js Web Lab. Its separate Playwright worker captures browser-visible evidence and emits initial route, dependency-candidate and network-observation graphs. The Compose worker is opt-in on the internal-only backend network for local lab services; public egress is intentionally disabled. Target revocation/cancellation, a production remote egress proxy/firewall, additional analyzers, safe HAR export and the ground-truth corpus remain open. See [implementation](docs/phase-3/IMPLEMENTATION.md), [security review](docs/phase-3/SECURITY.md), and [review checklist](docs/PHASE_3_CHECKLIST.md).
+Phase 3 now includes database-backed web-target registration with explicit authorization basis/reference/expiry and exact scope, expiry-bounded Redis capture jobs, worker status/manifest callbacks, and a Next.js Web Lab. Its separate Playwright worker captures browser-visible evidence and emits initial route, dependency-candidate and network-observation graphs. The Compose worker is opt-in on the internal-only backend network for local lab services; public egress is intentionally disabled. Phase 8 added safe redacted HAR export and offline analyzers. Phase 9 adds target revocation/cancellation propagation and a local end-to-end fixture. Production cloud egress firewall, Web-Check/Lighthouse and full source-known benchmark corpus acceptance remain open. See [implementation](docs/phase-3/IMPLEMENTATION.md), [security review](docs/phase-3/SECURITY.md), and [review checklist](docs/PHASE_3_CHECKLIST.md).
 
 ## Phase 4 — Specialist Android/native milestone
 
