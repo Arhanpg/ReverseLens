@@ -73,16 +73,19 @@ class WebScope:
 def _allowed_ip(address: str, local_lab: bool) -> bool:
     ip = ipaddress.ip_address(address.split("%", 1)[0])
     if local_lab:
-        # Local-lab authorization is limited to loopback and RFC1918/ULA-style
-        # private destinations. A local-lab flag must never become a route to
-        # globally reachable hosts; public targets use the pinned-IP HTTPS proxy.
-        return (
-            (ip.is_loopback or ip.is_private)
-            and not ip.is_link_local
-            and not ip.is_multicast
-            and not ip.is_unspecified
-            and not ip.is_reserved
-        )
+        # Do not rely on the broad is_private predicate here: its classification
+        # includes special-purpose ranges that are not RFC1918/ULA lab networks.
+        # A local-lab flag must never become a route to globally reachable hosts.
+        if ip.is_loopback:
+            return True
+        if ip.version == 4:
+            private_ranges = (
+                ipaddress.ip_network("10.0.0.0/8"),
+                ipaddress.ip_network("172.16.0.0/12"),
+                ipaddress.ip_network("192.168.0.0/16"),
+            )
+            return any(ip in network for network in private_ranges)
+        return ip in ipaddress.ip_network("fc00::/7")
     return ip.is_global
 
 
