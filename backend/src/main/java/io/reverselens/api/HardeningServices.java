@@ -28,11 +28,11 @@ class QuotaService {
 
     QuotaService(
         JdbcTemplate jdbc,
-        @Value("\${reverselens.quotas.max-stored-upload-bytes:21474836480}") long maxStoredUploadBytes,
-        @Value("\${reverselens.quotas.max-active-executions:16}") int maxActiveExecutions,
-        @Value("\${reverselens.quotas.max-active-per-target:12}") int maxActivePerTarget,
-        @Value("\${reverselens.quotas.max-engines-per-run:12}") int maxEnginesPerRun,
-        @Value("\${reverselens.quotas.max-active-web-captures-per-target:2}") int maxActiveWebCapturesPerTarget
+        @Value("${reverselens.quotas.max-stored-upload-bytes:21474836480}") long maxStoredUploadBytes,
+        @Value("${reverselens.quotas.max-active-executions:16}") int maxActiveExecutions,
+        @Value("${reverselens.quotas.max-active-per-target:12}") int maxActivePerTarget,
+        @Value("${reverselens.quotas.max-engines-per-run:12}") int maxEnginesPerRun,
+        @Value("${reverselens.quotas.max-active-web-captures-per-target:2}") int maxActiveWebCapturesPerTarget
     ) {
         this.jdbc = jdbc;
         this.maxStoredUploadBytes = maxStoredUploadBytes;
@@ -123,9 +123,9 @@ class RetentionService {
     RetentionService(
         JdbcTemplate jdbc,
         WorkspaceService workspace,
-        @Value("\${reverselens.retention.enabled:false}") boolean enabled,
-        @Value("\${reverselens.retention.days:30}") int retentionDays,
-        @Value("\${reverselens.retention.batch-size:100}") int batchSize
+        @Value("${reverselens.retention.enabled:false}") boolean enabled,
+        @Value("${reverselens.retention.days:30}") int retentionDays,
+        @Value("${reverselens.retention.batch-size:100}") int batchSize
     ) {
         this.jdbc = jdbc;
         this.workspace = workspace;
@@ -134,7 +134,7 @@ class RetentionService {
         this.batchSize = Math.max(1, Math.min(batchSize, 1000));
     }
 
-    @Scheduled(fixedDelayString = "\${reverselens.retention.sweep-ms:21600000}")
+    @Scheduled(fixedDelayString = "${reverselens.retention.sweep-ms:21600000}")
     void purgeExpiredTerminalRuns() {
         if (!enabled) return;
         Instant cutoff = Instant.now().minus(retentionDays, ChronoUnit.DAYS);

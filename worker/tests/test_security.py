@@ -39,10 +39,12 @@ def test_sha256_and_inventory(tmp_path):
 
 
 def test_inventory_skips_symlinks(tmp_path):
+    root = tmp_path / "workspace"
+    root.mkdir()
     outside = tmp_path / "outside.txt"
     outside.write_text("not workspace data")
-    (tmp_path / "linked.txt").symlink_to(outside)
-    assert inventory_files(tmp_path) == []
+    (root / "linked.txt").symlink_to(outside)
+    assert inventory_files(root) == []
 
 
 def test_apks_extracts_split_apks_safely(tmp_path):
