@@ -11,8 +11,8 @@ from pathlib import Path
 
 
 def _run(command: list[str], timeout: int, cwd: Path | None = None,
-         metrics_path: Path | None = None) -> dict:
-    """Run third-party tools through the same POSIX resource wrapper as core engines."""
+         metrics_path: Path | None = None, heartbeat_check=None) -> dict:
+    """Run tools through the resource wrapper and renew the owning capture lease."""
     started = time.monotonic()
     wrapper = Path(__file__).with_name("resource_wrapper.py")
     metrics = metrics_path or Path("/tmp") / ("reverselens-" + str(os.getpid()) + ".metrics.json")
@@ -23,22 +23,48 @@ def _run(command: list[str], timeout: int, cwd: Path | None = None,
         "HOME": "/tmp", "LANG": "C.UTF-8", "PYTHONUNBUFFERED": "1",
         "NODE_OPTIONS": "--max-old-space-size=512",
     }
+    process = None
     try:
         process = subprocess.Popen(wrapped, cwd=cwd, text=True,
                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                    start_new_session=True, env=env)
-        try:
-            stdout, stderr = process.communicate(timeout=timeout + 20)
-        except subprocess.TimeoutExpired:
+        deadline = started + timeout + 20
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                try:
+                    os.killpg(process.pid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+                stdout, stderr = process.communicate()
+                return {"status": "timed_out", "exit_code": 124,
+                        "duration_ms": int((time.monotonic()-started)*1000),
+                        "stdout_tail": (stdout or "")[-2000:],
+                        "stderr_tail": "Analyzer wrapper timed out."}
             try:
-                os.killpg(process.pid, signal.SIGKILL)
-            except ProcessLookupError:
-                pass
-            stdout, stderr = process.communicate()
-            return {"status": "timed_out", "exit_code": 124,
-                    "duration_ms": int((time.monotonic()-started)*1000),
-                    "stdout_tail": (stdout or "")[-2000:],
-                    "stderr_tail": "Analyzer wrapper timed out."}
+                stdout, stderr = process.communicate(timeout=min(1.0, remaining))
+                break
+            except subprocess.TimeoutExpired:
+                if heartbeat_check is None:
+                    continue
+                try:
+                    cancelled = bool(heartbeat_check())
+                except Exception as exc:
+                    stop_status = "control_unavailable"
+                    stop_reason = type(exc).__name__
+                else:
+                    stop_status = "cancelled" if cancelled else None
+                    stop_reason = "Capture cancellation was requested." if cancelled else ""
+                if stop_status:
+                    try:
+                        os.killpg(process.pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                    stdout, stderr = process.communicate()
+                    return {"status": stop_status, "exit_code": 124,
+                            "duration_ms": int((time.monotonic()-started)*1000),
+                            "stdout_tail": (stdout or "")[-2000:],
+                            "stderr_tail": stop_reason}
         code = process.returncode or 0
         return {"status": "succeeded" if code == 0 else ("timed_out" if code == 124 else "failed"),
                 "exit_code": code, "duration_ms": int((time.monotonic()-started)*1000),
@@ -69,7 +95,7 @@ def _safe_inputs(engine_root: Path) -> list[Path]:
 
 
 def _page_technology(engine_root: Path, page_records: list[dict], response_records: list[dict],
-                     output_dir: Path, wappalyzer_bin: str) -> dict:
+                     output_dir: Path, wappalyzer_bin: str, heartbeat_check=None) -> dict:
     reports = []
     tool = shutil.which(wappalyzer_bin)
     if not tool:
@@ -101,7 +127,8 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
         report_file = output_dir / f"wappalyzer-page-{index}.json"
         input_file.write_text(json.dumps(payload), encoding="utf-8")
         result = _run([tool, str(input_file), str(report_file)], timeout=20,
-                      metrics_path=output_dir / ".metrics" / f"wappalyzer-{index}.json")
+                      metrics_path=output_dir / ".metrics" / f"wappalyzer-{index}.json",
+                      heartbeat_check=heartbeat_check)
         if report_file.is_file() and result["status"] == "succeeded":
             try:
                 reports.append(json.loads(report_file.read_text(encoding="utf-8")))
@@ -110,6 +137,8 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
         result.pop("stdout_tail", None)
         result.pop("stderr_tail", None)
         reports.append({"page": index, "run": result})
+        if result["status"] in {"cancelled", "control_unavailable"}:
+            return {"status": result["status"], "pages": reports}
     successful = any(
         isinstance(item, dict) and item.get("run", {}).get("status") == "succeeded"
         for item in reports
