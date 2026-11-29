@@ -25,8 +25,10 @@ export POSTGRES_PASSWORD="$(openssl rand -hex 32)"
 export REVERSE_LENS_WORKER_TOKEN="$(openssl rand -hex 32)"
 export REVERSE_LENS_EGRESS_PROXY_TOKEN="$(openssl rand -hex 32)"
 docker compose --profile web-capture up -d --build api web-capture-worker egress-proxy web-corpus-fixture
-python -m pip install requests
-python scripts/phase9_e2e_smoke.py --timeout 60
+# Run the API readiness check and smoke script from the internal worker network.
+docker compose exec -T web-capture-worker python -c "import urllib.request; urllib.request.urlopen('http://api:8080/actuator/health', timeout=2)"
+docker compose cp scripts/phase9_e2e_smoke.py web-capture-worker:/tmp/phase9_e2e_smoke.py
+docker compose exec -T web-capture-worker python /tmp/phase9_e2e_smoke.py --api http://api:8080/api/v1 --timeout 60
 docker compose --profile web-capture down --volumes --remove-orphans
 ```
 
@@ -41,6 +43,6 @@ The Compose fixture has no published port and is attached to the internal backen
 
 ## CI
 
-The Phase 3 workflow includes a dedicated `web-e2e-smoke` job. It generates ephemeral database/worker/proxy credentials, starts the disposable profile, waits for the API, runs the smoke script, collects logs on failure and removes the stack/volumes in an `always()` cleanup step.
+The Phase 3 workflow includes a dedicated `web-e2e-smoke` job. It generates ephemeral database/worker/proxy credentials, starts the disposable profile, verifies API readiness from the browser-worker network namespace, copies and runs the smoke script inside that namespace (the API port is intentionally not published to the host), collects logs on failure and removes the stack/volumes in an `always()` cleanup step.
 
 A green job proves the checked-in Docker/Compose implementation on a GitHub-hosted Linux runner. It does not prove the same external firewall behavior on a cloud deployment.
