@@ -82,7 +82,7 @@ class QuotaService {
         }
         Long targetActive = jdbc.queryForObject("""
             SELECT COUNT(*) FROM web_capture_runs
-            WHERE web_target_id=? AND status IN ('queued','running')
+            WHERE web_target_id=? AND status IN ('queued','running','cancel_requested')
             """, Long.class, targetId);
         if ((targetActive == null ? 0 : targetActive) >= maxActiveWebCapturesPerTarget) {
             throw new IllegalArgumentException("Per-web-target capture quota reached.");
@@ -102,7 +102,7 @@ class QuotaService {
 
     private long activeCaptures() {
         Long count = jdbc.queryForObject(
-            "SELECT COUNT(*) FROM web_capture_runs WHERE status IN ('queued','running')", Long.class);
+            "SELECT COUNT(*) FROM web_capture_runs WHERE status IN ('queued','running','cancel_requested')", Long.class);
         return count == null ? 0 : count;
     }
 }
