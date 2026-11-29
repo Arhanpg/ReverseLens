@@ -9,13 +9,57 @@ from pathlib import Path
 import redis
 import requests
 
-from .web_capture import capture_web
+from .web_capture import CaptureCancelled, capture_web
 
 logging.basicConfig(
     level=os.getenv("LOG_LEVEL", "INFO"),
     format="%(asctime)s %(levelname)s %(message)s",
 )
 log = logging.getLogger("reverselens.web-worker")
+
+
+def control_state(api_url: str, token: str, run_id: str) -> dict:
+    response = requests.get(
+        f"{api_url.rstrip('/')}/internal/v1/web-captures/{run_id}/control",
+        headers={"X-ReverseLens-Worker-Token": token},
+        timeout=5,
+    )
+    response.raise_for_status()
+    payload = response.json()
+    if not isinstance(payload, dict) or not isinstance(payload.get("cancelled"), bool):
+        raise RuntimeError("Capture control endpoint returned an invalid response.")
+    return payload
+
+
+def make_cancellation_check(api_url: str, token: str, run_id: str, interval_seconds: float = 1.0):
+    """Return a throttled, fail-closed control poll for one active capture."""
+    last_check = 0.0
+    last_cancelled = False
+
+    def should_cancel() -> bool:
+        nonlocal last_check, last_cancelled
+        now = time.monotonic()
+        if last_check and now - last_check < interval_seconds:
+            return last_cancelled
+        state = heartbeat_state(api_url, token, run_id)
+        last_check = now
+        last_cancelled = bool(state["cancelled"])
+        return last_cancelled
+
+    return should_cancel
+
+
+def heartbeat_state(api_url: str, token: str, run_id: str) -> dict:
+    response = requests.post(
+        f"{api_url.rstrip('/')}/internal/v1/web-captures/{run_id}/heartbeat",
+        headers={"X-ReverseLens-Worker-Token": token},
+        timeout=5,
+    )
+    response.raise_for_status()
+    payload = response.json()
+    if not isinstance(payload, dict) or not isinstance(payload.get("cancelled"), bool):
+        raise RuntimeError("Capture heartbeat endpoint returned an invalid response.")
+    return payload
 
 
 def report(api_url: str, token: str, run_id: str, payload: dict) -> None:
@@ -53,8 +97,15 @@ def main() -> None:
             run_id = str(job["runId"])
             log.info("Starting Playwright capture run=%s target=%s", run_id, job.get("targetId"))
             try:
+                initial_control = control_state(api_url, token, run_id)
+                if initial_control["cancelled"]:
+                    log.info("Skipping cancelled capture run=%s reason=%s", run_id, initial_control.get("reason"))
+                    continue
+
+                cancellation_check = make_cancellation_check(api_url, token, run_id)
+
                 report(api_url, token, run_id, {"status": "running", "manifest": {}, "errorSummary": None})
-                result = capture_web(job, root)
+                result = capture_web(job, root, cancellation_check=cancellation_check)
                 manifest = result.get("manifest", {})
                 error_summary = None
                 if result.get("status") == "failed":
@@ -71,6 +122,17 @@ def main() -> None:
                     result["status"],
                     result["artifact_count"],
                 )
+            except CaptureCancelled as exc:
+                log.info("Capture cancelled run=%s reason=%s", run_id, type(exc).__name__)
+                try:
+                    state = control_state(api_url, token, run_id)
+                    if state.get("status") != "cancelled":
+                        report(
+                            api_url, token, run_id,
+                            {"status": "cancelled", "manifest": {}, "errorSummary": str(exc)[:4000]},
+                        )
+                except requests.RequestException:
+                    log.exception("Could not acknowledge cancellation for run=%s", run_id)
             except Exception as exc:
                 log.exception("Web capture failed for run=%s", run_id)
                 try:

@@ -22,12 +22,12 @@ This checklist records the first Phase 8 implementation increment. It does not c
 
 ## Required automated checks
 
-- [ ] Phase 0 schemas, engine registry and fixtures validate.
-- [ ] Worker pytest suite passes.
-- [ ] Backend Maven verify passes.
-- [ ] Frontend lint and production build pass.
-- [ ] Web capture worker image builds with all pinned tools.
-- [ ] Compose topology and static readiness validation pass.
+- [x] Phase 0 schemas, engine registry and fixtures validate.
+- [x] Worker pytest suite passes on the Phase 9 PR head.
+- [x] Backend Maven verify passes on the Phase 9 PR head.
+- [x] Frontend lint and production build pass on the Phase 9 PR head.
+- [x] Web capture worker image builds with all pinned tools on the Phase 9 PR head.
+- [x] Compose topology profile configuration and static readiness validation pass; the full multi-image acceptance job is still running.
 - [ ] Review final PR CI matrix and resolve all failures.
 
 ## Remaining Phase 8 work (not delivered here)
@@ -37,7 +37,7 @@ This checklist records the first Phase 8 implementation increment. It does not c
 - [ ] Web-Check and Lighthouse adapters under a separate controlled live-network/measurement profile.
 - [ ] End-to-end isolated Compose lab acceptance with evidence and download verification.
 - [ ] Production browser-worker egress firewall and total-transfer policy acceptance for remote targets.
-- [ ] Authorization revocation during capture, active-job cancellation and crash cleanup.
+- [x] Authorization revocation during capture, active-job cancellation and stale-worker crash recovery are implemented and unit-tested; the E2E Compose smoke is pending.
 - [ ] Expanded DNS rebinding, redirect, quota and retention integration tests.
 - [ ] Controlled cold/warm cache and cross-machine benchmark execution; the current summary tool only summarizes supplied runs and records cache/hardware metadata.
 - [ ] Large-workspace UX/accessibility/performance work and remote multi-tenant execution review.

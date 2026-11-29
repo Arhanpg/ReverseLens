@@ -37,3 +37,36 @@ def test_offline_analyzer_pipeline_reports_unavailable_tools_without_network(tmp
     for name in ("wappalyzergo", "retirejs", "webcrack", "wakaru", "oxc"):
         assert manifest["tools"][name]["status"] == "unavailable"
     assert json.loads((output / "analysis-manifest.json").read_text()) == manifest
+
+
+
+def test_analyzer_subprocess_is_killed_when_heartbeat_reports_cancellation(monkeypatch, tmp_path):
+    import subprocess
+    import reverselens_worker.web_analyzers as analyzers
+
+    killed = []
+    calls = []
+
+    class FakeProcess:
+        pid = 12345
+        returncode = -9
+
+        def communicate(self, timeout=None):
+            calls.append(timeout)
+            if len(calls) == 1:
+                raise subprocess.TimeoutExpired("fake-analyzer", timeout)
+            return ("partial stdout", "partial stderr")
+
+    monkeypatch.setattr(analyzers.subprocess, "Popen", lambda *args, **kwargs: FakeProcess())
+    monkeypatch.setattr(analyzers.os, "killpg", lambda pid, sig: killed.append((pid, sig)))
+
+    result = analyzers._run(
+        ["fake-analyzer"],
+        timeout=10,
+        metrics_path=tmp_path / "metrics" / "tool.json",
+        heartbeat_check=lambda: True,
+    )
+
+    assert result["status"] == "cancelled"
+    assert result["exit_code"] == 124
+    assert killed and killed[0][0] == 12345

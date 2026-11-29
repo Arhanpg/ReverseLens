@@ -77,8 +77,17 @@ def browser_proxy_config(scope: WebScope, environment: dict | None = None) -> di
     return {"server": server, "username": ",".join(scope.allowed_hosts), "password": token}
 
 
-def capture_web(job: dict, workspace_root: Path) -> dict:
+class CaptureCancelled(RuntimeError):
+    """Raised when a durable API control check cancels or revokes an active run."""
+
+
+def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dict:
     """Bounded passive Playwright capture for a URL with an explicit authorization scope."""
+    def check_cancel() -> None:
+        if cancellation_check is not None and cancellation_check():
+            raise CaptureCancelled("Capture cancelled because its authorization or run state is no longer active.")
+
+    check_cancel()
     values = apply_authorization_expiry(job.get("scope") or {}, job.get("authorizationExpiresAt"))
     try:
         from playwright.sync_api import sync_playwright
@@ -121,6 +130,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
     pages_captured = 0
     request_attempts = 0
     saved_asset_bytes = 0
+    cancelled = False
     started = time.monotonic()
     seen: set[str] = set()
     queue = [start_url]
@@ -155,6 +165,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
 
         def guard(route):
             nonlocal request_attempts
+            check_cancel()
             request = route.request
             if request_attempts >= scope.max_requests:
                 route.abort("blockedbyclient")
@@ -269,13 +280,16 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
 
         try:
             while queue and within_budget():
+                check_cancel()
                 url = validate_url(queue.pop(0), scope)
                 if url in seen:
                     continue
                 seen.add(url)
                 timeout_ms = max(1, min(10_000, int(remaining_seconds() * 1000)))
                 try:
+                    check_cancel()
                     response = page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+                    check_cancel()
                     pages_captured += 1
                     if remaining_seconds() <= 0:
                         warnings.append("Capture duration budget reached; page artifacts skipped.")
@@ -328,10 +342,20 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
                     (engine / "metadata" / (key + ".json")).write_text(
                         json.dumps(page_record, indent=2), encoding="utf-8"
                     )
+                except CaptureCancelled:
+                    # Cancellation is a control-flow outcome, not an ordinary page
+                    # failure. Let the outer handler close the browser and scrub HAR.
+                    raise
                 except Exception as exc:
+                    # A cancellation may abort an in-flight route/navigation. Recheck
+                    # before classifying that browser exception as an ordinary page failure.
+                    check_cancel()
                     warnings.append(
                         f"page capture failed for {safe_url_for_evidence(url)}: {type(exc).__name__}: {exc}"[:1000]
                     )
+        except CaptureCancelled as exc:
+            cancelled = True
+            warnings.append(str(exc)[:500])
         finally:
             context.close()
             browser.close()
@@ -350,12 +374,18 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
             raw_har_path.unlink(missing_ok=True)
 
     analysis_manifest = None
-    if run_analyzers:
+    if run_analyzers and not cancelled:
         try:
             from .web_analyzers import run_offline_web_analyzers
             analysis_manifest = run_offline_web_analyzers(
-                engine, page_records, response_records, engine / "analysis"
+                engine, page_records, response_records, engine / "analysis",
+                heartbeat_check=cancellation_check,
             )
+            if analysis_manifest.get("status") == "cancelled":
+                cancelled = True
+                warnings.append("Capture cancelled while offline analyzers were running.")
+            elif analysis_manifest.get("status") == "control_unavailable":
+                warnings.append("Offline analyzers stopped because the worker control endpoint was unavailable.")
         except Exception as exc:
             warnings.append("Offline web analysis failed: " + type(exc).__name__)
 
@@ -376,7 +406,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
     manifest = {
         "schema_version": "1.0.0",
         "engine_id": "playwright",
-        "status": "succeeded" if not warnings else ("partial" if pages_captured else "failed"),
+        "status": "cancelled" if cancelled else ("succeeded" if not warnings else ("partial" if pages_captured else "failed")),
         "start_url": safe_url_for_evidence(start_url),
         "pages_captured": pages_captured,
         "requests_attempted": request_attempts,

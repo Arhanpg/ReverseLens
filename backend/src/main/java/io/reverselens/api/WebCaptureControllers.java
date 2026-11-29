@@ -57,6 +57,8 @@ record WebCaptureResponse(
 
 record WebCaptureWorkerUpdate(String status, Map<String, Object> manifest, String errorSummary) {}
 
+record WebCaptureControl(boolean cancelled, String status, String reason) {}
+
 record NormalizedWebTarget(
     String displayName, String url, String authorizationBasis, String authorizationReference,
     Instant authorizationExpiresAt, List<String> allowedHosts, List<String> allowedPathPrefixes,
@@ -190,6 +192,30 @@ final class WebTargetValidation {
     }
 }
 
+final class WebCaptureLifecycle {
+    private static final Set<String> REQUESTED = Set.of("running", "succeeded", "partial", "failed", "cancelled");
+    private static final Set<String> TERMINAL = Set.of("succeeded", "partial", "failed", "cancelled");
+
+    private WebCaptureLifecycle() {}
+
+    static String workerTransition(String current, String requested) {
+        if (requested == null || !REQUESTED.contains(requested)) {
+            throw new IllegalArgumentException("Invalid web capture worker status.");
+        }
+        if ("cancel_requested".equals(current)) return "cancelled";
+        if ("cancelled".equals(current) && "cancelled".equals(requested)) return "cancelled";
+        if ("queued".equals(current) && "running".equals(requested)) return "running";
+        if (Set.of("queued", "running").contains(current) && TERMINAL.contains(requested)) return requested;
+        throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
+    }
+
+    static String recoveryTransition(String current) {
+        if ("queued".equals(current) || "running".equals(current)) return "failed";
+        if ("cancel_requested".equals(current)) return "cancelled";
+        throw new IllegalArgumentException("Only active web captures can be recovered.");
+    }
+}
+
 @Service
 class WebTargetService {
     private final JdbcTemplate jdbc;
@@ -297,6 +323,64 @@ class WebTargetService {
     void revokeTarget(UUID targetId) {
         int changed = jdbc.update("UPDATE web_targets SET status='disabled' WHERE id=? AND status='active'", targetId);
         if (changed == 0 && getTarget(targetId) == null) throw new IllegalArgumentException("Web target not found.");
+        // Queued work is terminally cancelled; a running worker sees cancel_requested
+        // on its next control poll and aborts the browser context.
+        jdbc.update("""
+            UPDATE web_capture_runs
+            SET status=CASE WHEN status='queued' THEN 'cancelled' ELSE 'cancel_requested' END,
+                finished_at=CASE WHEN status='queued' THEN NOW() ELSE finished_at END,
+                error_summary=CASE WHEN status='queued'
+                    THEN 'Authorization revoked before capture started.'
+                    ELSE 'Authorization revoked; worker cancellation requested.' END
+            WHERE web_target_id=? AND status IN ('queued','running')
+            """, targetId);
+    }
+
+    @Transactional
+    void cancelCapture(UUID captureId) {
+        int changed = jdbc.update("""
+            UPDATE web_capture_runs
+            SET status=CASE WHEN status='queued' THEN 'cancelled' ELSE 'cancel_requested' END,
+                finished_at=CASE WHEN status='queued' THEN NOW() ELSE finished_at END,
+                error_summary=CASE WHEN status='queued'
+                    THEN 'Capture cancelled before it started.'
+                    ELSE 'Capture cancellation requested.' END
+            WHERE id=? AND status IN ('queued','running')
+            """, captureId);
+        if (changed == 0 && getCapture(captureId) == null) {
+            throw new IllegalArgumentException("Web capture run not found.");
+        }
+    }
+
+    WebCaptureControl heartbeatCapture(UUID captureId) {
+        int updated = jdbc.update("""
+            UPDATE web_capture_runs
+            SET heartbeat_at=NOW()
+            WHERE id=? AND status IN ('running','cancel_requested')
+            """, captureId);
+        if (updated == 0 && getCapture(captureId) == null) {
+            throw new IllegalArgumentException("Web capture run not found.");
+        }
+        return captureControl(captureId);
+    }
+
+    WebCaptureControl captureControl(UUID captureId) {
+        List<WebCaptureControl> rows = jdbc.query("""
+            SELECT r.status AS run_status, t.status AS target_status, t.authorization_expires_at
+            FROM web_capture_runs r JOIN web_targets t ON t.id=r.web_target_id
+            WHERE r.id=?
+            """, (rs, row) -> {
+                String runStatus = rs.getString("run_status");
+                String targetStatus = rs.getString("target_status");
+                Instant expiry = rs.getTimestamp("authorization_expires_at").toInstant();
+                String reason = null;
+                if (Set.of("cancelled", "cancel_requested").contains(runStatus)) reason = "capture_cancelled";
+                else if (!"active".equals(targetStatus)) reason = "target_revoked";
+                else if (!expiry.isAfter(Instant.now())) reason = "authorization_expired";
+                else if (!Set.of("queued", "running").contains(runStatus)) reason = "capture_terminal";
+                return new WebCaptureControl(reason != null, runStatus, reason);
+            }, captureId);
+        return rows.stream().findFirst().orElseThrow(() -> new IllegalArgumentException("Web capture run not found."));
     }
 
     @Transactional
@@ -306,7 +390,7 @@ class WebTargetService {
             (rs,n) -> new CaptureWorkspace(rs.getString("workspace_path"),rs.getString("status")), captureId);
         if (rows.isEmpty()) throw new IllegalArgumentException("Web capture run not found.");
         CaptureWorkspace capture = rows.get(0);
-        if (Set.of("queued","running").contains(capture.status())) {
+        if (Set.of("queued","running","cancel_requested").contains(capture.status())) {
             throw new IllegalArgumentException("Cannot delete a capture while it is queued or running.");
         }
         jdbc.update("DELETE FROM web_capture_runs WHERE id=?", captureId);
@@ -361,27 +445,28 @@ class WebTargetService {
     }
 
     void updateCapture(UUID id, WebCaptureWorkerUpdate update) throws JsonProcessingException {
-        if (update == null || !Set.of("running", "succeeded", "partial", "failed").contains(update.status())) {
-            throw new IllegalArgumentException("Invalid web capture worker status.");
-        }
+        if (update == null) throw new IllegalArgumentException("Invalid web capture worker status.");
         String current;
         try {
             current = jdbc.queryForObject("SELECT status FROM web_capture_runs WHERE id=?", String.class, id);
         } catch (EmptyResultDataAccessException exc) {
             throw new IllegalArgumentException("Web capture run not found.");
         }
-        boolean starting = "running".equals(update.status()) && "queued".equals(current);
-        boolean terminal = Set.of("succeeded", "partial", "failed").contains(update.status())
-            && Set.of("queued", "running").contains(current);
-        if (!starting && !terminal) throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
+        String effectiveStatus = WebCaptureLifecycle.workerTransition(current, update.status());
         String manifest = mapper.writeValueAsString(update.manifest() == null ? Map.of() : update.manifest());
-        jdbc.update("""
+        String error = truncate(update.errorSummary());
+        if ("cancelled".equals(effectiveStatus) && (error == null || error.isBlank())) {
+            error = "Capture cancelled because its authorization or run state is no longer active.";
+        }
+        int changed = jdbc.update("""
             UPDATE web_capture_runs
             SET status=?, manifest_json=CAST(? AS jsonb), error_summary=?,
                 started_at=CASE WHEN ?='running' THEN COALESCE(started_at,NOW()) ELSE started_at END,
-                finished_at=CASE WHEN ? IN ('succeeded','partial','failed') THEN NOW() ELSE finished_at END
-            WHERE id=?
-            """, update.status(), manifest, truncate(update.errorSummary()), update.status(), update.status(), id);
+                heartbeat_at=CASE WHEN ?='running' THEN NOW() ELSE heartbeat_at END,
+                finished_at=CASE WHEN ? IN ('succeeded','partial','failed','cancelled') THEN NOW() ELSE finished_at END
+            WHERE id=? AND status=?
+            """, effectiveStatus, manifest, error, effectiveStatus, effectiveStatus, effectiveStatus, id, current);
+        if (changed != 1) throw new IllegalArgumentException("Web capture state changed during worker update; refresh the run state.");
     }
 
     private final RowMapper<WebTargetResponse> targetMapper = (rs, row) -> new WebTargetResponse(
@@ -480,6 +565,10 @@ class WebCaptureController {
             .body(new FileSystemResource(file));
     }
 
+    @PostMapping("/{id}/cancel")
+    @ResponseStatus(HttpStatus.ACCEPTED)
+    void cancel(@PathVariable UUID id) { service.cancelCapture(id); }
+
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void delete(@PathVariable UUID id) { service.deleteCapture(id); }
@@ -503,14 +592,32 @@ class WebCaptureWorkerController {
         this.token = token;
     }
 
-    @PutMapping("/{id}")
-    void update(@PathVariable UUID id,
-                @RequestHeader("X-ReverseLens-Worker-Token") String supplied,
-                @RequestBody WebCaptureWorkerUpdate update) throws JsonProcessingException {
+    private void requireToken(String supplied) {
         if (!java.security.MessageDigest.isEqual(
             token.getBytes(StandardCharsets.UTF_8), supplied.getBytes(StandardCharsets.UTF_8))) {
             throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Worker token rejected");
         }
+    }
+
+    @PutMapping("/{id}")
+    void update(@PathVariable UUID id,
+                @RequestHeader("X-ReverseLens-Worker-Token") String supplied,
+                @RequestBody WebCaptureWorkerUpdate update) throws JsonProcessingException {
+        requireToken(supplied);
         service.updateCapture(id, update);
+    }
+
+    @GetMapping("/{id}/control")
+    WebCaptureControl control(@PathVariable UUID id,
+                @RequestHeader("X-ReverseLens-Worker-Token") String supplied) {
+        requireToken(supplied);
+        return service.captureControl(id);
+    }
+
+    @PostMapping("/{id}/heartbeat")
+    WebCaptureControl heartbeat(@PathVariable UUID id,
+                @RequestHeader("X-ReverseLens-Worker-Token") String supplied) {
+        requireToken(supplied);
+        return service.heartbeatCapture(id);
     }
 }

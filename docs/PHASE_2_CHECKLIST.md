@@ -23,7 +23,7 @@ Phase 2 was merged into `main` via PR #7 on 2026-11-24. All five Phase 2 CI jobs
 ## Review before merge
 
 - [x] All five Phase 2 CI jobs passed on the reviewed PR head.
-- [ ] Complete integrated run with a representative authorized APK on maintainer hardware.
+- [ ] Complete integrated run with a representative authorized APK on maintainer hardware (not executable in hosted CI).
 - [ ] Review APKiD dual-license obligations before distributing worker images.
 - [ ] Review dataset redistribution/licensing per target before publishing benchmark data.
 - [ ] Verify ground-truth labels and source references before setting status to `verified`.

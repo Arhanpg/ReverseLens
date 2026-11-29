@@ -18,7 +18,7 @@ Phase 1 is implemented in feature/phase-1-android-mvp. Merge only after review a
 - [x] Maven, Python and frontend CI workflow.
 - [x] Setup, API and testing documentation.
 - [ ] Full integration run against a representative authorized APK on maintainer hardware.
-- [ ] Confirm all three CI jobs pass on the final PR head.
+- [x] Confirm backend compile/tests, worker unit tests, frontend type check/build and pinned Android tool image build pass on the Phase 9 PR head (GitHub Actions).
 - [ ] Review APKiD dual-license implications before image distribution.
 - [ ] Review tool pins and release asset hashes before release.
 

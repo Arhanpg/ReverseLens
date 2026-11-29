@@ -114,6 +114,27 @@ services:
     mem_limit: 256m
     cpus: 0.5
 
+  web-corpus-fixture:
+    profiles: ["web-capture"]
+    build:
+      context: ./tests/fixtures/web-benchmark/conduit-mini
+      dockerfile: Dockerfile
+    networks: [backend]
+    restart: "no"
+    read_only: true
+    tmpfs: ["/tmp:size=8m,noexec,nosuid"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    pids_limit: 16
+    mem_limit: 128m
+    cpus: 0.25
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/', timeout=2)"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+      start_period: 2s
+
   web-capture-worker:
     profiles: ["web-capture"]
     build:
@@ -134,6 +155,7 @@ services:
       api: { condition: service_started }
       workspace-init: { condition: service_completed_successfully }
       egress-proxy: { condition: service_healthy }
+      web-corpus-fixture: { condition: service_healthy }
     networks: [backend, capture-egress]
     restart: unless-stopped
     read_only: true

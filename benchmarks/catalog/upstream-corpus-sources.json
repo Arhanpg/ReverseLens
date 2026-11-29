@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "reverselens-pinned-upstream-corpus-sources",
+  "catalog_version": "1.0.0",
+  "reviewed_at": "2026-11-30",
+  "policy": {
+    "no_source_artifacts_in_repository": true,
+    "no_benchmark_accuracy_without_verified_ground_truth": true,
+    "unknown_license_means_no_redistribution": true,
+    "upstream_repository_license_is_not_a_per_file_legal_opinion": true
+  },
+  "sources": [
+    {
+      "source_id": "juice-shop",
+      "category": "web_training_application",
+      "repository": "https://github.com/juice-shop/juice-shop",
+      "default_branch_at_review": "master",
+      "pinned_commit": "bbcf269708853b5b0456566e66f812e9104117cc",
+      "commit_date": "2026-11-28T22:27:39Z",
+      "declared_repository_license": "MIT",
+      "license_metadata_url": "https://api.github.com/repos/juice-shop/juice-shop",
+      "redistribution_status": "permitted_under_declared_license_with_notice_review",
+      "source_artifact_included": false,
+      "build_recipe_status": "not_yet_verified_in_reverse_lens",
+      "artifact_sha256": null,
+      "ground_truth_status": "not_yet_curated",
+      "benchmark_status": "pinned_candidate_not_benchmark_ready",
+      "notes": [
+        "Use only a local disposable instance; do not scan the upstream public demo.",
+        "MIT repository metadata does not certify every third-party file or generated artifact.",
+        "Build output hash and capability-specific expected labels must be produced before scoring."
+      ]
+    },
+    {
+      "source_id": "ovaa",
+      "category": "android_training_application",
+      "repository": "https://github.com/oversecured/ovaa",
+      "default_branch_at_review": "master",
+      "pinned_commit": "e5d5a8baef62117d93b1314c1f6b30aefd38bd68",
+      "commit_date": "2026-09-29T13:12:27Z",
+      "declared_repository_license": "BSD-2-Clause",
+      "license_metadata_url": "https://api.github.com/repos/oversecured/ovaa",
+      "redistribution_status": "permitted_under_declared_license_with_notice_review",
+      "source_artifact_included": false,
+      "build_recipe_status": "not_yet_verified_in_reverse_lens",
+      "artifact_sha256": null,
+      "ground_truth_status": "not_yet_curated",
+      "benchmark_status": "pinned_candidate_not_benchmark_ready",
+      "notes": [
+        "Build a local APK from the pinned source only after toolchain and build reproducibility are recorded.",
+        "Do not use a downloaded APK as verified ground truth until its source commit and build provenance are matched."
+      ]
+    },
+    {
+      "source_id": "owasp-mastg-reference",
+      "category": "android_security_reference_material",
+      "repository": "https://github.com/OWASP/MASTG",
+      "default_branch_at_review": "master",
+      "pinned_commit": "c80a12abf2ece138fbd906e90c325ccca2754a4f",
+      "commit_date": "2026-11-24T10:50:20Z",
+      "declared_repository_license": "CC-BY-SA-4.0",
+      "license_metadata_url": "https://api.github.com/repos/OWASP/MASTG",
+      "redistribution_status": "attribution_and_share_alike_review_required",
+      "source_artifact_included": false,
+      "build_recipe_status": "reference_documentation_not_an_app_build",
+      "artifact_sha256": null,
+      "ground_truth_status": "reference_only",
+      "benchmark_status": "reference_material_not_executable_corpus",
+      "notes": [
+        "This record pins the testing methodology/reference repository, not a redistributable Android APK.",
+        "Individual MASTG apps/crackmes need their own source revision and license record."
+      ]
+    },
+    {
+      "source_id": "owasp-mas-crackmes",
+      "category": "android_training_application",
+      "repository": "https://github.com/OWASP/mas-crackmes",
+      "default_branch_at_review": "master",
+      "pinned_commit": "d27a4857b79289cdd88fda423f519f8cd4c42db1",
+      "commit_date": "2022-10-03T16:57:26Z",
+      "declared_repository_license": "LGPL-3.0",
+      "license_metadata_url": "https://api.github.com/repos/OWASP/mas-crackmes",
+      "redistribution_status": "blocked_pending_distribution_and_notice_review",
+      "source_artifact_included": false,
+      "build_recipe_status": "not_yet_verified_in_reverse_lens",
+      "artifact_sha256": null,
+      "ground_truth_status": "not_yet_curated",
+      "benchmark_status": "pinned_candidate_not_benchmark_ready",
+      "notes": [
+        "Do not bundle source or binaries in ReverseLens images until the LGPL obligations and each app's notices are reviewed."
+      ]
+    },
+    {
+      "source_id": "realworld",
+      "category": "web_training_application",
+      "repository": "https://github.com/realworld-apps/realworld",
+      "default_branch_at_review": "main",
+      "pinned_commit": "4248dbe042138a357578c15a655a38c12abba353",
+      "commit_date": "2026-11-20T12:37:10Z",
+      "declared_repository_license": "NOASSERTION",
+      "license_metadata_url": "https://api.github.com/repos/realworld-apps/realworld",
+      "redistribution_status": "blocked_pending_explicit_license_confirmation",
+      "source_artifact_included": false,
+      "build_recipe_status": "not_yet_verified_in_reverse_lens",
+      "artifact_sha256": null,
+      "ground_truth_status": "not_yet_curated",
+      "benchmark_status": "source_reference_only_not_redistributable",
+      "notes": [
+        "Repository metadata did not declare an SPDX license at review time.",
+        "Do not clone into a redistributed corpus, build image or release artifact until a maintainer confirms license/permissions.",
+        "A reproducible per-implementation build and expected-label review are still required."
+      ]
+    }
+  ],
+  "limitations": [
+    "A pinned source commit is not a built artifact; artifact SHA-256 fields remain null until reproducible builds are performed.",
+    "No source repository in this catalog has independently reviewed ReverseLens ground-truth labels yet.",
+    "Repository-level license metadata is a discovery signal; verify license files, submodules, vendored dependencies and generated assets before redistribution.",
+    "The synthetic Conduit Mini fixture remains the only executable source-known web fixture shipped by ReverseLens at this stage."
+  ]
+}
