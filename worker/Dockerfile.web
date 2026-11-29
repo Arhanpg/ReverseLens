@@ -1,7 +1,12 @@
 FROM node:22-bookworm-slim AS web-tools
 WORKDIR /opt/reverselens-web-tools
-RUN npm install --no-save --omit=dev --no-audit --no-fund \
-    retire@6.1.2 webcrack@2.16.0 @wakaru/cli@1.17.0 oxc-parser@0.160.0
+RUN case "$(node -p 'process.arch')" in \
+      x64) wakaru_platform='@wakaru/cli-linux-x64@1.17.0' ;; \
+      arm64) wakaru_platform='@wakaru/cli-linux-arm64@1.17.0' ;; \
+      *) echo "Unsupported Wakaru build architecture: $(node -p 'process.arch')" >&2; exit 1 ;; \
+    esac && \
+    npm install --no-save --omit=dev --no-audit --no-fund \
+      retire@6.1.2 webcrack@2.16.0 @wakaru/cli@1.17.0 "$wakaru_platform" oxc-parser@0.160.0
 
 FROM golang:1.26-bookworm AS wappalyzer-builder
 WORKDIR /src
@@ -26,6 +31,7 @@ RUN ln -sf /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
     && ln -sf /usr/local/lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx
 COPY --from=web-tools /opt/reverselens-web-tools/node_modules /opt/reverselens-web-tools/node_modules
 COPY --from=wappalyzer-builder /out/wappalyzergo /usr/local/bin/wappalyzergo
+RUN ln -sf /opt/reverselens-web-tools/node_modules/@wakaru/cli/bin/wakaru /usr/local/bin/wakaru
 # Pin the Retire.js signature database to an immutable upstream commit; do not fetch it at scan time.
 RUN mkdir -p /opt/reverselens-data && \
     curl -fsSL --retry 2 \
