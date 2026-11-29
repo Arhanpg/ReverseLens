@@ -34,6 +34,20 @@ class WebCaptureLifecycleTest {
     }
 
     @Test
+    void staleWorkerRecoveryReleasesRunningAndPendingCancellationJobs() {
+        assertEquals("failed", WebCaptureLifecycle.recoveryTransition("running"));
+        assertEquals("cancelled", WebCaptureLifecycle.recoveryTransition("cancel_requested"));
+    }
+
+    @Test
+    void staleWorkerRecoveryRejectsQueuedAndTerminalJobs() {
+        assertThrows(IllegalArgumentException.class,
+            () -> WebCaptureLifecycle.recoveryTransition("queued"));
+        assertThrows(IllegalArgumentException.class,
+            () -> WebCaptureLifecycle.recoveryTransition("succeeded"));
+    }
+
+    @Test
     void terminalRunCannotBeReopened() {
         assertThrows(IllegalArgumentException.class,
             () -> WebCaptureLifecycle.workerTransition("cancelled", "running"));
