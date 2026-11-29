@@ -409,7 +409,7 @@ class WebTargetService {
     }
 
     void updateCapture(UUID id, WebCaptureWorkerUpdate update) throws JsonProcessingException {
-        if (update == null || !Set.of("running", "succeeded", "partial", "failed").contains(update.status())) {
+        if (update == null || !Set.of("running", "succeeded", "partial", "failed", "cancelled").contains(update.status())) {
             throw new IllegalArgumentException("Invalid web capture worker status.");
         }
         String current;
