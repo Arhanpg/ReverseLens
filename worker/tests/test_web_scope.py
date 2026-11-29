@@ -72,6 +72,34 @@ def test_local_lab_loopback_requires_explicit_nonstandard_port():
             "http://localhost:3000/", scope, resolver(["169.254.169.254"])
         )
 
+@pytest.mark.parametrize("address", [
+    "10.20.30.40",
+    "172.20.0.5",
+    "192.168.10.20",
+    "fc00::25",
+    "::1",
+])
+def test_local_lab_allows_only_private_and_loopback_addresses(address):
+    scope = WebScope(("lab.internal",), allowed_ports=(3000,), local_lab=True)
+    assert validate_url(
+        "http://lab.internal:3000/", scope, resolver([address])
+    ) == "http://lab.internal:3000/"
+
+
+@pytest.mark.parametrize("address", [
+    "93.184.216.34",
+    "8.8.8.8",
+    "100.64.0.1",
+    "192.0.2.10",
+    "2001:4860:4860::8888",
+])
+def test_local_lab_rejects_global_and_special_purpose_addresses(address):
+    scope = WebScope(("lab.internal",), allowed_ports=(3000,), local_lab=True)
+    with pytest.raises(ScopeViolation):
+        validate_url(
+            "http://lab.internal:3000/", scope, resolver([address])
+        )
+
 
 def test_rejects_invalid_budgets_and_ports():
     with pytest.raises(ValueError):
