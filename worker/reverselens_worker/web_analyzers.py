@@ -77,7 +77,10 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
     response_by_page = {}
     for response in response_records:
         if response.get("url"):
-            response_by_page.setdefault(response.get("page_url") or response["url"], response)
+            page_key = response.get("page_url") or response["url"]
+            # Prefer the main document response over incidental script/image responses.
+            if page_key not in response_by_page or response.get("resource_type") == "document":
+                response_by_page[page_key] = response
     for index, page in enumerate(page_records[:20]):
         dom_file = page.get("dom_file")
         if not dom_file:
