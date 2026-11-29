@@ -74,8 +74,10 @@ def redact_har_document(document: dict) -> dict:
         safe_response = {k: response[k] for k in ("status", "statusText", "httpVersion", "headersSize", "bodySize") if k in response}
         safe_request["url"] = _safe_url(str(request.get("url", "")))
         safe_response["redirectURL"] = _safe_url(str(response.get("redirectURL", ""))) if response.get("redirectURL") else ""
-        safe_request["headers"] = _headers(request.get("headers"))
-        safe_response["headers"] = _headers(response.get("headers"))
+        if "statusText" in safe_response:
+            safe_response["statusText"] = redact_text(str(safe_response["statusText"]))[:256]
+        safe_request["headers"] = []  # Omit all header values in exported HAR.
+        safe_response["headers"] = []  # Omit all header values in exported HAR.
         safe_request["cookies"] = []
         safe_response["cookies"] = []
         safe_response["content"] = {
