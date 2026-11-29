@@ -51,14 +51,14 @@ def redact_har_document(document: dict) -> dict:
 
     safe_log = {
         "version": str(log.get("version", "1.2"))[:16],
-        "creator": log.get("creator") if isinstance(log.get("creator"), dict) else {"name": "ReverseLens", "version": "1"},
+        "creator": {"name": "ReverseLens", "version": "1"},
         "pages": [],
         "entries": [],
     }
     for page in log.get("pages", []):
         if not isinstance(page, dict):
             continue
-        safe_page = {k: v for k, v in page.items() if k not in {"comment"} and not k.startswith("_")}
+        safe_page = {k: page[k] for k in ("id", "startedDateTime", "title", "pageTimings") if k in page}
         safe_page["title"] = redact_text(str(safe_page.get("title", "")))[:500]
         if "url" in safe_page:
             safe_page["url"] = _safe_url(str(safe_page.get("url", "")))
@@ -70,10 +70,8 @@ def redact_har_document(document: dict) -> dict:
             continue
         request = entry.get("request") if isinstance(entry.get("request"), dict) else {}
         response = entry.get("response") if isinstance(entry.get("response"), dict) else {}
-        safe_request = {k: v for k, v in request.items()
-                        if k not in {"cookies", "queryString", "postData", "comment"} and not k.startswith("_")}
-        safe_response = {k: v for k, v in response.items()
-                         if k not in {"cookies", "comment", "redirectURL"} and not k.startswith("_")}
+        safe_request = {k: request[k] for k in ("method", "httpVersion", "headersSize", "bodySize") if k in request}
+        safe_response = {k: response[k] for k in ("status", "statusText", "httpVersion", "headersSize", "bodySize") if k in response}
         safe_request["url"] = _safe_url(str(request.get("url", "")))
         safe_response["redirectURL"] = _safe_url(str(response.get("redirectURL", ""))) if response.get("redirectURL") else ""
         safe_request["headers"] = _headers(request.get("headers"))
@@ -84,8 +82,7 @@ def redact_har_document(document: dict) -> dict:
             "size": int((response.get("content") or {}).get("size", 0) or 0),
             "mimeType": str((response.get("content") or {}).get("mimeType", ""))[:256],
         }
-        safe_entry = {k: v for k, v in entry.items()
-                      if k not in {"comment", "serverIPAddress", "connection"} and not k.startswith("_")}
+        safe_entry = {k: entry[k] for k in ("startedDateTime", "time", "timings", "pageref") if k in entry}
         safe_entry["request"] = safe_request
         safe_entry["response"] = safe_response
         safe_entry["pageref"] = str(entry.get("pageref", ""))[:128]
