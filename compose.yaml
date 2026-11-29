@@ -5,7 +5,7 @@ services:
     environment:
       POSTGRES_DB: reverselens
       POSTGRES_USER: reverselens
-      POSTGRES_PASSWORD: \${POSTGRES_PASSWORD:-local-dev-only-change-me}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only-change-me}
     volumes: [postgres-data:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U reverselens -d reverselens"]
@@ -40,10 +40,10 @@ services:
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/reverselens
       SPRING_DATASOURCE_USERNAME: reverselens
-      SPRING_DATASOURCE_PASSWORD: \${POSTGRES_PASSWORD:-local-dev-only-change-me}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only-change-me}
       SPRING_DATA_REDIS_HOST: redis
       REVERSE_LENS_WORKSPACE: /workspace
-      REVERSE_LENS_WORKER_TOKEN: \${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
+      REVERSE_LENS_WORKER_TOKEN: ${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
       REVERSE_LENS_FRONTEND_ORIGIN: http://localhost:3000
     volumes: [analysis-workspace:/workspace]
     depends_on:
@@ -66,12 +66,12 @@ services:
       REDIS_HOST: redis
       QUEUE_NAME: reverselens:analysis:jobs
       API_INTERNAL_URL: http://api:8080
-      REVERSE_LENS_WORKER_TOKEN: \${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
+      REVERSE_LENS_WORKER_TOKEN: ${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
       WORKSPACE_ROOT: /workspace
       LOG_LEVEL: INFO
-      MOBSF_URL: \${MOBSF_URL:-}
-      MOBSF_API_KEY: \${MOBSF_API_KEY:-}
-      MOBSF_ALLOWED_HOSTS: \${MOBSF_ALLOWED_HOSTS:-mobsf}
+      MOBSF_URL: ${MOBSF_URL:-}
+      MOBSF_API_KEY: ${MOBSF_API_KEY:-}
+      MOBSF_ALLOWED_HOSTS: ${MOBSF_ALLOWED_HOSTS:-mobsf}
       GHIDRA_HOME: /opt/reverselens-tooling/ghidra
       BLUTTER_EXECUTABLE: /opt/reverselens-tooling/blutter/blutter
       EXODUS_ANALYZE: /opt/reverselens-tooling/exodus-standalone/exodus_analyze.py
@@ -99,7 +99,7 @@ services:
       context: ./worker
       dockerfile: Dockerfile.egress
     environment:
-      REVERSE_LENS_EGRESS_PROXY_TOKEN: \${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
+      REVERSE_LENS_EGRESS_PROXY_TOKEN: ${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
       PROXY_HOST: 0.0.0.0
       PROXY_PORT: 3128
       PROXY_MAX_CONNECTIONS: 32
@@ -123,9 +123,9 @@ services:
       REDIS_HOST: redis
       WEB_QUEUE_NAME: reverselens:web:capture
       API_INTERNAL_URL: http://api:8080
-      REVERSE_LENS_WORKER_TOKEN: \${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
+      REVERSE_LENS_WORKER_TOKEN: ${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
       REVERSE_LENS_EGRESS_PROXY: http://egress-proxy:3128
-      REVERSE_LENS_EGRESS_PROXY_TOKEN: \${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
+      REVERSE_LENS_EGRESS_PROXY_TOKEN: ${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
       WORKSPACE_ROOT: /workspace
       LOG_LEVEL: INFO
     volumes: [analysis-workspace:/workspace]
