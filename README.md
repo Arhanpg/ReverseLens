@@ -26,7 +26,7 @@ See [Phase 8 implementation](docs/phase-8/IMPLEMENTATION.md), [benchmark protoco
 
 ## Phase 9 — End-to-end integration and remaining-work closure
 
-Phase 9 adds durable browser-capture cancellation, target-revocation propagation, worker polling and quota accounting while cancellation is pending. It also adds an internal-only Compose Conduit Mini fixture and an automated smoke script covering local capture, offline analysis, redacted HAR and cancellation during a slow route.
+Phase 9 adds durable browser-capture cancellation, target-revocation propagation, worker heartbeat polling, stale-run recovery and quota accounting while cancellation is pending. It also adds an internal-only Compose Conduit Mini fixture and an automated smoke script covering local capture, offline analysis, redacted HAR and cancellation during a slow route.
 
 See [Phase 9 implementation](docs/phase-9/IMPLEMENTATION.md), [testing guide](docs/phase-9/TESTING.md), [Phase 9 checklist](docs/PHASE_9_CHECKLIST.md) and the [pinned source/license catalog](benchmarks/catalog/README.md). Full external corpus materialization, independently reviewed ground truth, Web-Check/Lighthouse, cloud firewall and VM acceptance, legal review, backup/restore and cross-machine benchmarking remain maintainer gates.
 
