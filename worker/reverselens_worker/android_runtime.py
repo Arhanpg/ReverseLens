@@ -6,6 +6,8 @@ import zipfile
 from dataclasses import asdict, dataclass
 from pathlib import PurePosixPath
 
+from .security import inspect_zip_archive
+
 HERMES_MAGIC = bytes.fromhex("c61fbc03c103191f")
 SUPPORTED_ABIS = {"arm64-v8a", "armeabi-v7a", "x86", "x86_64"}
 MAX_APK_ENTRIES = 100_000
@@ -49,6 +51,14 @@ def classify_android_apk(apk_path) -> AndroidRuntimeProfile:
     hermes_path = None
     hermes_version = None
 
+    archive_limits = inspect_zip_archive(
+        apk_path, max_entries=MAX_APK_ENTRIES,
+        max_total_uncompressed=2 * 1024 * 1024 * 1024,
+        max_entry_uncompressed=1024 * 1024 * 1024,
+        max_compression_ratio=200.0,
+        reject_unsafe_paths=False,
+    )
+    warnings.extend(archive_limits.get("warnings", []))
     with zipfile.ZipFile(apk_path) as archive:
         entries = archive.infolist()
         if len(entries) > MAX_APK_ENTRIES:

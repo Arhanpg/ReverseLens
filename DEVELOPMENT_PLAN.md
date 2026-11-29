@@ -1,7 +1,7 @@
 # ReverseLens — Master Development Plan
 
-> Project: ReverseLens | Owner: Arhanpg | Plan version: 1.3 | Updated: 2026-11-28
-> Status: Phases 0–2 merged into main; Phase 3 web-capture foundation on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
+> Project: ReverseLens | Owner: Arhanpg | Plan version: 1.4 | Updated: 2026-11-29
+> Status: Phases 0–5 merged into main; Phase 6 hardening/release implementation on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
 
 ## Phase 0 implementation status
 
@@ -424,11 +424,13 @@ Exit: runtimes dispatch only to compatible specialists; unsupported analysis is 
 Exit: users can navigate from run summary to raw evidence; graph edges resolve to hash-verified evidence; comparisons are same-target only; annotations bind to the actual run artifact; reports keep observations, hypotheses and confirmed findings separate.
 
 ### Phase 6 — Hardening, reproducibility and release
-**Estimate:** 2–3 weeks / 30–45 hours
+**Status:** implementation and automated validation prepared on `feature/phase-6-hardening-reproducibility-release`; see its PR for current CI status. Phase 6 adds archive count/size/ratio/duplicate/symlink/path checks, bounded APKS extraction, POSIX analyzer limits and bounded output capture, process-tree cleanup, a separate DNS-validating/pinned-IP HTTPS egress proxy, database-serialized quotas, explicit deletion/revocation, opt-in retention, license audit, benchmark-publication contract, release archive/SBOM/checksum generation and a tag-triggered GitHub Release workflow.
 
-Deliverables: worker/VM isolation review; SSRF/DNS rebinding/redirect tests; archive-bomb/path-traversal tests; concurrency/stress tests; quotas; retention/deletion; license notices; CI; installation and demo docs; security policy; release automation; benchmark publication.
+Public browser capture is fail-closed without the restricted proxy; the browser worker is not attached to public-egress. The static Android worker remains internal-only. Containers remain a defense-in-depth boundary; unknown/malicious binaries should be processed in disposable VMs. The proxy cannot inspect encrypted TLS paths, and deployment firewall policy remains required.
 
-Exit: CI passes; worker/network controls are tested; no sensitive commercial artifacts are committed; release artifacts and docs are complete.
+Automation covers schema/contract validation, worker security tests, backend/frontend builds, Compose topology, and the three worker-image builds. The release package contains a source archive, a **direct-dependency** CycloneDX inventory, release manifest and checksums; a full transitive SBOM should be generated from exact deployed image digests before redistribution. The repository does not publish measured benchmark scores without a source-known dataset, independently reviewed ground truth, at least three repetitions, authorization and license approval.
+
+Exit: all Phase 6 workflow jobs pass; no private APKs/captures/credentials are tracked; network topology and destructive operations have manual maintainer acceptance; release notes, provenance and unresolved license obligations are explicit. See [Phase 6 implementation](docs/phase-6/IMPLEMENTATION.md), [deployment](docs/phase-6/DEPLOYMENT.md), [testing](docs/phase-6/TESTING.md), [benchmark publication rules](docs/phase-6/BENCHMARK_PUBLICATION.md), [license audit](docs/phase-6/LICENSE_AUDIT.md) and [checklist](docs/PHASE_6_CHECKLIST.md).
 
 **Schedule reality:** a polished 10–15+ engine workbench is likely to exceed the original 12-week estimate for one developer. Ship a strong Android + web MVP, then grow the engine matrix incrementally.
 

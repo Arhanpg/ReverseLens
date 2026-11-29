@@ -29,3 +29,15 @@ reverselens:
   frontend-origin: ${REVERSE_LENS_FRONTEND_ORIGIN:http://localhost:3000}
   upload-max-bytes: 262144000
   execution-queue: reverselens:analysis:jobs
+
+  quotas:
+    max-stored-upload-bytes: ${REVERSE_LENS_MAX_STORED_UPLOAD_BYTES:21474836480}
+    max-active-executions: ${REVERSE_LENS_MAX_ACTIVE_EXECUTIONS:16}
+    max-active-per-target: ${REVERSE_LENS_MAX_ACTIVE_PER_TARGET:12}
+    max-engines-per-run: ${REVERSE_LENS_MAX_ENGINES_PER_RUN:12}
+    max-active-web-captures-per-target: ${REVERSE_LENS_MAX_ACTIVE_WEB_CAPTURES_PER_TARGET:2}
+  retention:
+    enabled: ${REVERSE_LENS_RETENTION_ENABLED:false}
+    days: ${REVERSE_LENS_RETENTION_DAYS:30}
+    batch-size: ${REVERSE_LENS_RETENTION_BATCH_SIZE:100}
+    sweep-ms: ${REVERSE_LENS_RETENTION_SWEEP_MS:21600000}

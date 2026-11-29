@@ -86,3 +86,22 @@ def test_dossier_annotation_schema_requires_review_for_confirmed_findings():
         "reviewer": "reviewer-demo",
     }
     assert validation_messages(reviewed, schema) == []
+
+
+def test_benchmark_publication_schema_fixture_is_draft_only():
+    import json
+
+    schema = json.loads((ROOT / "schemas/benchmark-publication.schema.json").read_text())
+    fixture = json.loads((ROOT / "tests/fixtures/example-benchmark-publication.json").read_text())
+    assert validation_messages(fixture, schema) == []
+    assert fixture["publication_status"] == "draft"
+    assert fixture["metrics"] == {}
+
+    unsafe_public = {
+        **fixture,
+        "publication_status": "published",
+        "authorization": {"confirmed": True, "basis": "owner"},
+        "license_review": {"status": "pending", "reviewer": "reviewer", "reviewed_on": "2026-11-29"},
+        "metrics": {"coverage": 0.9},
+    }
+    assert validation_messages(unsafe_public, schema)
