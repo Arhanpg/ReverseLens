@@ -43,8 +43,8 @@ class HardeningServicesTest {
         when(jdbc.queryForObject("SELECT COUNT(*) FROM engine_executions WHERE status IN ('queued','running')", Long.class)).thenReturn(0L);
         when(jdbc.queryForObject("SELECT COUNT(*) FROM web_capture_runs WHERE status IN ('queued','running')", Long.class)).thenReturn(0L);
         when(jdbc.queryForObject(
-            "SELECT COUNT(*) FROM web_capture_runs WHERE web_target_id=? AND status IN ('queued','running')",
-            Long.class, target)).thenReturn(1L);
+            org.mockito.ArgumentMatchers.argThat(sql -> sql.contains("web_target_id")),
+            eq(Long.class), eq(target))).thenReturn(1L);
 
         assertThatThrownBy(() -> quotas.assertCanQueueWebCapture(target))
             .isInstanceOf(IllegalArgumentException.class)
