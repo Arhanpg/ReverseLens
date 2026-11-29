@@ -8,7 +8,7 @@ WORKDIR /src
 COPY tools/wappalyzer/go.mod ./go.mod
 RUN go mod download
 COPY tools/wappalyzer/main.go ./main.go
-RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/wappalyzergo .
+RUN go mod tidy && go mod verify && CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/wappalyzergo .
 
 FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
