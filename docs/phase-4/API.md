@@ -6,7 +6,7 @@ No new public endpoint is required for Phase 4. The existing routes are extended
 
 GET /api/v1/engines returns the engine ID, version, supported package formats, capability description and integration status. Core engines and packaged APKEditor/APKLeaks report integrated. Optional tools report optional and require the external configuration described in the implementation guide.
 
-The catalog advertises format compatibility. Runtime compatibility is decided inside the worker after the APK is classified; a format-compatible specialist can still finish with status incompatible.
+The catalog advertises format compatibility. Runtime compatibility is decided inside the worker after the APK is classified; a format-compatible specialist can still finish with status incompatible. Blutter requires both valid ARM64 libapp.so and libflutter.so, plus BLUTTER_EXECUTABLE pointing to a prebuilt executable compatible with the APK Dart runtime.
 
 ## Analysis jobs
 

@@ -17,7 +17,7 @@
 
 ## Maintainer acceptance still required
 - [ ] Run the standard worker image build locally and inspect APKEditor/APKLeaks output on a source-known APK.
-- [ ] Run Blutter against a source-known ARM64 Flutter libapp.so using pre-provisioned Dart runtime bins.
+- [ ] Run Blutter against a source-known ARM64 Flutter APK containing both libapp.so and libflutter.so using a prebuilt executable matching its Dart runtime.
 - [ ] Run Hermes Decompiler against a real supported HBC version fixture and compare recovered function inventory against source.
 - [ ] Run Ghidra headless against known ARM64 and/or x86_64 ELF fixtures; verify function/call edge exports.
 - [ ] Run MobSF against a private self-hosted instance with the API key supplied from a secret store.

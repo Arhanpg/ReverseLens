@@ -12,7 +12,7 @@ The worker now classifies DEX entries, real ELF shared libraries, ABI directorie
 |---|---|
 | APKEditor | APK; APKEditor decodes resources and manifest XML |
 | APKLeaks | APK; URI/string-pattern candidates only |
-| Blutter | Flutter ARM64 libapp.so in lib/arm64-v8a |
+| Blutter | Flutter ARM64 libapp.so and libflutter.so in lib/arm64-v8a |
 | Hermes Decompiler | A React Native bundle whose header has Hermes HBC magic |
 | Ghidra | One or more ELF native shared libraries from the APK |
 | MobSF | APK and private/self-hosted MobSF API credentials |
@@ -27,9 +27,9 @@ The standard worker image installs APKEditor 1.4.9 with SHA-256 verification and
 Optional tools are not bundled in the default image:
 
 - Hermes Decompiler 0.1.8: install through worker/requirements-specialists.txt in a separately reviewed specialist image/environment. It is AGPL-3.0-or-later.
-- Blutter: mount a reviewed checkout with prebuilt Dart VM runtimes at /opt/reverselens-tooling/blutter. Its upstream script can download/build Dart runtimes when missing; ReverseLens requires pre-provisioned bin/ content and the default worker has no public egress.
+- Blutter: mount an executable matching the APK Dart runtime at /opt/reverselens-tooling/blutter/blutter and set BLUTTER_EXECUTABLE. Its upstream Python script can download/build Dart runtimes; ReverseLens calls only the provisioned executable and requires both ARM64 libapp.so and libflutter.so.
 - Ghidra 12.2: mount an unpacked distribution at /opt/reverselens-tooling/ghidra. The worker invokes support/analyzeHeadless and the repository's capped ExportProgramAnalysis.java script.
-- Exodus Standalone 1.5.0: mount a reviewed checkout at /opt/reverselens-tooling/exodus-standalone. Only local static APK analysis is called; credentialed download commands are not used.
+- Exodus Standalone (pre-provisioned upstream checkout): mount a reviewed checkout at /opt/reverselens-tooling/exodus-standalone and install its required dexdump dependency in that specialist environment. Only local static APK analysis is called; credentialed download commands are not used. Record the exact upstream commit in the local provisioning inventory.
 - MobSF: provide a separate private/self-hosted service through MOBSF_URL and MOBSF_API_KEY. The adapter disables environment proxies and redirect following, applies bounded timeouts, and rejects DNS results outside private/loopback ranges, including link-local and reserved addresses. Run it only on the internal worker network.
 
 The tooling directory is mounted read-only. Do not commit optional binaries, Dart SDKs, credentials, proprietary APKs or generated reports.

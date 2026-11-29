@@ -127,7 +127,9 @@ def compatibility(engine_id: str, profile: AndroidRuntimeProfile) -> tuple[bool,
             return False, "Blutter requires a Flutter AOT libapp.so."
         if "arm64-v8a" not in profile.flutter_libapp_abis:
             return False, "Blutter currently supports Android ARM64 libapp.so only."
-        return True, "Flutter ARM64 libapp.so detected."
+        if "lib/arm64-v8a/libflutter.so" not in profile.native_libraries:
+            return False, "Blutter also requires a valid ARM64 libflutter.so."
+        return True, "Flutter ARM64 libapp.so and libflutter.so detected."
     if engine_id == "hermes-dec":
         if not profile.hermes_bundle_path:
             return False, "No Hermes HBC bundle magic was found in the APK."

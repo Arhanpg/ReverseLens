@@ -8,7 +8,7 @@ Run from the repository root:
     python -m pip install pytest
     PYTHONPATH=worker python -m pytest worker/tests -q
 
-The synthetic tests cover runtime classification, Hermes magic/version detection, ABI gating, ELF-header validation, bounded archive entry handling, bounded extraction, APKEditor/APKLeaks command vectors, MobSF private-address rejection, APKLeaks token redaction, Ghidra call-graph normalization and explicit Blutter incompatibility.
+The synthetic tests cover runtime classification, Hermes magic/version detection, ABI gating (including Blutter requiring both ARM64 libapp.so and libflutter.so), ELF-header validation, bounded archive entry handling, bounded extraction, APKEditor/APKLeaks command vectors, MobSF private-address rejection, APKLeaks token redaction, Ghidra call-graph normalization, explicit Blutter incompatibility, prebuilt Blutter invocation and MobSF-only secret propagation.
 
 ## Backend and frontend
 

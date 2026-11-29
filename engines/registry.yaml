@@ -281,12 +281,12 @@ engines:
     expected_outputs: [tracker_inventory]
     network_requirement: none
     isolation_profile: artifact_sandbox
-    runtime_requirements: [Python]
+    runtime_requirements: [Python, dexdump]
     resource_class: light
     dependencies: []
     known_limitations:
       - Signature databases are incomplete and results depend on signature freshness.
-    notes: "Optional local Exodus Standalone 1.5.0 script adapter. AGPL-3.0 and signature-database redistribution/update terms require review."
+    notes: "Optional local Exodus Standalone adapter; record the exact upstream revision at provisioning. AGPL-3.0 and signature-database redistribution/update terms require review."
   - engine_id: frida
     name: Frida
     description: Dynamic instrumentation toolkit for controlled, owned or explicitly authorized lab applications.

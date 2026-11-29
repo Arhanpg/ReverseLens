@@ -15,10 +15,11 @@ from .android_runtime import classify_android_apk, compatibility
 from .specialist_adapters import specialist_commands
 
 ADAPTER_VERSION = "0.2.0"
-TOOL_VERSIONS = {"jadx": "1.5.7", "apktool": "3.0.3", "androguard": "4.1.4", "apkid": "3.2.0", "bundletool": "1.18.3", "apkeditor": "1.4.9", "apkleaks": "2.6.3", "hermes-dec": "0.1.8", "ghidra": "12.2", "blutter": "pre-provisioned", "mobsf": "self-hosted", "exodus-standalone": "1.5.0"}
+TOOL_VERSIONS = {"jadx": "1.5.7", "apktool": "3.0.3", "androguard": "4.1.4", "apkid": "3.2.0", "bundletool": "1.18.3", "apkeditor": "1.4.9", "apkleaks": "2.6.3", "hermes-dec": "0.1.8", "ghidra": "12.2", "blutter": "pre-provisioned", "mobsf": "self-hosted", "exodus-standalone": "pre-provisioned"}
 
 
-def run_command(command: list[str], timeout: int, metrics_path: Path) -> tuple[int, str, str, int, dict]:
+def run_command(command: list[str], timeout: int, metrics_path: Path,
+                extra_env: dict[str, str] | None = None) -> tuple[int, str, str, int, dict]:
     started = time.monotonic()
     wrapper_path = Path(__file__).with_name("resource_wrapper.py")
     wrapper = [sys.executable, str(wrapper_path),
@@ -27,11 +28,7 @@ def run_command(command: list[str], timeout: int, metrics_path: Path) -> tuple[i
                                text=True, errors="replace", start_new_session=True,
                                env={"PATH": os.environ.get("PATH", "/opt/venv/bin:/usr/local/bin:/usr/bin:/bin"),
                                     "HOME": "/tmp", "LANG": "C.UTF-8", "PYTHONUNBUFFERED": "1",
-                                    **{key: os.environ[key] for key in (
-                                        "MOBSF_URL", "MOBSF_API_KEY", "MOBSF_ALLOWED_HOSTS",
-                                        "APKEDITOR_JAR", "BLUTTER_HOME", "GHIDRA_HOME",
-                                        "EXODUS_ANALYZE"
-                                    ) if key in os.environ}})
+                                    **(extra_env or {})})
     try:
         stdout, stderr = process.communicate(timeout=timeout + 20)
         code = process.returncode or 0
@@ -166,7 +163,16 @@ def execute(job: dict, workspace_root: Path) -> dict:
                 raise ValueError(f"Engine {engine_id} does not support format {fmt}")
         for index, command in enumerate(commands, start=1):
             metrics_path = logs_dir / f"command-{index}.metrics.json"
-            code, stdout, stderr, elapsed, command_metrics = run_command(command, 900, metrics_path)
+            command_env = None
+            if engine_id == "mobsf":
+                command_env = {
+                    key: os.environ[key]
+                    for key in ("MOBSF_URL", "MOBSF_API_KEY", "MOBSF_ALLOWED_HOSTS")
+                    if key in os.environ
+                }
+            code, stdout, stderr, elapsed, command_metrics = run_command(
+                command, 900, metrics_path, extra_env=command_env
+            )
             duration_ms += elapsed
             cpu_time_ms += int(command_metrics.get("cpu_time_ms", 0) or 0)
             peak_rss_bytes = max(peak_rss_bytes, int(command_metrics.get("peak_rss_bytes", 0) or 0))

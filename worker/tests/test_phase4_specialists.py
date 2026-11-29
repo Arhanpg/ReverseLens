@@ -46,6 +46,36 @@ def test_apkleaks_adapter_uses_json_output(tmp_path, monkeypatch):
     ]
 
 
+def test_blutter_uses_prebuilt_executable_without_python_bootstrap(tmp_path, monkeypatch):
+    apk = tmp_path / "flutter.apk"
+    make_apk(apk, {
+        "lib/arm64-v8a/libapp.so": b"\x7fELFdart",
+        "lib/arm64-v8a/libflutter.so": b"\x7fELFflutter",
+    })
+    executable = tmp_path / "blutter"
+    executable.write_text("#!/bin/sh\nexit 0\n")
+    executable.chmod(0o755)
+    monkeypatch.setenv("BLUTTER_EXECUTABLE", str(executable))
+    profile = __import__("reverselens_worker.android_runtime", fromlist=["classify_android_apk"]).classify_android_apk(apk)
+    commands = specialist_commands("blutter", apk, tmp_path / "raw", profile)
+    assert commands == [[
+        str(executable.resolve()), "-i",
+        str(tmp_path / "raw/native-libs/arm64-v8a/libapp.so"),
+        "-o", str(tmp_path / "raw/blutter"),
+    ]]
+
+
+def test_mobsf_adapter_is_invoked_as_package_module(tmp_path, monkeypatch):
+    import reverselens_worker.specialist_adapters as adapters
+
+    monkeypatch.setattr(adapters, "_required_executable", lambda _: "/usr/bin/python3")
+    commands = adapters.specialist_commands("mobsf", tmp_path / "input.apk", tmp_path / "raw")
+    assert commands == [[
+        "/usr/bin/python3", "-m", "reverselens_worker.mobsf_adapter",
+        str(tmp_path / "input.apk"), str(tmp_path / "raw/mobsf"),
+    ]]
+
+
 @pytest.mark.parametrize("ip", ["8.8.8.8", "169.254.169.254", "224.0.0.1"])
 def test_mobsf_rejects_public_link_local_and_multicast_dns(tmp_path, monkeypatch, ip):
     import reverselens_worker.specialist_adapters as adapters
@@ -115,3 +145,29 @@ def test_blutter_on_non_flutter_apk_returns_incompatible_with_runtime_evidence(t
     assert "Flutter" in " ".join(result["warnings"])
     profile = root / "outputs/blutter/raw/android-runtime-profile.json"
     assert json.loads(profile.read_text())["runtime_families"] == ["android-java-kotlin"]
+
+
+def test_command_environment_receives_only_explicit_extra_values(tmp_path, monkeypatch):
+    import reverselens_worker.engine_runner as runner
+
+    captured = []
+
+    class FakeProcess:
+        returncode = 0
+
+        def __init__(self, *args, **kwargs):
+            captured.append(kwargs.get("env", {}))
+
+        def communicate(self, timeout=None):
+            return "", ""
+
+    monkeypatch.setattr(runner.subprocess, "Popen", FakeProcess)
+    runner.run_command(["true"], 5, tmp_path / "plain.metrics.json")
+    runner.run_command(
+        ["python3", "-c", "pass"], 5, tmp_path / "mobsf.metrics.json",
+        extra_env={"MOBSF_URL": "http://mobsf:8000", "MOBSF_API_KEY": "test-secret"},
+    )
+    assert "MOBSF_API_KEY" not in captured[0]
+    assert "MOBSF_URL" not in captured[0]
+    assert captured[1]["MOBSF_API_KEY"] == "test-secret"
+    assert captured[1]["MOBSF_URL"] == "http://mobsf:8000"

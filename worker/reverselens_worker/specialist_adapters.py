@@ -113,19 +113,19 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
         ]
 
     if engine_id == "blutter":
-        home = Path(os.getenv("BLUTTER_HOME", "/opt/blutter")).resolve()
-        script = home / "blutter.py"
-        if not script.is_file():
-            raise RuntimeError("Blutter is not installed; set BLUTTER_HOME to a reviewed checkout.")
-        abi_dir = raw_dir / "native-libs" / "arm64-v8a"
+        executable_value = os.getenv("BLUTTER_EXECUTABLE", "")
+        executable = Path(executable_value).resolve() if executable_value else None
+        if executable is None or not executable.is_file() or not os.access(executable, os.X_OK):
+            raise RuntimeError("Blutter is optional; set BLUTTER_EXECUTABLE to an executable prebuilt for the target Dart runtime.")
         libs = extract_native_libraries(apk_path, raw_dir / "native-libs", {"arm64-v8a"})
-        if not any(path.name == "libapp.so" for path in libs):
-            raise RuntimeError("Blutter requires an extracted arm64-v8a/libapp.so.")
-        if not (home / "bin").is_dir():
-            raise RuntimeError("Blutter runtime binaries are not pre-provisioned; dynamic downloads are disabled.")
+        by_name = {path.name: path for path in libs}
+        app_lib = by_name.get("libapp.so")
+        flutter_lib = by_name.get("libflutter.so")
+        if app_lib is None or flutter_lib is None:
+            raise RuntimeError("Blutter requires both valid arm64-v8a/libapp.so and libflutter.so files.")
         output = raw_dir / "blutter"
         output.mkdir(parents=True, exist_ok=True)
-        return [[_required_executable("python3"), str(script), str(abi_dir), str(output)]]
+        return [[str(executable), "-i", str(app_lib), "-o", str(output)]]
 
     if engine_id == "ghidra":
         home = Path(os.getenv("GHIDRA_HOME", "")).expanduser()
@@ -149,7 +149,7 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
     if engine_id == "mobsf":
         output = raw_dir / "mobsf"
         output.mkdir(parents=True, exist_ok=True)
-        return [[_required_executable("python3"), "/app/reverselens_worker/mobsf_adapter.py",
+        return [[_required_executable("python3"), "-m", "reverselens_worker.mobsf_adapter",
                  str(apk_path), str(output)]]
 
     if engine_id == "exodus-standalone":

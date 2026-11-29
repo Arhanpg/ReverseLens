@@ -32,7 +32,18 @@ def test_classifies_flutter_only_when_libapp_is_elf_and_tracks_abis(tmp_path):
     assert "flutter-aot" in profile.runtime_families
     assert "android-java-kotlin" in profile.runtime_families
     assert set(profile.flutter_libapp_abis) == {"arm64-v8a", "armeabi-v7a"}
-    assert compatibility("blutter", profile) == (True, "Flutter ARM64 libapp.so detected.")
+    assert compatibility("blutter", profile) == (True, "Flutter ARM64 libapp.so and libflutter.so detected.")
+
+
+def test_arm64_flutter_without_libflutter_is_incompatible_with_blutter(tmp_path):
+    apk = tmp_path / "flutter-no-runtime.so.apk"
+    make_apk(apk, {
+        "lib/arm64-v8a/libapp.so": b"\x7fELFdart",
+    })
+    profile = classify_android_apk(apk)
+    compatible, reason = compatibility("blutter", profile)
+    assert compatible is False
+    assert "libflutter.so" in reason
 
 
 def test_arm32_flutter_package_is_incompatible_with_blutter(tmp_path):
