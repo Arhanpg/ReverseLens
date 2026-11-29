@@ -27,9 +27,13 @@ RUN curl -fsSL "https://github.com/google/bundletool/releases/download/${BUNDLET
     echo "${BUNDLETOOL_SHA256}  /opt/bundletool.jar" | sha256sum -c -
 RUN curl -fsSL "https://github.com/REAndroid/APKEditor/releases/download/V${APKEDITOR_VERSION}/APKEditor-${APKEDITOR_VERSION}.jar" -o /opt/APKEditor.jar && \
     echo "${APKEDITOR_SHA256}  /opt/APKEditor.jar" | sha256sum -c -
-RUN jadx --help >/dev/null && apktool --version >/dev/null && apkid --help >/dev/null && \
-    java -jar /opt/APKEditor.jar -v >/dev/null && command -v apkleaks >/dev/null && \
-    python -c "import importlib.metadata; from androguard.core.apk import APK; assert importlib.metadata.version('apkleaks') == '2.6.3'; print('Androguard and APKLeaks imports OK')"
+RUN jadx --help >/dev/null && apktool --version >/dev/null && apkid --help >/dev/null
+RUN set +e; java -jar /opt/APKEditor.jar -v > /tmp/apkeditor-version.log 2>&1; apkeditor_status=$?; set -e; \
+    grep -q "^APKEditor version 1.4.9," /tmp/apkeditor-version.log && \
+    { test "$apkeditor_status" -eq 0 || test "$apkeditor_status" -eq 2; }
+RUN command -v apkleaks >/dev/null && \
+    python -c "import importlib.metadata; assert importlib.metadata.version('apkleaks') == '2.6.3'; print('APKLeaks package OK')"
+RUN python -c "from androguard.core.apk import APK; print('Androguard import OK')"
 
 RUN useradd --system --uid 10001 --create-home worker && mkdir -p /workspace /tmp/reverselens && \
     chown -R 10001:10001 /workspace /tmp/reverselens /opt/venv
