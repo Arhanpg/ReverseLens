@@ -67,7 +67,7 @@ class WebCaptureRecoveryService {
 
         for (StaleCapture capture : stale) {
             boolean cancellationWasPending = "cancel_requested".equals(capture.status());
-            String terminalStatus = cancellationWasPending ? "cancelled" : "failed";
+            String terminalStatus = WebCaptureLifecycle.recoveryTransition(capture.status());
             String reason = cancellationWasPending
                 ? "Browser worker heartbeat expired while cancellation was pending; run was marked cancelled."
                 : "Browser worker heartbeat expired; run was marked failed.";
