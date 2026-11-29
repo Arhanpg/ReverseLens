@@ -3,28 +3,46 @@ from __future__ import annotations
 import json
 import os
 import shutil
+import signal
 import subprocess
-import tempfile
+import sys
 import time
 from pathlib import Path
 
 
-def _run(command: list[str], timeout: int, cwd: Path | None = None) -> dict:
+def _run(command: list[str], timeout: int, cwd: Path | None = None,
+         metrics_path: Path | None = None) -> dict:
+    """Run third-party tools through the same POSIX resource wrapper as core engines."""
     started = time.monotonic()
+    wrapper = Path(__file__).with_name("resource_wrapper.py")
+    metrics = metrics_path or Path("/tmp") / ("reverselens-" + str(os.getpid()) + ".metrics.json")
+    wrapped = [sys.executable, str(wrapper), "--metrics", str(metrics),
+               "--timeout", str(timeout), "--", *command]
+    env = {
+        "PATH": os.environ.get("PATH", "/opt/reverselens-web-tools/node_modules/.bin:/usr/local/bin:/usr/bin:/bin"),
+        "HOME": "/tmp", "LANG": "C.UTF-8", "PYTHONUNBUFFERED": "1",
+        "NODE_OPTIONS": "--max-old-space-size=512",
+    }
     try:
-        completed = subprocess.run(
-            command, cwd=cwd, check=False, text=True, stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE, timeout=timeout,
-            env={"PATH": os.environ.get("PATH", "/usr/local/bin:/usr/bin:/bin"),
-                 "HOME": "/tmp", "LANG": "C.UTF-8", "NODE_OPTIONS": "--max-old-space-size=512"},
-        )
-        return {"status": "succeeded" if completed.returncode == 0 else "failed",
-                "exit_code": completed.returncode, "duration_ms": int((time.monotonic()-started)*1000),
-                "stdout_tail": completed.stdout[-2000:], "stderr_tail": completed.stderr[-2000:]}
-    except subprocess.TimeoutExpired:
-        return {"status": "timed_out", "exit_code": 124,
-                "duration_ms": int((time.monotonic()-started)*1000),
-                "stdout_tail": "", "stderr_tail": "Analyzer time limit exceeded."}
+        process = subprocess.Popen(wrapped, cwd=cwd, text=True,
+                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                   start_new_session=True, env=env)
+        try:
+            stdout, stderr = process.communicate(timeout=timeout + 20)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            stdout, stderr = process.communicate()
+            return {"status": "timed_out", "exit_code": 124,
+                    "duration_ms": int((time.monotonic()-started)*1000),
+                    "stdout_tail": (stdout or "")[-2000:],
+                    "stderr_tail": "Analyzer wrapper timed out."}
+        code = process.returncode or 0
+        return {"status": "succeeded" if code == 0 else ("timed_out" if code == 124 else "failed"),
+                "exit_code": code, "duration_ms": int((time.monotonic()-started)*1000),
+                "stdout_tail": (stdout or "")[-2000:], "stderr_tail": (stderr or "")[-2000:]}
     except OSError as exc:
         return {"status": "unavailable", "exit_code": None,
                 "duration_ms": int((time.monotonic()-started)*1000),
@@ -75,7 +93,8 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
         input_file = output_dir / f"wappalyzer-input-{index}.json"
         report_file = output_dir / f"wappalyzer-page-{index}.json"
         input_file.write_text(json.dumps(payload), encoding="utf-8")
-        result = _run([tool, str(input_file), str(report_file)], timeout=20)
+        result = _run([tool, str(input_file), str(report_file)], timeout=20,
+                      metrics_path=output_dir / ".metrics" / f"wappalyzer-{index}.json")
         if report_file.is_file() and result["status"] == "succeeded":
             try:
                 reports.append(json.loads(report_file.read_text(encoding="utf-8")))
@@ -105,7 +124,8 @@ def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
         raw_dir = engine_root / "responses"
         result = _run([retire, "--path", str(raw_dir), "--jsrepo", str(repository),
                        "--outputformat", "json", "--outputpath", str(output_root / "retirejs.json"),
-                       "--nocache"], timeout=90)
+                       "--nocache"], timeout=90,
+                      metrics_path=output_root / ".metrics" / "retirejs.json")
         # Retire.js can return 13 when findings are present; the report is still valid.
         if result.get("exit_code") == 13 and (output_root / "retirejs.json").is_file():
             result["status"] = "succeeded_with_findings"
@@ -124,13 +144,14 @@ def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
         if tool:
             for index, source in enumerate(inputs):
                 destination = output_root / tool_name / f"asset-{index:02d}"
-                destination.mkdir(parents=True, exist_ok=True)
+                destination.parent.mkdir(parents=True, exist_ok=True)
                 command = [tool, str(source)]
                 if tool_name == "webcrack":
                     command += extra_args + ["-o", str(destination)]
                 else:
                     command += extra_args + ["-o", str(destination)]
-                result = _run(command, timeout=90, cwd=output_root)
+                result = _run(command, timeout=90, cwd=output_root,
+                              metrics_path=output_root / ".metrics" / f"{tool_name}-{index}.json")
                 result.pop("stdout_tail", None)
                 result.pop("stderr_tail", None)
                 tool_reports.append({"input_sha256": __import__("hashlib").sha256(source.read_bytes()).hexdigest(),
@@ -146,7 +167,8 @@ def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
         for index, source in enumerate(inputs):
             out = output_root / "oxc" / f"asset-{index:02d}.json"
             out.parent.mkdir(parents=True, exist_ok=True)
-            result = _run([oxc, str(parser_script), str(source), str(out)], timeout=30)
+            result = _run([oxc, str(parser_script), str(source), str(out)], timeout=30,
+                          metrics_path=output_root / ".metrics" / f"oxc-{index}.json")
             result.pop("stdout_tail", None)
             result.pop("stderr_tail", None)
             parser_reports.append({"input": source.name, "status": result["status"], "exit_code": result["exit_code"],
