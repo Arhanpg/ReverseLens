@@ -1,7 +1,7 @@
 # ReverseLens — Master Development Plan
 
 > Project: ReverseLens | Owner: Arhanpg | Plan version: 1.5 | Updated: 2026-11-29
-> Status: Phases 0–6 merged into main; Phase 7 operational readiness implementation on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
+> Status: Phases 0–7 merged into main; Phase 8 implementation slice on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
 
 ## Phase 0 implementation status
 
@@ -445,10 +445,29 @@ The smoke harness checks local API Actuator health, PostgreSQL and Redis readine
 
 Exit: Phase 7 validators/tests, worker suite, backend/frontend checks and container checks pass on the PR head; local smoke passes on the maintainer host; all manual deployment/legal/security gates have attached evidence or remain clearly open. See [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md), [operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md), [acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md) and [checklist](docs/PHASE_7_CHECKLIST.md).
 
-### Phase 8 — Product expansion and research-grade benchmark corpus (planned)
-Proposed next milestone after Phase 7: expand license-reviewed web analyzers; complete opt-in redacted HAR workflows; curate redistribution-compatible source-known Android/web corpora with exact revisions, hashes, build recipes and independently reviewed labels; add repeated/cold-warm/cross-machine benchmark protocols and uncertainty reporting; assess additional archive formats only after safety/provenance review; improve local packaging, accessibility and large-workspace performance; and evaluate remote execution only with an explicit tenant model and independently enforced network controls.
+### Phase 8 — Product expansion and research-grade benchmark corpus (in progress)
 
-Phase 8 must be split into independently reviewable increments; the candidate-engine list is not one release promise.
+Phase 8 is being delivered as independently reviewable increments rather than one broad tool-integration promise.
+
+**Delivered in the first implementation slice (this PR branch):**
+- Opt-in, intentionally lossy HAR export. A capture defaults to no HAR; an explicit request enables a temporary raw HAR that is scrubbed before download. The export omits all request/response headers, cookies, query values, request bodies, response bodies, server IPs and private fields.
+- Offline web intelligence on already-captured assets: Wappalyzergo passive fingerprinting, Retire.js with a pinned local signature database, Webcrack, Wakaru and Oxc parser. The adapters receive local workspace files only; no URL is provided and no analyzer fetch is invoked.
+- Pinned direct analyzer versions in a separate multi-stage browser-worker image, plus existing worker resource limits around analyzer processes.
+- A versioned, fictional Conduit Mini source-known corpus case with expected client-visible routes, module references, API paths and DOM identifiers.
+- Repeated-run summary tooling requiring at least three successful independent repetitions and stable dataset/input/configuration hashes. It reports medians, spread, deterministic bootstrap intervals and observation-set Jaccard stability; verified-ground-truth metrics remain null where labels do not exist.
+- Phase 8 implementation notes, tests and updated engine integration status.
+
+**Still open before Phase 8 can be called fully complete:**
+- Curate redistributable OWASP Juice Shop / RealWorld and Android reference corpora with exact upstream revisions, reproducible build recipes, artifact hashes and separately reviewed redistribution terms.
+- Add human-reviewed, capability-specific ground truth and validate precision/recall/F1 against those labels; the synthetic fixture is not representative performance evidence.
+- Complete Web-Check and Lighthouse only with a separately controlled live-network/measurement profile; they are not part of the offline worker path.
+- Add end-to-end Compose acceptance on an isolated authorized web target, including evidence download and the browser-worker network boundary.
+- Expand authorization-revocation, cancellation, DNS-rebinding, retention, quota and crash-cleanup integration tests.
+- Add controlled cold/warm cache, cross-machine and resource-comparison execution profiles; current summary tooling records cache/hardware metadata but does not flush caches or schedule a cross-machine experiment.
+- Consider archive-format expansion, large-workspace UX/accessibility and remote execution only after their threat model, provenance and tenant isolation contracts are approved.
+
+No benchmark accuracy or performance results are fabricated by the implementation. The Conduit Mini fixture is a contract-test foundation, and the summary utility consumes supplied repeated-run measurements rather than producing analyzer measurements itself.
+
 
 ## 13. Benchmark corpus and ground truth
 
