@@ -136,7 +136,7 @@ export default function GraphExplorer({ graph, onEvidence }: Props) {
           "line-color": "#ffd16c",
           "target-arrow-color": "#ffd16c",
         } },
-      ] as cytoscape.Stylesheet[],
+      ] as cytoscape.StylesheetCSS[],
     });
     cy.on("tap", "node", event => {
       const node = event.target;

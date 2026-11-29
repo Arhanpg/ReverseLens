@@ -112,8 +112,6 @@ class DossierServiceTest {
         assertThat(DossierService.redactSecrets("api_key=superSecretValue12345"))
             .contains("[REDACTED_CANDIDATE]");
     }
-}
-
 
     @Test
     void comparisonsRejectDifferentTargetsBeforeReadingArtifacts() throws Exception {
@@ -146,3 +144,4 @@ class DossierServiceTest {
             .isInstanceOf(IllegalArgumentException.class)
             .hasMessageContaining("not part of this run");
     }
+}
