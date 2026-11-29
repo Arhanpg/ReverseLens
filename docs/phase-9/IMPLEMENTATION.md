@@ -22,12 +22,14 @@ The worker transition helper is deliberately monotonic. A cancellation request w
 - `POST /api/v1/web-captures/{id}/cancel` cancels a queued job immediately or marks a running job `cancel_requested`.
 - `POST /api/v1/web-targets/{id}/revoke` disables future captures, cancels queued captures, and requests cancellation of running captures.
 - `GET /internal/v1/web-captures/{id}/control` is protected by the worker token and returns run status and whether the worker must stop.
-- The browser worker checks control state before capture, before browser navigation and when handling requests. It polls at most once per second from browser callbacks.
-- The cancellation latency is bounded by the current Playwright navigation/operation timeout plus the control-poll interval; the proxy tunnel itself also retains its existing timeout/byte ceilings.
-- A cancelled capture still closes its browser context. When HAR was explicitly requested, the temporary raw HAR is scrubbed and deleted; offline analyzers are skipped after cancellation.
-- `cancel_requested` remains counted against global and per-target active quotas until the worker acknowledges cancellation. A crashed worker can still leave a run pending; a durable worker lease/reaper is a separate remaining hardening task.
+- `POST /internal/v1/web-captures/{id}/heartbeat` is protected by the worker token and refreshes `heartbeat_at` for active runs.
+- The browser worker checks control state before capture, before browser navigation and when handling requests. It renews its heartbeat at most once per second during active work.
+- The analyzer subprocess supervisor also renews the heartbeat and terminates the entire analyzer process group on cancellation or control-channel loss.
+- A cancelled capture closes its browser context. When HAR was explicitly requested, the temporary raw HAR is scrubbed and deleted; analyzers stop and do not proceed to subsequent tools.
+- `cancel_requested` remains counted against global and per-target active quotas until the worker acknowledges cancellation.
+- `ReverseLensApplication` enables Spring scheduling. A recovery sweep runs every minute by default; after 15 minutes without a heartbeat (configurable between 2 minutes and 1 hour), stale `queued` (never delivered), `running`, and `cancel_requested` runs are terminalized. Queued/running jobs become `failed`; cancellation-pending jobs become `cancelled`. The abandoned workspace is removed after the DB transaction commits, releasing its quota reservation.
 
-Database migration: `V7__web_capture_cancellation.sql`.
+Database migrations: `V7__web_capture_cancellation.sql` and `V8__web_capture_worker_heartbeat.sql`.
 
 ## Disposable local web fixture
 
@@ -41,12 +43,13 @@ The Compose service is opt-in under `--profile web-capture`, has no published ho
 
 ## End-to-end smoke test
 
-Run:
+Run the smoke script from the browser-worker network namespace. The API deliberately has no host port published in the test topology:
 
 ```bash
 docker compose --profile web-capture up -d --build api web-capture-worker egress-proxy web-corpus-fixture
-python -m pip install requests
-python scripts/phase9_e2e_smoke.py --timeout 60
+docker compose exec -T web-capture-worker python -c "import urllib.request; urllib.request.urlopen('http://api:8080/actuator/health', timeout=2)"
+docker compose cp scripts/phase9_e2e_smoke.py web-capture-worker:/tmp/phase9_e2e_smoke.py
+docker compose exec -T web-capture-worker python /tmp/phase9_e2e_smoke.py --api http://api:8080/api/v1 --timeout 60
 docker compose --profile web-capture down --volumes --remove-orphans
 ```
 
@@ -67,7 +70,7 @@ No upstream source, app binary or generated artifact is bundled by this change. 
 ## Boundaries still open
 
 - Cloud/firewall egress policy, VM isolation and deployment secret management require deployment access.
-- A worker crash during a running capture can leave a stale active row; this branch implements explicit user cancellation but not a complete lease/recovery reaper.
+- A total worker outage can delay recovery until the configured stale deadline; the scheduled sweep then terminalizes stale queued/running/cancellation-pending rows and deletes their abandoned workspace. Validate the configured timeout against the deployment's queue and execution budgets.
 - Web-Check and Lighthouse remain separate network/measurement integrations.
 - Complete source-known Android/web corpora and independent ground truth are not supplied by CI.
 - Cold/warm cache experiments and cross-machine performance evaluation require controlled hosts.
