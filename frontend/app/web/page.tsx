@@ -29,6 +29,13 @@ function defaultExpiry() {
   value.setMinutes(value.getMinutes() - value.getTimezoneOffset());
   return value.toISOString().slice(0, 16);
 }
+async function apiVoid(path: string, init?: RequestInit): Promise<void> {
+  const response = await fetch(API + path, init);
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}));
+    throw new Error(body.message || "Request failed (" + response.status + ")");
+  }
+}
 
 export default function WebCapturePage() {
   const [targets, setTargets] = useState<WebTarget[]>([]);
@@ -114,6 +121,34 @@ export default function WebCapturePage() {
     } finally { setBusy(false); }
   }
 
+  async function revokeTarget() {
+    if (!selected) return;
+    const confirmed = window.confirm(
+      "Revoke authorization for " + selected.displayName + "? This disables future captures and cancels queued/running captures."
+    );
+    if (!confirmed) return;
+    setBusy(true); setError(""); setMessage("");
+    try {
+      await apiVoid("/web-targets/" + selected.id + "/revoke", { method: "POST" });
+      await refreshTargets();
+      await refreshCaptures();
+      setMessage("Authorization revoked. Active browser work has been asked to stop.");
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "Could not revoke target authorization.");
+    } finally { setBusy(false); }
+  }
+
+  async function cancelCapture(captureId: string) {
+    setBusy(true); setError(""); setMessage("");
+    try {
+      await apiVoid("/web-captures/" + captureId + "/cancel", { method: "POST" });
+      await refreshCaptures();
+      setMessage("Cancellation requested for capture " + captureId + ".");
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "Could not cancel capture.");
+    } finally { setBusy(false); }
+  }
+
   return (
     <main>
       <header>
@@ -174,6 +209,9 @@ export default function WebCapturePage() {
             <label className="engine"><input type="checkbox" checked={runAnalyzers} onChange={(event) => setRunAnalyzers(event.target.checked)} />Run offline Web Intelligence analyzers on captured files (Wappalyzergo, Retire.js, Webcrack, Wakaru, Oxc).</label>
             <label className="engine"><input type="checkbox" checked={includeHar} onChange={(event) => setIncludeHar(event.target.checked)} />Export a redacted HAR (opt-in; cookies, query values, headers and bodies are removed).</label>
             <button disabled={busy || selected.status !== "active" || new Date(selected.authorizationExpiresAt) <= new Date()} onClick={startCapture}>Queue Playwright capture</button>
+            <button type="button" className="secondary" disabled={busy || selected.status !== "active"} onClick={revokeTarget}>
+              Revoke authorization and cancel active captures
+            </button>
           </div>}
           {!selected && <p className="muted">No web targets registered yet.</p>}
           <h2>Capture history</h2>
@@ -181,6 +219,12 @@ export default function WebCapturePage() {
           {captures.map((capture) => <div className="item" key={capture.id}>
             <div className="row"><strong>{capture.id.slice(0, 8)}</strong><span className="pill">{capture.status}</span></div>
             <p className="muted">{new Date(capture.createdAt).toLocaleString()} · {capture.workspacePath}</p>
+            {(capture.status === "queued" || capture.status === "running") && (
+              <button type="button" className="secondary" disabled={busy} onClick={() => cancelCapture(capture.id)}>
+                Cancel capture
+              </button>
+            )}
+            {capture.status === "cancel_requested" && <p className="muted">Cancellation requested; waiting for browser worker acknowledgement.</p>}
             {capture.errorSummary && <p className="error">{capture.errorSummary}</p>}
             {capture.manifest?.har_exported === true && <p><a className="muted" href={API + "/web-captures/" + capture.id + "/har"}>Download redacted HAR</a></p>}
             {capture.manifest?.offline_analysis_enabled === true && <pre>{JSON.stringify({
