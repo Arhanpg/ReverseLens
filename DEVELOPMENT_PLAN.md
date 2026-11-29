@@ -470,7 +470,8 @@ Phase 9 converts checklist findings into tested code where possible, while prese
 **Implemented in the Phase 9 branch:**
 - Web capture lifecycle transitions now include `cancel_requested` and a terminal `cancelled` state.
 - Users can cancel a queued/running capture; revoking a web target cancels queued work and requests cancellation for active browser work.
-- A worker-token-protected control endpoint is polled by the browser worker. A late worker success cannot override cancellation.
+- A worker-token-protected control endpoint and heartbeat endpoint are polled by the browser worker. Browser capture and analyzer subprocesses renew the heartbeat; a late worker success cannot override cancellation.
+- A scheduled stale-worker recovery service terminalizes abandoned running/cancel_requested rows, releases quota reservations and removes their workspace after commit.
 - `cancel_requested` jobs continue consuming active quota until the worker acknowledges termination.
 - A cancelled Playwright run closes the browser; if HAR was requested, raw temporary HAR is still redacted and deleted; offline analyzers do not start after cancellation.
 - Web Lab controls expose cancellation and target-revocation actions.
