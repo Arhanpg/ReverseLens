@@ -6,6 +6,13 @@ from urllib.parse import urlsplit, urlunsplit
 
 from .web_capture import redact_text
 
+def _redact_text(value: str) -> str:
+    import re
+    value = re.sub(r"(?i)(bearer\\s+)[A-Za-z0-9._~+/-]+=*", r"\\1[REDACTED]", value)
+    value = re.sub(r"(?i)((?:api[_-]?key|token|secret|password)=)[^&\\s\\\"'<>]+", r"\\1[REDACTED]", value)
+    return re.sub(r"([?&][A-Za-z0-9_.~%+-]+=)[^&#\\\"'\\s<>]+", r"\\1[REDACTED]", value)
+
+
 SECRET_HEADERS = {
     "authorization", "proxy-authorization", "cookie", "cookie2",
     "set-cookie", "set-cookie2", "x-api-key", "x-auth-token",
@@ -35,7 +42,7 @@ def _headers(rows: object) -> list[dict]:
         if not isinstance(item, dict) or not isinstance(item.get("name"), str):
             continue
         name = item["name"][:256]
-        value = "[REDACTED]" if name.lower() in SECRET_HEADERS else redact_text(str(item.get("value", "")))
+        value = "[REDACTED]" if name.lower() in SECRET_HEADERS else _redact_text(str(item.get("value", "")))
         cleaned.append({"name": name, "value": value[:4096]})
     return cleaned
 
@@ -58,7 +65,7 @@ def redact_har_document(document: dict) -> dict:
         if not isinstance(page, dict):
             continue
         safe_page = {k: v for k, v in page.items() if k not in {"comment"} and not k.startswith("_")}
-        safe_page["title"] = redact_text(str(safe_page.get("title", "")))[:500]
+        safe_page["title"] = _redact_text(str(safe_page.get("title", "")))[:500]
         safe_page["startedDateTime"] = str(safe_page.get("startedDateTime", ""))[:64]
         safe_log["pages"].append(safe_page)
 
