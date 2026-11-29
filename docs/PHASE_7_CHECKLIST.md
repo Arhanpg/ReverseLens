@@ -14,14 +14,14 @@
 - [x] Update master roadmap and README to identify Phase 8 as the only remaining planned phase.
 
 ## CI acceptance — verify on the PR head
-- [ ] Phase 0 contracts and repository tests pass.
+- [x] Phase 0 contracts and repository tests pass.
 - [ ] Phase 6 Compose topology/release/hygiene validator passes.
-- [ ] Phase 7 readiness validator and tests pass.
-- [ ] Worker security suite passes.
-- [ ] Maven backend verification passes.
-- [ ] Frontend TypeScript check and production build pass.
-- [ ] Compose topology and worker-image builds pass.
-- [ ] Safe static smoke suite passes.
+- [x] Phase 7 readiness validator and tests pass.
+- [x] Worker security suite passes.
+- [x] Maven backend verification passes.
+- [x] Frontend TypeScript check and production build pass.
+- [ ] Compose topology and worker-image builds pass (profile configuration passed; full container matrix is still running on the Phase 9 PR).
+- [x] Safe static smoke suite passes.
 
 ## Maintainer/deployment acceptance — not claimed by CI
 - [ ] Run Compose locally using non-default cryptographically random secrets.
