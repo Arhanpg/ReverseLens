@@ -116,7 +116,7 @@ def test_cancellation_during_navigation_still_scrubs_and_deletes_raw_har(tmp_pat
     monkeypatch.setitem(sys.modules, "playwright", playwright_package)
     monkeypatch.setitem(sys.modules, "playwright.sync_api", playwright_sync)
 
-    controls = iter([False, False, True])
+    controls = iter([False, False, False, True])
     result = capture_web(
         {
             "url": "http://127.0.0.1:3000/",
