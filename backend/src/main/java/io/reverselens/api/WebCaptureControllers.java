@@ -210,7 +210,7 @@ final class WebCaptureLifecycle {
     }
 
     static String recoveryTransition(String current) {
-        if ("running".equals(current)) return "failed";
+        if ("queued".equals(current) || "running".equals(current)) return "failed";
         if ("cancel_requested".equals(current)) return "cancelled";
         throw new IllegalArgumentException("Only active web captures can be recovered.");
     }
