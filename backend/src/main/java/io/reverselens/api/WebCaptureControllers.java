@@ -203,6 +203,7 @@ final class WebCaptureLifecycle {
             throw new IllegalArgumentException("Invalid web capture worker status.");
         }
         if ("cancel_requested".equals(current)) return "cancelled";
+        if ("cancelled".equals(current) && "cancelled".equals(requested)) return "cancelled";
         if ("queued".equals(current) && "running".equals(requested)) return "running";
         if (Set.of("queued", "running").contains(current) && TERMINAL.contains(requested)) return requested;
         throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
