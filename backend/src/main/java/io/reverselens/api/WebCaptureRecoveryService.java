@@ -51,7 +51,7 @@ class WebCaptureRecoveryService {
         List<StaleCapture> stale = jdbc.query("""
             SELECT id, workspace_path, status
             FROM web_capture_runs
-            WHERE status IN ('running','cancel_requested')
+            WHERE status IN ('queued','running','cancel_requested')
               AND COALESCE(heartbeat_at,started_at,created_at) < ?
             ORDER BY COALESCE(heartbeat_at,started_at,created_at)
             LIMIT ?
@@ -70,7 +70,9 @@ class WebCaptureRecoveryService {
             String terminalStatus = WebCaptureLifecycle.recoveryTransition(capture.status());
             String reason = cancellationWasPending
                 ? "Browser worker heartbeat expired while cancellation was pending; run was marked cancelled."
-                : "Browser worker heartbeat expired; run was marked failed.";
+                : "queued".equals(capture.status())
+                    ? "Queued capture was not delivered to a worker before its recovery deadline; run was marked failed."
+                    : "Browser worker heartbeat expired; run was marked failed.";
             int changed = jdbc.update("""
                 UPDATE web_capture_runs
                 SET status=?, finished_at=NOW(), heartbeat_at=NOW(), error_summary=?
