@@ -59,12 +59,11 @@ jobs:
   web-e2e-smoke:
     name: Isolated Compose Web Lab capture, HAR and cancellation
     runs-on: ubuntu-latest
-    env:
-      POSTGRES_PASSWORD: phase9-ephemeral-postgres-password
     steps:
       - uses: actions/checkout@v4
       - name: Generate ephemeral worker and proxy credentials
         run: |
+          echo "POSTGRES_PASSWORD=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
           echo "REVERSE_LENS_WORKER_TOKEN=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
           echo "REVERSE_LENS_EGRESS_PROXY_TOKEN=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
       - name: Install E2E client
