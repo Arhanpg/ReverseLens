@@ -9,7 +9,7 @@ Phase 9 consolidates code-completable exit gaps found after reviewing the merged
 - [x] Add a user cancellation endpoint for an individual capture.
 - [x] Add a worker-token-protected control endpoint with current run/authorization state.
 - [x] Persist worker heartbeat timestamps and expose a token-protected heartbeat endpoint.
-- [x] Recover stale running/cancel_requested jobs, release quotas and remove abandoned workspaces after commit.
+- [x] Recover stale queued/running/cancel_requested jobs, release quotas and remove abandoned workspaces after commit.
 - [x] Poll controls in the browser worker and stop capture when cancelled, revoked or expired.
 - [x] Ensure cancellation closes Playwright, still scrubs/deletes temporary raw HAR, skips offline analyzers and reports a terminal cancelled state.
 - [x] Make cancellation acknowledgement idempotent and retain quota reservations until the worker acknowledges.
