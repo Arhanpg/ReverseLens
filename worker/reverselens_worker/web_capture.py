@@ -77,8 +77,17 @@ def browser_proxy_config(scope: WebScope, environment: dict | None = None) -> di
     return {"server": server, "username": ",".join(scope.allowed_hosts), "password": token}
 
 
-def capture_web(job: dict, workspace_root: Path) -> dict:
+class CaptureCancelled(RuntimeError):
+    """Raised when a durable API control check cancels or revokes an active run."""
+
+
+def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dict:
     """Bounded passive Playwright capture for a URL with an explicit authorization scope."""
+    def check_cancel() -> None:
+        if cancellation_check is not None and cancellation_check():
+            raise CaptureCancelled("Capture cancelled because its authorization or run state is no longer active.")
+
+    check_cancel()
     values = apply_authorization_expiry(job.get("scope") or {}, job.get("authorizationExpiresAt"))
     try:
         from playwright.sync_api import sync_playwright
@@ -155,6 +164,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
 
         def guard(route):
             nonlocal request_attempts
+            check_cancel()
             request = route.request
             if request_attempts >= scope.max_requests:
                 route.abort("blockedbyclient")
@@ -269,12 +279,14 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
 
         try:
             while queue and within_budget():
+                check_cancel()
                 url = validate_url(queue.pop(0), scope)
                 if url in seen:
                     continue
                 seen.add(url)
                 timeout_ms = max(1, min(10_000, int(remaining_seconds() * 1000)))
                 try:
+                    check_cancel()
                     response = page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
                     pages_captured += 1
                     if remaining_seconds() <= 0:
