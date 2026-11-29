@@ -12,7 +12,7 @@ npm run lint --prefix frontend
 npm run build --prefix frontend
 ```
 
-The new backend lifecycle tests cover queued/running/terminal state transitions, cancellation winning against late worker results, idempotent cancellation acknowledgement and rejection of invalid reopen transitions.
+The new backend lifecycle tests cover queued/running/terminal state transitions, cancellation winning against late worker results, stale queued/running/cancellation-pending recovery outcomes, idempotent cancellation acknowledgement and rejection of invalid reopen transitions.
 
 The new worker tests cover pre-launch cancellation, throttled worker-control polling, malformed control responses, cancellation during navigation, temporary-HAR cleanup and termination of an analyzer process group when a heartbeat reports cancellation. The cancellation test verifies that a temporary raw HAR is scrubbed and removed even when capture is interrupted, and that offline analysis does not start after cancellation.
 
