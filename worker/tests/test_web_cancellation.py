@@ -23,7 +23,7 @@ def test_cancellation_poll_is_throttled_and_remembers_latest_state(monkeypatch):
         return next(states)
 
     times = iter([10.0, 10.5, 11.1])
-    monkeypatch.setattr(worker, "control_state", fake_control)
+    monkeypatch.setattr(worker, "heartbeat_state", fake_control)
     monkeypatch.setattr(worker.time, "monotonic", lambda: next(times))
 
     should_cancel = make_cancellation_check("http://api:8080", "secret", "run-1", 1.0)
@@ -150,3 +150,29 @@ def test_cancellation_during_navigation_still_scrubs_and_deletes_raw_har(tmp_pat
     assert not (engine / "analysis" / "analysis-manifest.json").exists(), (
         "Offline analyzers must not start after a capture is cancelled."
     )
+
+
+
+def test_heartbeat_state_uses_token_protected_post_and_validates_payload(monkeypatch):
+    import reverselens_worker.web_worker as worker
+
+    observed = {}
+
+    class Response:
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return {"cancelled": False, "status": "running", "reason": None}
+
+    def fake_post(url, **kwargs):
+        observed["url"] = url
+        observed.update(kwargs)
+        return Response()
+
+    monkeypatch.setattr(worker.requests, "post", fake_post)
+    state = worker.heartbeat_state("http://api:8080", "worker-secret", "run-2")
+    assert state["cancelled"] is False
+    assert observed["url"] == "http://api:8080/internal/v1/web-captures/run-2/heartbeat"
+    assert observed["headers"] == {"X-ReverseLens-Worker-Token": "worker-secret"}
+    assert observed["timeout"] == 5
