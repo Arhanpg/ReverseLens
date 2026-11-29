@@ -208,6 +208,12 @@ final class WebCaptureLifecycle {
         if (Set.of("queued", "running").contains(current) && TERMINAL.contains(requested)) return requested;
         throw new IllegalArgumentException("Web capture run is already terminal or has an invalid transition.");
     }
+
+    static String recoveryTransition(String current) {
+        if ("running".equals(current)) return "failed";
+        if ("cancel_requested".equals(current)) return "cancelled";
+        throw new IllegalArgumentException("Only active web captures can be recovered.");
+    }
 }
 
 @Service
