@@ -183,7 +183,7 @@ export default function WebCapturePage() {
             <p className="muted">{new Date(capture.createdAt).toLocaleString()} · {capture.workspacePath}</p>
             {capture.errorSummary && <p className="error">{capture.errorSummary}</p>}
             {capture.manifest?.har_exported === true && <p><a className="muted" href={API + "/web-captures/" + capture.id + "/har"}>Download redacted HAR</a></p>}
-            {capture.manifest?.offline_analysis && <pre>{JSON.stringify({
+            {capture.manifest?.offline_analysis_enabled === true && <pre>{JSON.stringify({
               offlineAnalysis: capture.manifest.offline_analysis_enabled,
               tools: Object.fromEntries(Object.entries((capture.manifest.offline_analysis as {tools?:Record<string,{status?:string}>}).tools || {}).map(([name, value]) => [name, value.status])),
             }, null, 2)}</pre>}
