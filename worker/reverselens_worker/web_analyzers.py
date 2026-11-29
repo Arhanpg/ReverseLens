@@ -89,7 +89,11 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
         except (OSError, ValueError):
             continue
         response = response_by_page.get(page.get("url"), {})
-        payload = {"headers": response.get("headers", {}), "body": body[:2_000_000]}
+        header_values = response.get("headers", {})
+        payload = {
+            "headers": {str(name): [str(value)] for name, value in header_values.items()},
+            "body": body[:2_000_000],
+        }
         input_file = output_dir / f"wappalyzer-input-{index}.json"
         report_file = output_dir / f"wappalyzer-page-{index}.json"
         input_file.write_text(json.dumps(payload), encoding="utf-8")
