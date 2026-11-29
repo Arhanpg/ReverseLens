@@ -18,7 +18,13 @@ Phase 7 adds readiness-contract validation, safe static/local Compose smoke chec
 
 See [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md), [operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md), [acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md) and [Phase 7 checklist](docs/PHASE_7_CHECKLIST.md).
 
-**After Phase 7, one planned phase remains: Phase 8 — product expansion and research-grade benchmark corpus.** See the [master development plan](DEVELOPMENT_PLAN.md) for the proposed Phase 8 scope.
+## Phase 8 — Web intelligence and benchmark foundation (implementation in progress)
+
+The first Phase 8 increment adds explicit opt-in redacted HAR download, offline analysis of already-captured web assets (Wappalyzergo, Retire.js, Webcrack, Wakaru and Oxc), a fictional source-known web fixture, and repeated-run summary tooling with uncertainty and stability statistics. The offline analyzers never receive a target URL. The downloadable HAR is intentionally lossy: headers, cookies, query values and request/response bodies are omitted.
+
+See [Phase 8 implementation](docs/phase-8/IMPLEMENTATION.md), [benchmark protocol](docs/phase-8/BENCHMARK_PROTOCOL.md), [testing guide](docs/phase-8/TESTING.md) and [Phase 8 checklist](docs/PHASE_8_CHECKLIST.md). Full Juice Shop/RealWorld and Android corpus curation, Web-Check/Lighthouse, controlled cold/warm and cross-machine experiments, and end-to-end isolated lab acceptance remain open; see [the master plan](DEVELOPMENT_PLAN.md).
+
+
 
 # ReverseLens
 
