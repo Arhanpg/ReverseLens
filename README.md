@@ -1,50 +1,188 @@
+## Phase 5 — Architecture Explorer and Professional Dossier
+
+Phase 5 adds a run-scoped workspace at `/runs/{runId}` with read-only Monaco artifact viewing, default secret masking, Cytoscape graph inspection, React Flow architecture views, links to hash-verified evidence, observation search and filtering, same-target build comparison, analyst annotations and JSON/Markdown/SARIF 2.1.0 dossier exports. SARIF includes only analyst-confirmed findings whose evidence hash is still valid. The editor remains read-only; reconstructed code and static graph edges are not treated as original source or runtime traces.
+
+See [Phase 5 implementation](docs/phase-5/IMPLEMENTATION.md), [API](docs/phase-5/API.md), [testing](docs/phase-5/TESTING.md), and [review checklist](docs/PHASE_5_CHECKLIST.md).
+
+## Phase 6 — Hardening, reproducibility and release
+
+Phase 6 adds hardened ZIP/APKS handling, POSIX resource limits and process-tree cleanup, a restricted DNS-validating HTTPS egress proxy, internal-only static/browser worker networking, database-serialized execution/upload quotas, explicit deletion/revocation, opt-in retention, benchmark-publication safeguards, license audit and tagged release automation. Public web capture fails closed without the egress proxy; the browser worker itself is not connected to the public network.
+
+The tagged release workflow generates a source archive, a direct-dependency CycloneDX inventory, release manifest and checksums. It does not establish legal clearance or generate fabricated performance results. Full transitive image SBOM and human review of APKiD/AGPL/GPL items remain release-maintainer responsibilities.
+
+Read [implementation](docs/phase-6/IMPLEMENTATION.md), [deployment](docs/phase-6/DEPLOYMENT.md), [testing](docs/phase-6/TESTING.md), [benchmark publication rules](docs/phase-6/BENCHMARK_PUBLICATION.md), [license audit](docs/phase-6/LICENSE_AUDIT.md) and [review checklist](docs/PHASE_6_CHECKLIST.md).
+
+## Phase 7 — End-to-end operational readiness
+
+Phase 7 adds readiness-contract validation, safe static/local Compose smoke checks, a dedicated GitHub Actions matrix, an operations runbook and an acceptance matrix. The local smoke checks existing local services and deliberately does not run browser capture or upload an arbitrary artifact. Full UI-to-worker-to-evidence acceptance remains a maintainer-run task using a redistributable synthetic fixture in a controlled local lab.
+
+See [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md), [operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md), [acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md) and [Phase 7 checklist](docs/PHASE_7_CHECKLIST.md).
+
+**After Phase 7, one planned phase remains: Phase 8 — product expansion and research-grade benchmark corpus.** See the [master development plan](DEVELOPMENT_PLAN.md) for the proposed Phase 8 scope.
+
 # ReverseLens
 
 **Unified Android & Web Reverse Engineering Workbench**
 
-ReverseLens is an open-source, local-first workbench for authorized Android artifact and web client analysis. It orchestrates specialist tools, preserves separate outputs, normalizes evidence, supports capability-aware benchmarking and provides an evidence-linked analysis dossier.
+ReverseLens is an open-source, local-first platform for authorized Android artifact and web client analysis. It orchestrates specialist open-source tools, preserves each tool's output independently, normalizes evidence and benchmarks tools against one another.
 
-> ReverseLens inspects client-visible artifacts. It does not recover server-side source code, private databases or hidden backend logic from an APK or public website.
+> **Core idea:** run multiple engines on the same authorized target, retain separate results, and measure what each engine actually recovers.
+
+## Why ReverseLens?
+
+ReverseLens is not another wrapper around one decompiler. It is a multi-engine workbench and benchmarking environment.
+
+- **Android:** APK, AAB and split package analysis; Java/Kotlin DEX; Flutter; React Native/Hermes; native ARM libraries.
+- **Web:** authorized browser capture; DOM, JavaScript bundles, assets, routes and browser-visible network observations.
+- **Many engines:** independently selectable adapters with compatibility-aware orchestration.
+- **Separate outputs:** every engine has its own folder containing raw output, logs, version and metrics.
+- **Benchmarking:** compare recovery coverage, precision/recall where ground truth exists, runtime, memory, output size, repeatability and evidence quality.
+- **Interactive analysis:** code explorer, graphs, findings, provenance and reports.
+- **Local-first:** run locally first; remote workers are a later optional extension.
 
 ## Project status
-**Phases 0–6 are merged into main. Phase 7 — End-to-end operational readiness — is being implemented on a dedicated PR branch. Phase 8 — product expansion and research-grade benchmark corpus — remains planned.**
 
-The current project includes a Spring Boot/PostgreSQL/Flyway/Redis control plane, isolated Python workers, Android specialists, authorization-scoped browser capture, capability-aware benchmarks, evidence-linked reports, a Next.js analysis workbench, and Phase 6 archive/process/network/quota/release hardening.
+**Phases 0–6 are merged into `main`. Phase 7 — End-to-end operational readiness — is in progress on a dedicated PR branch. Phase 8 — product expansion and research-grade benchmark corpus — is planned.** Phase 1 includes the Spring Boot API, PostgreSQL/Flyway, Redis queue, isolated Python worker, independent JADX/Apktool/Androguard/APKiD jobs, bundletool AAB/APKS handling, SHA-256 artifact storage and the starter Next.js dashboard. The Phase 1 implementation and testing docs are [here](docs/phase-1/IMPLEMENTATION.md).
 
-## Phase 7: operational readiness
-Phase 7 adds deterministic repository/configuration checks, a safe local smoke harness, an expanded validation workflow, explicit human acceptance boundaries and operator runbooks.
+**Phase 2 — Benchmark engine and Android evidence reports — is merged into `main`.** It adds dataset/profile/ground-truth management, repeated independent engine experiments, capability-aware scoring, hashed normalized evidence, host/resource provenance, unique/shared recovery comparison, and JSON/Markdown/HTML reports. Open the [Phase 2 implementation](docs/phase-2/IMPLEMENTATION.md), [API guide](docs/phase-2/API.md), [testing guide](docs/phase-2/TESTING.md) and [review checklist](docs/PHASE_2_CHECKLIST.md).
 
-- [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md)
-- [Operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md)
-- [Acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md)
-- [Phase 7 checklist](docs/PHASE_7_CHECKLIST.md)
-- [Master development plan](DEVELOPMENT_PLAN.md)
+The Phase 1 real APK integration run and Phase 2 representative benchmark run remain manual maintainer acceptance items. CI validates code/build/tests and the pinned worker image; it does not claim those local acceptance runs.
 
-## Safe local validation
+See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md), [benchmark methodology](docs/benchmark-methodology/README.md), [third-party notices](THIRD_PARTY_NOTICES_PHASE1.md), [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md), [Phase 0 checklist](docs/PHASE_0_CHECKLIST.md), [Phase 1 checklist](docs/PHASE_1_CHECKLIST.md), [Phase 2 checklist](docs/PHASE_2_CHECKLIST.md), [architecture overview](docs/architecture/OVERVIEW.md), [authorization policy](docs/legal-and-authorization/POLICY.md), [threat model](docs/threat-model/THREAT_MODEL.md), and [engine registry](engines/registry.yaml).
+
+No engine integration is complete until it meets the Definition of Done in the development plan.
+
+## Phase 3 — Web capture milestone
+
+Phase 3 now includes database-backed web-target registration with explicit authorization basis/reference/expiry and exact scope, expiry-bounded Redis capture jobs, worker status/manifest callbacks, and a Next.js Web Lab. Its separate Playwright worker captures browser-visible evidence and emits initial route, dependency-candidate and network-observation graphs. The Compose worker is opt-in on the internal-only backend network for local lab services; public egress is intentionally disabled. Target revocation/cancellation, a production remote egress proxy/firewall, additional analyzers, safe HAR export and the ground-truth corpus remain open. See [implementation](docs/phase-3/IMPLEMENTATION.md), [security review](docs/phase-3/SECURITY.md), and [review checklist](docs/PHASE_3_CHECKLIST.md).
+
+## Phase 4 — Specialist Android/native milestone
+
+The Phase 4 branch adds APK runtime detection and specialist routing for Flutter ARM64, React Native Hermes and native ELF libraries. APKEditor and APKLeaks are added to the standard worker; Hermes Decompiler, Blutter, Ghidra, MobSF and Exodus are optional pre-provisioned adapters. Ghidra can export static function/call-reference graphs. Runtime-incompatible engines are stored as incompatible rather than failed and do not enter accuracy scoring. Optional tools have separate installation and license requirements. See [Phase 4 implementation](docs/phase-4/IMPLEMENTATION.md), [Phase 4 checklist](docs/PHASE_4_CHECKLIST.md), and [Phase 4 third-party notices](THIRD_PARTY_NOTICES_PHASE4.md).
+
+## Workflow
+
+1. Create a project and register an authorized target or user-supplied artifact.
+2. Compute the input hash and identify its format/runtime.
+3. Select one engine, a subset, or all compatible installed engines.
+4. Run each engine in an isolated worker.
+5. Preserve each engine's raw files, logs and metadata separately.
+6. Normalize observations with evidence provenance.
+7. Compare and benchmark results.
+8. Explore code, components, call/dependency/network graphs and findings.
+9. Export a technical report.
+
+## Example workspace
+
+```text
+workspace/web/<target>/run-<id>/
+├── input/
+├── engines/
+│   ├── 01-playwright/
+│   ├── 02-web-check/
+│   ├── 03-wappalyzergo/
+│   ├── 04-webcrack/
+│   ├── 05-wakaru/
+│   ├── 06-oxc/
+│   ├── 07-retirejs/
+│   └── 08-lighthouse/
+├── normalized/
+├── graphs/
+├── benchmark/
+├── reports/
+└── run-manifest.json
+```
+
+Android runs use the same structure with Android-specific tools such as JADX, Apktool, Androguard, APKiD, MobSF, Ghidra, Blutter and hermes-dec. Only selected, compatible or attempted tools are materialized; skipped and incompatible engines are explicitly marked, never shown as successful.
+
+## Candidate engines
+
+### Android
+- [JADX](https://github.com/skylot/jadx) — DEX to Java-like source
+- [Apktool](https://github.com/iBotPeaches/Apktool) — resources, manifest and Smali
+- [Androguard](https://github.com/androguard/androguard) — APK/DEX parsing and analysis
+- [APKiD](https://github.com/rednaga/APKiD) — compiler/packer/protector fingerprinting
+- [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) — mobile application security analysis
+- [Ghidra](https://github.com/NationalSecurityAgency/ghidra) — native binary reverse engineering
+- [bundletool](https://github.com/google/bundletool) — Android App Bundle processing
+- [Blutter](https://github.com/worawit/blutter) — Flutter AOT analysis
+- [hermes-dec](https://github.com/P1sec/hermes-dec) — React Native Hermes bytecode
+- [APKEditor](https://github.com/REAndroid/APKEditor) — APK processing
+- [APKLeaks](https://github.com/dwisiswant0/apkleaks) — URI/endpoint/secret-pattern triage
+
+### Web
+- [Playwright](https://github.com/microsoft/playwright) — browser capture and automation
+- [Web-Check](https://github.com/lissy93/web-check) — website configuration/OSINT checks
+- [Wappalyzergo](https://github.com/projectdiscovery/wappalyzergo) — technology fingerprinting
+- [Webcrack](https://github.com/j4k0xb/webcrack) — JS deobfuscation and unpacking
+- [Wakaru](https://github.com/pionxzh/wakaru) — modern JS bundle reconstruction
+- [Oxc](https://github.com/oxc-project/oxc) — JavaScript/TypeScript AST tools
+- [Retire.js](https://github.com/RetireJS/retire.js) — vulnerable frontend dependency detection
+- [Lighthouse](https://github.com/GoogleChrome/lighthouse) — performance and quality auditing
+
+These are candidate integrations, not a guarantee of equal suitability or maintenance. Verify versions, licenses, CLI contracts and compatibility before integration.
+
+## Benchmarking philosophy
+
+Compare tools only on relevant capabilities. A technology fingerprinting tool should not be scored as a failed decompiler. Record input SHA-256, engine/adapter versions, configuration, exit status, runtime, peak memory, output size, warnings, output hashes and ground-truth metrics where available. Repeat performance runs and report median and spread.
+
+Use source-known sample apps, OWASP demos and local labs. Commercial websites do not provide ground truth for their private backend and must not be treated as complete source-recovery benchmarks.
+
+## Architecture direction
+
+- Frontend: Next.js + TypeScript
+- Control plane: Java / Spring Boot
+- Metadata: PostgreSQL
+- Queue: Redis
+- Execution: isolated Docker workers with Python, Node.js and Java adapters
+- Artifact storage: local filesystem initially; optional MinIO
+- Code/graphs: Monaco, Cytoscape.js and React Flow
+
+## Safety and authorization
+
+ReverseLens is designed for user-owned artifacts, authorized assessments and local test labs.
+
+- Do not bypass authentication, paywalls, anti-bot systems, rate limits or technical access controls.
+- Website capture requires target authorization and scope, strict allowlisting, DNS/IP/redirect validation, network egress restrictions and bounded request rates.
+- Do not import browser cookies or collect credentials by default.
+- Treat APKs, archives, binaries and web responses as untrusted; isolate workers and enforce resource limits.
+- Do not commit commercial APKs, proprietary source, private traffic captures, cookies, tokens or credentials.
+- Respect applicable law, licenses, platform terms and bug bounty scope.
+
+ReverseLens analyzes client-visible artifacts. It cannot recover server-only source code, private databases, model weights or internal backend logic merely from a browser or APK.
+
+## Phase 0 validation
+
+Run locally after installing the development requirements:
+
 ```bash
 python -m pip install -r requirements-dev.txt
 python scripts/validate_phase0.py
-python scripts/validate_phase6.py
-python scripts/validate_phase7.py
-python -m pytest tests -q
-python -m pip install -r worker/requirements.txt -r worker/requirements-web.txt
-PYTHONPATH=worker python -m pytest worker/tests -q
-mvn -B -f backend/pom.xml verify
-npm install --prefix frontend --no-audit --no-fund
-npm run lint --prefix frontend
-npm run build --prefix frontend
-docker compose config --quiet
+python -m pytest
 ```
 
-The optional web-capture Compose profile must not be started for routine smoke checks. Public capture requires explicit authorization, a separate proxy token, and independent deployment firewall validation.
+The validator checks JSON Schema contracts, registry entries, dependency references, sample fixtures and cross-record references. It does not install or execute reverse-engineering engines.
 
-## Operational safety
-- Analyze only artifacts and URLs you own or are authorized to assess.
-- Do not bypass authentication, paywalls, anti-bot protections, rate limits or technical controls.
-- Use disposable, patched virtual machines for unknown or hostile binaries; containers alone are not a hostile-sample VM boundary.
-- Keep public browser egress disabled unless the restricted proxy and platform firewall have been independently validated.
-- Keep retention disabled until backup/restore and deletion policy have been tested.
-- Do not publish benchmark metrics without source-known data, verified ground truth and repeated measurements.
-- Treat dependency/license reports as inputs to human review, not legal opinions.
+## Documentation
 
-See the Phase 7 runbook for startup, health checks, diagnostics, backup/restore and shutdown.
+- [Master Development Plan](DEVELOPMENT_PLAN.md)
+- [Phase 0 completion checklist](docs/PHASE_0_CHECKLIST.md)
+- [Architecture overview](docs/architecture/OVERVIEW.md)
+- [Benchmark methodology](docs/benchmark-methodology/README.md)
+- [Authorization policy](docs/legal-and-authorization/POLICY.md)
+- [Threat model](docs/threat-model/THREAT_MODEL.md)
+- [How to add an engine](docs/engine-registry/ADDING_AN_ENGINE.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Engine registry](engines/registry.yaml)
+- [OWASP Mobile Application Security Testing Guide](https://mas.owasp.org/MASTG/)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+
+## Contributing
+
+Contributions should add tested adapters, fixtures, normalized evidence types, benchmark datasets, documentation or UI improvements. Every engine integration must document its license, version, supported inputs, isolation needs, raw outputs, normalized mapping, benchmark and known limitations.
+
+## License
+
+See [LICENSE](LICENSE). Third-party engines retain their own licenses; integration does not relicense them. Review compatibility and attribution requirements before redistribution or hosted deployment.
