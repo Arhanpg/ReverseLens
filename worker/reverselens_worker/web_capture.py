@@ -130,6 +130,7 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
     pages_captured = 0
     request_attempts = 0
     saved_asset_bytes = 0
+    cancelled = False
     started = time.monotonic()
     seen: set[str] = set()
     queue = [start_url]
@@ -344,6 +345,9 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
                     warnings.append(
                         f"page capture failed for {safe_url_for_evidence(url)}: {type(exc).__name__}: {exc}"[:1000]
                     )
+        except CaptureCancelled as exc:
+            cancelled = True
+            warnings.append(str(exc)[:500])
         finally:
             context.close()
             browser.close()
@@ -362,7 +366,7 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
             raw_har_path.unlink(missing_ok=True)
 
     analysis_manifest = None
-    if run_analyzers:
+    if run_analyzers and not cancelled:
         try:
             from .web_analyzers import run_offline_web_analyzers
             analysis_manifest = run_offline_web_analyzers(
@@ -388,7 +392,7 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
     manifest = {
         "schema_version": "1.0.0",
         "engine_id": "playwright",
-        "status": "succeeded" if not warnings else ("partial" if pages_captured else "failed"),
+        "status": "cancelled" if cancelled else ("succeeded" if not warnings else ("partial" if pages_captured else "failed")),
         "start_url": safe_url_for_evidence(start_url),
         "pages_captured": pages_captured,
         "requests_attempted": request_attempts,
