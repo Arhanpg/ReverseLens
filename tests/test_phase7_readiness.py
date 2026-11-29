@@ -54,12 +54,16 @@ def test_validator_rejects_hardcoded_egress_token(monkeypatch):
         MODULE.validate_compose()
 
 
-def test_validator_rejects_public_egress_credentials_in_ci(tmp_path, monkeypatch):
+def test_validator_rejects_public_egress_credentials_in_ci(monkeypatch):
     workflow = ROOT / ".github/workflows/phase7-validation.yml"
-    original = workflow.read_text(encoding="utf-8")
-    try:
-        workflow.write_text(original + "\n# REVERSE_LENS_EGRESS_PROXY_TOKEN is forbidden\n", encoding="utf-8")
-        with pytest.raises(ValueError, match="public egress credentials"):
-            MODULE.validate_workflow()
-    finally:
-        workflow.write_text(original, encoding="utf-8")
+    original_read_text = Path.read_text
+
+    def contaminated_read(self, *args, **kwargs):
+        content = original_read_text(self, *args, **kwargs)
+        if self == workflow:
+            return content + "\n# REVERSE_LENS_EGRESS_PROXY_TOKEN is forbidden\n"
+        return content
+
+    monkeypatch.setattr(Path, "read_text", contaminated_read)
+    with pytest.raises(ValueError, match="public egress credentials"):
+        MODULE.validate_workflow()
