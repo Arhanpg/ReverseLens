@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reverselens.dev/schemas/dossier-annotation.schema.json",
+  "title": "ReverseLens Dossier Annotation",
+  "description": "An analyst-authored claim with a verified link to an immutable run artifact.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "annotation_id", "run_id", "evidence_path", "evidence_sha256",
+    "claim_type", "severity", "title", "confidence", "validation_status",
+    "created_at", "updated_at"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "annotation_id": { "type": "string", "minLength": 3, "maxLength": 128 },
+    "run_id": { "type": "string", "minLength": 3, "maxLength": 128 },
+    "engine_id": { "type": "string", "maxLength": 64 },
+    "evidence_path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048,
+      "not": { "pattern": "(^/|^[A-Za-z]:|(^|/)\\.\\.(/|$))" }
+    },
+    "evidence_sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+    "claim_type": { "enum": ["observation", "hypothesis", "finding"] },
+    "severity": { "enum": ["informational", "low", "medium", "high", "critical", "not_assessed"] },
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "notes": { "type": "string", "maxLength": 4000 },
+    "confidence": { "enum": ["low", "medium", "high", "unknown"] },
+    "validation_status": { "enum": ["unreviewed", "confirmed", "false_positive", "accepted_risk", "needs_more_evidence"] },
+    "reviewer": { "type": "string", "maxLength": 200 },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "claim_type": { "const": "finding" },
+          "validation_status": { "const": "confirmed" }
+        },
+        "required": ["claim_type", "validation_status"]
+      },
+      "then": {
+        "properties": {
+          "severity": { "enum": ["low", "medium", "high", "critical", "informational"] },
+          "notes": { "type": "string", "minLength": 1 },
+          "reviewer": { "type": "string", "minLength": 1 }
+        },
+        "required": ["notes", "reviewer"]
+      }
+    }
+  ]
+}
