@@ -244,7 +244,7 @@ class WebTargetService {
     }
 
     @Transactional
-    WebCaptureResponse createCapture(UUID targetId, boolean exportHar) throws JsonProcessingException {
+    WebCaptureResponse createCapture(UUID targetId, boolean exportHar, boolean runAnalyzers) throws JsonProcessingException {
         WebTargetResponse target = getTarget(targetId);
         if (target == null) throw new IllegalArgumentException("Web target not found.");
         Instant now = Instant.now();
@@ -273,6 +273,7 @@ class WebTargetService {
         scope.put("max_duration_seconds", maxDuration);
         scope.put("local_lab", target.localLab());
         scope.put("export_har", exportHar);
+        scope.put("run_analyzers", runAnalyzers);
 
         Map<String, Object> job = new LinkedHashMap<>();
         job.put("url", target.url());
@@ -453,8 +454,9 @@ class WebTargetController {
     @PostMapping("/{id}/captures")
     @ResponseStatus(HttpStatus.CREATED)
     WebCaptureResponse createCapture(@PathVariable UUID id,
-                                     @RequestParam(defaultValue = "false") boolean includeHar) throws JsonProcessingException {
-        return service.createCapture(id, includeHar);
+                                     @RequestParam(defaultValue = "false") boolean includeHar,
+                                     @RequestParam(defaultValue = "false") boolean runAnalyzers) throws JsonProcessingException {
+        return service.createCapture(id, includeHar, runAnalyzers);
     }
 
     @GetMapping("/{id}/captures")
