@@ -39,7 +39,7 @@ def redact_har_document(document: dict) -> dict:
     for page in log.get("pages", []):
         if not isinstance(page, dict):
             continue
-        safe_page = {k: page[k] for k in ("id", "startedDateTime", "title", "pageTimings") if k in page}
+        safe_page = {k: page[k] for k in ("id", "startedDateTime", "title", "url", "pageTimings") if k in page}
         safe_page["title"] = redact_text(str(safe_page.get("title", "")))[:500]
         if "url" in safe_page:
             safe_page["url"] = _safe_url(str(safe_page.get("url", "")))
