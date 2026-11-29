@@ -2,7 +2,7 @@
 
 ## Current milestone
 
-The current Phase 3 milestone combines an authorization-backed web-target control plane and Web Lab UI with an isolated, bounded Playwright capture worker. It is a partial product flow; revocation/cancellation, remote egress security and the remaining analyzers are still open.
+The original Phase 3 milestone established an authorization-backed web-target control plane and Web Lab UI with an isolated, bounded Playwright capture worker. Phase 8 extends that flow with offline web analyzers, optional redacted HAR export and an initial source-known web fixture. Revocation/cancellation, production egress policy and several live-audit integrations remain open.
 
 ## Included
 
@@ -22,6 +22,7 @@ The current Phase 3 milestone combines an authorization-backed web-target contro
 - Per-run Playwright output directory with SHA-256 file inventory.
 - Evidence-linked route, dependency-candidate and network-observation graphs; self-referential manifest hashing is excluded.
 - Separate web-worker image; Android analyzer image remains unchanged.
+- Phase 8: opt-in redacted HAR, local-only Wappalyzergo/Retire.js/Webcrack/Wakaru/Oxc analysis, pinned tool versions and a versioned fictional benchmark fixture.
 
 ## Security boundary and residual risk
 
@@ -29,7 +30,7 @@ Application DNS checks are defense-in-depth, not an egress firewall. Production 
 
 Graph output includes observed in-scope anchor links, page-to-script asset relationships, heuristic client-library signature candidates, and request/response endpoint observations. Library detections are explicitly unverified candidates, not an SBOM or vulnerability assessment.\n\nThe saved JavaScript byte limit bounds persisted assets, not all bytes transferred by Chromium. A network egress proxy or firewall with response limits is required for a hard total-transfer boundary. Unknown/chunked JavaScript response lengths are not persisted. This worker must not be deployed with unrestricted network egress.
 
-HAR export is intentionally omitted in this first slice because raw HAR can preserve authorization headers and cookies. Structured, redacted request/response metadata is retained instead. Raw DOM remains sensitive evidence and must not be served as executable same-origin content.
+Raw HAR is never served. When `includeHar=true` is explicitly requested, Playwright writes a temporary HAR which is scrubbed before export. The downloadable HAR removes URL user-info/query/fragment, all request and response headers, cookies, query parameter collections, request post bodies, response body content, server IPs and private fields. The temporary raw HAR is deleted after scrubbing. This export is deliberately lossy, and a process/power failure may leave a temporary raw file for operator cleanup. Raw DOM remains sensitive evidence and must not be served as executable same-origin content.
 
 ## Run locally
 
@@ -44,13 +45,13 @@ The Spring API stores a web target's authorization basis/reference/expiry and ex
 - Target disable/revoke controls, run cancellation and authorization revocation during an active browser job.
 - The API enforces expiry before queueing; the worker rechecks expiry before navigation. Revoke/cancel controls remain open.
 - Production network-layer egress firewall and hard total-transfer limits for remote targets.
-- Safe opt-in HAR export.
-- Web-Check, Wappalyzergo, Webcrack, Wakaru, Oxc, Retire.js and Lighthouse adapters.
+- Web-Check and Lighthouse live-audit adapters.
+- Full Juice Shop and RealWorld source-known corpus curation, reproducible deployment and independently verified labels.
 - Graphs are limited to observed anchors, browser request events and heuristic client-library signatures; they are not a full application architecture model.
 - Juice Shop/RealWorld and source-known web benchmark datasets.
 - End-to-end local web app acceptance test under the restricted container network.
 
-Candidate names in the engine registry are not counted as completed adapters. Each integration must meet the engine Definition of Done and pass fixture tests before it is presented as executable.
+Candidate names in the engine registry are not counted as completed adapters. Phase 8 marks only the offline analyzers wired into the worker as integrated; active/live Web-Check and Lighthouse are still candidates. The synthetic Conduit Mini fixture is a foundation and not a substitute for representative external benchmark datasets.
 
 ## Test coverage
 
