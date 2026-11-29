@@ -5,9 +5,9 @@
   "created_at": "2026-11-29T00:00:00Z",
   "description": "Small, fictional, locally buildable source-known web benchmark corpus for deterministic analyzer contract tests.",
   "license": {
-    "identifier": "MIT",
+    "identifier": "Apache-2.0",
     "redistribution_status": "allowed",
-    "review_notes": "Fixture source is authored in this repository under the repository license. No third-party app source or vendor bundle is copied."
+    "review_notes": "Fixture source is authored in this repository under the repository Apache-2.0 license. No third-party app source or vendor bundle is copied."
   },
   "cases": [
     {
