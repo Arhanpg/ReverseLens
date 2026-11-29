@@ -2,7 +2,7 @@
 
 ## Current milestone
 
-The original Phase 3 milestone established an authorization-backed web-target control plane and Web Lab UI with an isolated, bounded Playwright capture worker. Phase 8 extends that flow with offline web analyzers, optional redacted HAR export and an initial source-known web fixture. Revocation/cancellation, production egress policy and several live-audit integrations remain open.
+The original Phase 3 milestone established an authorization-backed web-target control plane and Web Lab UI with an isolated, bounded Playwright capture worker. Phase 8 added offline analyzers, optional redacted HAR export and a source-known fixture. Phase 9 adds durable capture cancellation/revocation propagation and an automated local Compose E2E fixture. Production cloud egress policy, crash recovery and live-audit integrations remain open.
 
 ## Included
 
@@ -13,7 +13,10 @@ The original Phase 3 milestone established an authorization-backed web-target co
 - Passive capture permits GET/HEAD only and blocks state-changing requests.
 - Fresh unauthenticated browser context; no cookie import or personal profile.
 - Spring API endpoints register web targets and queue capture runs only from stored authorization records; capture duration is clamped to the recorded authorization expiry.
-- Worker callbacks persist running/completed/failed state and capture manifests through the existing worker-token gate.
+- Worker callbacks persist running/completed/failed/cancelled state and capture manifests through the existing worker-token gate.
+- Target revocation cancels queued captures and requests cancellation for running captures; the browser worker polls the token-protected control endpoint, closes the browser and acknowledges terminal cancellation.
+- A per-capture cancellation endpoint and Web Lab controls are available; cancel_requested work remains charged against execution quotas until acknowledgement.
+- The local Conduit Mini fixture is available in the opt-in Compose profile for a fully local capture/HAR/offline-analysis/cancellation smoke.
 - Docker Compose exposes the worker behind an opt-in `web-capture` profile on the internal-only backend network; no public egress is granted.
 - Frontend Web Lab for target registration, scope declaration, expiry, capture queueing and history.
 - Request/page/saved-JavaScript-byte/wall-clock budgets.
@@ -42,14 +45,13 @@ The Spring API stores a web target's authorization basis/reference/expiry and ex
 
 ## Not yet wired or implemented
 
-- Target disable/revoke controls, run cancellation and authorization revocation during an active browser job.
-- The API enforces expiry before queueing; the worker rechecks expiry before navigation. Revoke/cancel controls remain open.
+- A durable worker lease/heartbeat and stale-running-job reaper are still open. A worker process crash during a capture may leave a running/cancel_requested row that requires operator intervention.
 - Production network-layer egress firewall and hard total-transfer limits for remote targets.
 - Web-Check and Lighthouse live-audit adapters.
 - Full Juice Shop and RealWorld source-known corpus curation, reproducible deployment and independently verified labels.
 - Graphs are limited to observed anchors, browser request events and heuristic client-library signatures; they are not a full application architecture model.
-- Juice Shop/RealWorld and source-known web benchmark datasets.
-- End-to-end local web app acceptance test under the restricted container network.
+- Full Juice Shop/RealWorld and Android source-known benchmark artifacts with deterministic build hashes and independently verified expected labels.
+- Production network-layer egress firewall and cloud policy acceptance; the Compose E2E smoke proves the local topology only.
 
 Candidate names in the engine registry are not counted as completed adapters. Phase 8 marks only the offline analyzers wired into the worker as integrated; active/live Web-Check and Lighthouse are still candidates. The synthetic Conduit Mini fixture is a foundation and not a substitute for representative external benchmark datasets.
 
