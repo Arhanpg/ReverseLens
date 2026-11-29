@@ -220,6 +220,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
                     "page_url": page_url,
                     "status": response.status,
                     "content_type": content_type,
+                    "resource_type": response.request.resource_type,
                     "headers": safe_headers(response.headers),
                     "content_length_header": content_length,
                 }
