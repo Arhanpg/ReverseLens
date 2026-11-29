@@ -112,10 +112,12 @@ def main() -> None:
             except CaptureCancelled as exc:
                 log.info("Capture cancelled run=%s reason=%s", run_id, type(exc).__name__)
                 try:
-                    report(
-                        api_url, token, run_id,
-                        {"status": "cancelled", "manifest": {}, "errorSummary": str(exc)[:4000]},
-                    )
+                    state = control_state(api_url, token, run_id)
+                    if state.get("status") != "cancelled":
+                        report(
+                            api_url, token, run_id,
+                            {"status": "cancelled", "manifest": {}, "errorSummary": str(exc)[:4000]},
+                        )
                 except requests.RequestException:
                     log.exception("Could not acknowledge cancellation for run=%s", run_id)
             except Exception as exc:
