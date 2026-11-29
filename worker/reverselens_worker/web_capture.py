@@ -289,6 +289,7 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
                 try:
                     check_cancel()
                     response = page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+                    check_cancel()
                     pages_captured += 1
                     if remaining_seconds() <= 0:
                         warnings.append("Capture duration budget reached; page artifacts skipped.")
@@ -342,6 +343,9 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
                         json.dumps(page_record, indent=2), encoding="utf-8"
                     )
                 except Exception as exc:
+                    # A cancellation may abort an in-flight route/navigation. Recheck
+                    # before classifying that browser exception as an ordinary page failure.
+                    check_cancel()
                     warnings.append(
                         f"page capture failed for {safe_url_for_evidence(url)}: {type(exc).__name__}: {exc}"[:1000]
                     )
