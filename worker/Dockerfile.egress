@@ -2,8 +2,7 @@ FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY reverselens_worker/egress_proxy.py ./egress_proxy.py
-RUN useradd --system --uid 10002 --create-home proxy
-USER 10002:10002
+USER nobody:nogroup
 EXPOSE 3128
 HEALTHCHECK --interval=10s --timeout=2s --start-period=5s --retries=3 \
   CMD python -c "import socket; s=socket.create_connection(('127.0.0.1',3128),timeout=1); s.close()" || exit 1
