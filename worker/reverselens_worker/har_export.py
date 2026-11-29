@@ -1,0 +1,82 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
+
+from .web_capture import redact_text
+
+
+def _safe_url(value: str) -> str:
+    try:
+        parsed = urlsplit(value)
+        host = parsed.hostname or ""
+        if not host:
+            return ""
+        host = host.lower()
+        if parsed.port:
+            host = f"{host}:{parsed.port}"
+        return urlunsplit((parsed.scheme.lower(), host, parsed.path or "/", "", ""))
+    except ValueError:
+        return ""
+
+
+
+def redact_har_document(document: dict) -> dict:
+    """Return a conservative HAR 1.2 view without credentials, query values or bodies."""
+    if not isinstance(document, dict):
+        raise ValueError("HAR document must be a JSON object")
+    log = document.get("log")
+    if not isinstance(log, dict) or not isinstance(log.get("entries"), list):
+        raise ValueError("HAR document has no log.entries array")
+
+    safe_log = {
+        "version": str(log.get("version", "1.2"))[:16],
+        "creator": {"name": "ReverseLens", "version": "1"},
+        "pages": [],
+        "entries": [],
+    }
+    for page in log.get("pages", []):
+        if not isinstance(page, dict):
+            continue
+        safe_page = {k: page[k] for k in ("id", "startedDateTime", "title", "url", "pageTimings") if k in page}
+        safe_page["title"] = redact_text(str(safe_page.get("title", "")))[:500]
+        if "url" in safe_page:
+            safe_page["url"] = _safe_url(str(safe_page.get("url", "")))
+        safe_page["startedDateTime"] = str(safe_page.get("startedDateTime", ""))[:64]
+        safe_log["pages"].append(safe_page)
+
+    for entry in log["entries"]:
+        if not isinstance(entry, dict):
+            continue
+        request = entry.get("request") if isinstance(entry.get("request"), dict) else {}
+        response = entry.get("response") if isinstance(entry.get("response"), dict) else {}
+        safe_request = {k: request[k] for k in ("method", "httpVersion", "headersSize", "bodySize") if k in request}
+        safe_response = {k: response[k] for k in ("status", "statusText", "httpVersion", "headersSize", "bodySize") if k in response}
+        safe_request["url"] = _safe_url(str(request.get("url", "")))
+        safe_response["redirectURL"] = _safe_url(str(response.get("redirectURL", ""))) if response.get("redirectURL") else ""
+        if "statusText" in safe_response:
+            safe_response["statusText"] = redact_text(str(safe_response["statusText"]))[:256]
+        safe_request["headers"] = []  # Omit all header values in exported HAR.
+        safe_response["headers"] = []  # Omit all header values in exported HAR.
+        safe_request["cookies"] = []
+        safe_response["cookies"] = []
+        safe_response["content"] = {
+            "size": int((response.get("content") or {}).get("size", 0) or 0),
+            "mimeType": str((response.get("content") or {}).get("mimeType", ""))[:256],
+        }
+        safe_entry = {k: entry[k] for k in ("startedDateTime", "time", "timings", "pageref") if k in entry}
+        safe_entry["request"] = safe_request
+        safe_entry["response"] = safe_response
+        safe_entry["pageref"] = str(entry.get("pageref", ""))[:128]
+        safe_log["entries"].append(safe_entry)
+    return {"log": safe_log}
+
+
+def redact_har_file(source: Path, destination: Path) -> dict:
+    document = json.loads(source.read_text(encoding="utf-8"))
+    safe = redact_har_document(document)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(json.dumps(safe, indent=2, sort_keys=True), encoding="utf-8")
+    return {"path": destination.name, "entries": len(safe["log"]["entries"]),
+            "size_bytes": destination.stat().st_size}

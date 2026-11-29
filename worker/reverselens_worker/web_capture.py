@@ -108,6 +108,10 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
     engine = root / "engines" / "playwright"
     for name in ("dom", "screenshots", "responses", "logs", "metadata", "graphs"):
         (engine / name).mkdir(parents=True, exist_ok=True)
+    export_har = bool(values.get("export_har", False))
+    run_analyzers = bool(values.get("run_analyzers", False))
+    raw_har_path = engine / "logs" / "capture-raw.har"
+    redacted_har_path = engine / "logs" / "redacted-capture.har"
 
     request_records: list[dict] = []
     response_records: list[dict] = []
@@ -134,11 +138,18 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
 
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True, proxy=proxy_config)
-        context = browser.new_context(
-            ignore_https_errors=False,
-            service_workers="block",
-            accept_downloads=False,
-        )
+        context_options = {
+            "ignore_https_errors": False,
+            "service_workers": "block",
+            "accept_downloads": False,
+        }
+        if export_har:
+            context_options.update({
+                "record_har_path": str(raw_har_path),
+                "record_har_content": "omit",
+                "record_har_mode": "minimal",
+            })
+        context = browser.new_context(**context_options)
         page = context.new_page()
         page.set_default_timeout(10_000)
 
@@ -209,6 +220,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
                     "page_url": page_url,
                     "status": response.status,
                     "content_type": content_type,
+                    "resource_type": response.request.resource_type,
                     "headers": safe_headers(response.headers),
                     "content_length_header": content_length,
                 }
@@ -324,6 +336,29 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
             context.close()
             browser.close()
 
+    har_summary = None
+    if export_har:
+        try:
+            from .har_export import redact_har_file
+            if raw_har_path.is_file():
+                har_summary = redact_har_file(raw_har_path, redacted_har_path)
+            else:
+                warnings.append("HAR export was requested but Playwright did not produce a HAR file.")
+        except Exception as exc:
+            warnings.append("Redacted HAR export failed: " + type(exc).__name__)
+        finally:
+            raw_har_path.unlink(missing_ok=True)
+
+    analysis_manifest = None
+    if run_analyzers:
+        try:
+            from .web_analyzers import run_offline_web_analyzers
+            analysis_manifest = run_offline_web_analyzers(
+                engine, page_records, response_records, engine / "analysis"
+            )
+        except Exception as exc:
+            warnings.append("Offline web analysis failed: " + type(exc).__name__)
+
     graph_data = build_graphs(engine, page_records, request_records, response_records)
     for graph_name, graph in graph_data.items():
         (engine / "graphs" / (graph_name + ".json")).write_text(
@@ -349,6 +384,10 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
         "responses_observed": len(response_records),
         "graphs_created": sorted(graph_data.keys()),
         "javascript_asset_bytes_saved": saved_asset_bytes,
+        "har_exported": bool(har_summary),
+        "har_summary": har_summary,
+        "offline_analysis_enabled": run_analyzers,
+        "offline_analysis": analysis_manifest,
         "duration_ms": duration,
         "authorization_scope": {
             "allowed_hosts": list(scope.allowed_hosts),

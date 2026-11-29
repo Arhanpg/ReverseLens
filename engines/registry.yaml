@@ -341,14 +341,14 @@ engines:
     capability_classes: [dom_capture, network_capture, browser_runtime]
     repository_url: https://github.com/microsoft/playwright
     documentation_url: https://playwright.dev/
-    integration_status: candidate
+    integration_status: integrated
     priority: P0
     license: Apache-2.0
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
+    last_repository_check: "2026-11-29"
     supported_input_types: [authorized_http_url, local_web_application]
-    expected_outputs: [dom_snapshot, har, screenshots, console_log, js_assets]
+    expected_outputs: [dom_snapshot, redacted_har_opt_in, screenshots, console_log, js_assets]
     network_requirement: authorized_target
     isolation_profile: browser_sandbox
     runtime_requirements: [Node.js, browser binaries]
@@ -381,22 +381,22 @@ engines:
       - Optional third-party API integrations and data sources may have separate terms and credentials.
   - engine_id: wappalyzergo
     name: Wappalyzergo
-    description: Go implementation of Wappalyzer technology detection signatures.
+    description: Offline Go fingerprint adapter for captured HTML and response headers; no target fetching.
     platforms: [web]
     roles: [technology_fingerprint]
     capability_classes: [web_technology_detection]
     repository_url: https://github.com/projectdiscovery/wappalyzergo
     documentation_url: https://github.com/projectdiscovery/wappalyzergo
-    integration_status: candidate
+    integration_status: integrated
     priority: P1
     license: MIT
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
-    supported_input_types: [authorized_http_url, captured_http_response]
-    expected_outputs: [technology_inventory]
-    network_requirement: restricted
-    isolation_profile: browser_sandbox
+    last_repository_check: "2026-11-29"
+    supported_input_types: [captured_web_artifact]
+    expected_outputs: [technology_inventory_candidates]
+    network_requirement: none
+    isolation_profile: artifact_sandbox
     runtime_requirements: [Go]
     resource_class: light
     dependencies: []
@@ -410,13 +410,13 @@ engines:
     capability_classes: [javascript_unminification, javascript_deobfuscation, webpack_unpacking]
     repository_url: https://github.com/j4k0xb/webcrack
     documentation_url: https://github.com/j4k0xb/webcrack
-    integration_status: candidate
+    integration_status: integrated
     priority: P1
     license: MIT
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
-    supported_input_types: [javascript_bundle]
+    last_repository_check: "2026-11-29"
+    supported_input_types: [captured_web_artifact]
     expected_outputs: [reformatted_javascript, reconstructed_modules]
     network_requirement: none
     isolation_profile: artifact_sandbox
@@ -433,13 +433,13 @@ engines:
     capability_classes: [javascript_bundle_reconstruction, module_recovery]
     repository_url: https://github.com/pionxzh/wakaru
     documentation_url: https://github.com/pionxzh/wakaru
-    integration_status: candidate
+    integration_status: integrated
     priority: P1
     license: Apache-2.0
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
-    supported_input_types: [javascript_bundle]
+    last_repository_check: "2026-11-29"
+    supported_input_types: [captured_web_artifact]
     expected_outputs: [reconstructed_modules, provenance_metadata]
     network_requirement: none
     isolation_profile: artifact_sandbox
@@ -456,13 +456,13 @@ engines:
     capability_classes: [javascript_ast, typescript_ast, module_analysis]
     repository_url: https://github.com/oxc-project/oxc
     documentation_url: https://oxc.rs/
-    integration_status: candidate
+    integration_status: integrated
     priority: P1
     license: MIT
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
-    supported_input_types: [javascript, typescript, javascript_bundle]
+    last_repository_check: "2026-11-29"
+    supported_input_types: [captured_web_artifact]
     expected_outputs: [ast, module_inventory]
     network_requirement: none
     isolation_profile: artifact_sandbox
@@ -479,16 +479,16 @@ engines:
     capability_classes: [javascript_library_detection, known_vulnerability_matching]
     repository_url: https://github.com/RetireJS/retire.js
     documentation_url: https://retirejs.github.io/retire.js/
-    integration_status: candidate
+    integration_status: integrated
     priority: P1
     license: Apache-2.0
     license_review_status: metadata_checked
     maintenance_status: active_signal
-    last_repository_check: "2026-11-21"
-    supported_input_types: [javascript_bundle, authorized_http_url]
-    expected_outputs: [library_inventory, vulnerability_candidates]
-    network_requirement: restricted
-    isolation_profile: browser_sandbox
+    last_repository_check: "2026-11-29"
+    supported_input_types: [captured_web_artifact]
+    expected_outputs: [library_inventory_candidates, vulnerability_candidates]
+    network_requirement: none
+    isolation_profile: artifact_sandbox
     runtime_requirements: [Node.js]
     resource_class: light
     dependencies: []

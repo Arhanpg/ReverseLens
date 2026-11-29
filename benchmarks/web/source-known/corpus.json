@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "corpus_id": "reverselens-web-source-known",
+  "version": "1.0.0",
+  "created_at": "2026-11-29T00:00:00Z",
+  "description": "Small, fictional, locally buildable source-known web benchmark corpus for deterministic analyzer contract tests.",
+  "license": {
+    "identifier": "Apache-2.0",
+    "redistribution_status": "allowed",
+    "review_notes": "Fixture source is authored in this repository under the repository Apache-2.0 license. No third-party app source or vendor bundle is copied."
+  },
+  "cases": [
+    {
+      "case_id": "conduit-mini",
+      "fixture_path": "tests/fixtures/web-benchmark/conduit-mini",
+      "source_revision": "phase8-source-known-fixture-v1",
+      "platform": "web",
+      "capability_classes": ["dom_capture", "route_discovery", "javascript_ast", "module_analysis", "client_api_path_extraction"],
+      "expected_manifest": "tests/fixtures/web-benchmark/conduit-mini/expected.json",
+      "ground_truth_status": "maintainer_verified_fixture",
+      "network_required": false
+    }
+  ],
+  "limitations": [
+    "The initial corpus is a synthetic foundation, not a representative sample of modern commercial websites.",
+    "A full Juice Shop or RealWorld target is not redistributed by this change; maintainers must add a pinned source revision and independently review its license and deployment profile before inclusion.",
+    "Benchmark accuracy must not be extrapolated beyond the fixture capability classes."
+  ]
+}

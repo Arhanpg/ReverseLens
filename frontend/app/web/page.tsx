@@ -42,6 +42,8 @@ export default function WebCapturePage() {
   const [expiresAt, setExpiresAt] = useState(defaultExpiry);
   const [confirmed, setConfirmed] = useState(false);
   const [localLab, setLocalLab] = useState(false);
+  const [includeHar, setIncludeHar] = useState(false);
+  const [runAnalyzers, setRunAnalyzers] = useState(true);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -104,7 +106,8 @@ export default function WebCapturePage() {
     if (!selected) return;
     setBusy(true); setError(""); setMessage("");
     try {
-      const created = await api<Capture>("/web-targets/" + selected.id + "/captures", { method: "POST" });
+      const params = new URLSearchParams({ includeHar: String(includeHar), runAnalyzers: String(runAnalyzers) });
+      const created = await api<Capture>("/web-targets/" + selected.id + "/captures?" + params.toString(), { method: "POST" });
       await refreshCaptures(); setMessage("Capture queued: " + created.id);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Could not queue web capture.");
@@ -168,6 +171,8 @@ export default function WebCapturePage() {
               "Expires: " + new Date(selected.authorizationExpiresAt).toLocaleString(),
               "Mode: " + (selected.localLab ? "Local lab" : "Public host policy"), "Status: " + selected.status,
             ].join("\n")}</pre>
+            <label className="engine"><input type="checkbox" checked={runAnalyzers} onChange={(event) => setRunAnalyzers(event.target.checked)} />Run offline Web Intelligence analyzers on captured files (Wappalyzergo, Retire.js, Webcrack, Wakaru, Oxc).</label>
+            <label className="engine"><input type="checkbox" checked={includeHar} onChange={(event) => setIncludeHar(event.target.checked)} />Export a redacted HAR (opt-in; cookies, query values, headers and bodies are removed).</label>
             <button disabled={busy || selected.status !== "active" || new Date(selected.authorizationExpiresAt) <= new Date()} onClick={startCapture}>Queue Playwright capture</button>
           </div>}
           {!selected && <p className="muted">No web targets registered yet.</p>}
@@ -177,6 +182,11 @@ export default function WebCapturePage() {
             <div className="row"><strong>{capture.id.slice(0, 8)}</strong><span className="pill">{capture.status}</span></div>
             <p className="muted">{new Date(capture.createdAt).toLocaleString()} · {capture.workspacePath}</p>
             {capture.errorSummary && <p className="error">{capture.errorSummary}</p>}
+            {capture.manifest?.har_exported === true && <p><a className="muted" href={API + "/web-captures/" + capture.id + "/har"}>Download redacted HAR</a></p>}
+            {capture.manifest?.offline_analysis_enabled === true && <pre>{JSON.stringify({
+              offlineAnalysis: capture.manifest.offline_analysis_enabled,
+              tools: Object.fromEntries(Object.entries((capture.manifest.offline_analysis as {tools?:Record<string,{status?:string}>}).tools || {}).map(([name, value]) => [name, value.status])),
+            }, null, 2)}</pre>}
             {capture.manifest && Object.keys(capture.manifest).length > 0 && <pre>{JSON.stringify({
               pages: capture.manifest.pages_captured, requests: capture.manifest.requests_observed,
               graphs: capture.manifest.graphs_created, warnings: capture.manifest.warnings,
