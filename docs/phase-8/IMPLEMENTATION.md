@@ -23,7 +23,7 @@ The browser worker analyzes only saved in-scope DOM and JavaScript assets. It ne
 
 Pinned tools in the web-worker image:
 - Wappalyzergo v0.3.12 — passive fingerprinting of captured HTML and redacted response headers; no URL fetch.
-- Retire.js 6.1.1 — scans captured local JS with a pinned local signature repository at upstream commit `da66c52a5a5a60f949d19adc04c0bd8ea38a24b9`; no run-time database update.
+- Retire.js 6.1.2 — scans captured local JS with a pinned local signature repository at upstream commit `da66c52a5a5a60f949d19adc04c0bd8ea38a24b9`; no run-time database update.
 - Webcrack 2.16.0 — local JS unminification/deobfuscation/bundle inspection.
 - Wakaru CLI 1.17.0 — local bundle decompilation/unpacking.
 - Oxc parser 0.160.0 — local JS/TS syntax/module inventory.
