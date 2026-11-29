@@ -50,7 +50,7 @@ python scripts/phase9_e2e_smoke.py --timeout 60
 docker compose --profile web-capture down --volumes --remove-orphans
 ```
 
-The smoke script registers short-lived local-only authorization records, queues a capture with offline analyzers and opt-in HAR, verifies a local-only analysis manifest and the privacy omissions in the downloaded HAR, then cancels an in-flight slow route and waits for terminal acknowledgement.
+The smoke script registers short-lived local-only authorization records, queues a capture with offline analyzers and opt-in HAR, verifies a local-only analysis manifest and the privacy omissions in the downloaded HAR, then cancels an in-flight slow route and waits for terminal acknowledgement. Unit tests also verify that cancellation terminates a running analyzer process group.
 
 The script does not contact a public target and must not be repointed to one.
 
