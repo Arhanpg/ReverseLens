@@ -27,7 +27,7 @@
 - [ ] Perform backup/restore before enabling retention in any valuable environment.
 - [ ] Review APKiD, Hermes Decompiler, Exodus, MobSF and transitive dependency licenses for the intended redistribution/hosted model.
 - [ ] Execute a source-known benchmark with at least three repetitions and independently reviewed ground truth before publishing scores.
-- [ ] Verify tagged release artifact/SBOM/checksum generation in GitHub Actions.
+- [x] Verify the Phase 6 release-artifacts job in GitHub Actions on the Phase 9 PR head (passed; full transitive/container SBOM and legal review remain separate).
 - [ ] Review vulnerability disclosure/private reporting availability and production incident-response contact.
 
 Phase 6 does not claim VM escape resistance, complete TLS URL-path inspection by the gateway, legal clearance of every optional tool, or ground-truth performance scores.
