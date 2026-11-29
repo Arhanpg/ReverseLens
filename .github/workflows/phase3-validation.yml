@@ -55,3 +55,38 @@ jobs:
       - run: npm install --prefix frontend --no-audit --no-fund
       - run: npm run lint --prefix frontend
       - run: npm run build --prefix frontend
+
+  web-e2e-smoke:
+    name: Isolated Compose Web Lab capture, HAR and cancellation
+    runs-on: ubuntu-latest
+    env:
+      POSTGRES_PASSWORD: phase9-ephemeral-postgres-password
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate ephemeral worker and proxy credentials
+        run: |
+          echo "REVERSE_LENS_WORKER_TOKEN=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+          echo "REVERSE_LENS_EGRESS_PROXY_TOKEN=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+      - name: Install E2E client
+        run: python -m pip install requests
+      - name: Start isolated local lab and browser worker
+        run: docker compose --profile web-capture up -d --build api web-capture-worker egress-proxy web-corpus-fixture
+      - name: Wait for the API to become ready
+        run: |
+          for attempt in $(seq 1 60); do
+            if curl --silent --show-error --fail http://localhost:8080/api/v1/web-targets >/dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker compose logs api
+          exit 1
+      - name: Verify capture, offline analysis, redacted HAR and active cancellation
+        run: python scripts/phase9_e2e_smoke.py --timeout 60
+      - name: Collect service logs after failure
+        if: failure()
+        run: docker compose logs --no-color api web-capture-worker web-corpus-fixture egress-proxy
+      - name: Tear down ephemeral lab
+        if: always()
+        run: docker compose --profile web-capture down --volumes --remove-orphans
+
