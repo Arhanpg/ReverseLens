@@ -148,31 +148,46 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
 
 
 def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
-                              response_records: list[dict], output_root: Path) -> dict:
-    """Analyze captured local artifacts only; this function never makes network requests."""
+                              response_records: list[dict], output_root: Path,
+                              heartbeat_check=None) -> dict:
+    """Analyze captured local artifacts only; never fetch targets or permit stale workers."""
     output_root.mkdir(parents=True, exist_ok=True)
     inputs = _safe_inputs(engine_root)
     tools_dir = Path(os.getenv("REVERSE_LENS_WEB_TOOLS", "/opt/reverselens-web-tools"))
     binaries = tools_dir / "node_modules" / ".bin"
-    reports: dict[str, dict] = {
-        "wappalyzergo": _page_technology(engine_root, page_records, response_records,
-                                          output_root, os.getenv("WAPPALYZERGO_BIN", "wappalyzergo"))
-    }
+    reports: dict[str, dict] = {}
+    interrupted_status = None
+
+    def interrupted(result: dict) -> bool:
+        return result.get("status") in {"cancelled", "control_unavailable"}
+
+    wappalyzer = _page_technology(
+        engine_root, page_records, response_records, output_root,
+        os.getenv("WAPPALYZERGO_BIN", "wappalyzergo"), heartbeat_check
+    )
+    reports["wappalyzergo"] = wappalyzer
+    if interrupted(wappalyzer):
+        interrupted_status = wappalyzer["status"]
 
     retire = shutil.which("retire", path=str(binaries) + os.pathsep + os.environ.get("PATH", ""))
     repository = Path(os.getenv("REVERSE_LENS_RETIREJS_DB", "/opt/reverselens-data/jsrepository-master.json"))
-    if retire and repository.is_file() and inputs:
+    if interrupted_status:
+        reports["retirejs"] = {"status": "skipped_after_control_stop"}
+    elif retire and repository.is_file() and inputs:
         raw_dir = engine_root / "responses"
         result = _run([retire, "--path", str(raw_dir), "--jsrepo", str(repository),
                        "--outputformat", "json", "--outputpath", str(output_root / "retirejs.json"),
                        "--nocache"], timeout=90,
-                      metrics_path=output_root / ".metrics" / "retirejs.json")
+                      metrics_path=output_root / ".metrics" / "retirejs.json",
+                      heartbeat_check=heartbeat_check)
         # Retire.js can return 13 when findings are present; the report is still valid.
         if result.get("exit_code") == 13 and (output_root / "retirejs.json").is_file():
             result["status"] = "succeeded_with_findings"
         result.pop("stdout_tail", None)
         result.pop("stderr_tail", None)
         reports["retirejs"] = result
+        if interrupted(result):
+            interrupted_status = result["status"]
     else:
         reports["retirejs"] = {"status": "unavailable", "reason": "pinned local signature database or CLI missing"}
 
@@ -180,53 +195,90 @@ def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
         ("webcrack", "webcrack", ["-f"]),
         ("wakaru", "wakaru", ["--unpack"]),
     ):
+        if interrupted_status:
+            reports[tool_name] = {"status": "skipped_after_control_stop", "assets": []}
+            continue
         tool = shutil.which(binary_name, path=str(binaries) + os.pathsep + os.environ.get("PATH", ""))
         tool_reports = []
         if tool:
             for index, source in enumerate(inputs):
                 destination = output_root / tool_name / f"asset-{index:02d}"
                 destination.parent.mkdir(parents=True, exist_ok=True)
-                command = [tool, str(source)]
-                if tool_name == "webcrack":
-                    command += extra_args + ["-o", str(destination)]
-                else:
-                    command += extra_args + ["-o", str(destination)]
+                command = [tool, str(source), *extra_args, "-o", str(destination)]
                 result = _run(command, timeout=90, cwd=output_root,
-                              metrics_path=output_root / ".metrics" / f"{tool_name}-{index}.json")
+                              metrics_path=output_root / ".metrics" / f"{tool_name}-{index}.json",
+                              heartbeat_check=heartbeat_check)
                 result.pop("stdout_tail", None)
                 result.pop("stderr_tail", None)
-                tool_reports.append({"input_sha256": __import__("hashlib").sha256(source.read_bytes()).hexdigest(),
-                                     "status": result["status"], "exit_code": result["exit_code"],
-                                     "duration_ms": result["duration_ms"], "output_directory": str(destination.relative_to(output_root))})
-        reports[tool_name] = {"status": "succeeded" if any(x["status"] == "succeeded" for x in tool_reports)
-                              else ("unavailable" if not tool else "no_successful_assets"), "assets": tool_reports}
+                tool_reports.append({
+                    "input_sha256": __import__("hashlib").sha256(source.read_bytes()).hexdigest(),
+                    "status": result["status"],
+                    "exit_code": result["exit_code"],
+                    "duration_ms": result["duration_ms"],
+                    "output_directory": str(destination.relative_to(output_root)),
+                })
+                if interrupted(result):
+                    interrupted_status = result["status"]
+                    break
+        tool_status = (
+            "cancelled" if interrupted_status == "cancelled"
+            else "control_unavailable" if interrupted_status == "control_unavailable"
+            else "succeeded" if any(x["status"] == "succeeded" for x in tool_reports)
+            else "unavailable" if not tool else "no_successful_assets"
+        )
+        reports[tool_name] = {"status": tool_status, "assets": tool_reports}
 
-    oxc = shutil.which("node")
-    parser_script = Path(__file__).resolve().parent.parent / "tools" / "oxc-analyze.mjs"
-    parser_reports = []
-    if oxc and parser_script.is_file():
-        for index, source in enumerate(inputs):
-            out = output_root / "oxc" / f"asset-{index:02d}.json"
-            out.parent.mkdir(parents=True, exist_ok=True)
-            result = _run([oxc, str(parser_script), str(source), str(out)], timeout=30,
-                          metrics_path=output_root / ".metrics" / f"oxc-{index}.json")
-            result.pop("stdout_tail", None)
-            result.pop("stderr_tail", None)
-            parser_reports.append({"input": source.name, "status": result["status"], "exit_code": result["exit_code"],
-                                   "report": str(out.relative_to(output_root)) if out.is_file() else None})
+    if interrupted_status:
+        reports["oxc"] = {"status": "skipped_after_control_stop", "assets": []}
     else:
-        parser_reports.append({"status": "unavailable", "reason": "Node.js or Oxc parser script missing"})
-    reports["oxc"] = {"status": "succeeded" if any(x.get("status") == "succeeded" for x in parser_reports) else "unavailable",
-                      "assets": parser_reports}
+        oxc = shutil.which("node")
+        parser_script = Path(__file__).resolve().parent.parent / "tools" / "oxc-analyze.mjs"
+        parser_reports = []
+        if oxc and parser_script.is_file():
+            for index, source in enumerate(inputs):
+                out = output_root / "oxc" / f"asset-{index:02d}.json"
+                out.parent.mkdir(parents=True, exist_ok=True)
+                result = _run([oxc, str(parser_script), str(source), str(out)], timeout=30,
+                              metrics_path=output_root / ".metrics" / f"oxc-{index}.json",
+                              heartbeat_check=heartbeat_check)
+                result.pop("stdout_tail", None)
+                result.pop("stderr_tail", None)
+                parser_reports.append({
+                    "input": source.name,
+                    "status": result["status"],
+                    "exit_code": result["exit_code"],
+                    "report": str(out.relative_to(output_root)) if out.is_file() else None,
+                })
+                if interrupted(result):
+                    interrupted_status = result["status"]
+                    break
+        else:
+            parser_reports.append({"status": "unavailable", "reason": "Node.js or Oxc parser script missing"})
+        reports["oxc"] = {
+            "status": interrupted_status or (
+                "succeeded" if any(x.get("status") == "succeeded" for x in parser_reports)
+                else "unavailable"
+            ),
+            "assets": parser_reports,
+        }
 
-    manifest = {"schema_version": "1.0.0", "analysis_mode": "offline_captured_artifacts_only",
-                "network_access": False, "input_asset_count": len(inputs), "tools": reports,
-                "limitations": [
-                    "All analyzers receive only files already captured in the run workspace; no URL or network access is passed to them.",
-                    "Technology and vulnerability matches are candidates requiring human verification.",
-                    "Retire.js uses a pinned local signature database; freshness is tied to the documented database revision.",
-                    "Webcrack and Wakaru output is reconstructed code, not original source.",
-                    "Lighthouse and network-active Web-Check are not run in the isolated offline analyzer path.",
-                ]}
-    (output_root / "analysis-manifest.json").write_text(json.dumps(manifest, indent=2, sort_keys=True), encoding="utf-8")
+    manifest = {
+        "schema_version": "1.0.0",
+        "status": interrupted_status or "completed",
+        "analysis_mode": "offline_captured_artifacts_only",
+        "network_access": False,
+        "input_asset_count": len(inputs),
+        "tools": reports,
+        "limitations": [
+            "All analyzers receive only files already captured in the run workspace; no URL or network access is passed to them.",
+            "Technology and vulnerability matches are candidates requiring human verification.",
+            "Retire.js uses a pinned local signature database; freshness is tied to the documented database revision.",
+            "Webcrack and Wakaru output is reconstructed code, not original source.",
+            "Lighthouse and network-active Web-Check are not run in the isolated offline analyzer path.",
+            "Worker cancellation/control is polled while third-party analyzer subprocesses execute.",
+        ],
+    }
+    (output_root / "analysis-manifest.json").write_text(
+        json.dumps(manifest, indent=2, sort_keys=True), encoding="utf-8"
+    )
     return manifest
