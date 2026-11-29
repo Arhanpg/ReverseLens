@@ -41,12 +41,25 @@ def make_cancellation_check(api_url: str, token: str, run_id: str, interval_seco
         now = time.monotonic()
         if last_check and now - last_check < interval_seconds:
             return last_cancelled
-        state = control_state(api_url, token, run_id)
+        state = heartbeat_state(api_url, token, run_id)
         last_check = now
         last_cancelled = bool(state["cancelled"])
         return last_cancelled
 
     return should_cancel
+
+
+def heartbeat_state(api_url: str, token: str, run_id: str) -> dict:
+    response = requests.post(
+        f"{api_url.rstrip('/')}/internal/v1/web-captures/{run_id}/heartbeat",
+        headers={"X-ReverseLens-Worker-Token": token},
+        timeout=5,
+    )
+    response.raise_for_status()
+    payload = response.json()
+    if not isinstance(payload, dict) or not isinstance(payload.get("cancelled"), bool):
+        raise RuntimeError("Capture heartbeat endpoint returned an invalid response.")
+    return payload
 
 
 def report(api_url: str, token: str, run_id: str, payload: dict) -> None:
