@@ -374,8 +374,14 @@ def capture_web(job: dict, workspace_root: Path, cancellation_check=None) -> dic
         try:
             from .web_analyzers import run_offline_web_analyzers
             analysis_manifest = run_offline_web_analyzers(
-                engine, page_records, response_records, engine / "analysis"
+                engine, page_records, response_records, engine / "analysis",
+                heartbeat_check=cancellation_check,
             )
+            if analysis_manifest.get("status") == "cancelled":
+                cancelled = True
+                warnings.append("Capture cancelled while offline analyzers were running.")
+            elif analysis_manifest.get("status") == "control_unavailable":
+                warnings.append("Offline analyzers stopped because the worker control endpoint was unavailable.")
         except Exception as exc:
             warnings.append("Offline web analysis failed: " + type(exc).__name__)
 
