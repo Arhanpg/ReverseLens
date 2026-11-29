@@ -107,7 +107,12 @@ def _page_technology(engine_root: Path, page_records: list[dict], response_recor
         result.pop("stdout_tail", None)
         result.pop("stderr_tail", None)
         reports.append({"page": index, "run": result})
-    return {"status": "succeeded" if reports else "no_eligible_pages", "pages": reports}
+    successful = any(
+        isinstance(item, dict) and item.get("run", {}).get("status") == "succeeded"
+        for item in reports
+    )
+    status = "succeeded" if successful else ("failed" if reports else "no_eligible_pages")
+    return {"status": status, "pages": reports}
 
 
 def run_offline_web_analyzers(engine_root: Path, page_records: list[dict],
