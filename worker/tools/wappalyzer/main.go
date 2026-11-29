@@ -11,7 +11,7 @@ import (
 )
 
 type payload struct {
-  Headers map[string]string `json:"headers"`
+  Headers map[string][]string `json:"headers"`
   Body string `json:"body"`
 }
 
@@ -25,7 +25,7 @@ func main() {
   var in payload
   if err = json.Unmarshal(raw, &in); err != nil { fail(err) }
   headers := http.Header{}
-  for name, value := range in.Headers { headers.Set(name, value) }
+  for name, values := range in.Headers { for _, value := range values { headers.Add(name, value) } }
   client, err := wappalyzer.New()
   if err != nil { fail(err) }
   matches := client.Fingerprint(headers, []byte(in.Body))
