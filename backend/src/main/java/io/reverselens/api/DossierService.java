@@ -64,7 +64,7 @@ class DossierService {
     private static final Pattern TOKEN_PATTERN = Pattern.compile("(?i)\\b(?:AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,})\\b");
     private static final Pattern JWT_PATTERN = Pattern.compile("\\beyJ[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{10,}\\.[A-Za-z0-9_-]{8,}\\b");
     private static final Pattern ASSIGNMENT_SECRET_PATTERN = Pattern.compile(
-        "(?i)(\\b(?:api[_-]?key|access[_-]?token|refresh[_-]?token|password|passwd|secret|authorization)\\b\\s*[:=]\\s*[\\\"']?)[^\\s,\\\"'\\]}]{8,}");
+        "(?i)(\\b(?:api[_-]?key|access[_-]?token|refresh[_-]?token|password|passwd|secret|authorization)\\b[\\\"']?\\s*[:=]\\s*[\\\"']?)[^\\s,\\\"'}\\]]{8,}");
 
     private final JdbcTemplate jdbc;
     private final ObjectMapper mapper;
