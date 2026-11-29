@@ -372,7 +372,7 @@ class WebTargetService {
             (rs,n) -> new CaptureWorkspace(rs.getString("workspace_path"),rs.getString("status")), captureId);
         if (rows.isEmpty()) throw new IllegalArgumentException("Web capture run not found.");
         CaptureWorkspace capture = rows.get(0);
-        if (Set.of("queued","running").contains(capture.status())) {
+        if (Set.of("queued","running","cancel_requested").contains(capture.status())) {
             throw new IllegalArgumentException("Cannot delete a capture while it is queued or running.");
         }
         jdbc.update("DELETE FROM web_capture_runs WHERE id=?", captureId);
