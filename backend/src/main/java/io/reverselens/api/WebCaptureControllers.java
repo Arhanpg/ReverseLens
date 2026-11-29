@@ -346,6 +346,18 @@ class WebTargetService {
         }
     }
 
+    WebCaptureControl heartbeatCapture(UUID captureId) {
+        int updated = jdbc.update("""
+            UPDATE web_capture_runs
+            SET heartbeat_at=NOW()
+            WHERE id=? AND status IN ('running','cancel_requested')
+            """, captureId);
+        if (updated == 0 && getCapture(captureId) == null) {
+            throw new IllegalArgumentException("Web capture run not found.");
+        }
+        return captureControl(captureId);
+    }
+
     WebCaptureControl captureControl(UUID captureId) {
         List<WebCaptureControl> rows = jdbc.query("""
             SELECT r.status AS run_status, t.status AS target_status, t.authorization_expires_at
@@ -444,9 +456,10 @@ class WebTargetService {
             UPDATE web_capture_runs
             SET status=?, manifest_json=CAST(? AS jsonb), error_summary=?,
                 started_at=CASE WHEN ?='running' THEN COALESCE(started_at,NOW()) ELSE started_at END,
+                heartbeat_at=CASE WHEN ?='running' THEN NOW() ELSE heartbeat_at END,
                 finished_at=CASE WHEN ? IN ('succeeded','partial','failed','cancelled') THEN NOW() ELSE finished_at END
             WHERE id=? AND status=?
-            """, effectiveStatus, manifest, error, effectiveStatus, effectiveStatus, id, current);
+            """, effectiveStatus, manifest, error, effectiveStatus, effectiveStatus, effectiveStatus, id, current);
         if (changed != 1) throw new IllegalArgumentException("Web capture state changed during worker update; refresh the run state.");
     }
 
@@ -593,5 +606,12 @@ class WebCaptureWorkerController {
                 @RequestHeader("X-ReverseLens-Worker-Token") String supplied) {
         requireToken(supplied);
         return service.captureControl(id);
+    }
+
+    @PostMapping("/{id}/heartbeat")
+    WebCaptureControl heartbeat(@PathVariable UUID id,
+                @RequestHeader("X-ReverseLens-Worker-Token") String supplied) {
+        requireToken(supplied);
+        return service.heartbeatCapture(id);
     }
 }
