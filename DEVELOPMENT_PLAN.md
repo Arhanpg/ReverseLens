@@ -1,7 +1,7 @@
 # ReverseLens — Master Development Plan
 
-> Project: ReverseLens | Owner: Arhanpg | Plan version: 1.4 | Updated: 2026-11-29
-> Status: Phases 0–5 merged into main; Phase 6 hardening/release implementation on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
+> Project: ReverseLens | Owner: Arhanpg | Plan version: 1.5 | Updated: 2026-11-29
+> Status: Phases 0–6 merged into main; Phase 7 operational readiness implementation on review branch | Type: Open-source, local-first, multi-engine Android and web reverse-engineering workbench
 
 ## Phase 0 implementation status
 
@@ -433,6 +433,22 @@ Automation covers schema/contract validation, worker security tests, backend/fro
 Exit: all Phase 6 workflow jobs pass; no private APKs/captures/credentials are tracked; network topology and destructive operations have manual maintainer acceptance; release notes, provenance and unresolved license obligations are explicit. See [Phase 6 implementation](docs/phase-6/IMPLEMENTATION.md), [deployment](docs/phase-6/DEPLOYMENT.md), [testing](docs/phase-6/TESTING.md), [benchmark publication rules](docs/phase-6/BENCHMARK_PUBLICATION.md), [license audit](docs/phase-6/LICENSE_AUDIT.md) and [checklist](docs/PHASE_6_CHECKLIST.md).
 
 **Schedule reality:** a polished 10–15+ engine workbench is likely to exceed the original 12-week estimate for one developer. Ship a strong Android + web MVP, then grow the engine matrix incrementally.
+
+### Phase 7 — End-to-end operational readiness
+**Status:** implementation delivered on `feature/phase-7-e2e-operational-readiness`; automated validation and maintainer acceptance are tracked separately.
+
+Phase 7 adds a deterministic readiness validator for repository/documentation/workflow contracts and Compose security boundaries; a safe static and local-Compose smoke harness; a dedicated six-job GitHub Actions workflow covering repository contracts, worker security, Maven backend verification, frontend type/build, Compose configuration/image builds, and static smoke; and operator runbooks/acceptance evidence.
+
+The smoke harness checks local API Actuator health, PostgreSQL and Redis readiness, and frontend reachability when run against an existing local stack. It refuses to operate when browser-capture services are active. CI does not upload APKs, access public targets, start browser capture, or use production credentials.
+
+**Boundary:** the current automated smoke is an operational readiness check, not a complete artifact-to-dossier end-to-end run. A full UI/API/queue/worker/evidence run requires a maintainer-supplied redistributable synthetic artifact and controlled local-lab setup; this remains an explicit manual acceptance item. The phase also does not prove cloud firewall rules, VM-grade isolation, backup/restore, complete transitive SBOM, license clearance or source-known benchmark validity.
+
+Exit: Phase 7 validators/tests, worker suite, backend/frontend checks and container checks pass on the PR head; local smoke passes on the maintainer host; all manual deployment/legal/security gates have attached evidence or remain clearly open. See [Phase 7 implementation](docs/phase-7/IMPLEMENTATION.md), [operations runbook](docs/phase-7/OPERATIONS_RUNBOOK.md), [acceptance matrix](docs/phase-7/ACCEPTANCE_MATRIX.md) and [checklist](docs/PHASE_7_CHECKLIST.md).
+
+### Phase 8 — Product expansion and research-grade benchmark corpus (planned)
+Proposed next milestone after Phase 7: expand license-reviewed web analyzers; complete opt-in redacted HAR workflows; curate redistribution-compatible source-known Android/web corpora with exact revisions, hashes, build recipes and independently reviewed labels; add repeated/cold-warm/cross-machine benchmark protocols and uncertainty reporting; assess additional archive formats only after safety/provenance review; improve local packaging, accessibility and large-workspace performance; and evaluate remote execution only with an explicit tenant model and independently enforced network controls.
+
+Phase 8 must be split into independently reviewable increments; the candidate-engine list is not one release promise.
 
 ## 13. Benchmark corpus and ground truth
 
