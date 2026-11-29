@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "publication_id": "fixture-draft-only",
+  "dataset_id": "source-known-demo",
+  "dataset_version": "0.0.0-fixture",
+  "ground_truth_revision": "fictional-fixture",
+  "input_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "engines": [
+    {
+      "engine_id": "example-engine",
+      "tool_version": "not-run",
+      "adapter_version": "fixture",
+      "configuration_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+    }
+  ],
+  "repetitions": 3,
+  "generated_at": "2026-11-29T00:00:00Z",
+  "authorization": { "confirmed": false, "basis": "fictional fixture; not an authorization record" },
+  "license_review": { "status": "pending", "reviewer": "", "reviewed_on": "2026-11-29", "notes": "Fictional fixture only." },
+  "metrics": {},
+  "publication_status": "draft",
+  "limitations": [
+    "Fictional schema fixture only; no tool execution or measurement has been performed.",
+    "Do not publish this record or interpret it as a benchmark score."
+  ]
+}

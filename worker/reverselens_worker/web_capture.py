@@ -62,6 +62,21 @@ def apply_authorization_expiry(scope_values: dict, expiry_value: str, now: datet
     return values
 
 
+def browser_proxy_config(scope: WebScope, environment: dict | None = None) -> dict | None:
+    """Fail closed for public capture unless the pinned-IP HTTPS gateway is configured."""
+    if scope.local_lab:
+        return None
+    import os
+    values = os.environ if environment is None else environment
+    server = str(values.get("REVERSE_LENS_EGRESS_PROXY", "")).strip()
+    token = str(values.get("REVERSE_LENS_EGRESS_PROXY_TOKEN", ""))
+    if not server.startswith("http://") or not token or len(token) < 32:
+        raise RuntimeError(
+            "Public capture requires the restricted HTTPS egress proxy and a 32-character proxy token."
+        )
+    return {"server": server, "username": ",".join(scope.allowed_hosts), "password": token}
+
+
 def capture_web(job: dict, workspace_root: Path) -> dict:
     """Bounded passive Playwright capture for a URL with an explicit authorization scope."""
     values = apply_authorization_expiry(job.get("scope") or {}, job.get("authorizationExpiresAt"))
@@ -81,6 +96,9 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
         local_lab=bool(values.get("local_lab", False)),
     )
     start_url = validate_url(str(job.get("url", "")), scope)
+    if not scope.local_lab and urlsplit(start_url).scheme != "https":
+        raise ScopeViolation("Public capture requires HTTPS; plain HTTP is available only in an explicit local training lab.")
+    proxy_config = browser_proxy_config(scope)
     root = (
         workspace_root
         / "web"
@@ -115,7 +133,7 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
         )
 
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=True)
+        browser = playwright.chromium.launch(headless=True, proxy=proxy_config)
         context = browser.new_context(
             ignore_https_errors=False,
             service_workers="block",
@@ -133,6 +151,8 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
             request_attempts += 1
             try:
                 checked = validate_url(request.url, scope)
+                if not scope.local_lab and urlsplit(checked).scheme != "https":
+                    raise ScopeViolation("Public capture is HTTPS-only.")
                 # Passive capture only: never submit forms or replay state-changing
                 # requests that page scripts attempt to issue.
                 if request.method not in {"GET", "HEAD"}:
@@ -344,8 +364,10 @@ def capture_web(job: dict, workspace_root: Path) -> dict:
             "Captures browser-visible behavior only; it does not recover server code.",
             "No login, cookies, browser profile or credentialed session is used.",
             "Only GET and HEAD browser requests are allowed; state-changing requests are blocked.",
-            "The saved-JavaScript byte cap is not a total network-transfer cap.",
-            "Network-layer egress filtering is required to enforce a hard response-size and SSRF boundary.",
+            "The saved-JavaScript byte cap is not a total network-transfer cap; the egress proxy applies a separate per-tunnel byte ceiling.",
+            "Public capture requires the HTTPS egress proxy, which resolves all DNS answers and pins the tunnel socket to a numeric public IP.",
+            "The HTTPS proxy enforces per-tunnel byte/idle limits; TLS payloads remain opaque to it.",
+            "Network-layer egress filtering is required to enforce a global response-size and SSRF boundary.",
             "Other reconstruction engines are separate integrations and are not run by this worker.",
         ],
         "warnings": warnings,

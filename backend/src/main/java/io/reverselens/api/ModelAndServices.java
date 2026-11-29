@@ -14,6 +14,7 @@ import org.springframework.web.multipart.MultipartFile;
 
 import java.io.*;
 import java.nio.file.*;
+import java.nio.file.attribute.BasicFileAttributes;
 import java.security.MessageDigest;
 import java.sql.Timestamp;
 import java.time.Instant;
@@ -92,19 +93,46 @@ class WorkspaceService {
         return dir;
     }
     Path runPath(UUID target,UUID run) { return resolve("android/"+target+"/run-"+run); }
+    void delete(String relative) throws IOException {
+        Path candidate = resolve(relative);
+        if (candidate.equals(root)) throw new IllegalArgumentException("Refusing to delete the workspace root.");
+        Path current = root;
+        for (Path part : root.relativize(candidate)) {
+            current = current.resolve(part);
+            if (Files.isSymbolicLink(current)) {
+                if (current.equals(candidate)) Files.deleteIfExists(current);
+                else throw new IllegalArgumentException("Refusing to traverse a symbolic link during workspace deletion.");
+                return;
+            }
+        }
+        if (!Files.exists(candidate, LinkOption.NOFOLLOW_LINKS)) return;
+        Files.walkFileTree(candidate, new SimpleFileVisitor<>() {
+            @Override public FileVisitResult visitFile(Path file, BasicFileAttributes attrs) throws IOException {
+                Files.deleteIfExists(file);
+                return FileVisitResult.CONTINUE;
+            }
+            @Override public FileVisitResult postVisitDirectory(Path dir, IOException exc) throws IOException {
+                if (exc != null) throw exc;
+                Files.deleteIfExists(dir);
+                return FileVisitResult.CONTINUE;
+            }
+        });
+    }
   }
 
 @Service
 class TargetService {
-    private final JdbcTemplate jdbc; private final WorkspaceService workspace; private final long maximum;
-    TargetService(JdbcTemplate jdbc,WorkspaceService workspace,@Value("${reverselens.upload-max-bytes}") long maximum){
-      this.jdbc=jdbc;this.workspace=workspace;this.maximum=maximum;
+    private final JdbcTemplate jdbc; private final WorkspaceService workspace; private final QuotaService quotas; private final long maximum;
+    TargetService(JdbcTemplate jdbc,WorkspaceService workspace,QuotaService quotas,@Value("${reverselens.upload-max-bytes}") long maximum){
+      this.jdbc=jdbc;this.workspace=workspace;this.quotas=quotas;this.maximum=maximum;
     }
+    @Transactional
     TargetResponse upload(MultipartFile file,String identifier,String basis,boolean confirmed) throws IOException {
       if(!confirmed) throw new IllegalArgumentException("Confirm that you have the right to analyze this artifact.");
       if(!Set.of("owner_or_developer","written_permission","local_training_lab","lawful_possession_or_access").contains(basis))
         throw new IllegalArgumentException("A supported authorization basis is required.");
       if(file==null||file.isEmpty()||file.getSize()>maximum) throw new IllegalArgumentException("Upload must be non-empty and at most 250 MB.");
+      quotas.assertUploadCapacity(file.getSize());
       String original=file.getOriginalFilename()==null?"artifact.apk":file.getOriginalFilename();
       String filename=Path.of(original.replace('\\','/')).getFileName().toString().replaceAll("[^A-Za-z0-9._-]","_");
       String format=extension(filename);
@@ -141,6 +169,29 @@ class TargetService {
       if(path==null) throw new IllegalArgumentException("Target not found.");
       return workspace.resolve(path);
     }
+    @Transactional
+    void delete(UUID id) {
+      List<String> paths=jdbc.query("SELECT storage_path FROM targets WHERE id=?",
+        (rs,n)->rs.getString(1),id);
+      if(paths.isEmpty()) throw new IllegalArgumentException("Target not found.");
+      Long active=jdbc.queryForObject("""
+        SELECT COUNT(*) FROM engine_executions e JOIN analysis_runs r ON r.id=e.run_id
+        WHERE r.target_id=? AND e.status IN ('queued','running')
+        """,Long.class,id);
+      Long activeBenchmarks=jdbc.queryForObject(
+        "SELECT COUNT(*) FROM benchmark_attempts WHERE target_id=? AND status IN ('queued','running')",
+        Long.class,id);
+      if(active!=null && active>0 || activeBenchmarks!=null && activeBenchmarks>0)
+        throw new IllegalArgumentException("Cannot delete a target while analysis or benchmark jobs are queued or running.");
+      jdbc.update("DELETE FROM targets WHERE id=?",id);
+      Runnable cleanup=()->{
+        try { workspace.delete(paths.get(0)); workspace.delete("uploads/android/"+id); workspace.delete("android/"+id); }
+        catch(IOException exc) { System.err.println("Target workspace cleanup failed for "+id+": "+exc.getClass().getSimpleName()); }
+      };
+      if(TransactionSynchronizationManager.isSynchronizationActive()) TransactionSynchronizationManager.registerSynchronization(
+        new TransactionSynchronization(){@Override public void afterCommit(){cleanup.run();}});
+      else cleanup.run();
+    }
     static String extension(String name){int dot=name.lastIndexOf('.');return dot<0?"":name.substring(dot+1).toLowerCase(Locale.ROOT);}
     private static String strip(String name){int dot=name.lastIndexOf('.');return dot>0?name.substring(0,dot):name;}
     private static MessageDigest sha(){try{return MessageDigest.getInstance("SHA-256");}catch(Exception e){throw new IllegalStateException(e);}}
@@ -168,10 +219,10 @@ class TargetService {
 class RunService {
     private static final Set<String> TERMINAL=Set.of("succeeded","partial","failed","timed_out","cancelled","incompatible");
     private final JdbcTemplate jdbc;private final TargetService targets;private final WorkspaceService workspace;
-    private final EngineCatalog catalog;private final StringRedisTemplate redis;private final ObjectMapper mapper;private final String queue;
+    private final EngineCatalog catalog;private final StringRedisTemplate redis;private final ObjectMapper mapper;private final String queue;private final QuotaService quotas;
     RunService(JdbcTemplate jdbc,TargetService targets,WorkspaceService workspace,EngineCatalog catalog,
-       StringRedisTemplate redis,ObjectMapper mapper,@Value("${reverselens.execution-queue}") String queue){
-      this.jdbc=jdbc;this.targets=targets;this.workspace=workspace;this.catalog=catalog;this.redis=redis;this.mapper=mapper;this.queue=queue;
+       StringRedisTemplate redis,ObjectMapper mapper,QuotaService quotas,@Value("${reverselens.execution-queue}") String queue){
+      this.jdbc=jdbc;this.targets=targets;this.workspace=workspace;this.catalog=catalog;this.redis=redis;this.mapper=mapper;this.quotas=quotas;this.queue=queue;
     }
     @Transactional
     RunCreatedResponse create(UUID targetId,RunRequest request) throws Exception {
@@ -182,6 +233,7 @@ class RunService {
       if(chosen.isEmpty()) throw new IllegalArgumentException("No compatible engines for this package.");
       for(String engine:chosen){if(!catalog.exists(engine))throw new IllegalArgumentException("Unknown engine: "+engine);
         if(!catalog.supports(engine,fmt))throw new IllegalArgumentException(engine+" does not support ."+fmt+".");}
+      quotas.assertCanQueueAnalysis(targetId,chosen.size());
       UUID runId=UUID.randomUUID();Instant now=Instant.now();Path runPath=workspace.newRun(targetId,runId,targets.input(targetId),target.originalFilename());
       String relative=workspace.relative(runPath);
       jdbc.update("INSERT INTO analysis_runs(id,target_id,status,selection_mode,selected_engine_ids,input_sha256,workspace_path,created_at) VALUES(?,?,'queued',?,?,?,?,?)",
@@ -245,6 +297,23 @@ class RunService {
     }
     List<RunResponse> list(UUID target){return jdbc.query("SELECT id FROM analysis_runs WHERE target_id=? ORDER BY created_at DESC LIMIT 100",
       (rs,n)->rs.getObject(1,UUID.class),target).stream().map(this::get).filter(Objects::nonNull).toList();}
+    @Transactional
+    void delete(UUID runId) throws IOException {
+      List<RunWorkspace> rows=jdbc.query("SELECT target_id,workspace_path,status FROM analysis_runs WHERE id=?",
+        (rs,n)->new RunWorkspace(rs.getObject("target_id",UUID.class),rs.getString("workspace_path"),rs.getString("status")),runId);
+      if(rows.isEmpty()) throw new IllegalArgumentException("Run not found.");
+      RunWorkspace row=rows.get(0);
+      if(!TERMINAL.contains(row.status())) throw new IllegalArgumentException("Cannot delete a run while executions are queued or running.");
+      jdbc.update("DELETE FROM analysis_runs WHERE id=?",runId);
+      Runnable cleanup=()->{
+        try { workspace.delete(row.workspacePath()); }
+        catch(IOException exc) { System.err.println("Run workspace cleanup failed for "+runId+": "+exc.getClass().getSimpleName()); }
+      };
+      if(TransactionSynchronizationManager.isSynchronizationActive()) TransactionSynchronizationManager.registerSynchronization(
+        new TransactionSynchronization(){@Override public void afterCommit(){cleanup.run();}});
+      else cleanup.run();
+    }
+    private record RunWorkspace(UUID targetId,String workspacePath,String status) {}
     Path root(UUID runId){String value=jdbc.query("SELECT workspace_path FROM analysis_runs WHERE id=?",rs->rs.next()?rs.getString(1):null,runId);
       if(value==null)throw new IllegalArgumentException("Run not found.");return workspace.resolve(value);}
     List<OutputFile> files(UUID runId)throws IOException{

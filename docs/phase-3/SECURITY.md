@@ -1,44 +1,48 @@
 # Phase 3 web capture security review
 
-| Threat | Control in this milestone |
+The Phase 3 URL-scope controls remain in place and Phase 6 adds a network-layer egress gateway for public targets.
+
+| Threat | Control |
 |---|---|
-| Out-of-scope navigation | Exact hostname, allowed-port and path-prefix checks |
-| Encoded path traversal | Repeated URL decoding and dot-segment rejection |
-| Redirect to another host | Every browser request URL is revalidated |
-| Private-infrastructure SSRF | All DNS answers checked against the IP policy |
-| URL user-info tricks | Username/password components rejected |
-| State-changing browser actions | Only GET/HEAD requests allowed; POST/PUT/PATCH/DELETE blocked |
-| Unbounded crawl | Page, total intercepted request, saved-JavaScript-byte and wall-clock budgets |
-| Credential persistence | No imported cookies or login; sensitive headers redacted; query strings stripped from persisted URLs |
-| Cross-run evidence mixing | Per-target/run/engine workspace |
-| Misleading reconstruction claim | Manifest states browser-visible limitations and that server code is not recovered |
+| Out-of-scope navigation/redirect | Exact hostname, allowed-port and path-prefix checks on every browser request |
+| Encoded path traversal | Repeated URL decoding and dot-segment/backslash/NUL rejection |
+| Private-infrastructure SSRF | Browser validation plus a proxy that checks every DNS answer against globally-routable IP policy |
+| DNS rebinding | Egress proxy connects to the validated numeric IP, not a second hostname resolution |
+| Direct browser Internet escape | Browser worker has no public-egress network; only the proxy has it |
+| Arbitrary CONNECT tunnelling | Proxy accepts authenticated CONNECT on port 443 only and matches job-specific exact-host credentials |
+| Unbounded network transfer | Header size, connection count, tunnel idle time and per-direction byte ceilings; production network policy must add aggregate/job limits |
+| State-changing browser requests | Playwright permits only GET/HEAD |
+| Credential persistence | No imported cookies or login; sensitive headers/query values redacted in stored evidence |
+| Worker compromise | Non-root, read-only root FS, dropped capabilities, no-new-privileges, PID/CPU/memory/tmpfs limits |
+| Authorization expiry/revocation | Expiry bounded at dispatch; revocation disables new captures; active job cancellation is not yet implemented |
 
-## Authorization record and worker queue
+## Network topology
 
-The control plane requires explicit confirmation, an authorization basis/reference, a future expiry (no more than 30 days out), exact host allowlist, path prefixes, ports and bounded limits. Jobs inherit persisted scope and are clamped to expiry; the browser worker rejects expired jobs before navigation. Worker callbacks use the existing shared worker token. This is a local single-user application model, not multi-tenant identity/authorization.
+- Static Android worker: backend internal network only.
+- Browser worker: backend internal network plus an internal capture-egress network.
+- Egress proxy: internal capture-egress plus public-egress; it does not mount workspace data or Docker socket.
+- API/database/Redis do not join public-egress through this profile.
 
-The Compose browser worker is opt-in (`--profile web-capture`) and runs on the internal-only backend network. It is intended for local fixture services attached to that network; it cannot reach public websites. Do not attach it to a public network or add public egress without a separate proxy/firewall policy and tests.
+Only the proxy connects to the public Internet. The browser worker uses explicit Playwright proxy settings and public capture is HTTPS-only. Local training-lab mode does not use the proxy; it is meant for services reachable inside the internal lab network.
 
-## Deployment requirements
+## Proxy semantics and residual limitations
 
-Do not attach the browser worker to a network with unrestricted egress. Enforce private/reserved/loopback/link-local/multicast and metadata-service blocking at the network layer. The Python DNS check is defense-in-depth; Chromium can cache DNS and may resolve independently. The current internal-only Compose profile does not include public egress; remote capture is not enabled by this PR. A network-layer policy must also enforce any required total response-byte cap.
+The proxy authenticates per-job exact host lists with a shared deployment token. It accepts HTTP CONNECT only, TCP 443 only. It resolves all addresses, rejects the request if any answer is not globally routable, and connects to a numeric address. This closes the second DNS resolution window at the proxy socket.
 
-Do not mount the Docker socket, host home directory, browser profiles, SSH material, cloud credentials or unrelated workspaces. Use non-root execution, read-only filesystem, bounded tmpfs and CPU/memory/PID/disk quotas.
+The gateway is not a TLS-intercepting proxy: it cannot inspect the encrypted URL path, redirect body, response headers or application payload. The Playwright route handler continues to validate all request URLs and methods. Tunnel byte limits are per direction/tunnel, not a total aggregate per job. Deployment firewall/cloud network policy must still deny private, reserved, loopback, link-local, multicast and metadata networks.
 
-## Scope semantics
+## Authorization and retention
 
-Only exact hostnames are accepted (no wildcard subdomains). Only HTTP/HTTPS is allowed. TCP ports must be explicitly allowed (defaults: 80 and 443). Path prefix matching is segment-aware: `/app` permits `/app` and `/app/...`, not `/application`. Encoded dot-segments are rejected. No authentication, login automation, cookies, proxy rotation, CAPTCHA bypass, or non-read browser methods. Local-lab loopback is an explicit developer-only exception and still blocks link-local, multicast, unspecified and reserved destinations.
+Target registration requires explicit authorization basis/reference/expiry, exact host allowlist, path prefixes, ports and bounded limits. Capture jobs inherit saved scope and clamp duration to authorization expiry. Target revocation disables future captures; it does not yet cancel an active browser process. Terminal capture deletion is explicit; retention is disabled by default and operator-configurable.
 
 ## Evidence handling
 
-The worker strips query strings from persisted URLs, redacts sensitive headers and common token-like strings in DOM/console text, and records only JavaScript assets whose declared Content-Length fits the saved-asset budget. This is not a guarantee that arbitrary site content contains no sensitive data. Captures remain private local evidence and require user review before sharing.
+Raw HTML, JavaScript and response metadata may contain sensitive content even after best-effort redaction. Keep captures private, do not host captured HTML as executable same-origin content, and review before sharing. The HAR format remains unsupported because raw HAR commonly contains cookies and authorization headers.
 
-Raw captured HTML is untrusted and must not be served as executable same-origin content. HAR is not generated in this milestone because raw HAR can persist secrets/cookies; structured redacted request/response metadata is retained instead.
+## Residual risks
 
-## Known limitations
-
-- The saved-JavaScript byte cap is not a total network-transfer cap.
-- DNS rebinding is not fully defeated by application checks alone.
-- Target revocation, active-job cancellation and authorization changes during an active browser job are not yet implemented.
-- Initial route/dependency-candidate/network graphs are emitted, but full app architecture extraction and independent dependency validation are incomplete.
-- No additional web analyzer adapters or ground-truth benchmark corpus are claimed as complete.
+- Container isolation is not equivalent to a disposable VM.
+- The egress gateway does not decrypt TLS or independently validate URL paths.
+- Compose is a local topology declaration; enforce matching firewall/cloud egress controls in production.
+- Active web capture cancellation/authorization revocation during a running capture remains a tracked follow-up.
+- Local-lab targets are allowed to use internal services and must be explicitly authorized.

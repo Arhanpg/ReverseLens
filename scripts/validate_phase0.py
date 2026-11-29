@@ -36,6 +36,7 @@ FIXTURE_SCHEMAS = {
     "example-benchmark-profile.json": "benchmark-profile.schema.json",
     "example-benchmark-observation.json": "benchmark-observation.schema.json",
     "example-dossier-annotation.json": "dossier-annotation.schema.json",
+    "example-benchmark-publication.json": "benchmark-publication.schema.json",
 }
 
 
@@ -83,6 +84,7 @@ def validate_all(root: Path = ROOT) -> list[str]:
         "benchmark-profile.schema.json",
         "benchmark-observation.schema.json",
         "dossier-annotation.schema.json",
+        "benchmark-publication.schema.json",
     ]
     schemas: dict[str, dict[str, Any]] = {}
     for name in schema_names:

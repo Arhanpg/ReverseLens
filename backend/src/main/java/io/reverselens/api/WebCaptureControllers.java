@@ -3,6 +3,8 @@ package io.reverselens.api;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+
+import java.io.IOException;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.dao.EmptyResultDataAccessException;
 import org.springframework.data.redis.core.StringRedisTemplate;
@@ -187,12 +189,17 @@ class WebTargetService {
     private final StringRedisTemplate redis;
     private final ObjectMapper mapper;
     private final String queue;
+    private final QuotaService quotas;
+    private final WorkspaceService workspace;
 
     WebTargetService(JdbcTemplate jdbc, StringRedisTemplate redis, ObjectMapper mapper,
+                     QuotaService quotas, WorkspaceService workspace,
                      @Value("$" + "{reverselens.web-capture-queue:reverselens:web:capture}") String queue) {
         this.jdbc = jdbc;
         this.redis = redis;
         this.mapper = mapper;
+        this.quotas = quotas;
+        this.workspace = workspace;
         this.queue = queue;
     }
 
@@ -239,6 +246,7 @@ class WebTargetService {
         }
         long remainingSeconds = Duration.between(now, target.authorizationExpiresAt()).getSeconds();
         if (remainingSeconds < 1) throw new IllegalArgumentException("Authorization expires too soon to begin a capture.");
+        quotas.assertCanQueueWebCapture(targetId);
 
         UUID runId = UUID.randomUUID();
         String workspacePath = "web/" + target.id() + "/run-" + runId;
@@ -275,6 +283,38 @@ class WebTargetService {
         }
         return new WebCaptureResponse(runId, target.id(), "queued", workspacePath, Map.of(), null, now, null, null);
     }
+
+    @Transactional
+    void revokeTarget(UUID targetId) {
+        int changed = jdbc.update("UPDATE web_targets SET status='disabled' WHERE id=? AND status='active'", targetId);
+        if (changed == 0 && getTarget(targetId) == null) throw new IllegalArgumentException("Web target not found.");
+    }
+
+    @Transactional
+    void deleteCapture(UUID captureId) {
+        List<CaptureWorkspace> rows = jdbc.query(
+            "SELECT workspace_path,status FROM web_capture_runs WHERE id=?",
+            (rs,n) -> new CaptureWorkspace(rs.getString("workspace_path"),rs.getString("status")), captureId);
+        if (rows.isEmpty()) throw new IllegalArgumentException("Web capture run not found.");
+        CaptureWorkspace capture = rows.get(0);
+        if (Set.of("queued","running").contains(capture.status())) {
+            throw new IllegalArgumentException("Cannot delete a capture while it is queued or running.");
+        }
+        jdbc.update("DELETE FROM web_capture_runs WHERE id=?", captureId);
+        Runnable cleanup = () -> {
+            try { workspace.delete(capture.workspacePath()); }
+            catch (IOException exc) {
+                System.err.println("Web capture workspace cleanup failed for "+captureId+": "+exc.getClass().getSimpleName());
+            }
+        };
+        if (TransactionSynchronizationManager.isSynchronizationActive()) {
+            TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
+                @Override public void afterCommit() { cleanup.run(); }
+            });
+        } else cleanup.run();
+    }
+
+    private record CaptureWorkspace(String workspacePath,String status) {}
 
     List<WebCaptureResponse> listCaptures(UUID targetId) {
         if (getTarget(targetId) == null) throw new IllegalArgumentException("Web target not found.");
@@ -374,6 +414,10 @@ class WebTargetController {
         return target;
     }
 
+    @PostMapping("/{id}/revoke")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void revoke(@PathVariable UUID id) { service.revokeTarget(id); }
+
     @PostMapping("/{id}/captures")
     @ResponseStatus(HttpStatus.CREATED)
     WebCaptureResponse createCapture(@PathVariable UUID id) throws JsonProcessingException {
@@ -389,6 +433,10 @@ class WebTargetController {
 class WebCaptureController {
     private final WebTargetService service;
     WebCaptureController(WebTargetService service) { this.service = service; }
+
+    @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void delete(@PathVariable UUID id) { service.deleteCapture(id); }
 
     @GetMapping("/{id}")
     WebCaptureResponse get(@PathVariable UUID id) {

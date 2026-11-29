@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reverselens.dev/schemas/benchmark-publication.schema.json",
+  "title": "ReverseLens public benchmark publication",
+  "description": "Reproducible metadata and aggregate metrics; never raw application evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "publication_id", "dataset_id", "dataset_version",
+    "ground_truth_revision", "input_sha256", "engines", "repetitions",
+    "generated_at", "authorization", "license_review", "metrics",
+    "publication_status", "limitations"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "publication_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "dataset_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "dataset_version": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "ground_truth_revision": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "input_sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+    "engines": {
+      "type": "array", "minItems": 1, "maxItems": 30,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["engine_id", "tool_version", "adapter_version", "configuration_sha256"],
+        "properties": {
+          "engine_id": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "tool_version": { "type": "string", "minLength": 1, "maxLength": 128 },
+          "adapter_version": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "configuration_sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" }
+        }
+      }
+    },
+    "repetitions": { "type": "integer", "minimum": 3, "maximum": 100 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "authorization": {
+      "type": "object", "additionalProperties": false,
+      "required": ["confirmed", "basis"],
+      "properties": {
+        "confirmed": { "type": "boolean" },
+        "basis": { "type": "string", "minLength": 1, "maxLength": 128 }
+      }
+    },
+    "license_review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_on"],
+      "properties": {
+        "status": { "enum": ["pending", "approved", "restricted", "not_applicable"] },
+        "reviewer": { "type": "string", "maxLength": 200 },
+        "reviewed_on": { "type": "string", "format": "date" },
+        "notes": { "type": "string", "maxLength": 2000 }
+      }
+    },
+    "metrics": {
+      "type": "object", "maxProperties": 100,
+      "propertyNames": { "maxLength": 80 },
+      "additionalProperties": { "type": "number" }
+    },
+    "publication_status": { "enum": ["draft", "ready_for_review", "published"] },
+    "limitations": {
+      "type": "array", "minItems": 1, "maxItems": 100,
+      "items": { "type": "string", "minLength": 1, "maxLength": 1000 }
+    },
+    "methodology_uri": { "type": "string", "format": "uri", "maxLength": 2048 },
+    "report_sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "publication_status": { "const": "published" } }, "required": ["publication_status"] },
+      "then": {
+        "properties": {
+          "authorization": { "properties": { "confirmed": { "const": true } }, "required": ["confirmed"] },
+          "license_review": { "properties": { "status": { "const": "approved" } }, "required": ["status"] },
+          "metrics": { "minProperties": 1 }
+        }
+      }
+    }
+  ]
+}

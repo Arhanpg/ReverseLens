@@ -4,6 +4,14 @@ Phase 5 adds a run-scoped workspace at `/runs/{runId}` with read-only Monaco art
 
 See [Phase 5 implementation](docs/phase-5/IMPLEMENTATION.md), [API](docs/phase-5/API.md), [testing](docs/phase-5/TESTING.md), and [review checklist](docs/PHASE_5_CHECKLIST.md).
 
+## Phase 6 — Hardening, reproducibility and release
+
+Phase 6 adds hardened ZIP/APKS handling, POSIX resource limits and process-tree cleanup, a restricted DNS-validating HTTPS egress proxy, internal-only static/browser worker networking, database-serialized execution/upload quotas, explicit deletion/revocation, opt-in retention, benchmark-publication safeguards, license audit and tagged release automation. Public web capture fails closed without the egress proxy; the browser worker itself is not connected to the public network.
+
+The tagged release workflow generates a source archive, a direct-dependency CycloneDX inventory, release manifest and checksums. It does not establish legal clearance or generate fabricated performance results. Full transitive image SBOM and human review of APKiD/AGPL/GPL items remain release-maintainer responsibilities.
+
+Read [implementation](docs/phase-6/IMPLEMENTATION.md), [deployment](docs/phase-6/DEPLOYMENT.md), [testing](docs/phase-6/TESTING.md), [benchmark publication rules](docs/phase-6/BENCHMARK_PUBLICATION.md), [license audit](docs/phase-6/LICENSE_AUDIT.md) and [review checklist](docs/PHASE_6_CHECKLIST.md).
+
 # ReverseLens
 
 **Unified Android & Web Reverse Engineering Workbench**
@@ -26,7 +34,7 @@ ReverseLens is not another wrapper around one decompiler. It is a multi-engine w
 
 ## Project status
 
-**Phase 0 and Phase 1 are merged into `main`.** Phase 1 includes the Spring Boot API, PostgreSQL/Flyway, Redis queue, isolated Python worker, independent JADX/Apktool/Androguard/APKiD jobs, bundletool AAB/APKS handling, SHA-256 artifact storage and the starter Next.js dashboard. The Phase 1 implementation and testing docs are [here](docs/phase-1/IMPLEMENTATION.md).
+**Phases 0–5 are merged into `main`. Phase 6 hardening and release work is under review on a separate PR branch.** Phase 1 includes the Spring Boot API, PostgreSQL/Flyway, Redis queue, isolated Python worker, independent JADX/Apktool/Androguard/APKiD jobs, bundletool AAB/APKS handling, SHA-256 artifact storage and the starter Next.js dashboard. The Phase 1 implementation and testing docs are [here](docs/phase-1/IMPLEMENTATION.md).
 
 **Phase 2 — Benchmark engine and Android evidence reports — is merged into `main`.** It adds dataset/profile/ground-truth management, repeated independent engine experiments, capability-aware scoring, hashed normalized evidence, host/resource provenance, unique/shared recovery comparison, and JSON/Markdown/HTML reports. Open the [Phase 2 implementation](docs/phase-2/IMPLEMENTATION.md), [API guide](docs/phase-2/API.md), [testing guide](docs/phase-2/TESTING.md) and [review checklist](docs/PHASE_2_CHECKLIST.md).
 

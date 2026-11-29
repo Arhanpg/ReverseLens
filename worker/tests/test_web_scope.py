@@ -80,3 +80,21 @@ def test_rejects_invalid_budgets_and_ports():
         WebScope(("example.com",), allowed_ports=(0,))
     with pytest.raises(ValueError):
         WebScope(("example.com",), allowed_ports=(True,))
+
+
+def test_redirected_request_is_revalidated_against_original_scope():
+    scope = WebScope(("example.com",), ("/app",))
+    with pytest.raises(ScopeViolation):
+        validate_url(
+            "https://169.254.169.254/latest/meta-data/", scope,
+            resolver(["169.254.169.254"]),
+        )
+
+
+def test_percent_encoded_backslash_redirect_path_is_rejected():
+    scope = WebScope(("example.com",), ("/app",))
+    with pytest.raises(ScopeViolation):
+        validate_url(
+            "https://example.com/app/%255c..%255cadmin", scope,
+            resolver(["93.184.216.34"]),
+        )

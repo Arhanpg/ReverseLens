@@ -34,6 +34,9 @@ class TargetController {
   @GetMapping("/{id}") TargetResponse get(@PathVariable UUID id){
     TargetResponse value=targets.get(id);if(value==null)throw new IllegalArgumentException("Target not found.");return value;
   }
+  @DeleteMapping("/{id}") ResponseEntity<Void> delete(@PathVariable UUID id){
+    targets.delete(id);return ResponseEntity.noContent().build();
+  }
   @PostMapping("/{id}/runs") @ResponseStatus(HttpStatus.CREATED)
   RunCreatedResponse create(@PathVariable UUID id,@RequestBody(required=false)RunRequest request)throws Exception{return runs.create(id,request);}
   @GetMapping("/{id}/runs") List<RunResponse> listRuns(@PathVariable UUID id){return runs.list(id);}
@@ -48,6 +51,9 @@ class RunController {
   }
   @GetMapping("/{id}/files") List<OutputFile> files(@PathVariable UUID id)throws Exception{
     if(runs.get(id)==null)throw new IllegalArgumentException("Run not found.");return runs.files(id);
+  }
+  @DeleteMapping("/{id}") ResponseEntity<Void> delete(@PathVariable UUID id)throws Exception{
+    runs.delete(id);return ResponseEntity.noContent().build();
   }
   @GetMapping("/{id}/file") ResponseEntity<FileSystemResource> download(@PathVariable UUID id,@RequestParam String path){
     Path file=runs.file(id,path);

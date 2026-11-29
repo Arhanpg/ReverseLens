@@ -93,6 +93,27 @@ services:
     mem_limit: 4g
     cpus: 2.0
 
+  egress-proxy:
+    profiles: ["web-capture"]
+    build:
+      context: ./worker
+      dockerfile: Dockerfile.egress
+    environment:
+      REVERSE_LENS_EGRESS_PROXY_TOKEN: ${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
+      PROXY_HOST: 0.0.0.0
+      PROXY_PORT: 3128
+      PROXY_MAX_CONNECTIONS: 32
+      LOG_LEVEL: INFO
+    networks: [capture-egress, public-egress]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp:size=16m,noexec,nosuid"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    pids_limit: 64
+    mem_limit: 256m
+    cpus: 0.5
+
   web-capture-worker:
     profiles: ["web-capture"]
     build:
@@ -103,6 +124,8 @@ services:
       WEB_QUEUE_NAME: reverselens:web:capture
       API_INTERNAL_URL: http://api:8080
       REVERSE_LENS_WORKER_TOKEN: ${REVERSE_LENS_WORKER_TOKEN:-local-worker-token-change-me}
+      REVERSE_LENS_EGRESS_PROXY: http://egress-proxy:3128
+      REVERSE_LENS_EGRESS_PROXY_TOKEN: ${REVERSE_LENS_EGRESS_PROXY_TOKEN:-}
       WORKSPACE_ROOT: /workspace
       LOG_LEVEL: INFO
     volumes: [analysis-workspace:/workspace]
@@ -110,7 +133,8 @@ services:
       redis: { condition: service_healthy }
       api: { condition: service_started }
       workspace-init: { condition: service_completed_successfully }
-    networks: [backend]
+      egress-proxy: { condition: service_healthy }
+    networks: [backend, capture-egress]
     restart: unless-stopped
     read_only: true
     tmpfs: ["/tmp:size=512m,noexec,nosuid"]
@@ -138,4 +162,9 @@ volumes:
 networks:
   backend:
     internal: true
+  capture-egress:
+    internal: true
+  public-egress:
+    driver: bridge
   frontend:
+    internal: true
