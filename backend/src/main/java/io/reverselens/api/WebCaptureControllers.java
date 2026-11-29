@@ -22,6 +22,13 @@ import java.net.IDN;
 import java.net.URI;
 import java.net.URLDecoder;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.LinkOption;
+import java.nio.file.Path;
+import org.springframework.core.io.FileSystemResource;
+import org.springframework.http.ContentDisposition;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.ResponseEntity;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Timestamp;
@@ -237,7 +244,7 @@ class WebTargetService {
     }
 
     @Transactional
-    WebCaptureResponse createCapture(UUID targetId) throws JsonProcessingException {
+    WebCaptureResponse createCapture(UUID targetId, boolean exportHar) throws JsonProcessingException {
         WebTargetResponse target = getTarget(targetId);
         if (target == null) throw new IllegalArgumentException("Web target not found.");
         Instant now = Instant.now();
@@ -265,6 +272,7 @@ class WebTargetService {
         scope.put("max_response_bytes", target.maxSavedJavaScriptBytes());
         scope.put("max_duration_seconds", maxDuration);
         scope.put("local_lab", target.localLab());
+        scope.put("export_har", exportHar);
 
         Map<String, Object> job = new LinkedHashMap<>();
         job.put("url", target.url());
@@ -315,6 +323,30 @@ class WebTargetService {
     }
 
     private record CaptureWorkspace(String workspacePath,String status) {}
+
+    Path redactedHar(UUID captureId) {
+        List<String> paths = jdbc.query(
+            "SELECT workspace_path FROM web_capture_runs WHERE id=?",
+            (rs,n) -> rs.getString("workspace_path"), captureId);
+        if (paths.isEmpty()) throw new IllegalArgumentException("Web capture run not found.");
+        String runPath = paths.get(0);
+        Path root = workspace.resolve(runPath);
+        Path har = workspace.resolve(runPath + "/engines/playwright/logs/redacted-capture.har");
+        if (!har.startsWith(root) || Files.isSymbolicLink(root)) {
+            throw new IllegalArgumentException("Redacted HAR path is unsafe.");
+        }
+        Path current = workspace.resolve("");
+        for (Path part : workspace.resolve("").relativize(har)) {
+            current = current.resolve(part);
+            if (Files.isSymbolicLink(current)) {
+                throw new IllegalArgumentException("Redacted HAR path contains a symbolic link.");
+            }
+        }
+        if (!Files.isRegularFile(har, LinkOption.NOFOLLOW_LINKS)) {
+            throw new IllegalArgumentException("No opt-in redacted HAR was generated for this capture.");
+        }
+        return har;
+    }
 
     List<WebCaptureResponse> listCaptures(UUID targetId) {
         if (getTarget(targetId) == null) throw new IllegalArgumentException("Web target not found.");
@@ -420,8 +452,9 @@ class WebTargetController {
 
     @PostMapping("/{id}/captures")
     @ResponseStatus(HttpStatus.CREATED)
-    WebCaptureResponse createCapture(@PathVariable UUID id) throws JsonProcessingException {
-        return service.createCapture(id);
+    WebCaptureResponse createCapture(@PathVariable UUID id,
+                                     @RequestParam(defaultValue = "false") boolean includeHar) throws JsonProcessingException {
+        return service.createCapture(id, includeHar);
     }
 
     @GetMapping("/{id}/captures")
@@ -433,6 +466,17 @@ class WebTargetController {
 class WebCaptureController {
     private final WebTargetService service;
     WebCaptureController(WebTargetService service) { this.service = service; }
+
+    @GetMapping(value = "/{id}/har", produces = "application/json")
+    ResponseEntity<FileSystemResource> downloadRedactedHar(@PathVariable UUID id) {
+        Path file = service.redactedHar(id);
+        String filename = "reverselens-redacted-" + id + ".har";
+        return ResponseEntity.ok()
+            .contentType(org.springframework.http.MediaType.APPLICATION_JSON)
+            .header(HttpHeaders.CONTENT_DISPOSITION,
+                ContentDisposition.attachment().filename(filename, StandardCharsets.UTF_8).build().toString())
+            .body(new FileSystemResource(file));
+    }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
