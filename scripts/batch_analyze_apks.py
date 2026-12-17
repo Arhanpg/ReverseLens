@@ -91,17 +91,28 @@ def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine
         copy_if_file(raw_src / "analysis" / "androguard-summary.json",
                      raw_dst / "analysis" / "androguard-summary.json")
     elif engine_id == "apkid":
+        # APKiD writes its JSON report to a path that can inherit the input APK
+        # filename. Retain only the structured report, never the scratch input
+        # artifact copied into raw/matches by the tool.
         matches_src = raw_src / "matches"
         if matches_src.is_dir():
-            shutil.copytree(matches_src, raw_dst / "matches", dirs_exist_ok=True)
-            for candidate in matches_src.rglob("*"):
-                if candidate.is_file():
-                    try:
-                        parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
-                        write_json(raw_dst / "apkid-summary.json", parsed)
-                        break
-                    except (OSError, json.JSONDecodeError):
-                        pass
+            for candidate in sorted(matches_src.rglob("*")):
+                if not candidate.is_file() or candidate.stat().st_size > 30 * 1024 * 1024:
+                    continue
+                try:
+                    parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+                if isinstance(parsed, dict) and isinstance(parsed.get("files"), list):
+                    for file_record in parsed["files"]:
+                        if isinstance(file_record, dict):
+                            raw_name = str(file_record.get("filename") or "")
+                            file_record["filename"] = Path(raw_name.replace("\\\\", "/")).name
+                    write_json(raw_dst / "apkid-summary.json", parsed)
+                    break
+        retained_raw_notes.append(
+            "Pruned APKiD raw/matches scratch file after retaining the structured JSON detection summary."
+        )
     elif engine_id == "apkleaks":
         src = raw_src / "apkleaks" / "results.json"
         if src.is_file() and not copy_if_file(src, raw_dst / "apkleaks" / "results.json", max_bytes=MAX_RETAINED_HERMES_BYTES):
