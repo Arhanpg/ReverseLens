@@ -22,7 +22,7 @@ Blutter, Hermes and Ghidra are runtime-gated before commands are dispatched. If 
 
 ## Included and optional tools
 
-The standard worker image installs APKEditor 1.4.9 with SHA-256 verification and APKLeaks 2.6.3. APKLeaks uses the preinstalled JADX binary and does not need to download a disassembler at run time.
+The standard API worker image remains small. Full local batch runs use the separate worker/Dockerfile.android-analysis image, which installs the seven core APK tools, APKEditor 1.4.9 (SHA-256 pinned), Ghidra 12.2 with JDK 25, and a Blutter checkout pinned to commit 4a60ac648bf448c5a7596437243bcd0b9376fdf0. APKLeaks uses the preinstalled JADX binary.
 
 Optional tools are not bundled in the default image:
 
@@ -38,7 +38,7 @@ Quark Engine is deliberately not enabled or registered in this milestone. Its ca
 
 ## Outputs
 
-Every specialist has its own engine workspace with raw output, command logs, engine-result.json, normalized-observations.json and a SHA-256 inventory. Ghidra also emits a call-graph.json with function nodes and static call-reference edges. Pseudocode export and edge counts are capped.
+Every engine has its own workspace with normalized-observations.json and engine-result.json. The batch runner retains the full raw output, command logs and generated graphs by default in raw-output.tar.gz (or expanded directories using --raw-retention directory), with SHA-256 inventories. JADX Java, Apktool Smali/resource and APKEditor decoded-resource trees are no longer silently pruned. Ghidra also emits a call-graph.json with function nodes, pseudocode and static call-reference edges. Pseudocode export and edge counts are capped.
 
 Normalizer semantics:
 - Hermes output is partial reconstruction/disassembly, not source-equivalence proof.
@@ -64,3 +64,18 @@ The capability map ensures ground-truth scoring is performed only for capabiliti
 CI tests synthetic APK archives for runtime classification, ABI/ELF/HBC detection, bounded extraction, command construction, MobSF address rejection, token redaction, Ghidra graph normalization and incompatible-run reporting. CI builds the standard worker image.
 
 CI does not claim a real Blutter, Hermes Decompiler, Ghidra, MobSF or Exodus analysis. Maintainer acceptance requires source-known, redistributable Java/Kotlin, Flutter ARM64, Hermes HBC and native ELF samples, with artifact/source hashes and compatible verified ground truth. See docs/PHASE_4_CHECKLIST.md and docs/phase-4/TESTING.md.
+
+
+## Full local batch execution
+
+The dedicated Compose profile mounts the input folder read-only and writes the new results into outputs-v2, leaving the old corpus untouched.
+
+```bash
+mkdir -p input outputs-v2 scratch-v2
+docker compose --profile android-analysis build android-analysis
+docker compose --profile android-analysis run --rm android-analysis \
+  --output-dir /data/output --scratch-dir /data/scratch \
+  --archives /data/input/your-apk-archive.zip
+```
+
+For uncompressed APKs, use `--source-dir /data/input` instead of `--archives`. The default selection is seven core engines plus Ghidra and Blutter. Runtime-specific engines return `incompatible` when their input is not applicable. Use `--engines all` to request Bundletool, Exodus and MobSF too; Bundletool is incompatible on plain APKs, while MobSF/Exodus require their separately provisioned service/checkout. Failed or partial engine runs retain the source APK and are retried on resume.

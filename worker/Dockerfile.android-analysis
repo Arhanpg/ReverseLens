@@ -1,0 +1,73 @@
+FROM eclipse-temurin:25-jdk-noble
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3 python3-venv python3-pip python3-dev build-essential gcc-13 g++-13 \
+    git cmake ninja-build pkg-config libicu-dev libcapstone-dev curl unzip ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV CC=gcc-13 CXX=g++-13
+RUN python3 -m venv /opt/venv
+ENV PATH="/opt/venv/bin:/opt/jadx/bin:/usr/local/bin:$PATH" \
+    PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+ENV APKEDITOR_JAR=/opt/APKEditor.jar \
+    GHIDRA_HOME=/opt/ghidra \
+    GHIDRA_JAVA_HOME=/opt/java/openjdk \
+    BLUTTER_HOME=/opt/blutter \
+    BLUTTER_PYTHON=/opt/venv/bin/python \
+    HOME=/tmp TMPDIR=/tmp
+
+COPY worker/requirements.txt /tmp/requirements.txt
+COPY worker/requirements-specialists.txt /tmp/requirements-specialists.txt
+RUN pip install --no-cache-dir --upgrade pip \
+    && pip install --no-cache-dir -r /tmp/requirements.txt -r /tmp/requirements-specialists.txt \
+    && pip install --no-cache-dir pyelftools==0.31
+
+ARG JADX_VERSION=1.5.7
+ARG JADX_SHA256=1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3
+RUN curl -fsSL "https://github.com/skylot/jadx/releases/download/v${JADX_VERSION}/jadx-${JADX_VERSION}.zip" -o /tmp/jadx.zip \
+    && echo "${JADX_SHA256}  /tmp/jadx.zip" | sha256sum -c - \
+    && mkdir -p /opt/jadx && unzip -q /tmp/jadx.zip -d /opt/jadx \
+    && ln -sf /opt/jadx/bin/jadx /usr/local/bin/jadx && rm /tmp/jadx.zip
+
+ARG APKTOOL_VERSION=3.0.3
+ARG APKTOOL_SHA256=dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423
+RUN curl -fsSL "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar" -o /opt/apktool.jar \
+    && echo "${APKTOOL_SHA256}  /opt/apktool.jar" | sha256sum -c - \
+    && printf '#!/bin/sh\nexec java -jar /opt/apktool.jar "$@"\n' > /usr/local/bin/apktool \
+    && chmod +x /usr/local/bin/apktool
+
+ARG APKEDITOR_VERSION=1.4.9
+ARG APKEDITOR_SHA256=a9cd40df818845456be6d696de6110c89edf4b0a0580cb83438ed6b25a366e67
+RUN curl -fsSL "https://github.com/REAndroid/APKEditor/releases/download/V${APKEDITOR_VERSION}/APKEditor-${APKEDITOR_VERSION}.jar" -o /opt/APKEditor.jar \
+    && echo "${APKEDITOR_SHA256}  /opt/APKEditor.jar" | sha256sum -c -
+
+ARG BUNDLETOOL_VERSION=1.18.3
+ARG BUNDLETOOL_SHA256=a099cfa1543f55593bc2ed16a70a7c67fe54b1747bb7301f37fdfd6d91028e29
+RUN curl -fsSL "https://github.com/google/bundletool/releases/download/${BUNDLETOOL_VERSION}/bundletool-all-${BUNDLETOOL_VERSION}.jar" -o /opt/bundletool.jar \
+    && echo "${BUNDLETOOL_SHA256}  /opt/bundletool.jar" | sha256sum -c -
+
+ARG GHIDRA_SHA256=2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67
+RUN curl -fsSL "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip" -o /tmp/ghidra.zip \
+    && echo "${GHIDRA_SHA256}  /tmp/ghidra.zip" | sha256sum -c - \
+    && unzip -q /tmp/ghidra.zip -d /opt \
+    && test -x /opt/ghidra_12.2_PUBLIC/support/analyzeHeadless \
+    && mv /opt/ghidra_12.2_PUBLIC /opt/ghidra && rm /tmp/ghidra.zip
+
+ARG BLUTTER_COMMIT=4a60ac648bf448c5a7596437243bcd0b9376fdf0
+RUN git clone https://github.com/worawit/blutter.git /opt/blutter \
+    && git -C /opt/blutter checkout "${BLUTTER_COMMIT}" \
+    && test -f /opt/blutter/blutter.py \
+    && mkdir -p /opt/blutter/bin /opt/blutter/build /opt/blutter/dartsdk /opt/blutter/packages \
+    && chmod 1777 /opt/blutter /opt/blutter/bin /opt/blutter/build /opt/blutter/dartsdk /opt/blutter/packages
+
+WORKDIR /app
+COPY worker/reverselens_worker ./worker/reverselens_worker
+COPY scripts ./scripts
+RUN jadx --version >/dev/null \
+    && apktool --version >/dev/null \
+    && python -c "from androguard.core.apk import APK; print('Androguard import OK')" \
+    && python -m pip check \
+    && java -version && test -x /opt/ghidra/support/analyzeHeadless
+
+ENTRYPOINT ["python", "scripts/batch_analyze_apks.py"]

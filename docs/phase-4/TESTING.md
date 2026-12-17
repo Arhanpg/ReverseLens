@@ -36,3 +36,8 @@ Use only redistributable source-known applications or explicitly authorized test
 | Exodus target | Tracker names are signature matches and require analyst review |
 
 CI synthetic tests do not claim that these real tool runs have passed. Mark each maintainer acceptance result with the fixture hash, tool version, host profile, duration, CPU/RSS/output bytes and output inventory.
+
+
+## Complete raw-output retention
+
+By default, each engine's complete `raw/`, `logs/` and generated `graphs/` trees are retained in `raw-output.tar.gz`. Use `--raw-retention directory` to keep them expanded. Normalized observations remain directly queryable. The runner no longer deletes the original APK after failed or partial selected-engine runs, and a manifest is complete only when every selected engine succeeds or is explicitly incompatible.

@@ -1,15 +1,14 @@
 # Optional specialist tool provisioning
 
-This directory is mounted read-only into the local worker at /opt/reverselens-tooling. It contains no third-party binaries by default.
+The standard API worker's `tooling/` mount remains read-only and contains no third-party binaries by default. For complete local APK batch analysis, prefer the dedicated `worker/Dockerfile.android-analysis` image.
 
-Expected optional layouts:
+That image pins:
+- Ghidra 12.2 archive and SHA-256, with JDK 25.
+- Blutter source at commit `4a60ac648bf448c5a7596437243bcd0b9376fdf0`.
+- APKEditor 1.4.9 JAR checksum, JADX 1.5.7 and Apktool 3.0.3 checksums.
 
-- blutter/blutter: prebuilt Blutter executable (or reviewed offline dispatcher wrapper) matching the Dart runtime of the target APK. ReverseLens invokes only this executable directly; the upstream Python bootstrap is intentionally not run.
-- ghidra/: unpacked Ghidra 12.2 distribution with support/analyzeHeadless.
-- exodus-standalone/: reviewed Exodus Standalone checkout with exodus_analyze.py and its required dexdump dependency available on PATH.
+Blutter may download/build a matching Dart runtime the first time an APK with a new Flutter runtime version is analyzed. The Compose profile persists `/opt/blutter/bin` in a named volume. First-use runtime builds require permitted network access; an offline environment must preload the matching runtime.
 
-Do not commit tool binaries, Dart SDKs, private APKs, API keys, MobSF reports or proprietary decompilation outputs. Keep the optional checkouts local or manage them through your own artifact/provisioning process.
+For host-side provisioning, run `bash scripts/provision_android_engines.sh`, install JDK 25, then set `GHIDRA_HOME=tooling/ghidra`, `BLUTTER_HOME=tooling/blutter` and `BLUTTER_PYTHON=tooling/blutter/.venv/bin/python`.
 
-Compose configures BLUTTER_EXECUTABLE, GHIDRA_HOME and EXODUS_ANALYZE to these paths. A missing optional tool results in an explicit failed tool execution with a useful configuration message; a runtime mismatch results in incompatible before the tool is invoked.
-
-MobSF is not mounted here. Point MOBSF_URL to a separate private/self-hosted service reachable only on the internal backend network and provide MOBSF_API_KEY through an environment secret. Do not expose the MobSF service or worker network to untrusted public traffic.
+MobSF remains a separately configured private/self-hosted service. Exodus Standalone remains a separately provisioned checkout with its dexdump dependency. Do not commit binaries, Dart SDKs, private APKs, credentials or proprietary decompilation output.

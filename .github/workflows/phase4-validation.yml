@@ -49,6 +49,14 @@ jobs:
       - uses: actions/checkout@v4
       - run: docker build -t reverselens-worker:phase4 ./worker
 
+  android-analysis-image:
+    name: Build and validate complete Android analysis image
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f worker/Dockerfile.android-analysis -t reverselens-android-analysis:ci .
+
   frontend:
     name: Frontend type check and production build
     runs-on: ubuntu-latest
