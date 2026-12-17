@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 55872,
+  "completed_at": "2026-12-16T17:26:11Z",
+  "cpu_time_ms": 903462,
+  "duration_ms": 165801,
+  "engine_id": "jadx",
+  "engine_version": "1.5.7",
+  "execution_id": "PNB_ONE-jadx-e784f0ea",
+  "exit_code": 232,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "902f5b0bc1a591bf34508d6625d62526927de491f5e4bb2e6b90c32a47fef9c7",
+  "observation_count": 20000,
+  "output_bytes": 584066923,
+  "output_file_count": 55872,
+  "peak_rss_bytes": 6627061760,
+  "raw_artifact_count": 55872,
+  "raw_output_bytes": 584066923,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "9a78ca61ae0e2b60eae0465f9f5e4771cce75c0866edad80b2ed970d8af602f9",
+      "size_bytes": 457
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "8b359aa1cf48c2a24e392f1df4f8d7481d6b143ac35cfb4525fd7bf9f3160412",
+      "size_bytes": 9295
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "370d6e1d7b938ee6e4ac6556070081be1288d007f67c29b7f4da3531635a72f1",
+      "size_bytes": 10857477
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "4224927c554341599613b476dbeec61a7d56e91859205d156dcb0230293103ec",
+      "size_bytes": 431
+    },
+    {
+      "path": "raw/decompiled/resources/AndroidManifest.xml",
+      "sha256": "a0b886b4303417a4d669fce2435e9e3e1ff5a831f9315a75a6f6555865758040",
+      "size_bytes": 78431
+    }
+  ],
+  "retained_bytes": 10946091,
+  "retention_notes": [
+    "Pruned raw JADX decompiled .java and resource trees after normalization."
+  ],
+  "run_id": "run-e2c18c34e431",
+  "schema_version": "1.0.0",
+  "status": "failed",
+  "warnings": [
+    "Command 1 exited with code 232"
+  ]
+}

@@ -1,0 +1,34 @@
+version: 3.0.3
+apkFileName: Claude.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 32
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 26121151
+  versionName: 1.261211.51
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
+doNotCompress:
+- arsc
+- dex
+- ogg
+- png
+- webp
+- META-INF/services/c48.g
+- META-INF/services/c48.h
+- META-INF/services/io.grpc.LoadBalancerProvider
+- META-INF/services/io.grpc.NameResolverProvider
+- META-INF/services/p90.b6
+- META-INF/services/p91.b
+- META-INF/version-control-info.textproto
+- assets/cds_icon_symbols.ttf
+- assets/datadog.buildId
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fixed_reports/2026-12-09-49983723-5e58-4bd4-bfc8-c0c157121b59
+- assets/tables.bin
+- res/raw/login_overview_frames.bin

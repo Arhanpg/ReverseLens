@@ -1,0 +1,160 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes2.dex",
+      "matches": {
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ],
+        "protector": [
+          "Google Automatic Integrity (Installer check)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes3.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes4.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.BOARD check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "network operator name check",
+          "subscriber ID check",
+          "possible ro.secure check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes5.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible Build.SERIAL check",
+          "SIM operator check",
+          "network operator name check",
+          "possible ro.secure check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes6.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.TAGS check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes7.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "network operator name check",
+          "possible ro.secure check",
+          "emulator file check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "obfuscator": [
+          "unreadable field names",
+          "unreadable method names"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/bob_World_2.0/input/bob World 2.0.apk!classes8.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

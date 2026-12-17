@@ -1,0 +1,91 @@
+version: 3.0.3
+apkFileName: WhatsApp.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 23
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 264807811
+  versionName: 2.26.48.78
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- m4a
+- mp4
+- ogg
+- png
+- webp
+- META-INF/androidx.compose.ui_ui.version
+- assets/argo-wire-type-store.argo
+- assets/cl18/cl-app.properties
+- assets/compressed/emojis/emojis.oba
+- assets/compressed/strings/strings_af.spo
+- assets/compressed/strings/strings_am.spo
+- assets/compressed/strings/strings_ar.spo
+- assets/compressed/strings/strings_az.spo
+- assets/compressed/strings/strings_bg.spo
+- assets/compressed/strings/strings_bn.spo
+- assets/compressed/strings/strings_ca.spo
+- assets/compressed/strings/strings_cs.spo
+- assets/compressed/strings/strings_da.spo
+- assets/compressed/strings/strings_de.spo
+- assets/compressed/strings/strings_el.spo
+- assets/compressed/strings/strings_en.spo
+- assets/compressed/strings/strings_es.spo
+- assets/compressed/strings/strings_et.spo
+- assets/compressed/strings/strings_fa.spo
+- assets/compressed/strings/strings_fi.spo
+- assets/compressed/strings/strings_fr.spo
+- assets/compressed/strings/strings_ga.spo
+- assets/compressed/strings/strings_gu.spo
+- assets/compressed/strings/strings_ha.spo
+- assets/compressed/strings/strings_hi.spo
+- assets/compressed/strings/strings_hr.spo
+- assets/compressed/strings/strings_hu.spo
+- assets/compressed/strings/strings_in.spo
+- assets/compressed/strings/strings_it.spo
+- assets/compressed/strings/strings_iw.spo
+- assets/compressed/strings/strings_ja.spo
+- assets/compressed/strings/strings_kk.spo
+- assets/compressed/strings/strings_kn.spo
+- assets/compressed/strings/strings_ko.spo
+- assets/compressed/strings/strings_lo.spo
+- assets/compressed/strings/strings_lt.spo
+- assets/compressed/strings/strings_lv.spo
+- assets/compressed/strings/strings_mk.spo
+- assets/compressed/strings/strings_ml.spo
+- assets/compressed/strings/strings_mr.spo
+- assets/compressed/strings/strings_ms.spo
+- assets/compressed/strings/strings_nb.spo
+- assets/compressed/strings/strings_nl.spo
+- assets/compressed/strings/strings_om.spo
+- assets/compressed/strings/strings_pa.spo
+- assets/compressed/strings/strings_pl.spo
+- assets/compressed/strings/strings_pt.spo
+- assets/compressed/strings/strings_ro.spo
+- assets/compressed/strings/strings_ru.spo
+- assets/compressed/strings/strings_sl.spo
+- assets/compressed/strings/strings_sq.spo
+- assets/compressed/strings/strings_sr.spo
+- assets/compressed/strings/strings_sv.spo
+- assets/compressed/strings/strings_sw.spo
+- assets/compressed/strings/strings_ta.spo
+- assets/compressed/strings/strings_te.spo
+- assets/compressed/strings/strings_th.spo
+- assets/compressed/strings/strings_tl.spo
+- assets/compressed/strings/strings_tr.spo
+- assets/compressed/strings/strings_uk.spo
+- assets/compressed/strings/strings_ur.spo
+- assets/compressed/strings/strings_uz.spo
+- assets/compressed/strings/strings_vi.spo
+- assets/compressed/strings/strings_zh-rCN.spo
+- assets/compressed/strings/strings_zh-rHK.spo
+- assets/compressed/strings/strings_zh-rTW.spo
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- car-app-api.level
+- res/raw/waving_hand_emoji.was

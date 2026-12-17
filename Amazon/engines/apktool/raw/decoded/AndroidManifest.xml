@@ -1,0 +1,1319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="auto" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="in.amazon.mShop.android.shopping" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="false"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="amazon.permission.COLLECT_METRICS"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.VIDEO_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PICK"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PICK"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="upi"/>
+        </intent>
+        <intent>
+            <action android:name="com.amazon.mShop.kuber.service.PREFETCH_SERVICE"/>
+        </intent>
+        <package android:name="com.google.android.apps.nbu.paisa.user"/>
+        <package android:name="com.phonepe.app"/>
+        <package android:name="net.one97.paytm"/>
+        <package android:name="com.dreamplug.androidapp"/>
+        <package android:name="in.org.npci.upiapp"/>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.adityabirlacapitaldigital.OneApp"/>
+        <package android:name="org.altruist.BajajExperia"/>
+        <package android:name="in.bajajfinservmarkets.app"/>
+        <package android:name="com.postpe.app"/>
+        <package android:name="com.yield.curie_money"/>
+        <package android:name="com.fampay.in"/>
+        <package android:name="com.epifi.paisa"/>
+        <package android:name="money.super.payments"/>
+        <package android:name="com.moneytap.bnpl.app"/>
+        <package android:name="com.genwiseclub.app"/>
+        <package android:name="com.nextbillion.groww"/>
+        <package android:name="in.indwealth"/>
+        <package android:name="money.jupiter"/>
+        <package android:name="in.gokiwi.kiwitpap"/>
+        <package android:name="com.kreditpe.android.app"/>
+        <package android:name="com.makemytrip"/>
+        <package android:name="com.mobikwik_new"/>
+        <package android:name="com.whizdm.moneyview.loans"/>
+        <package android:name="finance.global.travel.niyo"/>
+        <package android:name="com.naviapp"/>
+        <package android:name="com.creditcard.onecard"/>
+        <package android:name="in.okcredit.merchant"/>
+        <package android:name="com.popclub.android"/>
+        <package android:name="omnicash.rio.app"/>
+        <package android:name="com.samsung.android.spay"/>
+        <package android:name="com.salaryse.android"/>
+        <package android:name="com.shriram.one"/>
+        <package android:name="indwin.c3.shareapp"/>
+        <package android:name="com.super.money"/>
+        <package android:name="com.tatadigital.tcp"/>
+        <package android:name="com.npst.timepay.society"/>
+        <package android:name="com.telangana.twallet"/>
+        <package android:name="com.twid.android"/>
+        <package android:name="com.ultracash.payment.customer"/>
+        <package android:name="com.snapmint.customerapp"/>
+        <package android:name="xyz.multipl.multipl"/>
+        <package android:name="com.pinelabs.faveindiaandroid"/>
+        <package android:name="com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge"/>
+        <package android:name="in.amazon.mShop.android.amazon.pay"/>
+        <package android:name="com.canarabhim.upiapp.mobility"/>
+        <package android:name="com.hdfcbank.payzapp"/>
+        <package android:name="com.kreditbee.android"/>
+        <package android:name="com.eroute.omnicard"/>
+        <package android:name="com.jar.app"/>
+        <package android:name="com.bnb.paynearby"/>
+        <package android:name="com.pinelabs.fave"/>
+        <package android:name="in.magnetapp"/>
+        <package android:name="com.credilio.customer"/>
+        <package android:name="com.customer.herofincorp"/>
+        <package android:name="cards.scapia.android"/>
+        <package android:name="com.stashfin.android"/>
+        <package android:name="com.finvasia.jumpp"/>
+        <package android:name="com.myairtelapp"/>
+        <package android:name="com.lcode.dlbupi"/>
+        <package android:name="com.idfcfirstbank.optimus"/>
+        <package android:name="in.irisbyyes.app"/>
+        <package android:name="com.yesbank.yespaynext"/>
+        <package android:name="com.lxme"/>
+        <package android:name="com.mufinpay.superapp"/>
+        <package android:name="com.revolut.retail.india"/>
+        <package android:name="com.cheq.retail"/>
+        <package android:name="com.rediff.mail.and"/>
+        <package android:name="com.boi.ua.android"/>
+        <package android:name="com.csam.icici.bank.imobile"/>
+        <package android:name="com.snapwork.IDBI"/>
+        <package android:name="in.jfs.jiofinance"/>
+        <package android:name="com.sbi.lotusintouch"/>
+        <package android:name="app.ebixcash"/>
+        <package android:name="com.jio.myjio"/>
+        <package android:name="in.amazon.mShop.android.shopping"/>
+        <package android:name="com.amazon.mShop.android.shopping"/>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <package android:name="com.google.ar.core"/>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.facebook.orca"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="jp.naver.line.android"/>
+        <package android:name="org.telegram.messenger"/>
+        <package android:name="com.pinterest"/>
+        <package android:name="com.reddit.frontpage"/>
+        <package android:name="com.snapchat.android"/>
+        <package android:name="com.viber.voip"/>
+        <package android:name="com.google.android.apps.messaging"/>
+        <intent>
+            <action android:name="com.amazon.mp3.action.EXTERNAL_EVENT"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="audible"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="kindle"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="kindlelite"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+        <package android:name="com.amazon.appmanager"/>
+        <package android:name="com.android.vending"/>
+        <intent>
+            <action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE"/>
+        </intent>
+        <package android:name="com.google.android.apps.tv.launcherx"/>
+        <package android:name="com.google.android.tvlauncher"/>
+        <package android:name="com.google.android.tvrecommendations"/>
+        <package android:name="com.whatsapp.w4b"/>
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
+        </intent>
+        <intent>
+            <action android:name="com.amazon.identity.action.CROSS_APP_CONTEXT_PROVIDER"/>
+        </intent>
+        <intent>
+            <action android:name="com.amazon.identity.action.BOOTSTRAP_SSO"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <package android:name="com.android.chrome"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-feature android:name="android.hardware.camera" android:required="true"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS"/>
+    <permission android:name="com.amazon.mShop.permission.RECEIVE_AMAZON_PAY_OPENED" android:protectionLevel="signature"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera.ar" android:required="false"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS"/>
+    <uses-permission android:name="com.google.android.apps.photos.permission.GOOGLE_PHOTOS"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-feature android:name="android.hardware.fingerprint" android:required="false"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"/>
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+    <uses-permission android:name="android.permission.REQUEST_ADD_QUICK_SETTINGS_TILE"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <meta-data android:name="com.amazon.platform.plugin.imsfinteraction" android:resource="@xml/interaction_event_plugin"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <permission android:name="com.amazon.CONTENT_PROVIDER_ACCESS" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.sensor.light" android:required="false"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.READ"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE"/>
+    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="com.amazon.identity.permission.GENERIC_IPC"/>
+    <permission android:label="AllowListPolicyUpdate" android:name="com.amazon.whisperjoin.deviceprovisioningservice.AllowListPolicyUpdatePermission" android:protectionLevel="signature"/>
+    <permission android:label="ArcusSettingsUpdate" android:name="com.amazon.whisperjoin.deviceprovisioningservice.ArcusUpdatePermission" android:protectionLevel="signature"/>
+    <permission android:name="com.amazon.whisperjoin.deviceprovisioningservice.FFSServiceActionPermission" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.amazon.whisperjoin.deviceprovisioningservice.AllowListPolicyUpdatePermission"/>
+    <uses-permission android:name="com.amazon.whisperjoin.deviceprovisioningservice.ArcusUpdatePermission"/>
+    <uses-permission android:name="com.amazon.whisperjoin.deviceprovisioningservice.FFSServiceActionPermission"/>
+    <uses-permission android:name="com.amazon.identity.permission.CAN_CALL_MAP_INFORMATION_PROVIDER"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
+    <uses-feature android:name="com.fireos.sdk.minerva" android:required="false"/>
+    <uses-permission android:name="com.amazon.dcp.metrics.permission.METRICS_PERMISSION"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-feature android:name="android.software.leanback" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <permission android:name="in.amazon.mShop.android.shopping.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="in.amazon.mShop.android.shopping.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission android:name="com.amazon.identity.permission.CAN_CALL_MAP_INFORMATION_PROVIDER" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.amazon.identity.auth.device.perm.AUTH_SDK" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.amazon.dcp.sso.permission.account.changed" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.amazon.dcp.sso.permission.AmazonAccountPropertyService.property.changed" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.amazon.dcp.config.permission.DYN_CONFIG_VALUES_UPDATED"/>
+    <uses-permission android:name="com.amazon.dcp.settings.permission.READ_SETTINGS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+    <uses-permission android:name="com.amazon.dcp.sso.permission.USE_DEVICE_CREDENTIALS"/>
+    <uses-permission android:name="com.amazon.dcp.sso.permission.account.changed"/>
+    <uses-permission android:name="com.amazon.dcp.sso.permission.MANAGE_COR_PFM"/>
+    <uses-permission android:name="com.amazon.dcp.sso.permission.CUSTOMER_ATTRIBUTE_SERVICE"/>
+    <uses-permission android:name="com.amazon.dcp.sso.permission.AmazonAccountPropertyService.property.changed"/>
+    <permission android:name="com.amazon.identity.permission.CALL_AMAZON_DEVICE_INFORMATION_PROVIDER" android:protectionLevel="signatureOrSystem"/>
+    <permission android:name="com.amazon.appmanager.preload.permission.READ_PRELOAD_DEVICE_INFO_PROVIDER" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.amazon.identity.permission.CALL_AMAZON_DEVICE_INFORMATION_PROVIDER"/>
+    <uses-permission android:name="com.amazon.appmanager.preload.permission.READ_PRELOAD_DEVICE_INFO_PROVIDER"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="false" android:fullBackupContent="false" android:icon="@mipmap/app_icon" android:label="@string/app_label" android:largeHeap="true" android:name="com.amazon.mShop.MShopApplication" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/AmazonTheme" android:usesCleartextTraffic="false">
+        <meta-data android:name="MAPRuntimeIsolateForAccountPool" android:value="Amazon_Teens"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTask" android:name="com.amazon.mShop.navigation.MainActivity" android:supportsPictureInPicture="true" android:theme="@style/AmazonTheme.NoActionBar" android:windowSoftInputMode="stateHidden"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.amazon.mShop.httpUrlDeepLink.DeepLinkingActivity" android:noHistory="true" android:taskAffinity="com.amazon.mobile.shopping.deeplink" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="www.amazon.in"/>
+                <data android:host="www.amazon.ae"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="dl.amazon.in"/>
+                <data android:host="dl.amazon.ae"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="amzn.to"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="amzn.in"/>
+                <data android:pathPattern="/d/........*"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true" android:priority="-1">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="business.amazon.in"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:host="link.mobileauth.amazon.com" android:path="/atb/mshop/v3" android:scheme="https"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true" android:priority="-1">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="getstarted.amazonfiretvapp.com"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize" android:enabled="true" android:exported="true" android:label="Amazon pay UPI" android:name="com.amazon.mShop.kuber.rendering.activity.KuberRenderingActivity" android:theme="@style/TranslucentActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="com.amazon.mShop.kuber.rendering.activity.PaymentRenderingService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/deep_intent_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="com.amazon.mShop.kuber.rendering.activity.PaymentRenderingService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/wallet_intent_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="com.amazon.mShop.kuber.rendering.activity.PaymentRenderingService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/bwa_intent_scheme"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="https"/>
+                <data android:host="www.amazon.in"/>
+                <data android:pathPrefix="/lpa/kux/dl"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="https"/>
+                <data android:host="www.amazon.in"/>
+                <data android:pathPrefix="/payondelivery/paynow/kra"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.amazon.mobile.smash.nal" android:value="@integer/smash_nal"/>
+        <meta-data android:name="com.amazon.mobile.smash.local-loading-asset" android:value="cordova-mash-full-1.11.js"/>
+        <meta-data android:name="com.amazon.mobile.smash.metric-sender" android:value="com.amazon.mShop.mash.metrics.DcmMetricSender"/>
+        <meta-data android:name="com.amazon.mobile.smash.weblabClient" android:value="com.amazon.mShop.mash.weblab.WeblabClientImpl"/>
+        <meta-data android:name="com.amazon.mas.client.versionName" android:value="release-10.05993221"/>
+        <meta-data android:name="android.max_aspect" android:value="2.1"/>
+        <meta-data android:name="asset_statements" android:resource="@string/asset_statements"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardHiddenLayoutDirectionScreenSize" android:exported="true" android:name="com.amazon.mShop.splashscreen.StartupActivity" android:theme="@style/StaticSplashscreenAmazonTheme"/>
+        <activity-alias android:exported="true" android:name="com.amazon.windowshop.home.HomeLauncherActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity"/>
+        <activity-alias android:exported="true" android:name="com.amazon.mShop.aiv.AIVGatewayStartupActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity"/>
+        <activity-alias android:exported="true" android:name="com.amazon.mShop.storefront.StorefrontActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity"/>
+        <activity-alias android:exported="true" android:name="com.amazon.mShop.android.home.PublicUrlActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity">
+            <intent-filter>
+                <data android:scheme="com.amazon.mobile.shopping"/>
+                <data android:scheme="com.amazon.mobile.shopping.web"/>
+                <data android:scheme="in.amazon.mShop.android.shopping"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="true" android:exported="true" android:name="com.amazon.mShop.home.HomeActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="miui.intent.category.SYSAPP_RECOMMEND"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts_amazon"/>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="com.amazon.mShop.android.home.HomeActivity" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_raksha_bandhan_flower" android:label="@string/app_label" android:name="com.amazon.mShop.home.RakshaBandhanFlowerLauncherAlias" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_raksha_bandhan" android:label="@string/app_label" android:name="com.amazon.mShop.home.RakshaBandhanLauncherAlias" android:targetActivity="com.amazon.mShop.splashscreen.StartupActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <service android:enabled="false" android:exported="true" android:name="com.amazon.identity.auth.device.bootstrapSSO.BootstrapSSOService">
+            <intent-filter>
+                <action android:name="com.amazon.identity.action.BOOTSTRAP_SSO"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.amazon.whisperjoin.deviceprovisioningservice.service.whitelist.FFSWhiteListJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.amazon.whisperjoin.deviceprovisioningservice.service.FFSBackgroundProvisioningServiceBinder" android:process=":ProvisioningService">
+            <intent-filter>
+                <action android:name="com.amazon.whisperjoin.deviceprovisioningservice.BindService"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="in.amazon.mShop.android.shopping.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="io.bitdrift.capture.ContextHolder" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        <meta-data android:name="com.amazon.platform.plugin.amazonpaydashboard" android:resource="@array/apaydashboard_plugins"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize" android:enabled="true" android:exported="true" android:label="Amazon Pay UPI" android:name="com.amazon.vsearch.amazonpay.upimeta.intent.UPIMetaLinkSecIntentHandler">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="linksec" android:scheme="upimeta"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize" android:enabled="true" android:exported="true" android:label="Amazon Pay UPI" android:name="com.amazon.vsearch.amazonpay.upimeta.intent.UPIMetaLinkIntentHandler">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="link" android:scheme="upimeta"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="false" android:exported="true" android:label="@string/widget_scanner_label" android:name="com.amazon.vsearch.amazonpay.widget.ScannerWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/scanner_widget_info"/>
+        </receiver>
+        <meta-data android:name="com.amazon.platform.plugin.a9vs_amazonpay" android:resource="@xml/a9vs_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.scanner_widget" android:resource="@xml/scanner_widget_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.a9vsLensPlugins" android:resource="@array/lens_weblab_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.a9vsLensService" android:resource="@xml/shopkit_a9vslensservice_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.smashLocalizationWeblabs" android:resource="@xml/smash_localization_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.freshLib" android:resource="@array/fresh_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.voiceX" android:resource="@xml/voicex_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.appCX" android:resource="@xml/appcx_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshopmetrics" android:resource="@xml/mshopmetrics_plugin"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.android.oma.hub.NotificationHubActivity" android:windowSoftInputMode="stateHidden"/>
+        <meta-data android:name="com.amazon.platform.plugin.hub" android:resource="@xml/notification_hub_plugin"/>
+        <service android:exported="false" android:name="com.amazon.mShop.goals.orchestrator.GoalsIntentService"/>
+        <service android:exported="false" android:foregroundServiceType="location" android:name="com.amazon.mShop.goals.location.LocationUpdatesService"/>
+        <service android:name="com.amazon.mShop.goals.orchestrator.GoalsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.amazon.mShop.goals.orchestrator.GoalsGeofenceBroadcastReceiver">
+            <intent-filter>
+                <action android:name="GEOFENCE_TRIGGER_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.amazon.platform.plugin.regionmonitoring" android:resource="@xml/regionmonitoring_plugin"/>
+        <meta-data android:name="com.amazon.mas.client.kiwiCompatibleVersion" android:value="2"/>
+        <meta-data android:name="com.amazon.platform.plugin.outboundMarketingPlugins" android:resource="@array/outbound_marketing_plugins"/>
+        <activity android:allowTaskReparenting="true" android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTask" android:name="com.amazon.traffic.automation.notification.util.PushNotificationContentActivity"/>
+        <receiver android:exported="false" android:name="com.amazon.traffic.automation.notification.util.PushNotificationBroadcastReceiver"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.amazon.platform.plugin.push" android:resource="@array/plugins"/>
+        <receiver android:exported="false" android:name="com.amazon.mShop.push.registration.SystemSettingsNotificationChangeReceiver">
+            <intent-filter>
+                <action android:name="android.app.action.APP_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.amazon.mShop.push.registration.MShopClearNotificationReceiver"/>
+        <service android:exported="false" android:name="com.amazon.mShop.push.fcm.FCMMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.amazon.mShop.push.fcm.PushTokenRegistrationOrchestrator$PushTokenRegistrationJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:allowTaskReparenting="true" android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTask" android:name="com.amazon.mShop.push.registration.NotificationContentActivity"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.amazon.mShop.push.registration.WebNotificationsSettingsActivity" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.amazon.mShop.push.registration.educationalprompt.EducationalPromptPermissionHelper$PermissionRequestActivity" android:theme="@style/Theme.AppCompat.Translucent"/>
+        <meta-data android:name="com.amazon.platform.plugin.ssnap.components" android:resource="@xml/ssnap_shared_components_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.addToDelivery" android:resource="@xml/plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.savX" android:resource="@xml/savx_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.pushNotifications" android:resource="@array/push_notifications_plugins"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.pushnotifications-init" android:exported="false" android:initOrder="100" android:name="com.amazon.mShop.pushnotifications.PushNotificationsInitProvider"/>
+        <activity android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.amazon.mShop.pushnotifications.notificationprocessor.interaction.PushNotificationContentActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="false" android:name="com.amazon.mShop.pushnotifications.notificationprocessor.interaction.PushNotificationDeleteReceiver"/>
+        <meta-data android:name="com.amazon.platform.plugin.chrome" android:resource="@array/chrome_plugins"/>
+        <activity android:name="com.amazon.mShop.weblab.MShopChromeBetaTogglesActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.smartwalletwifots" android:resource="@array/smartwallet_wifots_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.smartwalletcore" android:resource="@array/smartwallet_core_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.agerangeproviderplugins" android:resource="@array/agerange_provider_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.business.configprovider" android:resource="@array/business_configprovider_plugins"/>
+        <service android:enabled="true" android:exported="false" android:name="aips.upiIssuance.mShop.android.sdk.SDKService" android:process=":upiSdkProcess"/>
+        <activity android:name="org.npci.upi.security.pinactivitycomponent.CaptureBioMetrics" android:process=":upiSdkProcess"/>
+        <activity android:exported="false" android:name="org.npci.upi.security.pinactivitycomponent.UserAuthInfoActivity" android:process=":upiSdkProcess" android:theme="@style/ActivityTheme"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="org.npci.upi.security.pinactivitycomponent.GetCredential" android:process=":upiSdkProcess" android:screenOrientation="portrait" android:theme="@style/ActivityTheme" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.npci.upi.security.pinactivitycomponent.GetCredential"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="org.npci.upi.security.pinactivitycomponent.ClMessengerReceiver" android:process=":upiSdkProcess"/>
+        <service android:name="org.npci.upi.security.pinactivitycomponent.CLRemoteServiceImpl" android:process=":upiSdkProcess"/>
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="false" android:exported="false" android:label="@string/app_name" android:name="aips.upiIssuance.mShop.android.interceptor.permissions.NpciGetCredentialInterceptor" android:process=":upiSdkProcess" android:screenOrientation="portrait" android:theme="@style/ActivityTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity-alias android:name="org.npci.upi.security.pinactivitycomponent.GetCredential" android:targetActivity="aips.upiIssuance.mShop.android.interceptor.permissions.NpciGetCredentialInterceptor"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="aips.upiIssuance.mShop.android.payapplock.UpiAppLockActivity" android:process=":upiSdkProcess" android:screenOrientation="portrait" android:theme="@style/ActivityTheme"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshop.upiSDK" android:resource="@xml/upi_sdk_react_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.upiPlugins" android:resource="@array/upi_plugins"/>
+        <meta-data android:name="com.amazon.mShop.deeplink.showDeepLinkIfNoMatch" android:value="true"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.amazon.mShop.httpUrlDeepLink.SecureDeepLinkingActivity" android:noHistory="true" android:taskAffinity="com.amazon.mobile.shopping.deeplink" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <intent-filter android:autoVerify="true">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="care.amazon.in"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.amazon.mShop.isnp.ISNPDeepLinkingActivity" android:noHistory="true" android:taskAffinity="com.amazon.mobile.shopping.deeplink" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <intent-filter android:autoVerify="true" android:priority="999">
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="www.amazonpayinsurance.in"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.amazon.platform.plugin.httpUrlDeepLink" android:resource="@array/deeplinking_plugins"/>
+        <activity android:name="com.amazon.mShop.httpUrlDeepLink.DeepLinkingProxyActivity"/>
+        <activity-alias android:enabled="true" android:name="com.amazon.mShop.httpUrlDeepLink.PublicUrlActivity" android:targetActivity="com.amazon.mShop.httpUrlDeepLink.DeepLinkingProxyActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.storemodes" android:resource="@array/storemodes_plugin"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize" android:enabled="false" android:exported="true" android:label="Amazon Pay UPI" android:name="com.amazon.mShop.payment.upi.UPIIntentHandler">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="upi"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="upi" android:pathPrefix="/pay" android:scheme="amazonpay"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="org.chromium.intent.action.PAY"/>
+            </intent-filter>
+            <meta-data android:name="org.chromium.default_payment_method_name" android:value="https://amazonpay.amazon.in/intent/pay/checkStatus/"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|uiMode|screenSize" android:enabled="true" android:exported="true" android:label="Amazon Pay UPI" android:name="com.amazon.mShop.payment.upi.upimeta.UpiMetaUapAgentIntentHandler" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="agent" android:scheme="upimeta"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.amazon.platform.plugin.ap4UpiPlugins" android:resource="@array/ap4upi_plugins"/>
+        <service android:enabled="true" android:exported="true" android:label="Amazon pay UPI" android:name="com.amazon.mShop.kuber.service.PrefetchService">
+            <intent-filter>
+                <action android:name="com.amazon.mShop.kuber.service.PREFETCH_SERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.amazon.platform.plugin.kuber" android:resource="@xml/kuber_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.kuber.bwa.cwv" android:resource="@xml/bwa_cwv_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.apay.smartwallet.actionhub" android:resource="@array/actionhub_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.apay.smartwallet.suggestions" android:resource="@array/suggestions_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.ap4androidclientlibrary" android:resource="@array/ap4_android_client_library_plugins"/>
+        <meta-data android:name="com.amazon.mShop.CachedAssetParzival.plugin" android:resource="@array/parzival_native_plugin"/>
+        <receiver android:exported="false" android:name="com.amazon.mShop.CachedAssetParzival.receivers.AssetUpdateSuccessReceiver">
+            <intent-filter>
+                <action android:name="com.amazon.mShop.OTA_ASSET_UPDATE_SUCCESS"/>
+            </intent-filter>
+        </receiver>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonpay.SimpleRedirectActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/noAnimThemeAPay"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonpay.AmazonPayHomeActivity" android:theme="@style/noAnimThemeAPay"/>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/apay_logo" android:label="@string/app_label_apay" android:name="com.amazon.mShop.amazonpay.AmazonPayHomeActivityAlias" android:roundIcon="@mipmap/apay_logo_round" android:targetActivity="com.amazon.mShop.amazonpay.AmazonPayHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts_apay"/>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/apay_logo" android:label="@string/app_label_apay" android:name="com.amazon.mShop.amazonpay.AmazonPayHomeActivityAliasWoShortcuts" android:roundIcon="@mipmap/apay_logo_round" android:targetActivity="com.amazon.mShop.amazonpay.AmazonPayHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <meta-data android:name="should_enable_static_shortcuts_for_amazon" android:value="true"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonbazaar.BazaarSimpleRedirectActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/noAnimThemeAPay"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonbazaar.AmazonBazaarHomeActivity" android:theme="@style/noAnimThemeAPay"/>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/bazaar_logo" android:label="@string/app_label_bazaar" android:name="com.amazon.mShop.amazonbazaar.AmazonBazaarHomeActivityAlias" android:roundIcon="@mipmap/bazaar_logo_round" android:targetActivity="com.amazon.mShop.amazonbazaar.AmazonBazaarHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts_bazaar"/>
+        </activity-alias>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonnow.NowSimpleRedirectActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/noAnimThemeAPay"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonnow.AmazonNowHomeActivity" android:theme="@style/noAnimThemeAPay"/>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/now_logo" android:label="@string/app_label_now" android:name="com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias" android:roundIcon="@mipmap/now_logo_round" android:targetActivity="com.amazon.mShop.amazonnow.AmazonNowHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts_now"/>
+        </activity-alias>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.amazon.mShop.amazonaccess.AccessSimpleRedirectActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/translucentThemeAccess"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mShop.amazonaccess.AmazonAccessHomeActivity" android:theme="@style/noAnimThemeAPay"/>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/access_logo" android:label="@string/app_label_access" android:name="com.amazon.mShop.amazonaccess.AmazonAccessHomeActivityAlias" android:targetActivity="com.amazon.mShop.amazonaccess.AmazonAccessHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts_access"/>
+        </activity-alias>
+        <receiver android:exported="true" android:name="com.amazon.mShop.amazonpay.AmazonPayBroadcastReceiver" android:permission="com.amazon.mShop.permission.RECEIVE_AMAZON_PAY_OPENED">
+            <intent-filter>
+                <action android:name="in.amazon.mShop.android.action.AMAZON_PAY_OPENED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.amazon.platform.plugin.kairosnativepages" android:resource="@array/kairos_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.wallet_notification_badge" android:resource="@array/wallet_notification_badge_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.a9arService" android:resource="@xml/shopkit_a9arservice_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.share.ingress" android:resource="@array/share_plugins"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/find_on_amazon" android:launchMode="singleInstance" android:name="com.amazon.mShop.share.ingress.ShareActivity" android:noHistory="true" android:theme="@style/Theme.ShareActivity.Translucent"/>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.amazon.mShop.share.ingress.TextOnlyShareActivity" android:targetActivity="com.amazon.mShop.share.ingress.ShareActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.amazon.mShop.share.ingress.ImageAndTextShareActivity" android:targetActivity="com.amazon.mShop.share.ingress.ShareActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.amazon.mShop.share.ingress.MultiImageShareActivity" android:targetActivity="com.amazon.mShop.share.ingress.ShareActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:enabled="true" android:exported="false" android:launchMode="singleTask" android:name="com.amazon.mShop.share.ingress.SearchActivity" android:theme="@style/StaticSplashscreenAmazonTheme"/>
+        <activity android:enabled="false" android:exported="true" android:label="@string/find_on_amazon_text_menu" android:launchMode="singleTask" android:name="com.amazon.mShop.share.ingress.TextMenuActivity" android:theme="@style/StaticSplashscreenAmazonTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.PROCESS_TEXT"/>
+                <data android:mimeType="text/plain"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.amazon.platform.plugin.searchBarPlugins" android:resource="@array/search_bar_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.potterARWidgetAndroidPlugins" android:resource="@xml/weblab_plugin"/>
+        <meta-data android:name="com.google.ar.core" android:value="optional"/>
+        <meta-data android:name="com.amazon.platform.plugin.arview" android:resource="@array/arview_plugins"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.a9.fez.share.ARFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/a9vs_ar_file_paths"/>
+        </provider>
+        <activity android:name="android.app.Activity">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <meta-data android:name="com.amazon.platform.plugin.a9vsPlugins" android:resource="@array/weblab_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.a9vsService" android:resource="@xml/shopkit_a9vsservice_plugin"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:enabled="false" android:exported="true" android:launchMode="singleTask" android:name="com.amazon.vsearch.galleryshare.SearchPhotoGalleryShareActivity"/>
+        <activity-alias android:enabled="true" android:exported="true" android:name="com.amazon.vsearch.galleryshare.SharingSearchPhotoGalleryShareActivity" android:targetActivity="com.amazon.vsearch.galleryshare.SearchPhotoGalleryShareActivity">
+            <intent-filter android:label="@string/search_photo_gallery_share_label">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:enabled="false" android:exported="true" android:launchMode="singleTask" android:name="com.amazon.vsearch.galleryshare.StyleSnapGalleryShareActivity"/>
+        <activity-alias android:enabled="true" android:exported="true" android:name="com.amazon.vsearch.galleryshare.SharingStyleSnapGalleryShareActivity" android:targetActivity="com.amazon.vsearch.galleryshare.StyleSnapGalleryShareActivity">
+            <intent-filter android:label="@string/style_snap_gallery_share_label">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="false" android:name="com.amazon.vsearch.ingress.LensImageUploadActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:launchMode="singleTask" android:name="com.amazon.vsearch.VSearchEntryActivity" android:theme="@style/ModesTheme"/>
+        <meta-data android:name="com.amazon.platform.plugin.navigation" android:resource="@array/navigation_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.routingServicePlugins" android:resource="@array/routing_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.routingRulesPlugins" android:resource="@array/routing_rules_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshop.searchentry.plugins" android:resource="@array/plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.contactsync" android:resource="@array/contact_sync_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.ap4longhorn" android:resource="@array/ap4_longhorn_native_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.smssync" android:resource="@array/sms_sync_plugins"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.amazon.mShop.spyder.smssync.receiver.SmsBroadcastReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.amazon.platform.plugin.mdcsservice" android:resource="@xml/mdcs_service_plugin"/>
+        <meta-data android:name="com.amazon.mShop.cachemanager.plugins" android:resource="@array/cachemanager_native_plugins"/>
+        <meta-data android:name="com.amazon.mShop.EDCO.plugin" android:resource="@array/edco_native_plugins"/>
+        <receiver android:exported="true" android:name="com.amazon.mShop.EDCO.receivers.StaticBroadcastEventReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="amazon.intent.action.SS_USER_LOGIN_CACHE_CLEARED"/>
+                <action android:name="amazon.intent.action.CM_SWITCH_USER_CACHE_CLEARED"/>
+                <action android:name="android.intent.action.EDCO_EVENT_MSHOP_APP_START"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_A1AM78C64UM0Y8"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_A2Q3Y263D00KWC"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_A2VIGQ35RCS4UG"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_A17E79C6D8DWNP"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_ARBP9OOSHTCHU"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_A33AVAJ2PDY3EV"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_MSHOP_APP_START_AE08WJ6YKNBMC"/>
+                <action android:name="amazon.intent.action.EDCO_EVENT_APAYKARO_APP_START"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.amazon.mShop.contactsPlugin.plugin" android:resource="@array/odc_plugins_native_plugins"/>
+        <meta-data android:name="com.amazon.mShop.assetUpdaterPlugin.plugin" android:resource="@array/odc_plugins_native_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.apaysearch" android:resource="@array/apaysearch_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.apay.smartwallet.actiongrid" android:resource="@array/actiongrid_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.chicletrowwidget" android:resource="@array/chicletrowwidget_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.topactions" android:resource="@array/topactions_widget_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.smartwallet" android:resource="@array/smartwallet_plugins"/>
+        <activity android:launchMode="singleTask" android:name="com.amazon.mshop.biometric.activity.DeviceCredentialAuthenticatorActivity" android:theme="@style/AmazonTheme.NoActionBar"/>
+        <meta-data android:name="com.amazon.platform.plugin.pushnotifications.blendersprideshopkitservice" android:resource="@xml/blenderspride_push_notifications_shopkit_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.customermigration.amrutshopkitservice" android:resource="@xml/customer_migration_shopkit_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.apay_native_data_provider" android:resource="@array/apay_native_data_provider_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.apaymultiplatformcommons" android:resource="@array/apay_multiplatform_commons_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.packardWeblabs" android:resource="@xml/location_packard_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.aeeResolver" android:resource="@array/aee_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.packard" android:resource="@array/packard_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.locationUtilWeblabs" android:resource="@xml/location_util_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.location" android:resource="@array/location_plugins_list"/>
+        <meta-data android:name="com.amazon.platform.plugin.address.location" android:resource="@xml/address_location_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.deferredDeeplink" android:resource="@array/deferred_deeplinking_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.localizationConfiguration" android:resource="@xml/localization_configuration_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.appresponse" android:resource="@array/appResponse_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.appgrade" android:resource="@array/appgrade_plugins"/>
+        <activity android:name="com.amazon.mShop.appgrade.ui.AppgradeMASHModalActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.amazon.mShop.appgrade.ui.AppgradeKillSwitchActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.amazon.mShop.juspay.JuspayActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <meta-data android:name="com.amazon.platform.plugin.hve" android:resource="@array/hve_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.inlineSearchSuggestionsLibPlugins" android:resource="@array/iss_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.alexaShoppingLib" android:resource="@array/alexa_shopping_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshop_csa" android:resource="@xml/csa_startup"/>
+        <meta-data android:name="com.amazon.platform.plugin.canaryImpl" android:resource="@xml/mshop_canary_service"/>
+        <meta-data android:name="com.amazon.platform.plugin.contextualActions" android:resource="@array/contextual_actions_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.actionbarframework" android:resource="@array/action_bar_framework_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.bottomsheetframework" android:resource="@xml/xml_resources"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshoppdsmashextension" android:resource="@xml/dawncx_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshoppdsmashextension.weblabs" android:resource="@xml/dawncx_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.appflow.assembly" android:resource="@xml/appassembler_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.runtimeconfig" android:resource="@xml/runtimeconfig_service_shopkit_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.FloatingNativeViews" android:resource="@array/floating_native_views_plugins"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|layoutDirection" android:launchMode="singleTask" android:name="com.amazon.mobile.floatingnativeviews.smash.ext.pictureinpicture.PictureInPictureSupportedActivity" android:supportsPictureInPicture="true" android:theme="@style/PictureInPictureSupportedActivityTheme"/>
+        <meta-data android:name="com.amazon.platform.plugin.arm" android:resource="@xml/arm_startup_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.ssnap" android:resource="@xml/ssnap_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.coreFeaturesPlugins" android:resource="@array/coreFeaturesPlugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.lopmenu" android:resource="@xml/lop_menu_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.sessions" android:resource="@array/sessions_plugins"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationLayoutDirectionScreenSize" android:name="com.amazon.languageMenu.lopscreen.menu.fragment.LanguageMenuViewActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.localizationService" android:resource="@array/localization_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.ellislinkoutsso" android:resource="@xml/ellis_linkout_sso"/>
+        <meta-data android:name="com.amazon.platform.plugin.thirdpartynavigation" android:resource="@xml/third_party_navigation"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.amazon.mShop.thirdparty.navigation.ChromeCustomTabLauncher$CCTLauncherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="com.amazon.mobile.shopping.thirdpartynavigation"/>
+                <data android:host="amazon.com"/>
+                <data android:host="amazon.co.uk"/>
+                <data android:host="amazon.de"/>
+                <data android:host="amazon.ca"/>
+                <data android:host="amazon.com.br"/>
+                <data android:host="amazon.com.mx"/>
+                <data android:host="amazon.in"/>
+                <data android:host="amazon.fr"/>
+                <data android:host="amazon.es"/>
+                <data android:host="amazon.it"/>
+                <data android:host="amazon.co.jp"/>
+                <data android:host="amazon.com.au"/>
+                <data android:host="amazon.ae"/>
+                <data android:host="amazon.com.tr"/>
+                <data android:host="amazon.sg"/>
+                <data android:host="amazon.nl"/>
+                <data android:host="amazon.sa"/>
+                <data android:host="amazon.se"/>
+                <data android:host="amazon.pl"/>
+                <data android:host="amazon.eg"/>
+                <data android:host="amazon.com.be"/>
+                <data android:host="amazon.co.za"/>
+                <data android:host="amazon.ie"/>
+                <data android:pathPrefix="/CloseInAppBrowser"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.amazon.platform.plugin.smrtmash" android:resource="@xml/smrt_mash_plugin"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.marketplace.provider" android:exported="true" android:name="com.amazon.mShop.marketplace.provider.MarketplaceProvider"/>
+        <meta-data android:name="com.amazon.platform.plugin.instrumentation" android:resource="@xml/instrumentation_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.watchr" android:resource="@xml/watchr_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.minerva" android:resource="@xml/minerva_wrapper_service_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.modal.n" android:resource="@array/modal_plugins"/>
+        <meta-data android:name="com.amazon.client.metrics.nexus.RunContext" android:value="com.amazon.mShop.metrics.nexus.context.MShopRunContext"/>
+        <meta-data android:name="com.amazon.platform.plugin.permission.v2" android:resource="@xml/permission_service_shopkit_plugin"/>
+        <activity android:name="com.amazon.mShop.permission.v2.storage.PermissionCheckerImpl$SystemPermissionRequestActivity" android:theme="@style/PSTheme.Transparent"/>
+        <activity android:enabled="true" android:exported="false" android:name="com.amazon.mShop.permission.v2.health.HealthPermissionRequestActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:enabled="true" android:exported="true" android:name="com.amazon.mShop.permission.v2.health.HealthPermissionRationaleActivity">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="true" android:exported="true" android:name="com.amazon.mShop.permission.ViewPermissionUsageActivity" android:permission="android.permission.START_VIEW_PERMISSION_USAGE" android:targetActivity="com.amazon.mShop.permission.v2.health.HealthPermissionRationaleActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <meta-data android:name="com.amazon.platform.plugin.process_reporter" android:resource="@array/process_reporter_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.pv_tickets_routing_rule" android:resource="@xml/pv_tickets_routing_rule_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.pv_tickets_routing_rule.weblabs" android:resource="@xml/pv_tickets_weblabs"/>
+        <meta-data android:name="com.amazon.mshop.plugin.assetscache" android:resource="@xml/assets_cache_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshopsearch.plugins" android:resource="@array/plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.mshop.browse.plugins" android:resource="@array/plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.startup_service" android:resource="@xml/startup_service_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.wishlist" android:resource="@xml/web_wish_list_plugin"/>
+        <service android:enabled="true" android:exported="false" android:name="com.amazon.mshop.incards.biometrics.sdk.SDKService" android:process=":biometricCardSdkProcess"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.amazon.mshop.incards.biometrics.sdk.FlashPayActivity" android:process=":biometricCardSdkProcess" android:theme="@style/FlashPayTransparentTheme"/>
+        <meta-data android:name="com.amazon.platform.plugin.inTeamFeatures" android:resource="@array/in_team_plugins"/>
+        <activity android:name="com.amazon.mShop.autorefresh.NotificationHandlerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <meta-data android:name="com.amazon.platform.plugin.securestorage" android:resource="@array/secure_storage_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.locationService" android:resource="@xml/native_location_service_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.native_feature_adoption" android:resource="@array/native_feature_adoption_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.shortcut" android:resource="@array/shortcut_plugins"/>
+        <activity android:exported="true" android:name="com.amazon.mShop.shortcut.ShortcutTrackingRedirectActivity" android:theme="@style/AmazonTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="search"/>
+                <action android:name="orders"/>
+                <action android:name="cart"/>
+                <action android:name="deals"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="com.amazon.shortcut.open"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="@bool/quick_settings_in_store_code_tile_enabled" android:exported="true" android:icon="@drawable/mshop_tile_instorecode_icon" android:label="@string/quick_settings_in_store_tile_name" android:name="com.amazon.mShop.shortcut.tiles.InStoreCodeIngressTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="@bool/quick_settings_search_tile_enabled" android:exported="true" android:icon="@drawable/mshop_tile_search_icon" android:label="@string/quick_settings_search_tile_name" android:name="com.amazon.mShop.shortcut.tiles.SearchIngressTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="@bool/quick_settings_lens_tile_enabled" android:exported="true" android:icon="@drawable/mshop_tile_lens_icon" android:label="@string/quick_settings_visual_search_tile_name" android:name="com.amazon.mShop.shortcut.tiles.LensTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.amazon.platform.plugin.nativeingress" android:resource="@array/nativeingress_plugins"/>
+        <activity android:name="com.amazon.appunique.splashscreen.debug.SplashScreenDebugActivity" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <meta-data android:name="com.amazon.platform.plugin.discover_appwidget" android:resource="@array/discover_widget_plugins"/>
+        <receiver android:enabled="@bool/discover_widget_default_enable" android:exported="false" android:icon="@null" android:label="@string/discovery_widget_name" android:name="com.amazon.appunique.appwidget.DiscoverWidgetProvider" android:process=":widgetingress">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/discover_appwidget_info"/>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="com.amazon.appunique.appwidget.DiscoverActionsReceiver" android:process=":widgetingress">
+            <intent-filter>
+                <action android:name="com.amazon.mshop.widget.action.REFRESH"/>
+                <action android:name="com.amazon.mshop.widget.action.OPEN_ITEM"/>
+                <action android:name="com.amazon.mshop.widget.action.ERROR_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.DATA_UPDATE"/>
+                <action android:name="com.amazon.mshop.widget.action.FORCE_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:enabled="true" android:exported="false" android:name="com.amazon.appunique.appwidget.DiscoverWidgetProxyNavActivity"/>
+        <service android:enabled="false" android:name="com.amazon.appunique.appwidget.DiscoverWidgetCardsProvider" android:permission="android.permission.BIND_REMOTEVIEWS" android:process=":widgetingress"/>
+        <receiver android:enabled="false" android:exported="false" android:name="com.amazon.appunique.appwidget.DiscoverWidgetBridgeReceiver">
+            <intent-filter>
+                <action android:name="com.amazon.mshop.widget.action.FETCH_DATA"/>
+                <action android:name="com.amazon.mshop.widget.action.WRITE_TRANSLATIONS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="@bool/your_orders_widget_default_enable" android:exported="false" android:icon="@null" android:label="@string/your_orders_widget_name" android:name="com.amazon.appunique.appwidget.YourOrdersWidgetProvider" android:process=":widgetingress">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/your_orders_appwidget_info"/>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="com.amazon.appunique.appwidget.YourOrdersActionsReceiver" android:process=":widgetingress">
+            <intent-filter>
+                <action android:name="com.amazon.mshop.widget.action.REFRESH"/>
+                <action android:name="com.amazon.mshop.widget.action.OPEN_ITEM"/>
+                <action android:name="com.amazon.mshop.widget.action.ERROR_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.SEARCH_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.CART_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.HOME_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.DATA_UPDATE"/>
+                <action android:name="com.amazon.mshop.widget.action.FORCE_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="com.amazon.appunique.appwidget.YourOrdersWidgetBridgeReceiver">
+            <intent-filter>
+                <action android:name="com.amazon.mshop.widget.action.FETCH_DATA"/>
+                <action android:name="com.amazon.mshop.widget.action.WRITE_TRANSLATIONS"/>
+                <action android:name="com.amazon.mshop.widget.action.CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.SEARCH_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.HOME_CTA"/>
+                <action android:name="com.amazon.mshop.widget.action.CART_CTA"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:name="com.amazon.appunique.appwidget.YourOrdersWidgetCardsProvider" android:permission="android.permission.BIND_REMOTEVIEWS" android:process=":widgetingress"/>
+        <activity android:name="com.amazon.mobile.smash.ext.diagnosticsplatform.device.mobile.assessment.assisted.TouchScreenAssessment" android:theme="@style/Theme.Design.Light"/>
+        <meta-data android:name="com.amazon.platform.plugin.qtips" android:resource="@xml/qtips_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.shoppingaids" android:resource="@xml/shopping_aids_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.searchScopePlugins" android:resource="@array/search_scope_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.customerinformation" android:resource="@xml/customer_information_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.storeOfPreferenceService" android:resource="@array/store_of_preference_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.dmmdeeplink" android:resource="@xml/dmm_deeplink_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.skeletonLoader" android:resource="@array/skeleton_loader_plugins"/>
+        <activity android:launchMode="singleTop" android:name="com.amazon.mShop.blankdetection.DebugBlankPageActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.blankdetection" android:resource="@xml/blank_detection"/>
+        <service android:exported="false" android:name="com.amazon.mShop.payments.tapandpay.SdkService" android:process=":tapAndPaySdkProcess"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.amazon.mShop.payments.tapandpay.SdkActivity" android:process=":tapAndPaySdkProcess" android:screenOrientation="portrait" android:theme="@style/tapActivityTheme"/>
+        <receiver android:exported="true" android:name="com.amazon.mshop.kubersmartintent.receivers.SystemEventReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.SIM_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.amazon.mshop.kubersmartintent.receivers.CustomEventReceiver">
+            <intent-filter>
+                <action android:name="amazon.intent.action.AMAZON_UPI_INSTRUMENT_REFRESH"/>
+                <action android:name="amazon.intent.action.DE_REGISTRATION"/>
+                <action android:name="amazon.intent.action.REGISTRATION"/>
+                <action android:name="amazon.intent.action.MSHOP_LOGIN"/>
+                <action android:name="amazon.intent.action.MSHOP_LOGOUT"/>
+                <action android:name="amazon.intent.action.MSHOP_USER_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.amazon.mshop.kubersmartintent.receivers.AmazonAppEventReceiver">
+            <intent-filter>
+                <action android:name="amazon.intent.action.REGISTRATION_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.amazon.platform.plugin.smartintentauth" android:resource="@xml/auth_event_listener"/>
+        <meta-data android:name="com.amazon.mShop.smart.intent.weblabs" android:resource="@xml/kuber_smart_intent_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.localeSwitchPlugins" android:resource="@array/localeswitch_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.kavachPlugins" android:resource="@array/kavach_plugins"/>
+        <service android:exported="false" android:name="com.amazon.mShop.payments.reactnative.tapandpaysdk.SdkService" android:process=":tapAndPayRNSdkProcess"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.amazon.mShop.payments.reactnative.tapandpaysdk.SdkActivity" android:process=":tapAndPayRNSdkProcess" android:screenOrientation="portrait" android:theme="@style/tapActivityThemeRN"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.amazon.mShop.payments.reactnative.tapandpaysdk.ErrorScreenActivity" android:theme="@style/errorScreenActivityThemeRN"/>
+        <meta-data android:name="com.amazon.platform.plugin.projectsyphon" android:resource="@xml/project_syphon_startup"/>
+        <meta-data android:name="com.amazon.mShop.instrumentsPlugin._plugin" android:resource="@array/instrument_plugin_native_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.a9vsMetricsPlugins" android:resource="@array/a9vs_metrics_weblab_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.apaydashboard" android:resource="@array/apd_native_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.AB" android:resource="@array/ab_deeplinking_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.install_referrer" android:resource="@array/install_referrer_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.mozart_debug_settings_plugin" android:resource="@xml/mozart_debug_settings_plugin"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.primeupsell.PrimeUpsellMashActivity" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:enabled="true" android:exported="false" android:name="com.amazon.identity.auth.device.fragment.MAPGenericFragmentActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <meta-data android:name="com.amazon.mShop.sso.plugin" android:resource="@xml/sso_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.ffs.react" android:resource="@xml/ffs_react_bridge"/>
+        <meta-data android:name="com.amazon.platform.plugin.share" android:resource="@array/social_share_plugins"/>
+        <activity android:name="com.amazon.mShop.AmazonShareActivity"/>
+        <activity android:name="com.amazon.mShop.AmazonNativeShareActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:icon="@drawable/copy_to_clipboard" android:label="Copy To Clipboard" android:name="com.amazon.mShop.share.copy.ShareToClipboardActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.mShopAndroidCBI" android:resource="@xml/cbi_weblab"/>
+        <meta-data android:name="com.amazon.platform.plugin.phoneLibPlugins" android:resource="@array/plugins"/>
+        <meta-data android:name="MAPBootstrapSSOTargetApplication" android:value="true"/>
+        <activity android:allowTaskReparenting="true" android:configChanges="@integer/config_maskLocaleOrientationKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.publicurl.PublicURLActivity"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.startup.StartupLocalizationSelectionActivity"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.AmazonChooserActivity" android:theme="@style/AmazonSemitransparentNoTitle"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationLayoutDirectionScreenSize" android:name="com.amazon.mShop.mash.ui.MShopMashModalActivity"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationLayoutDirectionScreenSize" android:name="com.amazon.mShop.sso.DistributedSSOLoginActivity"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationLayoutDirectionScreenSize" android:name="com.amazon.mShop.sso.CentralSSOLoginActivity" android:theme="@style/AmazonSemitransparentNoTitle"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.sso.DistributedSSOLogoutActivity" android:theme="@style/AmazonSemitransparentNoTitle"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:launchMode="singleTop" android:name="com.amazon.mShop.sso.CentralSSOLogoutActivity" android:theme="@style/AmazonSemitransparentNoTitle"/>
+        <receiver android:exported="true" android:name="com.amazon.mShop.sso.SSOAccountListener" android:permission="com.amazon.dcp.sso.permission.account.changed">
+            <intent-filter>
+                <action android:name="com.amazon.dcp.sso.action.account.added"/>
+                <action android:name="com.amazon.dcp.sso.action.account.removed"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.amazon.mShop.sso.SSOBackgroundAccountService"/>
+        <provider android:authorities="com.amazon.identity.auth.device.MapInfoProvider.mShop.lite.m2b" android:exported="true" android:name="com.amazon.mShop.sso.MShopMAPInformationProvider" android:permission="com.amazon.identity.permission.CAN_CALL_MAP_INFORMATION_PROVIDER"/>
+        <provider android:authorities="@string/asset_content_provider_authority" android:exported="false" android:name="com.amazon.mShop.util.AssetContentProvider" android:syncable="false"/>
+        <uses-library android:name="com.google.android.maps" android:required="false"/>
+        <provider android:authorities="@string/attachment_content_provider_authority" android:exported="false" android:name="com.amazon.mShop.util.AttachmentContentProvider" android:syncable="false"/>
+        <meta-data android:name="com.amazon.platform.plugin.contentdecorator" android:resource="@xml/decorator_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.weblab" android:resource="@xml/weblab_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.appscope" android:resource="@xml/appscope_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.knowAppMetrics" android:resource="@xml/know_app_metrics_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.ParentalControls" android:resource="@xml/parental_controls_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.marketplaceresources" android:resource="@xml/marketplaceresources_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.secureurl.healthurlinterception" android:resource="@xml/health_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.health.healthconnect" android:resource="@xml/health_connect_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.secureurl.pharmacyurlinterception" android:resource="@xml/pharmacy_plugin"/>
+        <activity android:name="com.amazon.mShop.wolfgang.activity.FileWriteActivity"/>
+        <meta-data android:name="com.amazon.platform.plugin.webview" android:resource="@xml/webview_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.modal" android:resource="@xml/modal_plugin"/>
+        <provider android:authorities="@string/configurable_file_provider_authority" android:exported="false" android:grantUriPermissions="true" android:name="com.amazon.mShop.webview.util.ConfigurableFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <meta-data android:name="com.amazon.platform.plugin.renderingapi" android:resource="@xml/rendering_api_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.storageservice" android:resource="@xml/storage_service_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.appIconBadging" android:resource="@xml/app_icon_badging_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.deviceinformation" android:resource="@xml/device_information_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.googleBillingPlugin" android:resource="@xml/google_billing_plugin"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.amazon.mShop.payment.googlebilling.sdk.GoogleBillingHeadlessActivity" android:process=":gpbSDKProcess" android:taskAffinity="com.amazon.mShop.android.gpb.sdk" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:name="com.amazon.mShop.payment.googlebilling.sdk.GoogleBillingClientService" android:process=":gpbSDKProcess"/>
+        <activity android:configChanges="locale|orientation|screenSize" android:name="com.amazon.mobile.mash.embeddedbrowser.EmbeddedBrowserActivity"/>
+        <provider android:authorities="@string/mash_file_provider_authority" android:exported="false" android:grantUriPermissions="true" android:name="com.amazon.mobile.mash.util.MASHFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <meta-data android:name="com.amazon.platform.plugin.telemetry" android:resource="@xml/telemetry_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.weblabupdatestracker" android:resource="@xml/weblab_updates_tracker_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.apperror" android:resource="@array/mobile_app_error_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.errorreporting" android:resource="@xml/mshop_error_reporting"/>
+        <meta-data android:name="com.amazon.platform.plugin.wa11y_metrics" android:resource="@xml/wa11y_metrics_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.aeeResolver.api" android:resource="@xml/aee_resolver_api_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.appinformation" android:resource="@xml/app_information_plugin"/>
+        <meta-data android:name="com.amazon.mshop.plugin.crm" android:resource="@xml/crm_module_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.spearAndroidApi" android:resource="@array/spear_android_api_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.metrics" android:resource="@array/MShopMetricsTelemetryAndroid_plugins"/>
+        <meta-data android:name="com.amazon.platform.plugin.eventcenter" android:resource="@xml/eventcenter_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.regionMonitoringServices.ssnap" android:resource="@xml/region_monitoring_services_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.ssnaplocalization" android:resource="@xml/ssnap_localization_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.sam" android:resource="@xml/mshop_sam"/>
+        <meta-data android:name="com.amazon.mShop.metrics.mls_wl" android:resource="@xml/mls_weblabs"/>
+        <meta-data android:name="com.amazon.platform.plugin.core" android:resource="@xml/core_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.canaryAPI" android:resource="@xml/mshop_canary_api"/>
+        <meta-data android:name="com.amazon.platform.plugin.sampling" android:resource="@xml/sampling_service_shopkit_plugin"/>
+        <meta-data android:name="com.amazon.platform.plugin.business.configprovider.api" android:resource="@array/business_plugins"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.amazon.mshop.rnAudioPlayer.RNAudioService">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.amazon.platform.plugin.rnAudioPlayer" android:resource="@xml/rnaudio_plugin"/>
+        <meta-data android:name="com.amazonaws.ivs.player.FRAMEWORK_NAME" android:value="reactnativeplayer"/>
+        <meta-data android:name="com.amazonaws.ivs.player.FRAMEWORK_VERSION" android:value="1.5.0"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <service android:exported="true" android:name="com.burnweb.rnsendintent.RNSendIntentModule"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.burnweb.rnsendintent.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="in.amazon.mShop.android.shopping.imagepickerprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.imagepicker.ImagePickerProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/imagepicker_provider_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.imagepicker.ImagePickerProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:exported="false" android:name="com.imagepicker.CameraProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.rnshare.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="cl.json.RNShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_download_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.reactnativedocumentpicker.ProxyDocumentPickerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.ReactNativeBlobUtil.Utils.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <meta-data android:name="com.amazon.platform.plugin.mshop.sharedcomponents" android:resource="@xml/react_package_supplier_plugin"/>
+        <activity android:exported="false" android:name="com.amazon.customwebview.CustomWebViewActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/app_name" android:name="com.amazon.customwebview.EnableGPSActivity" android:theme="@style/AppTheme.Translucent"/>
+        <meta-data android:name="com.amazon.platform.plugin.savX.api" android:resource="@xml/savx_api_plugins"/>
+        <uses-native-library android:name="libOpenCL.so" android:required="false"/>
+        <uses-native-library android:name="libOpenCL-car.so" android:required="false"/>
+        <uses-native-library android:name="libOpenCL-pixel.so" android:required="false"/>
+        <service android:exported="true" android:name="com.amazon.identity.auth.device.authorization.AmazonAuthorizationService1stParty">
+            <meta-data android:name="map.version" android:value="3.5.4"/>
+            <intent-filter>
+                <action android:name="com.amazon.identity.auth.device.authorization.MapAuthorizationService"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenSize|layoutDirection" android:finishOnTaskLaunch="true" android:name="com.amazon.identity.auth.device.authorization.AuthzDialogActivity" android:taskAffinity=".com.amazon.lwa" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenSize|layoutDirection" android:finishOnTaskLaunch="true" android:name="com.amazon.identity.auth.device.workflow.WorkflowDialogActivity" android:taskAffinity=".com.amazon.lwa" android:theme="@android:style/Theme.NoDisplay"/>
+        <service android:exported="false" android:name="com.amazon.client.metrics.nexus.EventUploadService"/>
+        <service android:exported="true" android:name="com.amazon.client.metrics.nexus.UploadJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <meta-data android:name="com.amazon.platform.plugin.fireDeviceContextServicePlugins" android:resource="@xml/fdc_plugin"/>
+        <service android:name="com.amazon.whisperjoin.deviceprovisioningservice.arcus.FFSArcusSyncJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.amazon.whisperjoin.deviceprovisioningservice.service.allowlist.FFSAllowListJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.amazonaws.mobileconnectors.cognitoauth.activities.CustomTabsManagerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.ar.core.min_apk_version" android:value="241930000"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.ar.core.InstallActivity" android:theme="@android:style/Theme.Material.Light.Dialog.Alert"/>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.IdentityCredentialApiHiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP" android:value="true"/>
+        <activity android:exported="false" android:name="com.google.android.tv.ads.controls.FallbackImageActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Translucent"/>
+        <meta-data android:name="payu_sentry_url" android:value="https://sentry.wibmo.com/api/2/store/"/>
+        <meta-data android:name="payu_sentry_key" android:value="d288c151227e2cb1e960127a36fe94a9"/>
+        <meta-data android:name="payu_sentry_package_name" android:value="com.wibmo.tridentity.sdk"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="in.amazon.mShop.android.shopping.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:enabled="true" android:exported="true" android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService">
+            <intent-filter>
+                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="in.amazon.mShop.android.shopping.resources.AndroidContextProvider" android:enabled="true" android:exported="false" android:name="org.jetbrains.compose.resources.AndroidContextProvider"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="com.amazon.dcp.contracts" android:required="false"/>
+        <uses-library android:name="com.amazon.dcp.contracts.framework" android:required="false"/>
+        <uses-library android:name="com.amazon.client.metrics.api" android:required="false"/>
+        <activity android:allowTaskReparenting="true" android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Amazon AuthPortal" android:launchMode="singleTop" android:name="com.amazon.identity.auth.device.AuthPortalUIActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <service android:exported="false" android:name="com.amazon.identity.auth.device.storage.DirtyDataSyncingService">
+            <intent-filter>
+                <action android:name="com.amazon.identity.action.SYNC_DIRTY_DATA"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.amazon.identity.auth.device.storage.DatabaseCleaner$DatabaseCleaningService">
+            <intent-filter>
+                <action android:name="com.amazon.identity.action.CLEAN_DATA"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="false" android:exported="false" android:name="com.amazon.identity.auth.device.storage.LambortishClock$ChangeTimestampsBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+        </receiver>
+        <activity android:name="com.amazon.identity.auth.device.activity.GetAuthenticatorResultsActivity" android:theme="@style/TransparentActivityTheme"/>
+        <provider android:authorities="com.amazon.identity.auth.device.CrossAppContextProvider.in.amazon.mShop.android.shopping" android:directBootAware="true" android:exported="true" android:name="com.amazon.identity.auth.device.api.CrossAppContextProvider">
+            <intent-filter>
+                <action android:name="com.amazon.identity.action.CROSS_APP_CONTEXT_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Amazon Auth Challenge" android:name="com.amazon.identity.auth.device.activity.AuthChallengeHandleActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Sign up and enroll" android:name="com.amazon.identity.auth.device.activity.ActorSignUpAndEnrollActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Enroll actor UI" android:name="com.amazon.identity.auth.device.activity.ActorEnrollActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Update Pin Preference UI" android:name="com.amazon.identity.auth.device.activity.ActorUpdatePinPreferenceActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Update Phone Number UI" android:name="com.amazon.identity.auth.device.activity.ActorUpdatePhoneNumberActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:name="com.amazon.identity.auth.device.api.ProfilePickerUIActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="@integer/config_maskLocaleOrientationKeyboardKeyboardHiddenLayoutDirectionScreenSize" android:exported="false" android:label="Update Pin UI" android:name="com.amazon.identity.auth.device.activity.ActorUpdatePinActivity" android:permission="com.amazon.identity.auth.device.perm.AUTH_SDK"/>
+        <activity android:configChanges="locale|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTask" android:name="com.amazon.identity.auth.device.customtabs.CustomTabProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="amazon.com" android:pathPrefix="/CloseInAppBrowser" android:scheme="com.amazon.mobile.identity.verification"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="com.facebook.soloader.enabled" android:value="false"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.0.0-billing-eap-cross-sell-per-transaction-offer-eap01"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenSize|layoutDirection" android:label="Amazon Transaction Approval" android:launchMode="singleTask" android:name="com.amazon.identity.mobi.authenticator.ui.TIVApprovalWebActivity"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="false" android:launchMode="singleTask" android:name="com.amazon.identity.mobi.browsersso.ui.ATBSSOUIActivity" android:theme="@style/MAPAppTheme.NoActionBar"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.mlsInitializationProvider" android:enabled="true" android:exported="false" android:name="com.amazon.mls.config.internal.sushi.background.ProcessLifecycleTrackerInitialization"/>
+        <service android:name="com.amazon.mls.config.internal.sushi.uploader.BackupUploaderService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="in.amazon.mShop.android.shopping.security_init" android:exported="false" android:initOrder="100" android:name="com.amazon.amazonpay.tokenization.security.SecurityInitProvider"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
+    </application>
+</manifest>

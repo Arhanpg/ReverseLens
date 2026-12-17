@@ -1,0 +1,85 @@
+version: 3.0.3
+apkFileName: Groww.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 32
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 126001359
+  versionName: 18.29.0
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
+doNotCompress:
+- arsc
+- dex
+- gif
+- mp3
+- png
+- webp
+- META-INF/com.google.android.material_material.version
+- META-INF/com.google.dagger_dagger-android-support.version
+- META-INF/com.google.dagger_dagger-android.version
+- META-INF/com.google.dagger_dagger-lint-aar.version
+- META-INF/com.google.dagger_dagger.version
+- META-INF/kotlinx_coroutines_android.version
+- META-INF/kotlinx_coroutines_core.version
+- META-INF/kotlinx_coroutines_play_services.version
+- META-INF/native-image/io.sentry/sentry/native-image.properties
+- META-INF/services/a6r
+- META-INF/services/bk8
+- META-INF/services/bq4
+- META-INF/services/iem
+- META-INF/services/lzx
+- META-INF/services/m11
+- META-INF/services/o9d
+- META-INF/services/org.slf4j.spi.SLF4JServiceProvider
+- META-INF/services/ozx
+- META-INF/services/u21
+- META-INF/services/ymn
+- META-INF/version-control-info.textproto
+- assets/cl-app.properties
+- assets/cl-util.properties
+- assets/com/appsflyer/internal/1cd8b935c3f75e77d-
+- assets/com/appsflyer/internal/c516395b90431ae2a-
+- assets/com/appsflyer/internal/d8f830d6c0545347c-
+- assets/com/appsflyer/internal/e16ae3d9e8fb7edbb-
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- io/nats/jnats/version.properties
+- io/opentelemetry/api/incubator/version.properties
+- io/opentelemetry/api/version.properties
+- io/opentelemetry/context/version.properties
+- io/opentelemetry/contrib/exporters/disk/version.properties
+- io/opentelemetry/exporter/internal/otlp/version.properties
+- io/opentelemetry/exporter/internal/version.properties
+- io/opentelemetry/exporter/logging/version.properties
+- io/opentelemetry/exporter/otlp/version.properties
+- io/opentelemetry/exporter/sender/okhttp/internal/version.properties
+- io/opentelemetry/extension/kotlin/version.properties
+- io/opentelemetry/sdk/autoconfigure/spi/version.properties
+- io/opentelemetry/sdk/autoconfigure/version.properties
+- io/opentelemetry/sdk/common/version.properties
+- io/opentelemetry/sdk/extension/incubator/version.properties
+- io/opentelemetry/sdk/logs/version.properties
+- io/opentelemetry/sdk/metrics/version.properties
+- io/opentelemetry/sdk/trace/version.properties
+- io/opentelemetry/sdk/version.properties
+- res/raw-night/commodity_calendar.lottie
+- res/raw/bio_auth_payment_loading_dark.lottie
+- res/raw/bio_auth_payment_loading_light.lottie
+- res/raw/commodity_calendar.lottie
+- res/raw/fno.lottie
+- res/raw/gold.lottie
+- res/raw/loans.lottie
+- res/raw/mds_rive_hero_mf_prime.riv
+- res/raw/mf.lottie
+- res/raw/more.lottie
+- res/raw/pledge_loading_dark.lottie
+- res/raw/pledge_loading_light.lottie
+- res/raw/pledge_sucess_dark.lottie
+- res/raw/pledge_sucess_light.lottie
+- res/raw/stocks.lottie
+- res/raw/upi.lottie

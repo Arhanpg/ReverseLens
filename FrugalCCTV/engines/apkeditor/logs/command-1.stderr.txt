@@ -1,0 +1,36 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCT
+                     = V.apk                                                    
+                  -o = /tmp/reverselens_batch_scratch/FrugalCCTV/engines/apkedit
+                     = or/raw/apkeditor/decoded                                 
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.179 I: [DECOMPILE] Decompiling to xml ...
+00.509 I: [DECOMPILE] Initializing android framework ...
+00.510 I: [DECOMPILE] Loading android framework for version: 35
+00.626 I: [DECOMPILE] Initialized framework: android-35 (15)
+00.659 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.669 I: [DECOMPILE] Validating resource names ...
+00.698 I: [DECOMPILE] All resource names are valid
+00.698 I: [DECOMPILE] Decode: archive-info.json
+00.704 I: [DECOMPILE] Decode: uncompressed-files.json
+00.728 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.779 I: [DECOMPILE] public.xml: com.arhan.frugalcctv -> package_1
+00.796 I: [DECOMPILE] Res files: resources
+01.461 I: [DECOMPILE] Dex files: 9
+05.641 I: [DECOMPILE] Baksmali: v038<16305> classes.dex
+36.937 I: [DECOMPILE] Baksmali: v038<214> classes2.dex
+37.087 I: [DECOMPILE] Baksmali: v038<92> classes3.dex
+37.272 I: [DECOMPILE] Baksmali: v038<29> classes4.dex
+37.324 I: [DECOMPILE] Baksmali: v038<10> classes5.dex
+37.349 I: [DECOMPILE] Baksmali: v038<35> classes6.dex
+37.390 I: [DECOMPILE] Baksmali: v038<4> classes7.dex
+38.316 I: [DECOMPILE] Baksmali: v038<9676> classes8.dex
+50.490 I: [DECOMPILE] Baksmali: v038<6424> classes9.dex
+56.926 I: [DECOMPILE] Extracting root files ...
+57.148 I: [DECOMPILE] Dumping signatures ...
+57.148 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/FrugalCCTV/engines/apkeditor/raw/apkeditor/decoded

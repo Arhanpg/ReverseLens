@@ -1,0 +1,39 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/Airtel_Xstream_Play/input
+                     = /Airtel Xstream Play.apk"                                
+                  -o = /tmp/reverselens_batch_scratch/Airtel_Xstream_Play/engine
+                     = s/apkeditor/raw/apkeditor/decoded                        
+ ______________________________________________________________________________ 
+00.029 I: [DECOMPILE] Loading ...
+00.339 I: [DECOMPILE] Decompiling to xml ...
+00.977 I: [DECOMPILE] Initializing android framework ...
+00.977 I: [DECOMPILE] Loading android framework for version: 36
+01.112 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.157 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.182 I: [DECOMPILE] Validating resource names ...
+01.362 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1, removed specs
+01.362 I: [DECOMPILE] Decode: archive-info.json
+01.371 I: [DECOMPILE] Decode: uncompressed-files.json
+01.406 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.575 I: [DECOMPILE] public.xml: tv.accedo.airtel.wynk -> package_1
+01.662 I: [DECOMPILE] Res files: resources
+04.728 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+04.728 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+05.124 I: [DECOMPILE] Dex files: 10
+07.007 I: [DECOMPILE] Baksmali: v037<9726> classes.dex
+22.828 I: [DECOMPILE] Baksmali: v037<4659> classes2.dex
+30.111 I: [DECOMPILE] Baksmali: v037<7945> classes3.dex
+43.768 I: [DECOMPILE] Baksmali: v037<10332> classes4.dex
+55.323 I: [DECOMPILE] Baksmali: v037<8562> classes5.dex
+01:05.699 I: [DECOMPILE] Baksmali: v037<8179> classes6.dex
+01:15.500 I: [DECOMPILE] Baksmali: v037<9659> classes7.dex
+01:27.515 I: [DECOMPILE] Baksmali: v037<9001> classes8.dex
+01:37.617 I: [DECOMPILE] Baksmali: v037<11606> classes9.dex
+01:50.501 I: [DECOMPILE] Baksmali: v037<159> classes10.dex
+01:50.760 I: [DECOMPILE] Extracting root files ...
+01:50.980 I: [DECOMPILE] Dumping signatures ...
+01:50.981 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Airtel_Xstream_Play/engines/apkeditor/raw/apkeditor/decoded

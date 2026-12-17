@@ -1,0 +1,173 @@
+{
+  "apk_name": "Home.apk",
+  "apk_slug": "Home",
+  "completed": true,
+  "completed_at": "2026-12-16T15:32:43Z",
+  "engines": {
+    "androguard": {
+      "duration_ms": 2427,
+      "exit_code": 0,
+      "observation_count": 341,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 2632255,
+      "retained_bytes": 2601223,
+      "status": "succeeded",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkeditor": {
+      "duration_ms": 74651,
+      "exit_code": 0,
+      "observation_count": 339,
+      "raw_artifact_count": 63878,
+      "raw_output_bytes": 503022088,
+      "retained_bytes": 353118,
+      "status": "succeeded",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkid": {
+      "duration_ms": 10764,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 3172,
+      "retained_bytes": 6585,
+      "status": "succeeded",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkleaks": {
+      "duration_ms": 483841,
+      "exit_code": 0,
+      "observation_count": 8,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 216947,
+      "retained_bytes": 216154,
+      "status": "succeeded",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apktool": {
+      "duration_ms": 9412,
+      "exit_code": 0,
+      "observation_count": 20000,
+      "raw_artifact_count": 63854,
+      "raw_output_bytes": 536469907,
+      "retained_bytes": 9282313,
+      "status": "succeeded",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "blutter": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "Blutter requires a Flutter AOT libapp.so.",
+        "Optional Blutter executable is not provisioned in tooling/blutter."
+      ]
+    },
+    "bundletool": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "No compatibility rule is defined for this engine.",
+        "bundletool supports AAB and APKS inputs, not standalone APK files."
+      ]
+    },
+    "exodus-standalone": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional Exodus Standalone checkout is not provisioned in tooling/exodus-standalone."
+      ]
+    },
+    "ghidra": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "No native ELF shared libraries were found in the APK.",
+        "Optional Ghidra 12.2 distribution is not provisioned in tooling/ghidra."
+      ]
+    },
+    "hermes-dec": {
+      "duration_ms": 0,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 2,
+      "raw_output_bytes": 419,
+      "retained_bytes": 419,
+      "status": "incompatible",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).",
+        "No Hermes HBC bundle magic was found in the APK."
+      ]
+    },
+    "jadx": {
+      "duration_ms": 167463,
+      "exit_code": 3,
+      "observation_count": 20000,
+      "raw_artifact_count": 61914,
+      "raw_output_bytes": 268010770,
+      "retained_bytes": 9595298,
+      "status": "failed",
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).",
+        "Command 1 exited with code 3"
+      ]
+    },
+    "mobsf": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional self-hosted MobSF service (MOBSF_URL/MOBSF_API_KEY) is not configured."
+      ]
+    }
+  },
+  "input_sha256": "29ff5f60a2076985b7f7cddeef158b50141ff38dc798a71047c760588a7edd22",
+  "input_size_bytes": 65399655,
+  "run_id": "run-d43d0a555cde",
+  "runtime_profile": {
+    "abis": [],
+    "classifier_version": "1.0.0",
+    "dex_count": 8,
+    "evidence": [
+      "DEX files:8"
+    ],
+    "flutter_libapp_abis": [],
+    "hermes_bundle_path": null,
+    "hermes_bytecode_version": null,
+    "native_libraries": [],
+    "native_library_count": 0,
+    "runtime_families": [
+      "android-java-kotlin"
+    ],
+    "warnings": [
+      "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+    ]
+  },
+  "schema_version": "1.0.0",
+  "source_origin": "drive-download-20261215T191410Z-1-002.zip",
+  "total_duration_ms": 795334,
+  "total_retained_bytes": 22055110
+}

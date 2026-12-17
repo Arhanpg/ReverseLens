@@ -1,0 +1,752 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="959"
+          android:versionName="1.288.0"
+          android:compileSdkVersion="37"
+          android:compileSdkVersionCodename="17"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.github.android"
+          platformBuildVersionCode="37"
+          platformBuildVersionName="17" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="32"
+            android:targetSdkVersion="37" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.APP_BROWSER" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.speech.RecognitionService" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+  </queries>
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="false" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <permission android:name="com.github.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.github.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <application android:theme="@style/GitHubTheme"
+               android:label="@string/app_name"
+               android:icon="@mipmap/ic_launcher"
+               android:name="com.github.android.GitHubApplication"
+               android:supportsRtl="false"
+               android:extractNativeLibs="false"
+               android:fullBackupContent="@xml/backup_rules"
+               android:usesCleartextTraffic="false"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:dataExtractionRules="@xml/data_extraction_rules"
+               android:localeConfig="@xml/locales_config">
+    <meta-data android:name="firebase_crashlytics_collection_enabled"
+               android:value="false" />
+    <meta-data android:name="asset_statements"
+               android:resource="@string/asset_statements" />
+    <provider android:name="com.github.android.agents.ahp.AHPAttachmentFileProvider"
+              android:exported="false"
+              android:authorities="com.github.android.ahp-attachments"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/ahp_attachment_paths" />
+    </provider>
+    <activity android:theme="@style/GitHubTheme.Starting"
+              android:name="com.github.android.main.MainActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter android:label="@string/menu_option_create_agent_task">
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+      </intent-filter>
+    </activity>
+    <activity android:name="net.openid.appauth.RedirectUriReceiverActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="github" />
+        <data android:host="com.github.android" />
+        <data android:pathPattern="/oauth" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/NoDisplayTheme"
+              android:name="com.github.android.activities.DeepLinkActivity"
+              android:exported="true"
+              android:launchMode="singleInstance">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="github" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:name="com.github.android.DeepLinkAliasActivityApi35"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.github.android.activities.DeepLinkActivity">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="github.com" />
+        <data android:host="*.ghe.com" />
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/mcp/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/mcp" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="true">
+          <data android:pathPattern="/copilot/tasks/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/copilot/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="true">
+          <data android:path="/copilot" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/sessions/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/sessions" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/session/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/session" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/logout/*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/logout" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/signup/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/signup" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/login/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/login" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/join/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/join" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/suspended/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/suspended" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/password_reset/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/password_reset" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/switch_account/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/switch_account" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/account_verifications/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/account_verifications" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/auth/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/auth" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/saml/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/saml" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/enterprises/github/sso" />
+          <data android:queryAdvancedPattern=".+" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/login" />
+          <data android:queryAdvancedPattern=".+" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPattern="/spark/.*" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="false">
+          <data android:path="/spark" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="true">
+          <data android:pathPattern="/.*" />
+        </uri-relative-filter-group>
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.github.android.DeepLinkAliasActivity"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.github.android.activities.DeepLinkActivity">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="github.com" />
+        <data android:host="*.ghe.com" />
+        <data android:pathAdvancedPattern="/[^alsjpm].*" />
+        <data android:pathAdvancedPattern="/l[^o].*" />
+        <data android:pathAdvancedPattern="/lo[^g].*" />
+        <data android:pathAdvancedPattern="/l" />
+        <data android:pathAdvancedPattern="/lo" />
+        <data android:pathAdvancedPattern="/log" />
+        <data android:pathAdvancedPattern="/log[^io].*" />
+        <data android:pathAdvancedPattern="/logi[^n].*" />
+        <data android:pathAdvancedPattern="/login[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/logi" />
+        <data android:pathAdvancedPattern="/logo[^u].*" />
+        <data android:pathAdvancedPattern="/logou[^t].*" />
+        <data android:pathAdvancedPattern="/logout[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/logo" />
+        <data android:pathAdvancedPattern="/logou" />
+        <data android:pathAdvancedPattern="/s[^aeiupw].*" />
+        <data android:pathAdvancedPattern="/se[^s].*" />
+        <data android:pathAdvancedPattern="/ses[^s].*" />
+        <data android:pathAdvancedPattern="/sess[^i].*" />
+        <data android:pathAdvancedPattern="/sessi[^o].*" />
+        <data android:pathAdvancedPattern="/sessio[^n].*" />
+        <data android:pathAdvancedPattern="/session[^s/].*" />
+        <data android:pathAdvancedPattern="/sessions[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/s" />
+        <data android:pathAdvancedPattern="/se" />
+        <data android:pathAdvancedPattern="/sess" />
+        <data android:pathAdvancedPattern="/sessi" />
+        <data android:pathAdvancedPattern="/sessio" />
+        <data android:pathAdvancedPattern="/si[^g].*" />
+        <data android:pathAdvancedPattern="/sig[^n].*" />
+        <data android:pathAdvancedPattern="/sign[^u].*" />
+        <data android:pathAdvancedPattern="/signu[^p].*" />
+        <data android:pathAdvancedPattern="/signup[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/si" />
+        <data android:pathAdvancedPattern="/sig" />
+        <data android:pathAdvancedPattern="/sign" />
+        <data android:pathAdvancedPattern="/signu" />
+        <data android:pathAdvancedPattern="/su[^s].*" />
+        <data android:pathAdvancedPattern="/sus[^p].*" />
+        <data android:pathAdvancedPattern="/susp[^e].*" />
+        <data android:pathAdvancedPattern="/suspe[^n].*" />
+        <data android:pathAdvancedPattern="/suspen[^d].*" />
+        <data android:pathAdvancedPattern="/suspend[^e].*" />
+        <data android:pathAdvancedPattern="/suspende[^d].*" />
+        <data android:pathAdvancedPattern="/suspended[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/su" />
+        <data android:pathAdvancedPattern="/sus" />
+        <data android:pathAdvancedPattern="/susp" />
+        <data android:pathAdvancedPattern="/suspe" />
+        <data android:pathAdvancedPattern="/suspen" />
+        <data android:pathAdvancedPattern="/suspend" />
+        <data android:pathAdvancedPattern="/suspende" />
+        <data android:pathAdvancedPattern="/j[^o].*" />
+        <data android:pathAdvancedPattern="/jo[^i].*" />
+        <data android:pathAdvancedPattern="/joi[^n].*" />
+        <data android:pathAdvancedPattern="/join[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/j" />
+        <data android:pathAdvancedPattern="/jo" />
+        <data android:pathAdvancedPattern="/joi" />
+        <data android:pathAdvancedPattern="/m[^c].*" />
+        <data android:pathAdvancedPattern="/mc[^p].*" />
+        <data android:pathAdvancedPattern="/mcp[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/m" />
+        <data android:pathAdvancedPattern="/mc" />
+        <data android:pathAdvancedPattern="/p[^a].*" />
+        <data android:pathAdvancedPattern="/pa[^s].*" />
+        <data android:pathAdvancedPattern="/pas[^s].*" />
+        <data android:pathAdvancedPattern="/pass[^w].*" />
+        <data android:pathAdvancedPattern="/passw[^o].*" />
+        <data android:pathAdvancedPattern="/passwo[^r].*" />
+        <data android:pathAdvancedPattern="/passwor[^d].*" />
+        <data android:pathAdvancedPattern="/password[^_].*" />
+        <data android:pathAdvancedPattern="/password_[^r].*" />
+        <data android:pathAdvancedPattern="/password_r[^e].*" />
+        <data android:pathAdvancedPattern="/password_re[^s].*" />
+        <data android:pathAdvancedPattern="/password_res[^e].*" />
+        <data android:pathAdvancedPattern="/password_reset[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/p" />
+        <data android:pathAdvancedPattern="/pa" />
+        <data android:pathAdvancedPattern="/pas" />
+        <data android:pathAdvancedPattern="/pass" />
+        <data android:pathAdvancedPattern="/passw" />
+        <data android:pathAdvancedPattern="/passwo" />
+        <data android:pathAdvancedPattern="/passwor" />
+        <data android:pathAdvancedPattern="/password" />
+        <data android:pathAdvancedPattern="/password_" />
+        <data android:pathAdvancedPattern="/password_r" />
+        <data android:pathAdvancedPattern="/password_re" />
+        <data android:pathAdvancedPattern="/password_res" />
+        <data android:pathAdvancedPattern="/password_rese" />
+        <data android:pathAdvancedPattern="/sw[^i].*" />
+        <data android:pathAdvancedPattern="/swi[^t].*" />
+        <data android:pathAdvancedPattern="/swit[^c].*" />
+        <data android:pathAdvancedPattern="/switc[^h].*" />
+        <data android:pathAdvancedPattern="/switch[^_].*" />
+        <data android:pathAdvancedPattern="/switch_[^a].*" />
+        <data android:pathAdvancedPattern="/switch_a[^c].*" />
+        <data android:pathAdvancedPattern="/switch_ac[^c].*" />
+        <data android:pathAdvancedPattern="/switch_acc[^o].*" />
+        <data android:pathAdvancedPattern="/switch_acco[^u].*" />
+        <data android:pathAdvancedPattern="/switch_accou[^n].*" />
+        <data android:pathAdvancedPattern="/switch_accoun[^t].*" />
+        <data android:pathAdvancedPattern="/switch_account[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/sw" />
+        <data android:pathAdvancedPattern="/swi" />
+        <data android:pathAdvancedPattern="/swit" />
+        <data android:pathAdvancedPattern="/switc" />
+        <data android:pathAdvancedPattern="/switch" />
+        <data android:pathAdvancedPattern="/switch_" />
+        <data android:pathAdvancedPattern="/switch_a" />
+        <data android:pathAdvancedPattern="/switch_ac" />
+        <data android:pathAdvancedPattern="/switch_acc" />
+        <data android:pathAdvancedPattern="/switch_acco" />
+        <data android:pathAdvancedPattern="/switch_accou" />
+        <data android:pathAdvancedPattern="/switch_accoun" />
+        <data android:pathAdvancedPattern="/sp[^a].*" />
+        <data android:pathAdvancedPattern="/spa[^r].*" />
+        <data android:pathAdvancedPattern="/spar[^k].*" />
+        <data android:pathAdvancedPattern="/spark[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/sp" />
+        <data android:pathAdvancedPattern="/spa" />
+        <data android:pathAdvancedPattern="/spar" />
+        <data android:pathAdvancedPattern="/a[^uc].*" />
+        <data android:pathAdvancedPattern="/au[^t].*" />
+        <data android:pathAdvancedPattern="/aut[^h].*" />
+        <data android:pathAdvancedPattern="/auth[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/a" />
+        <data android:pathAdvancedPattern="/au" />
+        <data android:pathAdvancedPattern="/aut" />
+        <data android:pathAdvancedPattern="/sa[^m].*" />
+        <data android:pathAdvancedPattern="/sam[^l].*" />
+        <data android:pathAdvancedPattern="/saml[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/sa" />
+        <data android:pathAdvancedPattern="/sam" />
+        <data android:pathAdvancedPattern="/ac[^c].*" />
+        <data android:pathAdvancedPattern="/acc[^o].*" />
+        <data android:pathAdvancedPattern="/accou[^n].*" />
+        <data android:pathAdvancedPattern="/accoun[^t].*" />
+        <data android:pathAdvancedPattern="/account[^_].*" />
+        <data android:pathAdvancedPattern="/account_[^v].*" />
+        <data android:pathAdvancedPattern="/account_v[^e].*" />
+        <data android:pathAdvancedPattern="/account_ve[^r].*" />
+        <data android:pathAdvancedPattern="/account_ver[^i].*" />
+        <data android:pathAdvancedPattern="/account_veri[^f].*" />
+        <data android:pathAdvancedPattern="/account_verif[^i].*" />
+        <data android:pathAdvancedPattern="/account_verifi[^c].*" />
+        <data android:pathAdvancedPattern="/account_verific[^a].*" />
+        <data android:pathAdvancedPattern="/account_verifica[^t].*" />
+        <data android:pathAdvancedPattern="/account_verificat[^i].*" />
+        <data android:pathAdvancedPattern="/account_verificati[^o].*" />
+        <data android:pathAdvancedPattern="/account_verificatio[^n].*" />
+        <data android:pathAdvancedPattern="/account_verification[^s].*" />
+        <data android:pathAdvancedPattern="/account_verifications[a-zA-Z0-9\-\_].*" />
+        <data android:pathAdvancedPattern="/ac" />
+        <data android:pathAdvancedPattern="/acc" />
+        <data android:pathAdvancedPattern="/acco" />
+        <data android:pathAdvancedPattern="/accou" />
+        <data android:pathAdvancedPattern="/accoun" />
+        <data android:pathAdvancedPattern="/account_" />
+        <data android:pathAdvancedPattern="/account_v" />
+        <data android:pathAdvancedPattern="/account_ve" />
+        <data android:pathAdvancedPattern="/account_ver" />
+        <data android:pathAdvancedPattern="/account_veri" />
+        <data android:pathAdvancedPattern="/account_verif" />
+        <data android:pathAdvancedPattern="/account_verifi" />
+        <data android:pathAdvancedPattern="/account_verific" />
+        <data android:pathAdvancedPattern="/account_verifica" />
+        <data android:pathAdvancedPattern="/account_verificat" />
+        <data android:pathAdvancedPattern="/account_verificati" />
+        <data android:pathAdvancedPattern="/account_verificatio" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.github.android.activities.InternalDeepLinkActivity"
+                    android:exported="false"
+                    android:targetActivity="com.github.android.activities.DeepLinkActivity" />
+    <activity android:theme="@style/TransparentSystemBarsTheme"
+              android:name="com.github.android.auth.SimplifiedLoginActivity" />
+    <activity android:theme="@style/TransparentActivity"
+              android:name="com.github.android.auth.ReLoginActivity" />
+    <activity android:name="com.github.android.fileschanged.delete.DeleteFileActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.fileschanged.RefComparisonFilesChangedActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.fileeditor.FileEditorActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.settings.SettingsActivity" />
+    <activity android:name="com.github.android.settings.SettingsNotificationsActivity" />
+    <activity android:name="com.github.android.settings.SettingsNotificationSchedulesActivity" />
+    <activity android:name="com.github.android.settings.featurepreview.SettingsFeaturePreviewActivity" />
+    <activity android:name="com.github.android.settings.privacy.PrivacyAnalyticsActivity" />
+    <activity android:name="com.github.android.createissue.CreateIssueComposeActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.activities.WebViewActivity" />
+    <activity android:name="com.github.android.checks.ChecksActivity" />
+    <activity android:name="com.github.android.activities.CreateIssueRepoSearchActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.templates.IssueTemplatesActivity" />
+    <activity android:name="com.github.android.settings.codeoptions.CodeOptionsActivity" />
+    <activity android:name="com.github.android.settings.copilot.CopilotChatSettingsActivity" />
+    <activity android:name="com.github.android.settings.copilot.debug.CopilotPermissionsOverrideActivity" />
+    <activity android:name="com.github.android.settings.developersetting.mockedresponse.MockedResponseSettingActivity" />
+    <activity android:name="com.github.android.agesignals.debug.AgeSignalsDebugActivity" />
+    <activity android:name="com.github.android.main.GenericRouteHostActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.github.android.accounts.UserAccountsActivity" />
+    <activity android:name="com.github.android.deploymentreview.DeploymentReviewActivity" />
+    <activity android:name="com.github.android.starredreposandlists.createoreditlist.CreateNewListActivity" />
+    <activity android:name="com.github.android.widget.contribution.ContributionWidgetSettingsActivity"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.github.android.widget.pullrequests.PullRequestsWidgetSettingsActivity"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.github.android.widget.agenttasks.AgentTasksWidgetSettingsActivity"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.github.android.widget.shortcuts.ShortcutWidgetSettingsActivity"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.github.android.activities.ShareImageActivity"
+              android:exported="true">
+      <intent-filter android:label="@string/menu_option_create_issue">
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="image/gif" />
+        <data android:mimeType="image/png" />
+        <data android:mimeType="image/jpeg" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TransparentActivity"
+              android:name="com.github.android.twofactor.TwoFactorActivity" />
+    <activity android:theme="@style/TransparentSystemBarsTheme"
+              android:name="com.github.android.achievements.UserAchievementsActivity" />
+    <activity android:theme="@style/TransparentSystemBarsTheme"
+              android:name="com.github.android.settings.copilot.paywall.CopilotLicensePaywallActivity" />
+    <activity android:name="com.github.android.settings.applock.settings.AppLockSettingsActivity" />
+    <activity android:name="com.github.android.settings.applock.AppLockActivity"
+              android:launchMode="singleTask" />
+    <activity android:name="com.github.android.settings.copilot.managesubscription.CopilotManageSubscriptionActivity" />
+    <service android:name="com.github.service.auth.AuthenticatorService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.accounts.AccountAuthenticator" />
+      </intent-filter>
+      <meta-data android:name="android.accounts.AccountAuthenticator"
+                 android:resource="@xml/authenticator" />
+    </service>
+    <service android:name="com.github.android.pushnotifications.PushNotificationsService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.github.android.pushnotifications.DisableLiveUpdatesReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.github.android.action.DISABLE_LIVE_UPDATES" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="autoStoreLocales"
+                 android:value="true" />
+    </service>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon"
+               android:resource="@drawable/ic_github_mark" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color"
+               android:resource="@color/notificationColor" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.github.android.androidx-startup">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="okhttp3.internal.platform.PlatformInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.apollographql.apollo.cache.normalized.sql.ApolloInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <receiver android:name="com.github.android.widget.contribution.ContributionGlanceWidgetReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/contributions_widget_metadata" />
+    </receiver>
+    <activity android:name="com.github.developersettings.DeveloperSettingsActivity" />
+    <activity android:name="com.github.testingsettings.TestingSettingsActivity" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent.NoTitleBar"
+              android:name="net.openid.appauth.AuthorizationManagementActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="8.3.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.Play.AgeSignals.Transparent"
+              android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="false"
+             android:exported="false" />
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.github.android.firebaseinitprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"
+              android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+              android:launchMode="singleInstance"
+              android:noHistory="true" />
+    <receiver android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+             android:permission="android.permission.BIND_REMOTEVIEWS"
+             android:exported="true" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <service android:name="androidx.core.widget.RemoteViewsCompatService"
+             android:permission="android.permission.BIND_REMOTEVIEWS" />
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <service android:name="es.voghdev.pdfviewpager.library.service.CopyAssetService"
+             android:exported="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="4" />
+  </application>
+</manifest>

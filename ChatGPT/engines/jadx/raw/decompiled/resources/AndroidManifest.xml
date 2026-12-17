@@ -1,0 +1,1699 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2633521"
+    android:versionName="1.2026.335"
+    android:compileSdkVersion="37"
+    android:compileSdkVersionCodename="17"
+    android:requiredSplitTypes="base__abi,base__density"
+    android:splitTypes=""
+    package="com.openai.chatgpt"
+    platformBuildVersionCode="37"
+    platformBuildVersionName="17">
+    <uses-sdk
+        android:minSdkVersion="32"
+        android:targetSdkVersion="37"/>
+    <queries>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.settings.VIEW_ADVANCED_POWER_USAGE_DETAIL"/>
+            <data android:scheme="package"/>
+        </intent>
+        <package android:name="com.spotify.music"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.APP_CALENDAR"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.APP_CONTACTS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="mailto"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="smsto"/>
+        </intent>
+        <intent>
+            <action android:name="android.settings.VOICE_INPUT_SETTINGS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <data
+                android:mimeType="*/*"
+                android:scheme="content"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+            <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+        </intent>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <package android:name="com.onepassword.android"/>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="chatgpt"/>
+        </intent>
+        <intent>
+            <action android:name="com.whatsapp.intent.action.ENABLE_STICKER_PACK"/>
+        </intent>
+        <package android:name="com.google.android.gm"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="http"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <package android:name="com.google.android.contacts"/>
+        <package android:name="com.google.android.youtube"/>
+        <package android:name="com.linkedin.android"/>
+        <package android:name="com.ubercab"/>
+        <package android:name="com.waymo.carapp"/>
+        <package android:name="me.lyft.android"/>
+        <intent>
+            <action android:name="android.intent.action.SET_ALARM"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SHOW_ALARMS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SET_TIMER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.CREATE_REMINDER"/>
+        </intent>
+        <provider android:authorities="com.android.calendar"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <package android:name="com.google.android.apps.messaging"/>
+        <package android:name="com.samsung.android.messaging"/>
+        <package android:name="com.android.mms"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.instagram.lite"/>
+        <package android:name="com.facebook.orca"/>
+        <package android:name="com.facebook.mlite"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+        <package android:name="org.telegram.messenger"/>
+        <package android:name="org.thunderdog.challegram"/>
+        <package android:name="org.thoughtcrime.securesms"/>
+        <package android:name="com.kakao.talk"/>
+        <package android:name="com.viber.voip"/>
+        <package android:name="com.zing.zalo"/>
+        <package android:name="com.tencent.mm"/>
+        <package android:name="jp.naver.line.android"/>
+        <package android:name="com.snapchat.android"/>
+        <package android:name="com.google.android.gm.lite"/>
+        <package android:name="com.microsoft.office.outlook"/>
+        <package android:name="com.samsung.android.email.provider"/>
+        <package android:name="com.yahoo.mobile.client.android.mail"/>
+        <package android:name="com.zhiliaoapp.musically"/>
+        <package android:name="com.ss.android.ugc.trill"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.google.android.gms"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.settings.NOTIFICATION_LISTENER_DETAIL_SETTINGS"/>
+        </intent>
+        <intent>
+            <action android:name="android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:scheme="tel"/>
+        </intent>
+        <intent>
+            <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+        </intent>
+        <package android:name="com.heytap.market"/>
+        <package android:name="com.oppo.market"/>
+        <provider android:authorities="com.heytap.market.ExpTrackProvider"/>
+        <provider android:authorities="com.vivo.attribution.provider"/>
+        <package android:name="com.android.chrome"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.READ_ASSIST_STRUCTURE_SCREEN_CONTENT"/>
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS"
+        android:minSdkVersion="33"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.health.READ_HEALTH_DATA_HISTORY"/>
+    <uses-permission android:name="android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND"/>
+    <uses-permission android:name="android.permission.health.READ_WEIGHT"/>
+    <uses-permission android:name="android.permission.health.READ_HEIGHT"/>
+    <uses-permission android:name="android.permission.health.READ_BODY_FAT"/>
+    <uses-permission android:name="android.permission.health.READ_BODY_WATER_MASS"/>
+    <uses-permission android:name="android.permission.health.READ_BONE_MASS"/>
+    <uses-permission android:name="android.permission.health.READ_LEAN_BODY_MASS"/>
+    <uses-permission android:name="android.permission.health.READ_BASAL_METABOLIC_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_BLOOD_GLUCOSE"/>
+    <uses-permission android:name="android.permission.health.READ_BLOOD_PRESSURE"/>
+    <uses-permission android:name="android.permission.health.READ_BODY_TEMPERATURE"/>
+    <uses-permission android:name="android.permission.health.READ_OXYGEN_SATURATION"/>
+    <uses-permission android:name="android.permission.health.READ_RESTING_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_RESPIRATORY_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE_VARIABILITY"/>
+    <uses-permission android:name="android.permission.health.READ_VO2_MAX"/>
+    <uses-permission android:name="android.permission.health.READ_ACTIVE_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.READ_TOTAL_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.READ_DISTANCE"/>
+    <uses-permission android:name="android.permission.health.READ_ELEVATION_GAINED"/>
+    <uses-permission android:name="android.permission.health.READ_FLOORS_CLIMBED"/>
+    <uses-permission android:name="android.permission.health.READ_STEPS"/>
+    <uses-permission android:name="android.permission.health.READ_WHEELCHAIR_PUSHES"/>
+    <uses-permission android:name="android.permission.health.READ_ACTIVITY_INTENSITY"/>
+    <uses-permission android:name="android.permission.health.READ_NUTRITION"/>
+    <uses-permission android:name="android.permission.health.READ_HYDRATION"/>
+    <uses-permission android:name="android.permission.health.READ_ALCOHOL_CONSUMPTION"/>
+    <uses-permission android:name="android.permission.health.READ_BASAL_BODY_TEMPERATURE"/>
+    <uses-permission android:name="android.permission.health.READ_CERVICAL_MUCUS"/>
+    <uses-permission android:name="android.permission.health.READ_INTERMENSTRUAL_BLEEDING"/>
+    <uses-permission android:name="android.permission.health.READ_MENSTRUAL_CYCLE_PHASE"/>
+    <uses-permission android:name="android.permission.health.READ_MENSTRUATION"/>
+    <uses-permission android:name="android.permission.health.READ_OVULATION_TEST"/>
+    <uses-permission android:name="android.permission.health.READ_SEXUAL_ACTIVITY"/>
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_POWER"/>
+    <uses-permission android:name="android.permission.health.READ_SPEED"/>
+    <uses-permission android:name="android.permission.health.READ_EXERCISE"/>
+    <uses-permission android:name="android.permission.health.READ_SKIN_TEMPERATURE"/>
+    <uses-permission android:name="android.permission.health.READ_SLEEP"/>
+    <uses-permission android:name="android.permission.health.READ_MINDFULNESS"/>
+    <uses-permission android:name="android.permission.health.READ_PLANNED_EXERCISE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false"/>
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL"/>
+    <uses-feature
+        android:name="android.hardware.screen.portrait"
+        android:required="false"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature
+        android:glEsVersion="0x30000"
+        android:required="true"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission
+        android:name="com.openai.chatgpt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.openai.chatgpt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <application
+        android:theme="@style/Theme.App"
+        android:label="@string/ed"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.openai.chatgpt.app.MainApplication"
+        android:allowBackup="false"
+        android:largeHeap="@bool/large_heap_enabled"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:resizeableActivity="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:appComponentFactory="papa.PerfAppComponentFactory"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:localeConfig="@xml/_generated_res_locale_config"
+        android:enableOnBackInvokedCallback="true">
+        <meta-data
+            android:name="com.openai.play_features"
+            android:value="orbit,maltese,office"/>
+        <service
+            android:name="androidx.browser.customtabs.PostMessageService"
+            android:exported="true"/>
+        <meta-data
+            android:name="asset_statements"
+            android:resource="@string/ce5"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.androidx-startup">
+            <meta-data
+                android:name="io.bitdrift.capture.ContextHolder"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="okhttp3.internal.platform.PlatformInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true"/>
+        </service>
+        <activity
+            android:theme="@style/Theme.App.Starting"
+            android:name="com.openai.chatgpt.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="layoutDirection|smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard|locale"
+            android:windowSoftInputMode="adjustResize"
+            android:allowEmbedded="true">
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="text/*"/>
+                <data android:mimeType="application/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="text/*"/>
+                <data android:mimeType="application/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:label="@string/ed"
+            android:name="com.openai.chatgpt.ImageEditActivity"
+            android:exported="true"
+            android:targetActivity="com.openai.chatgpt.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:mimeType="image/*"
+                    android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:mimeType="image/*"
+                    android:scheme="file"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:label="@string/_2365_res_0x7f132542"
+            android:name="com.openai.chatgpt.TextProcessorActivity"
+            android:exported="true"
+            android:targetActivity="com.openai.chatgpt.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.PROCESS_TEXT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name="com.openai.feature.notification.NotificationTapActivity"
+            android:exported="false"
+            android:targetActivity="com.openai.chatgpt.MainActivity"/>
+        <activity
+            android:theme="@style/Theme.App.LinkedElicitation"
+            android:name="com.openai.chatgpt.LinkedElicitationActivity"
+            android:exported="false"
+            android:taskAffinity="com.openai.chatgpt.elicitation"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:autoRemoveFromRecents="true"/>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.chatgpt.ChatGptDeeplinkActivity"
+            android:exported="true"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="chatgpt.com"
+                    android:path="/qr-login"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="com.openai.chat"/>
+                <data android:host="auth"/>
+                <data android:pathPattern="/logout"/>
+                <data android:pathPattern="/ext_callback"/>
+                <data android:pathPattern="/email_verification"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="com.openai.chat"
+                    android:host="codex"
+                    android:path="/open"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="codex"
+                    android:host="threads"
+                    android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="platform.openai.com"/>
+                <data android:pathPattern="/auth/logout"/>
+                <data android:pathPattern="/auth/ext_callback"/>
+                <data android:pathPattern="/auth/email_verification"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="link.openai.com"/>
+                <data android:pathPrefix="/A"/>
+                <data android:pathPrefix="/B"/>
+                <data android:pathPrefix="/E"/>
+                <data android:pathPrefix="/F"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="click.openai.com"/>
+                <data android:pathPrefix="/uni/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="u.email.openai.com"/>
+                <data android:pathPrefix="/uni/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="chatgpt.com"
+                    android:path="/wallet/bank/callback"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="s.openai.com"/>
+                <data android:pathPrefix="/uni/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="r.openai.com"/>
+                <data android:pathPrefix="/uni/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="app.chatgpt.com"/>
+                <data android:pathPrefix="/space/"/>
+                <data android:pathPrefix="/spaces/"/>
+                <data android:pathPrefix="/app/spaces/"/>
+                <data android:pathPrefix="/presentation/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="chatgpt.com"/>
+                <data android:host="chatgpt-staging.com"/>
+                <data android:path="/onepassword/callback"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="chatgpt.com"
+                    android:pathPrefix="/b/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="chatgpt.com"/>
+                <data android:path="/health"/>
+                <data android:path="/health/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="chat.openai.com"/>
+                <data android:host="chatgpt.com"/>
+                <data android:host="chat.com"/>
+                <data android:host="www.chat.com"/>
+                <data android:host="www.chatgpt.com"/>
+                <data android:host="tt.chatgpt.com"/>
+                <data android:pathPrefix="/gg/v/"/>
+                <data android:pathPrefix="/m/"/>
+                <data android:path="/"/>
+                <data android:path="/voice"/>
+                <data android:path="/voice/"/>
+                <data android:path="/tooltip"/>
+                <data android:path="/tooltip/"/>
+                <data android:pathPattern="/.*/voice"/>
+                <data android:pathPattern="/.*/voice/"/>
+                <data android:path="/app"/>
+                <data android:pathPrefix="/app/"/>
+                <data android:path="/cairn/m/invite"/>
+                <data android:path="/dots"/>
+                <data android:path="/dots/"/>
+                <data android:path="/dots/approve"/>
+                <data android:path="/elicitation"/>
+                <data android:path="/o/approve"/>
+                <data android:path="/browser/handoff"/>
+                <data android:path="/open-app"/>
+                <data android:pathPrefix="/share/"/>
+                <data android:pathPrefix="/share/e/"/>
+                <data android:pathPrefix="/maps/lbe1_"/>
+                <data android:pathPrefix="/products/"/>
+                <data android:pathPrefix="/c/"/>
+                <data android:pathPrefix="/uc/"/>
+                <data android:path="/c"/>
+                <data android:path="/codex"/>
+                <data android:path="/codex/pair"/>
+                <data android:path="/codex/remote-next"/>
+                <data android:pathPrefix="/codex/remote/thread/"/>
+                <data android:pathPrefix="/c2/"/>
+                <data android:pathPrefix="/subscription"/>
+                <data android:pathPrefix="/up/"/>
+                <data android:pathPrefix="/g/"/>
+                <data android:pathPrefix="/s/c_"/>
+                <data android:pathPrefix="/s/i_"/>
+                <data android:pathPrefix="/s/m_"/>
+                <data android:pathPrefix="/s/p_"/>
+                <data android:pathPrefix="/s/t_"/>
+                <data android:pathPrefix="/s/w_"/>
+                <data android:pathPrefix="/aip/"/>
+                <data android:path="/finances"/>
+                <data android:pathPrefix="/image-gen"/>
+                <data android:pathPrefix="/images"/>
+                <data android:pathPrefix="/ask/images/"/>
+                <data android:pathPrefix="/space/"/>
+                <data android:pathPrefix="/spaces/"/>
+                <data android:pathPrefix="/app/spaces/"/>
+                <data android:pathPrefix="/presentation/"/>
+                <data android:path="/library"/>
+                <data android:pathPrefix="/library/"/>
+                <data android:path="/stickers"/>
+                <data android:path="/stickers/"/>
+                <data android:path="/sketch"/>
+                <data android:path="/sketch/"/>
+                <data android:pathPrefix="/apps"/>
+                <data android:path="/plugins"/>
+                <data android:path="/plugins/"/>
+                <data android:pathPrefix="/skills/"/>
+                <data android:pathPrefix="/plugins/"/>
+                <data android:path="/discovery-hub"/>
+                <data android:path="/discovery-hub/"/>
+                <data android:path="/shopping"/>
+                <data android:path="/shopping/"/>
+                <data android:path="/football"/>
+                <data android:path="/football/"/>
+                <data android:path="/scheduled"/>
+                <data android:path="/scheduled/"/>
+                <data android:pathPrefix="/scheduled/automation/"/>
+                <data android:path="/tasks"/>
+                <data android:path="/tasks/"/>
+                <data android:path="/task_onboarding"/>
+                <data android:path="/task_onboarding/"/>
+                <data android:pathPrefix="/conversation/oauth_redirect"/>
+                <data android:pathPrefix="/settings"/>
+                <data android:pathPrefix="/trusted-contact/nominee"/>
+                <data android:pathPrefix="/trusted-contact/alert"/>
+                <data android:pathPrefix="/trusted-contact/unlinked"/>
+                <data android:pathPrefix="/data-controls"/>
+                <data android:pathPrefix="/auth-challenge"/>
+                <data android:pathPrefix="/feature-interstitial"/>
+                <data android:pathPrefix="/announcements"/>
+                <data android:pathPrefix="/parentalcontrols"/>
+                <data android:pathPrefix="/u18-graduation/teen-unlink"/>
+                <data android:pathPrefix="/u18-graduation/no-parent"/>
+                <data android:pathPrefix="/cfc-verification"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="chat.openai.com"/>
+                <data android:host="chatgpt.com"/>
+                <data android:host="chat.com"/>
+                <data android:host="www.chat.com"/>
+                <data android:host="www.chatgpt.com"/>
+                <data android:host="tt.chatgpt.com"/>
+                <data android:pathPrefix="/start/"/>
+                <data android:path="/college-plan"/>
+                <data android:path="/college-plan/"/>
+                <data android:pathPrefix="/college-plan/schools/"/>
+                <data android:pathPrefix="/s/task_"/>
+                <data android:pathPrefix="/s/shareauto_"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="chatgpt.com"
+                    android:pathPrefix="/college-plan/share/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="chatgpt"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:label="@string/ed"
+            android:name="com.openai.chatgpt.FilePreviewActivity"
+            android:exported="true"
+            android:targetActivity="com.openai.chatgpt.ChatGptDeeplinkActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:mimeType="image/*"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="text/*"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/json"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/ld+json"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/xml"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/javascript"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/x-javascript"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/x-sh"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/x-httpd-php"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/x-yaml"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/yaml"
+                    android:scheme="content"/>
+                <data
+                    android:mimeType="application/pdf"
+                    android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data
+                    android:mimeType="image/*"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="text/*"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/json"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/ld+json"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/xml"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/javascript"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/x-javascript"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/x-sh"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/x-httpd-php"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/x-yaml"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/yaml"
+                    android:scheme="file"/>
+                <data
+                    android:mimeType="application/pdf"
+                    android:scheme="file"/>
+            </intent-filter>
+        </activity-alias>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.feature.assistant.impl.AssistantProxyActivity"
+            android:enabled="@bool/assistant_enabled"
+            android:exported="true"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:label="@string/ed"
+            android:name="com.openai.feature.assistant.impl.AssistantVoiceInteractionService"
+            android:permission="android.permission.BIND_VOICE_INTERACTION"
+            android:enabled="@bool/assistant_enabled"
+            android:exported="true">
+            <meta-data
+                android:name="android.voice_interaction"
+                android:resource="@xml/assistant_interaction_service"/>
+            <intent-filter>
+                <action android:name="android.service.voice.VoiceInteractionService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:label="@string/ed"
+            android:name="com.openai.feature.assistant.impl.AssistantVoiceInteractionSessionService"
+            android:permission="android.permission.BIND_VOICE_INTERACTION"
+            android:enabled="@bool/assistant_enabled"/>
+        <service
+            android:name="com.openai.feature.conversations.impl.coordinator.ConversationStreamingService"
+            android:exported="false"/>
+        <service
+            android:name="com.openai.feature.conversations.impl.notifications.WorkReasoningNotificationForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+        <activity
+            android:theme="@style/Theme.App"
+            android:name="com.openai.feature.dots.customize.ui.WalletVgsCardScanActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity
+            android:theme="@style/Theme.App"
+            android:name="com.openai.feature.dots.voice.ui.DotsVoiceCallActivity"
+            android:exported="false"
+            android:taskAffinity="com.openai.chatgpt.orbitvoice"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"/>
+        <activity-alias
+            android:name="com.openai.feature.orbit.voice.ui.OrbitVoiceCallActivity"
+            android:exported="false"
+            android:targetActivity="com.openai.feature.dots.voice.ui.DotsVoiceCallActivity"/>
+        <meta-data
+            android:name="android.content.APP_RESTRICTIONS"
+            android:resource="@xml/app_restrictions"/>
+        <meta-data
+            android:name="android.credentials.DYNAMIC_ASSET_LINKS"
+            android:resource="@string/ce5"/>
+        <receiver
+            android:name="com.openai.apps.appbase.app.managedconfig.ManagedConfigurationsChangedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_RESTRICTIONS_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.openai.apps.appbase.app.startup.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <meta-data
+            android:name="com.google.android.gms.wallet.api.enabled"
+            android:value="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.openai.feature.assistant.impl.AssistantUnlockActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="com.openai.feature.assistant.REQUEST_UNLOCK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.VOICE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.openai.feature.assistant.impl.ActivityResultProxyActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"/>
+        <activity
+            android:name="com.openai.feature.assistant.impl.DefaultAssistantGuideActivity"
+            android:exported="false"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <layout
+                android:minWidth="264dp"
+                android:minHeight="114dp"/>
+        </activity>
+        <receiver
+            android:name="com.openai.feature.calpico.impl.notification.CalpicoNotificationBroadcastReceiver"
+            android:exported="false"/>
+        <receiver
+            android:label="@string/_1aa0_res_0x7f131be2"
+            android:name="com.openai.feature.codexremote.impl.widget.CodexRemoteWidgetReceiver"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/codex_remote_widget_info"/>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.feature.codexremote.impl.widget.CodexRemoteWidgetActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
+            android:enabled="@bool/health_connect_supported"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.feature.health.impl.HealthConnectRationaleActivity"
+            android:enabled="@bool/health_connect_supported"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:name="com.openai.feature.health.impl.HealthConnectPermissionUsageActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE"
+            android:enabled="@bool/health_connect_permission_usage_supported"
+            android:exported="true"
+            android:targetActivity="com.openai.feature.health.impl.HealthConnectRationaleActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <service
+            android:name="com.openai.feature.messages.impl.audio.ReadAloudPlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback"/>
+        <receiver
+            android:name="com.openai.feature.messages.impl.audio.ReadAloudPauseReceiver"
+            android:exported="false"/>
+        <receiver
+            android:name="com.openai.feature.shortcut.impl.PinnedShortcutReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.App.SitesShare"
+            android:name="com.openai.feature.sites.impl.SitesShareActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="adjustResize"/>
+        <service
+            android:label="@string/ed"
+            android:icon="@drawable/design_logo_assistant"
+            android:name="com.openai.feature.voice.impl.quicktile.QuickTileService"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/Theme.VoiceAssistant"
+            android:name="com.openai.voice.assistant.AssistantActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <receiver
+            android:label="@string/_1a8d_res_0x7f131bcf"
+            android:name="com.openai.feature.remotenext.entry.RemoteNextWidgetReceiver"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/remote_next_widget_info"/>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.feature.remotenext.entry.RemoteNextWidgetActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.App"
+            android:name="com.openai.feature.codex.CodexRemoteBubbleActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="adjustResize"
+            android:allowEmbedded="true"
+            android:resizeableActivity="true"/>
+        <service
+            android:name="com.openai.feature.codex.CodexRemoteSessionForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+        <service
+            android:name="com.openai.feature.codex.voice.AgentVoiceForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|phoneCall"/>
+        <provider
+            android:name="com.openai.feature.imagedetail.impl.whatsapp.WhatsAppStickerContentProvider"
+            android:readPermission="com.whatsapp.sticker.READ"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.openai.chatgpt.stickers"/>
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="ocr,face,barcode"/>
+        <service
+            android:name="com.openai.localfunctions.impl.DeviceNotificationListener"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.openai.voice.webrtc.VoiceModeForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|mediaProjection"/>
+        <receiver
+            android:name="com.openai.feature.notification.impl.NotificationBroadcastReceiver"
+            android:exported="false"/>
+        <receiver
+            android:name="com.openai.feature.notification.impl.AppUpdateReceiver"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.openai.feature.notification.impl.NotificationService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.openai.feature.onboarding.impl.otp.OtpDeepLinkActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="chatgpt.com"/>
+                <data android:pathPrefix="/verification-code"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.Onboarding.Trampoline"
+            android:name="com.openai.feature.onboarding.impl.next.deeplink.ContinueRegistrationActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="chatgpt.com"/>
+                <data android:pathPrefix="/continue-registration"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.openai.files.ChatFileProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.files"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+        <receiver
+            android:name="com.openai.feature.widget.WidgetReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/chatgpt_widget_info"/>
+        </receiver>
+        <receiver
+            android:name="com.openai.feature.widget.WidgetInstallBroadcastReceiver"
+            android:exported="true"/>
+        <meta-data
+            android:name="io.sentry.auto-init"
+            android:value="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.openai.feature.auth.impl.web.WebAuthenticationActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:name="com.openai.feature.auth.impl.web.WebRedirectActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="com.openai.chatgpt"/>
+                <data android:host="auth0.openai.com"/>
+                <data android:host="auth0-dev.openai.com"/>
+                <data android:host="auth.openai.com"/>
+                <data android:host="auth.api.openai.org"/>
+                <data android:pathPrefix="/android/com.openai.chatgpt/callback"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.openai.draw.GlyphsFileProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.glyphs"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/filepaths"/>
+        </provider>
+        <activity android:name="com.verygoodsecurity.vgscollect.app.FilePickerActivity"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.PaymentSheetActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.PaymentOptionsActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.customersheet.CustomerSheetActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.addresselement.AddressElementActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.addresselement.AutocompleteActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.paymentdatacollection.bacs.BacsMandateConfirmationActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.paymentdatacollection.polling.PollingActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.ui.SepaMandateActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePayLauncherDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.ExternalPaymentMethodProxyActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePayLauncherDefaultTheme"
+            android:name="com.stripe.android.paymentelement.confirmation.cpms.CustomPaymentMethodProxyActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentsheet.paymentdatacollection.cvcrecollection.CvcRecollectionActivity"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:name="com.stripe.android.paymentelement.embedded.sheet.EmbeddedSheetActivity"/>
+        <activity
+            android:theme="@style/StripePaymentSheetTapToAddTheme"
+            android:name="com.stripe.android.common.nfcscan.NfcScanningActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetTapToAddTheme"
+            android:name="com.stripe.android.common.taptoadd.TapToAddActivity"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.attestation.AttestationActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetDefaultTheme"
+            android:label="@string/_2160_res_0x7f1322fc"
+            android:name="com.stripe.android.link.LinkActivity"
+            android:exported="false"
+            android:autoRemoveFromRecents="true"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.link.LinkForegroundActivity"
+            android:launchMode="singleTop"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:autoRemoveFromRecents="true"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.link.LinkRedirectHandlerActivity"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:autoRemoveFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="link-popup"
+                    android:host="complete"
+                    android:path="/com.openai.chatgpt"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StripeDefaultTheme"
+            android:name="com.stripe.android.view.PaymentAuthWebViewActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.view.PaymentRelayActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.payments.StripeBrowserLauncherActivity"
+            android:exported="false"
+            android:launchMode="singleTask"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.payments.StripeBrowserProxyReturnActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="stripesdk"
+                    android:host="payment_return_url"
+                    android:path="/com.openai.chatgpt"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Stripe3dsTransactionTheme"
+            android:name="com.stripe.android.payments.core.authentication.threeds2.Stripe3ds2TransactionActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeGooglePayDefaultTheme"
+            android:name="com.stripe.android.googlepaylauncher.GooglePayLauncherActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeGooglePayDefaultTheme"
+            android:name="com.stripe.android.googlepaylauncher.GooglePayPaymentMethodLauncherActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePayLauncherDefaultTheme"
+            android:name="com.stripe.android.payments.paymentlauncher.PaymentLauncherConfirmationActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.payments.bankaccount.ui.CollectBankAccountActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.challenge.passive.PassiveChallengeActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripeTransparentTheme"
+            android:name="com.stripe.android.challenge.passive.warmer.activity.PassiveChallengeWarmerActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/StripePaymentSheetBaseTheme"
+            android:name="com.stripe.android.challenge.confirmation.IntentConfirmationChallengeActivity"
+            android:exported="false"/>
+        <service
+            android:name="com.stripe.android.googlepaylauncher.callback.StripeGooglePayPaymentDataCallbacksService"
+            android:permission="com.google.android.gms.permission.BIND_PAYMENTS_CALLBACK_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wallet.callback.PAYMENT_DATA_CALLBACKS"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/Persona.Inquiry.Theme"
+            android:name="com.withpersona.sdk2.inquiry.internal.InquiryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <provider
+            android:name="com.withpersona.sdk2.inquiry.DocumentFileProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.persona.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/pi2_file_paths"/>
+        </provider>
+        <activity
+            android:theme="@style/Stripe3DS2Theme"
+            android:name="com.stripe.android.stripe3ds2.views.ChallengeActivity"
+            android:exported="false"
+            android:configChanges="screenSize|orientation"/>
+        <service
+            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+            android:enabled="true"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity
+            android:theme="@style/Theme.Hidden"
+            android:name="androidx.credentials.playservices.controllers.identityauth.HiddenActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden"
+            android:fitsSystemWindows="true"/>
+        <activity
+            android:theme="@style/Theme.Hidden"
+            android:name="androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden"
+            android:fitsSystemWindows="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <provider
+            android:name="com.plaid.internal.webview.PlaidFileProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.com.plaid.internal.webview.PlaidFileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/plaid_file_paths"/>
+        </provider>
+        <activity
+            android:theme="@style/Plaid.Link.Theme"
+            android:name="com.plaid.internal.link.LinkActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:configChanges="fontScale|layoutDirection|smallestScreenSize|screenSize|orientation|keyboardHidden|locale"
+            android:windowSoftInputMode="adjustPan"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.plaid.internal.redirect.LinkRedirectActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:autoRemoveFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="plaid"
+                    android:host="redirect"/>
+                <data
+                    android:scheme="plaid"
+                    android:host="resume"/>
+            </intent-filter>
+        </activity>
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.valdi.clipboard"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/valdi_clipboard_paths"/>
+        </provider>
+        <activity
+            android:name="com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="stripe"
+                    android:host="financial-connections-lite"
+                    android:pathPrefix="/com.openai.chatgpt/auth_redirect"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StripeBottomSheetActivityTheme"
+            android:name="com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteActivity"/>
+        <service
+            android:name="androidx.camera.core.impl.MetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service
+            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider
+            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.mlkitinitprovider"
+            android:initOrder="99"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.revenuecat.purchases.amazon.purchasing.ProxyAmazonBillingActivity"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:theme="@android:style/Theme.Material.Dialog.Alert"
+            android:name="com.revenuecat.purchases.SimulatedStoreErrorDialogActivity"
+            android:excludeFromRecents="true"
+            android:configChanges="screenSize|orientation"/>
+        <meta-data
+            android:name="com.google.android.play.billingclient.version"
+            android:value="8.3.0"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.android.billingclient.api.ProxyBillingActivity"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.Play.AgeSignals.Transparent"
+            android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+        <provider
+            android:name="org.jetbrains.compose.resources.AndroidContextProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.resources.AndroidContextProvider"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <provider
+            android:name="papa.internal.PerfsAppStartListener"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.perfs-startup-listener"/>
+        <receiver
+            android:name="androidx.core.telecom.internal.MuteStateReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.media.action.MICROPHONE_MUTE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.core.telecom.internal.JetpackConnectionService"
+            android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.telecom.ConnectionService"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <activity
+            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"
+            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+            android:launchMode="singleInstance"
+            android:noHistory="true"/>
+        <receiver
+            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <receiver
+            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <receiver
+            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+            android:permission="android.permission.BIND_REMOTEVIEWS"
+            android:exported="true"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.core.widget.RemoteViewsCompatService"
+            android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <provider
+            android:name="com.datadog.android.rum.DdRumContentProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.provider.datadog.rum"
+            android:initOrder="999"/>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+        <meta-data
+            android:name="aia-compat-api-min-version"
+            android:value="1"/>
+        <provider
+            android:name="io.sentry.ndk.SentryNdkPreloadProvider"
+            android:exported="false"
+            android:authorities="com.openai.chatgpt.SentryNdkPreloadProvider"
+            android:initOrder="2000000000"/>
+        <meta-data
+            android:name="io.sentry.gradle-plugin-integrations"
+            android:value="AppStartInstrumentation,ComposeInstrumentation,DatabaseInstrumentation,FileIOInstrumentation,LogcatInstrumentation"/>
+        <meta-data
+            android:name="com.android.vending.splits.required"
+            android:value="true"/>
+        <meta-data
+            android:name="com.android.stamp.source"
+            android:value="https://play.google.com/store"/>
+        <meta-data
+            android:name="com.android.stamp.type"
+            android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data
+            android:name="com.android.vending.splits"
+            android:resource="@xml/splits0"/>
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="4"/>
+    </application>
+</manifest>

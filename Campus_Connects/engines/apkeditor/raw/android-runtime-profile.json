@@ -1,0 +1,43 @@
+{
+  "abis": [
+    "arm64-v8a"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 6,
+  "evidence": [
+    "DEX files:6"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/libagora-fdkaac.so",
+    "lib/arm64-v8a/libagora-ffmpeg.so",
+    "lib/arm64-v8a/libagora-rtc-sdk.so",
+    "lib/arm64-v8a/libagora-soundtouch.so",
+    "lib/arm64-v8a/libagora_ai_echo_cancellation_extension.so",
+    "lib/arm64-v8a/libagora_ai_noise_suppression_extension.so",
+    "lib/arm64-v8a/libagora_audio_beauty_extension.so",
+    "lib/arm64-v8a/libagora_clear_vision_extension.so",
+    "lib/arm64-v8a/libagora_content_inspect_extension.so",
+    "lib/arm64-v8a/libagora_face_capture_extension.so",
+    "lib/arm64-v8a/libagora_face_detection_extension.so",
+    "lib/arm64-v8a/libagora_screen_capture_extension.so",
+    "lib/arm64-v8a/libagora_segmentation_extension.so",
+    "lib/arm64-v8a/libagora_spatial_audio_extension.so",
+    "lib/arm64-v8a/libagora_video_av1_decoder_extension.so",
+    "lib/arm64-v8a/libagora_video_decoder_extension.so",
+    "lib/arm64-v8a/libagora_video_encoder_extension.so",
+    "lib/arm64-v8a/libagora_video_quality_analyzer_extension.so",
+    "lib/arm64-v8a/libaosl.so",
+    "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "lib/arm64-v8a/libvideo_dec.so",
+    "lib/arm64-v8a/libvideo_enc.so"
+  ],
+  "native_library_count": 22,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": []
+}

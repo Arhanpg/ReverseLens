@@ -1,0 +1,22 @@
+{
+  "adapter_version": "0.2.0",
+  "completed_at": "2026-12-16T13:06:45Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "blutter",
+  "engine_version": "pre-provisioned",
+  "execution_id": "e601cf6c-2289-4379-8ac2-8562c5491bdf",
+  "exit_code": 0,
+  "input_sha256": "27400c90f139c912497f935cdbbe7cb830fb140b4a25044a1a4f5e358f1e3056",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-99eb7ee128d0",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "warnings": [
+    "Blutter requires a Flutter AOT libapp.so.",
+    "Optional Blutter executable is not provisioned in tooling/blutter."
+  ]
+}

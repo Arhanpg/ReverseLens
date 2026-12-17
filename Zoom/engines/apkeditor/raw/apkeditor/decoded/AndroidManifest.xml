@@ -1,0 +1,1665 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="6702050"
+          android:versionName="7.2.5.45052"
+          android:installLocation="auto"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="us.zoom.videomeetings"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="28"
+            android:targetSdkVersion="36" />
+  <uses-feature android:glEsVersion="0x00020000" />
+  <permission-group android:label="@string/zm_permission_group"
+                    android:name="us.zoom.videomeetings.permission-group.ZOOM_TOOLS" />
+  <permission android:label="@string/zm_permission_change_config_label"
+              android:icon="@0x7f080eca"
+              android:name="us.zoom.videomeetings.permission.CHANGE_CONFIG"
+              android:protectionLevel="signature"
+              android:permissionGroup="us.zoom.videomeetings.permission-group.ZOOM_TOOLS"
+              android:description="@string/zm_permission_change_config_desc" />
+  <permission android:label="@string/zm_permission_read_config_label"
+              android:icon="@0x7f080eca"
+              android:name="us.zoom.videomeetings.permission.READ_CONFIG"
+              android:protectionLevel="signature"
+              android:permissionGroup="us.zoom.videomeetings.permission-group.ZOOM_TOOLS"
+              android:description="@string/zm_permission_read_config_desc" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.telephony"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.bluetooth"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.nfc"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.network"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.gps"
+                android:required="false" />
+  <permission-group android:label="@string/zm_notification_zoom_meeting_income_166672"
+                    android:name="us.zoom.videomeetings.permission-group.ZOOM_MEETING_NOTIFICATION"
+                    android:description="@string/zm_notification_zoom_meeting_income_166672" />
+  <permission android:label="@string/zm_notification_zoom_meeting_income_166672"
+              android:icon="@0x7f080eca"
+              android:name="us.zoom.videomeetings.permission.MEETING_NOTIFICATION"
+              android:protectionLevel="signature"
+              android:permissionGroup="us.zoom.videomeetings.permission-group.ZOOM_MEETING_NOTIFICATION"
+              android:description="@string/zm_notification_zoom_meeting_income_166672" />
+  <permission android:label="@string/zm_notification_text_forward_211695"
+              android:icon="@0x7f080eca"
+              android:name="us.zoom.videobox.util.ChatNotificationReceiver.permissions.receiving"
+              android:protectionLevel="signature"
+              android:description="@string/zm_notification_text_forward_211695" />
+  <permission android:name="us.zoom.videomeetings.permission.PT_BROADCAST"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.PT_BROADCAST" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.MEETING_NOTIFICATION" />
+  <uses-permission android:name="us.zoom.videobox.util.ChatNotificationReceiver.permissions.receiving" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.BLUETOOTH"
+                   android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"
+                   android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+                   android:usesPermissionFlags="neverForLocation" />
+  <uses-permission android:name="android.permission.READ_CALENDAR" />
+  <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+  <uses-permission android:name="android.permission.READ_CONTACTS" />
+  <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="android.permission.REORDER_TASKS" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+  <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <permission-group android:label="@string/zm_permission_ipc_group_label"
+                    android:name="us.zoom.videomeetings.permission-group.ipc" />
+  <permission android:label="@string/zm_permission_ipc_sender_label"
+              android:icon="@0x7f080eca"
+              android:name="us.zoom.videomeetings.permission-group.ipc.sender"
+              android:protectionLevel="signature"
+              android:permissionGroup="us.zoom.videomeetings.permission-group.ipc" />
+  <uses-permission android:name="us.zoom.videomeetings.permission-group.ipc.sender" />
+  <permission android:name="us.zoom.videomeetings.permission.DESKTOP_MODE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.DESKTOP_MODE" />
+  <permission android:name="us.zoom.videomeetings.permission.INTERNAL_ONLY"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.INTERNAL_ONLY_DOCS" />
+  <permission android:name="us.zoom.videomeetings.permission.PIP_MODE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.PIP_MODE" />
+  <queries>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.settings.action.MANAGE_OVERLAY_PERMISSION" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.EDIT" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+    </intent>
+    <intent>
+      <action android:name="us.zoom.videomeetings.intent.action.JoinBeforeHost" />
+    </intent>
+    <intent>
+      <action android:name="us.zoom.videomeetings.intent.action.CallMyPhone" />
+    </intent>
+    <intent>
+      <action android:name="us.zoom.videomeetings.intent.action.MeetingInvite" />
+    </intent>
+    <provider android:name="us.zoom.videomeetings.provider"
+              android:authorities="oem_info" />
+    <package android:name="com.zebra.zebracontentprovider" />
+    <package android:name="com.symbol.emdk.emdkservice" />
+    <provider android:name="androidx.car.app.connection.provider"
+              android:authorities="androidx.car.app.connection" />
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+  <permission android:name="us.zoom.videomeetings.permission.PTT_DISCONNECT"
+              android:protectionLevel="signature" />
+  <permission android:name="us.zoom.videomeetings.permission.HOMEKEY_MONITOR"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.PTT_DISCONNECT" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.HOMEKEY_MONITOR" />
+  <permission android:name="us.zoom.videomeetings.permission.PTT_HARDWARE_DETECT"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.PTT_HARDWARE_DETECT" />
+  <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS" />
+  <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+  <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+  <uses-permission android:name="com.zebra.provider.READ" />
+  <uses-permission android:name="com.symbol.emdk.permission.EMDK" />
+  <permission android:name="us.zoom.videomeetings.permission.REFLECTION_BROADCAST"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="android.permission.SYSTEM_OVERLAY_WINDOW" />
+  <permission android:name="us.zoom.videomeetings.permission.XBINDER_PROCESS_READY"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.permission.XBINDER_PROCESS_READY" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <permission android:name="us.zoom.videomeetings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="us.zoom.videomeetings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <application android:label="@string/zm_application_label"
+               android:icon="@0x7f080eca"
+               android:name="com.zipow.videobox.ZoomApplication"
+               android:allowBackup="false"
+               android:largeHeap="true"
+               android:extractNativeLibs="true"
+               android:fullBackupContent="@xml/zm_alvendor_full_backup"
+               android:usesCleartextTraffic="false"
+               android:resizeableActivity="true"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:hasFragileUserData="true">
+    <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES"
+               android:value="ocr,ocr_chinese" />
+    <activity android:theme="@style/Theme.SplashScreen.Zoom"
+              android:label="@string/zm_application_label"
+              android:icon="@0x7f080eca"
+              android:name="com.zipow.videobox.LauncherActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <provider android:name="androidx.core.content.FileProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <provider android:name="us.zoom.videomeetings.ZMPreferencesProvider"
+              android:exported="false"
+              android:authorities="@string/zm_app_pref_provider" />
+    <receiver android:name="com.zipow.videobox.config.ConfigWriter"
+              android:permission="us.zoom.videomeetings.permission.CHANGE_CONFIG"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="us.zoom.videomeetings.intent.action.CHANGE_CONFIG" />
+        <action android:name="us.zoom.videomeetings.intent.action.RESET_CONFIG" />
+        <action android:name="us.zoom.videomeetings.intent.action.EXIT" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.zipow.videobox.config.ExitReceiver"
+              android:enabled="false"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="us.zoom.videomeetings.intent.action.EXIT" />
+        <action android:name="us.zoom.videomeetings.debug.action.TRIGGER_TEST_PUSH" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.zipow.videobox.config.ConfigReader"
+              android:permission="us.zoom.videomeetings.permission.READ_CONFIG"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="us.zoom.videomeetings.intent.action.READ_CONFIG" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+        <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+        <category android:name="us.zoom.videomeetings" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.component.applicationplatform.zplatform.entry.ZmPtMainActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:minWidth="220.0dp"
+              android:minHeight="220.0dp"
+              android:resizeableActivity="true" />
+    <meta-data android:name="android.content.APP_RESTRICTIONS"
+               android:resource="@xml/zm_restrictions" />
+    <uses-native-library android:name="libOpenCL-pixel.so"
+                         android:required="false" />
+    <uses-native-library android:name="libOpenCL.so"
+                         android:required="false" />
+    <uses-library android:name="com.symbol.emdk"
+                  android:required="false" />
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+              android:value="true" />
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_EXCLUDE_CAPTION_INSETS"
+              android:value="false" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.BlankActivity"
+              android:exported="true"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.JoinByURLActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.us" />
+        <data android:pathPattern="/j/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.us" />
+        <data android:pathPattern="/j/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.us" />
+        <data android:pathPattern="/ej/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.us" />
+        <data android:pathPattern="/ej/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.us" />
+        <data android:pathPattern="/w/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.us" />
+        <data android:pathPattern="/w/.*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="zoomus" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="zoommtg" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.com" />
+        <data android:pathPattern="/j/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.com" />
+        <data android:pathPattern="/j/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.com" />
+        <data android:pathPattern="/ej/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.com" />
+        <data android:pathPattern="/ej/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="*.zoom.com" />
+        <data android:pathPattern="/w/.*" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="https" />
+        <data android:host="zoom.com" />
+        <data android:pathPattern="/w/.*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="geo" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="zoomphonecall" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="zoomphonesms" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SENDTO" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="sms" />
+        <data android:scheme="smsto" />
+        <data android:scheme="mms" />
+        <data android:scheme="mmsto" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="vnd.android.cursor.item/vnd.us.zoom.videomeetings.call" />
+        <data android:mimeType="vnd.android.cursor.item/vnd.us.zoom.videomeetings.text" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.DIAL" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="tel" />
+      </intent-filter>
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT" />
+        <action android:name="android.intent.action.DIAL" />
+      </intent-filter>
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT" />
+        <action android:name="android.intent.action.CALL" />
+        <data android:scheme="tel" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="zoomcontactcentercall" />
+      </intent-filter>
+    </activity>
+    <service android:name="com.zipow.videobox.widget.MeetingsWidgetService"
+             android:permission="android.permission.BIND_REMOTEVIEWS"
+             android:exported="false" />
+    <receiver android:name="com.zipow.videobox.widget.MeetingsWidget"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/zm_app_widget_info" />
+    </receiver>
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.PhoneZRCService"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.zipow.videobox.PhoneZRCService.ServiceBinder" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.MMShareActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity-alias android:label="@string/zm_mm_send_to_zoom_buddies"
+                    android:name="us.zoom.videomeetings.videobox.SendFileActivity"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.zipow.videobox.MMShareActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="image/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="image/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="audio/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="audio/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="video/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="video/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/*" />
+        <data android:scheme="file" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.IntegrationActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/WaitingDialog"
+              android:name="com.zipow.videobox.MeetingEndMessageActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/WaitingDialog"
+              android:name="com.zipow.videobox.postmeetingfeedback.PostMeetingFeedbackActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMDialog.MaterialComponents"
+              android:label=""
+              android:name="com.zipow.videobox.ZMMarketCommonActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMDialog.Transparent"
+              android:name="com.zipow.videobox.MinVersionForceUpdateActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMDialog.Transparent"
+              android:name="com.zipow.videobox.JoinMeetingFailActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMDialog.Transparent"
+              android:name="com.zipow.videobox.FreeMeetingEndActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:label="@string/zm_app_name"
+              android:name="com.zipow.videobox.JoinConfActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="com.zipow.videobox.confapp.videoeffects.ZmConfVideoEffectsActivity"
+              android:process=":conf"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="com.zipow.videobox.confapp.videoeffects.ZmConfCreateCustomized3DAvatarActivity"
+              android:process=":conf"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:label="@string/zm_app_name"
+              android:name="com.zipow.videobox.CallRoomActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="com.zipow.videobox.IMActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.InviteActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.CallingActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.newcalling.ZmNewCallInActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:supportsPictureInPicture="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.fragment.reminder.AutoCallMeActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SettingActivity"
+              android:configChanges="layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.FeedbackActivity"
+              android:configChanges="layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ScheduleActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.AudioOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.CmcUserTypeActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.DataRegionsOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.CompanionPrivilegeOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.TemplateOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ApproveOrBlockRegionsOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.E2EOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.TrackFieldOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.MeetingInfoActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.AddrBookSetNumberActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.AddrBookVerifyNumberActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.AddrBookItemDetailsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.AddrBookSettingActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.MMChatActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.MMCommentActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.MMChatInfoActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.teamchat.drafts.IMDraftsStandaloneActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.teamchat.draftAndSent.draft.IMDraftsStandaloneActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.contacts.MMSelectContactsActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SimpleActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ZmPluginSimpleActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.NewTaskForPipConfSimpleActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/Theme.LightOnly"
+              android:name="com.zipow.videobox.ZmNavigationOnBoardActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SystemNotificationActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.MyProfileActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:label="@string/zm_app_name"
+              android:name="com.zipow.videobox.WelcomeActivity"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.MainWindow.NoEnterAnim"
+              android:name="com.zipow.videobox.view.sip.videomail.SipGreetingPlayerActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="com.zipow.videobox.view.sip.videomail.SipRecordVideomailActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="com.zipow.videobox.view.sip.videomail.SipMyGreetingActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.conference.ui.ZmConfActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing|stateAlwaysHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.conference.ui.ZmConfPipActivity"
+              android:process=":conf"
+              android:taskAffinity="us.zoom.pip"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true"
+              android:supportsPictureInPicture="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.view.sip.videoeffects.PBXVideoEffectsActivity"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.InMeetingSettingsActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.CallInActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SimpleInMeetingActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.UnifyWebViewTestInMeetingActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.FullScreenCamera"
+              android:name="com.zipow.videobox.CameraActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:resizeableActivity="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zmsg.mediaplayer.ZMMediaPlayerActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.uicommon.activity.ZMFileListActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Transparent"
+              android:name="us.zoom.zmeetingmsg.MeetingImageListActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Transparent"
+              android:name="us.zoom.zimmsg.IMImageListActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.FullScreenCamera"
+              android:name="com.zipow.videobox.view.ptvideo.PBXVideoRecordActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:resizeableActivity="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.IMPhotoPickerActivity"
+              android:multiprocess="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zmeetingmsg.MeetPhotoPickerActivity"
+              android:multiprocess="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.StarredActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="com.zipow.videobox.cci.ZmZCCHybridPreMeetingActivity"
+              android:taskAffinity="us.zoom.hybrid.zcc.pre"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <receiver android:name="com.zipow.videobox.meetingreminder.MeetingReminderReceiver"
+              android:exported="false" />
+    <receiver android:name="com.zipow.videobox.notification.receiver.IMNotificationActionReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.zipow.videobox.notification.action.REPLY_WITH_TEXT" />
+        <action android:name="com.zipow.videobox.notification.action.LIKE_BUTTON_CLICK" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.zipow.videobox.notification.receiver.SipNotificationActionReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.zipow.videobox.notification.action.SIP_MISSED_CALL_REPLY_WITH_SMS" />
+        <action android:name="com.zipow.videobox.notification.action.SIP_SMS_REPLY_WITH_SMS" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </receiver>
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.PTService"
+             android:exported="false"
+             android:foregroundServiceType="connectedDevice|microphone|phoneCall" />
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.ConfService"
+             android:exported="false"
+             android:process=":conf"
+             android:foregroundServiceType="connectedDevice|mediaPlayback|mediaProjection|microphone" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.signin.BiometricActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.ZClipsService"
+             android:exported="false"
+             android:process=":zclips"
+             android:foregroundServiceType="mediaPlayback|mediaProjection|microphone" />
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.RestartConfService"
+             android:exported="false"
+             android:foregroundServiceType="mediaPlayback|mediaProjection" />
+    <service android:label="@string/zm_app_name"
+             android:name="com.zipow.videobox.stabilility.StabilityService"
+             android:exported="false"
+             android:process=":stb" />
+    <service android:name="com.zipow.videobox.ZMFirebaseMessagingService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.zipow.videobox.AuthenticatorService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.accounts.AccountAuthenticator" />
+      </intent-filter>
+      <meta-data android:name="android.accounts.AccountAuthenticator"
+                 android:resource="@xml/zm_auth_config" />
+    </service>
+    <service android:name="com.zipow.videobox.ContactsSyncService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.content.SyncAdapter" />
+      </intent-filter>
+      <meta-data android:name="android.content.SyncAdapter"
+                 android:resource="@xml/zm_sync_config" />
+      <meta-data android:name="android.provider.CONTACTS_STRUCTURE"
+                 android:resource="@xml/zm_contacts_config" />
+    </service>
+    <service android:name="com.zipow.zauto.service.PhoneConnectionService"
+             android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE"
+             android:exported="false"
+             android:process=":conf">
+      <intent-filter>
+        <action android:name="android.telecom.ConnectionService" />
+      </intent-filter>
+    </service>
+    <service android:name="com.zipow.zauto.service.PtPhoneConnectionService"
+             android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.telecom.ConnectionService" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.google.android.gms.car.application"
+               android:resource="@xml/zm_auto_app_desc" />
+    <meta-data android:name="androidx.car.app.minCarApiLevel"
+               android:value="1" />
+    <meta-data android:name="com.samsung.android.knox.intent.action.HARD_KEY_PRESS"
+               android:value="true" />
+    <service android:name="com.zipow.videobox.auto.ZmAutoServiceV3"
+             android:enabled="false"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="androidx.car.app.CarAppService" />
+        <category android:name="androidx.car.app.category.CALLING" />
+      </intent-filter>
+    </service>
+    <service android:name="com.zipow.videobox.service.ZMRingtoneService"
+             android:exported="false"
+             android:foregroundServiceType="phoneCall" />
+    <service android:name="com.zipow.videobox.notification.SipNotificationReplyService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <provider android:name="us.zoom.zapp.ipc.ZappIPCProvider"
+              android:exported="false"
+              android:process=":conf"
+              android:authorities="us.zoom.videomeetings.callconf" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zapp.fragment.ZappAppActivity"
+              android:exported="false"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.cci.activity.ZMCCIInCallActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow.hybrid"
+              android:name="us.zoom.cci.video.ui.HybridConfActivity"
+              android:process=":zccvideo"
+              android:taskAffinity="us.zoom.hybrid.zcc"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="true"
+              android:persistableMode="persistRootOnly" />
+    <service android:name="us.zoom.cci.video.HybridSDKZccConfService"
+             android:exported="false"
+             android:process=":zccvideo"
+             android:foregroundServiceType="camera|connectedDevice|mediaPlayback|mediaProjection|microphone" />
+    <provider android:name="us.zoom.corekit.capability.ipc.bridge.xbinder.ZccVideoxBinderContentProvider"
+              android:exported="false"
+              android:process=":zccvideo"
+              android:authorities="us.zoom.videomeetings:zccvideo" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity"
+              android:name="us.zoom.zspaces.activity.ZmPairRoomPTActivity"
+              android:multiprocess="true"
+              android:launchMode="singleTop"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity"
+              android:name="us.zoom.zspaces.activity.ZmPairRoomConfActivity"
+              android:multiprocess="true"
+              android:launchMode="singleTop"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity"
+              android:name="us.zoom.zspaces.activity.ZmScanQRCodeActivity"
+              android:launchMode="singleTop"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.PBXSMSActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.p2t.PTTChannelDetailActivity"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.voicemail.forward.PBXSimpleActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.ui.PBXInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipLocalCalloutActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpsi.ui.avaya.AvayaInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpsi.ui.PSIInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpsi.ui.PSIEnhancedInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpsi.ui.mitel.MitelInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipInCallOutActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.syscall.SystemInCallActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.syscall.SystemIncomeActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity.Dialog"
+              android:name="us.zoom.zphone.zpbx.ui.SipIncomePopActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipIncomeActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipTransferResultActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipTransferSucActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <receiver android:name="us.zoom.zphone.zpbx.ptt.StaticPttButtonReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.kyocera.intent.action.PTT_BUTTON" />
+        <action android:name="com.sonim.intent.action.PTT_KEY_DOWN" />
+        <action android:name="com.sonim.intent.action.PTT_KEY_UP" />
+      </intent-filter>
+    </receiver>
+    <service android:name="us.zoom.zphone.zpbx.ui.PBXJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE" />
+    <service android:name="us.zoom.zphone.zpbx.syscall.SipConnectionService"
+             android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.telecom.ConnectionService" />
+      </intent-filter>
+    </service>
+    <service android:name="us.zoom.zphone.zpbx.syscall.SipInCallService"
+             android:permission="android.permission.BIND_INCALL_SERVICE"
+             android:exported="true"
+             android:foregroundServiceType="connectedDevice|microphone|phoneCall">
+      <meta-data android:name="android.telecom.IN_CALL_SERVICE_UI"
+                 android:value="true" />
+      <meta-data android:name="android.telecom.IN_CALL_SERVICE_RINGING"
+                 android:value="true" />
+      <intent-filter>
+        <action android:name="android.telecom.InCallService" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity.Dialog"
+              android:name="us.zoom.zphone.zpbx.ui.CmmPbxCallControlActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity.Dialog"
+              android:name="us.zoom.zphone.zpbx.ui.PbxE2EECallStartMeetingDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.FullTransparentActivity.Dialog"
+              android:name="us.zoom.zphone.zpbx.ui.PbxNfcSignDeviceActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.livetranscript.PBXLiveTranscriptActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.zphone.zpbx.ui.PbxDialKeyboardMeetingDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.SipEmergencyAutomationActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zphone.zpbx.ui.feedback.PBXCallFeedbackActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.billing.SubscriptionActivity"
+              android:exported="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="com.zipow.videobox.billing.SubscriptionAlertDialogActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:label="@string/zm_app_name"
+              android:name="com.zipow.videobox.LoginActivity"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmSmsLoginActivity"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmAuthActivity"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmSignInBindActivity"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmMultiFactorAuthActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmOTPLoginActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmAllowDeviceActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SignupActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.login.ZmMFAMethodOptionActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SwitchAccountActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ConfirmAgeActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.VerificationActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.CreateAccountActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ForgetPasswordActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.SetPasswordActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.PermissionGuideActivity"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="com.zipow.videobox.ZmPollingActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.plist.view.PListActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.feature.qa.ZmQAActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.component.businessline.meeting.ZmMainMeetingActivity"
+              android:process=":conf"
+              android:launchMode="singleTask"
+              android:configChanges="density|fontScale|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.component.features.chat.UI.comments.ZmBaseCommentActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="us.zoom.component.businessline.meeting.feature.videoeffects.ZmMeetingVideoEffectsActivity"
+              android:process=":conf"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="us.zoom.component.businessline.meeting.feature.videoeffects.ZmMeetingCreateCustomized3DAvatarActivity"
+              android:process=":conf"
+              android:hardwareAccelerated="true" />
+    <service android:label="@string/zm_app_name"
+             android:name="us.zoom.component.businessline.meeting.ZmMeetingService"
+             android:exported="false"
+             android:process=":conf"
+             android:foregroundServiceType="camera|connectedDevice|mediaPlayback|mediaProjection|microphone" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.component.businessline.meeting.singleprocess.ZmMainMeetingActivityForSP"
+              android:launchMode="singleTask"
+              android:configChanges="density|fontScale|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <service android:label="@string/zm_app_name"
+             android:name="us.zoom.component.businessline.meeting.singleprocess.ZmMeetingServiceForSP"
+             android:exported="false"
+             android:foregroundServiceType="camera|connectedDevice|mediaPlayback|mediaProjection|microphone" />
+    <service android:name="com.zipow.zauto.service.MetaPhoneConnectionService"
+             android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE"
+             android:exported="false"
+             android:process=":conf">
+      <intent-filter>
+        <action android:name="android.telecom.ConnectionService" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/ZMTheme.MainWindow"
+              android:label="@string/zm_app_name"
+              android:name="us.zoom.component.applicationplatform.zplatform.login.ZmLoginActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zmeetingmsg.MeetingCommentActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zmeetingmsg.MeetingChatActivity"
+              android:process=":conf"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zimmsg.IMImageEditorActivity"
+              android:exported="false"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.zmeetingmsg.MeetingImageEditorActivity"
+              android:exported="false"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow.NoEnterAnim"
+              android:name="us.zoom.zimmsg.IMImageEditorCropActivity"
+              android:exported="false"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow.NoEnterAnim"
+              android:name="us.zoom.zmeetingmsg.MeetingImageEditorCropActivity"
+              android:exported="false"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="us.zoom.zclips.ui.ZClipsMainActivity"
+              android:process=":zclips"
+              android:taskAffinity="us.zoom.clips.recording.pip"
+              android:launchMode="singleTask"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true"
+              android:supportsPictureInPicture="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="us.zoom.zclips.data.videoeffects.ZClipsVideoEffectsActivity"
+              android:process=":zclips"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.SubWindow.Dark"
+              android:name="us.zoom.zclips.data.videoeffects.ZClipsCreateCustomized3DAvatarActivity"
+              android:process=":zclips"
+              android:hardwareAccelerated="true" />
+    <provider android:name="us.zoom.corekit.capability.ipc.bridge.xbinder.ClipsxBinderContentProvider"
+              android:exported="false"
+              android:process=":zclips"
+              android:authorities="us.zoom.videomeetings.zclips" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.clinical.notes.hybridconf.ClinicalNoteHybridConfActivity"
+              android:process=":clinical_note"
+              android:taskAffinity="us.zoom.hybrid_conf.CN"
+              android:launchMode="singleInstance"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:persistableMode="persistRootOnly" />
+    <service android:name="us.zoom.clinical.notes.hybridconf.ClinicalNoteHybridConfService"
+             android:exported="false"
+             android:process=":clinical_note"
+             android:foregroundServiceType="connectedDevice|mediaPlayback|microphone" />
+    <provider android:name="us.zoom.corekit.capability.ipc.bridge.xbinder.ClinicalNotesxBinderContentProvider"
+              android:exported="false"
+              android:process=":clinical_note"
+              android:authorities="us.zoom.videomeetings:clinical_note" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.activitycenter.fragment.ZmActivityCenterContainerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.searchapp.fragment.ZmSearchAppContainerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.zclips.viewer.ui.ZClipsLaunchingActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="us.zoom.booking.ZmBookingPushActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ZMTheme.SubWindow"
+              android:name="us.zoom.meeting.inperson.ZmOfflineMeetingActivity"
+              android:process=":conf"
+              android:configChanges="colorMode|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing|stateAlwaysHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.unite.delegate.ZmUniteWebViewLaunchActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <uses-native-library android:name="libOpenCL-pixel.so"
+                         android:required="false" />
+    <uses-native-library android:name="libOpenCL.so"
+                         android:required="false" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.component.clientbase.uicore.activity.ZmBLLaunchingActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/ZMTheme.Transparent"
+              android:name="us.zoom.component.clientbase.uicore.activity.ZmBLLeavingActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <provider android:name="us.zoom.corekit.capability.ipc.bridge.xbinder.PTxBinderContentProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings" />
+    <provider android:name="us.zoom.corekit.capability.ipc.bridge.xbinder.MeetingxBinderContentProvider"
+              android:exported="false"
+              android:process=":conf"
+              android:authorities="us.zoom.videomeetings.conf" />
+    <service android:name="us.zoom.hybridsdk.internal.service.PTService"
+             android:foregroundServiceType="mediaPlayback|mediaProjection" />
+    <service android:name="us.zoom.hybridsdk.internal.service.RestartService"
+             android:foregroundServiceType="mediaPlayback|mediaProjection" />
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.IdentityCredentialApiHiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <provider android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings.mlkitinitprovider"
+              android:initOrder="99" />
+    <service android:name="androidx.car.app.CarAppMetadataHolderService"
+             android:enabled="false"
+             android:exported="false"
+             android:process="">
+      <meta-data android:name="androidx.car.app.CarAppMetadataHolderService.CAR_HARDWARE_MANAGER"
+                 android:value="androidx.car.app.hardware.ProjectedCarHardwareManager" />
+    </service>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="androidx.car.app.CarAppPermissionActivity"
+              android:exported="false" />
+    <receiver android:name="androidx.car.app.notification.CarAppNotificationBroadcastReceiver"
+              android:exported="false" />
+    <service android:name="us.zoom.apm.elapse.ElapseCLIService"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="elapse.service.cli" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="8.0.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <service android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"
+             android:enabled="false"
+             android:exported="true">
+      <meta-data android:name="com.google.android.play.core.assetpacks.versionCode"
+                 android:value="20100" />
+    </service>
+    <service android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"
+             android:enabled="false"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="okhttp3.internal.platform.PlatformInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <provider android:name="us.zoom.zmdb.sharemem.ZMDBContentProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings.ZMDBContentProvider" />
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <activity android:theme="@style/Theme.RNBundleKit"
+              android:name="us.zoom.rn.bundlekit.core.RNBundleHostActivity"
+              android:exported="false"
+              android:configChanges="fontScale|uiMode" />
+    <activity android:theme="@style/Theme.AppCompat.Light.DarkActionBar"
+              android:label="RN Preview"
+              android:name="us.zoom.rn.bundlekit.preview.RNBundleKitPreviewActivity"
+              android:exported="false" />
+    <provider android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+              android:exported="false"
+              android:authorities="us.zoom.videomeetings.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <meta-data android:name="com.facebook.soloader.enabled"
+               android:value="false" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="3" />
+  </application>
+</manifest>

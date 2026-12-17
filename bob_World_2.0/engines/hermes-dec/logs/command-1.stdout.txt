@@ -1,0 +1,3 @@
+
+[+] Disassembly output wrote to "/var/tmp/reverselens_batch_scratch/bob_World_2.0/engines/hermes-dec/raw/hermes/bundle.hasm"
+

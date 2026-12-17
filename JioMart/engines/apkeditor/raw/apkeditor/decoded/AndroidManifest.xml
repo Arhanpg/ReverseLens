@@ -1,0 +1,732 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="2610"
+          android:versionName="3.5.2"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.jpl.jiomart"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="24"
+            android:targetSdkVersion="36" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="upi" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="phonepe" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="tez" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="bhim" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="paytm" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="gpay" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="credpay" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="cred" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="kotakbank" />
+    </intent>
+    <intent>
+      <action android:name="android.speech.RecognitionService" />
+    </intent>
+    <package android:name="com.phonepe.app" />
+    <package android:name="com.google.android.apps.nbu.paisa.user" />
+    <package android:name="net.one97.paytm" />
+    <package android:name="in.org.npci.upiapp" />
+    <package android:name="com.whatsapp" />
+    <package android:name="in.amazon.mShop.android.shopping" />
+    <package android:name="com.dreamplug.androidapp" />
+    <package android:name="com.nextbillion.groww" />
+    <package android:name="com.tatadigital.tcp" />
+    <package android:name="com.mobikwik_new" />
+    <package android:name="com.freecharge.android" />
+    <package android:name="com.fampay.in" />
+    <package android:name="com.myairtelapp" />
+    <package android:name="money.super.payments" />
+    <package android:name="money.jupiter" />
+    <package android:name="com.naviapp" />
+    <package android:name="indwin.c3.shareapp" />
+    <package android:name="in.gokiwi.kiwitpap" />
+    <package android:name="org.altruist.BajajExperia" />
+    <package android:name="com.jio.myjio" />
+    <package android:name="com.popclub.android" />
+    <package android:name="com.yesbank.yespaynext" />
+    <package android:name="in.irisbyyes.app" />
+    <package android:name="com.hdfcbank.payzapp" />
+    <package android:name="com.csam.icici.bank.imobile" />
+    <package android:name="com.icicibank.pockets" />
+    <package android:name="com.axis.mobile" />
+    <package android:name="com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge" />
+    <package android:name="com.msf.kbank.mobile" />
+    <package android:name="com.finopaymentbank.mobile" />
+    <package android:name="com.dbs.in.digitalbank" />
+    <package android:name="com.olive.dcb.upi" />
+    <package android:name="com.fisglobal.bandhanupi.app" />
+    <package android:name="com.mgs.hsbcupi" />
+    <package android:name="com.SIBMobile" />
+    <package android:name="com.rblbank.upi" />
+    <package android:name="com.upi.federalbank.org.lotza" />
+    <package android:name="com.sbi.upi" />
+    <package android:name="com.bankofbaroda.upi" />
+    <package android:name="com.canarabank.mobility" />
+    <package android:name="com.mgs.induspsp" />
+    <package android:name="com.fss.pnbpsp" />
+    <package android:name="com.fss.ubipsp" />
+    <package android:name="com.fss.idfcpsp" />
+    <package android:name="com.infrasofttech.centralbankupi" />
+    <package android:name="com.infrasofttech.indianbankupi" />
+    <package android:name="com.infrasofttech.mahaupi" />
+    <package android:name="com.lcode.csbupi" />
+    <package android:name="com.lcode.smartz" />
+    <package android:name="com.lcode.ucoupi" />
+    <package android:name="in.co.finacus.tjsbbankpsp" />
+    <intent>
+      <action android:name="org.chromium.intent.action.PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="androidx.camera.extensions.action.VENDOR_ACTION" />
+    </intent>
+    <package android:name="com.google.android.apps.maps" />
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.samsung.android.mapsagent" />
+  </queries>
+  <uses-permission android:name="android.permission.BLUETOOTH"
+                   android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"
+                   android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.front"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.gps"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.bluetooth"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="true" />
+  <uses-feature android:name="android.hardware.fingerprint"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.sensor.proximity"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.wifi"
+                android:required="false" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="29" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+  <uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.MICROPHONE" />
+  <uses-feature android:glEsVersion="0x00020000"
+                android:required="true" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO" />
+  <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <permission android:name="com.jpl.jiomart.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.jpl.jiomart.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <application android:theme="@style/AppTheme"
+               android:label="@string/app_name"
+               android:icon="@mipmap/ic_launcher"
+               android:name="com.jpl.jiomart.MainApplication"
+               android:allowBackup="false"
+               android:largeHeap="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:fullBackupContent="@xml/appsflyer_backup_rules"
+               android:usesCleartextTraffic="false"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:roundIcon="@mipmap/ic_launcher_round"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:dataExtractionRules="@xml/appsflyer_data_extraction_rules">
+    <service android:name="com.jpl.jiomart.liveupdate.OrderTrackingLiveUpdateFcmService"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.clevertap.android.sdk.pushnotification.CTNotificationIntentService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.clevertap.PUSH_EVENT" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/LaunchScreenTheme"
+              android:label="@string/app_name"
+              android:name="com.jpl.jiomart.MainActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:alwaysRetainTaskState="true"
+              android:windowSoftInputMode="adjustResize">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="@string/deeplink_host_onelink" />
+        <data android:host="@string/deeplink_host_uat" />
+        <data android:host="@string/deeplink_host_store" />
+        <data android:host="@string/deeplink_host_jio" />
+        <data android:host="@string/deeplink_host_r_jiom" />
+        <data android:host="@string/deeplink_host_m_jiom" />
+        <uri-relative-filter-group android:allow="false">
+          <data android:pathPrefix="/c/har-ghar-ka-recharge" />
+        </uri-relative-filter-group>
+        <uri-relative-filter-group android:allow="true">
+          <data android:pathPattern="/.*" />
+        </uri-relative-filter-group>
+      </intent-filter>
+    </activity>
+    <activity-alias android:icon="@0x7f08016e"
+                    android:name="com.jpl.jiomart.MainActivityJioutsav"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.jpl.jiomart.MainActivity"
+                    android:roundIcon="@0x7f08016e">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@0x7f080092"
+                    android:name="com.jpl.jiomart.MainActivityChristmas"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.jpl.jiomart.MainActivity"
+                    android:roundIcon="@0x7f080092">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@0x7f0800bf"
+                    android:name="com.jpl.jiomart.MainActivityDiwali"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.jpl.jiomart.MainActivity"
+                    android:roundIcon="@0x7f0800bf">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/ic_launcher"
+                    android:name="com.jpl.jiomart.MainActivityDefault"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:targetActivity="com.jpl.jiomart.MainActivity"
+                    android:roundIcon="@mipmap/ic_launcher_round">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/Theme.CRASdk"
+              android:name="com.jpl.crasdk.CraActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="@string/google_maps_api_key" />
+    <meta-data android:name="CLEVERTAP_ACCOUNT_ID"
+               android:value="@string/clevertap_account_id" />
+    <meta-data android:name="CLEVERTAP_TOKEN"
+               android:value="@string/clevertap_token" />
+    <meta-data android:name="CLEVERTAP_REGION"
+               android:value="@string/clevertap_region" />
+    <meta-data android:name="CLEVERTAP_NOTIFICATION_ICON"
+               android:value="ic_noti" />
+    <meta-data android:name="CLEVERTAP_BACKGROUND_SYNC"
+               android:value="1" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.jio.swapeasy.CameraPreviewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.jio.swapeasy.PixelTestActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize" />
+    <provider android:name="com.jio.swapeasy.SwapEasyFileProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.swapeasy.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/swap_easy_file_paths" />
+    </provider>
+    <activity android:theme="@style/JIOTheme.AppCompat.Fullscreen"
+              android:name="com.jio.jioads.interstitial.InterstitialActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.jio.jioads.webviewhandler.InAppWebView"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <provider android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <meta-data android:name="firebase_analytics_collection_enabled"
+               android:value="true" />
+    <meta-data android:name="firebase_analytics_collection_deactivated"
+               android:value="false" />
+    <meta-data android:name="google_analytics_adid_collection_enabled"
+               android:value="true" />
+    <meta-data android:name="google_analytics_ssaid_collection_enabled"
+               android:value="true" />
+    <meta-data android:name="google_analytics_automatic_screen_reporting_enabled"
+               android:value="true" />
+    <meta-data android:name="google_analytics_default_allow_analytics_storage"
+               android:value="true" />
+    <meta-data android:name="google_analytics_default_allow_ad_storage"
+               android:value="true" />
+    <meta-data android:name="google_analytics_default_allow_ad_user_data"
+               android:value="true" />
+    <meta-data android:name="google_analytics_default_allow_ad_personalization_signals"
+               android:value="true" />
+    <meta-data android:name="firebase_crashlytics_collection_enabled"
+               android:value="false" />
+    <provider android:name="io.invertase.firebase.crashlytics.ReactNativeFirebaseCrashlyticsInitProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.reactnativefirebasecrashlyticsinitprovider"
+              android:initOrder="98" />
+    <service android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
+             android:exported="false" />
+    <service android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="delivery_metrics_exported_to_big_query_enabled"
+               android:value="false" />
+    <meta-data android:name="firebase_messaging_auto_init_enabled"
+               android:value="true" />
+    <meta-data android:name="firebase_messaging_notification_delegation_enabled"
+               android:value="false" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id"
+               android:value="" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color"
+               android:resource="@color/white" />
+    <meta-data android:name="firebase_performance_collection_enabled"
+               android:value="true" />
+    <meta-data android:name="firebase_performance_collection_deactivated"
+               android:value="false" />
+    <meta-data android:name="app_data_collection_default_enabled"
+               android:value="true" />
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <provider android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.reactnativefirebaseappinitprovider"
+              android:initOrder="99" />
+    <provider android:name="com.ReactNativeBlobUtil.Utils.FileProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/provider_paths" />
+    </provider>
+    <provider android:name="com.reactnative.ivpusic.imagepicker.IvpusicImagePickerFileProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/ivpusic_imagepicker_provider_paths" />
+    </provider>
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.yalantis.ucrop.UCropActivity"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.metadata.ModuleDependencies"
+             android:enabled="false"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+      </intent-filter>
+      <meta-data android:name="photopicker_activity:0:required"
+                 android:value="" />
+    </service>
+    <provider android:name="com.imagepicker.ImagePickerProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.imagepickerprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/imagepicker_provider_paths" />
+    </provider>
+    <activity android:name="com.proyecto26.inappbrowser.ChromeTabsManagerActivity"
+              android:exported="false" />
+    <receiver android:name="com.clevertap.android.pushtemplates.PTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.clevertap.android.pushtemplates.PushTemplateReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@style/PlacesAutocompleteOverlay"
+              android:label="@string/places_autocomplete_label"
+              android:name="com.google.android.libraries.places.widget.AutocompleteActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.NoActionBar"
+              android:name="ai.haptik.android.wrapper.sdk.HaptikWebView"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="orientation|screenSize"
+              android:filterTouchesWhenObscured="true" />
+    <provider android:name="com.clevertap.android.sdk.CleverTapFileProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.clevertap.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/clevertap_notification_file_paths" />
+    </provider>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.clevertap.android.sdk.InAppNotificationActivity"
+              android:configChanges="keyboardHidden" />
+    <activity android:theme="@style/CTInboxActivityTheme"
+              android:name="com.clevertap.android.sdk.inbox.CTInboxActivity"
+              android:configChanges="keyboardHidden" />
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter android:priority="-1">
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="androidx.camera.extensions.impl"
+                  android:required="false" />
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <provider android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.mlkitinitprovider"
+              android:initOrder="99" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+               android:value="GlideModule" />
+    <meta-data android:name="com.bumptech.glide.integration.webp.WebpGlideModule"
+               android:value="GlideModule" />
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="false"
+             android:exported="false" />
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.firebaseinitprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.jpl.jiomart.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.jakewharton.processphoenix.ProcessPhoenix"
+              android:exported="false"
+              android:process=":phoenix" />
+    <meta-data android:name="com.facebook.soloader.enabled"
+               android:value="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="3" />
+  </application>
+</manifest>

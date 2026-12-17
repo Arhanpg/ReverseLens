@@ -1,0 +1,30 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Udemy/input/Udemy.apk 
+                  -o = /var/tmp/reverselens_batch_scratch/Udemy/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.025 I: [DECOMPILE] Loading ...
+00.237 I: [DECOMPILE] Decompiling to xml ...
+00.688 I: [DECOMPILE] Initializing android framework ...
+00.689 I: [DECOMPILE] Loading android framework for version: 36
+00.793 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.826 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.869 I: [DECOMPILE] Validating resource names ...
+00.990 I: [DECOMPILE] All resource names are valid
+00.991 I: [DECOMPILE] Decode: archive-info.json
+01.000 I: [DECOMPILE] Decode: uncompressed-files.json
+01.017 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.142 I: [DECOMPILE] public.xml: com.udemy.android -> package_1
+01.215 I: [DECOMPILE] Res files: resources
+04.810 I: [DECOMPILE] Dex files: 4
+07.436 I: [DECOMPILE] Baksmali: v038<14182> classes.dex
+30.966 I: [DECOMPILE] Baksmali: v038<12017> classes2.dex
+49.538 I: [DECOMPILE] Baksmali: v038<15085> classes3.dex
+01:09.763 I: [DECOMPILE] Baksmali: v038<376> classes4.dex
+01:10.150 I: [DECOMPILE] Extracting root files ...
+01:10.301 I: [DECOMPILE] Dumping signatures ...
+01:10.304 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Udemy/engines/apkeditor/raw/apkeditor/decoded

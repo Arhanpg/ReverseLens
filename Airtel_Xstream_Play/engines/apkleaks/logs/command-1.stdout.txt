@@ -1,0 +1,1446 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 32669 (0%)
+INFO  - progress: 1433 of 32669 (4%)
+INFO  - progress: 3219 of 32669 (9%)
+INFO  - progress: 3373 of 32669 (10%)
+INFO  - progress: 3393 of 32669 (10%)
+INFO  - progress: 3438 of 32669 (10%)
+INFO  - progress: 3507 of 32669 (10%)
+INFO  - progress: 3604 of 32669 (11%)
+INFO  - progress: 3659 of 32669 (11%)
+INFO  - progress: 3720 of 32669 (11%)
+INFO  - progress: 4018 of 32669 (12%)
+INFO  - progress: 4743 of 32669 (14%)
+INFO  - progress: 5063 of 32669 (15%)
+INFO  - progress: 5286 of 32669 (16%)
+INFO  - progress: 5513 of 32669 (16%)
+INFO  - progress: 5831 of 32669 (17%)
+INFO  - progress: 6062 of 32669 (18%)
+INFO  - progress: 6190 of 32669 (18%)
+INFO  - progress: 6389 of 32669 (19%)
+INFO  - progress: 6642 of 32669 (20%)
+INFO  - progress: 6903 of 32669 (21%)
+INFO  - progress: 7083 of 32669 (21%)
+INFO  - progress: 7375 of 32669 (22%)
+INFO  - progress: 7664 of 32669 (23%)
+INFO  - progress: 7956 of 32669 (24%)
+INFO  - progress: 8408 of 32669 (25%)
+INFO  - progress: 8678 of 32669 (26%)
+INFO  - progress: 8894 of 32669 (27%)
+INFO  - progress: 9199 of 32669 (28%)
+INFO  - progress: 9704 of 32669 (29%)
+INFO  - progress: 10057 of 32669 (30%)
+INFO  - progress: 10385 of 32669 (31%)
+INFO  - progress: 10604 of 32669 (32%)
+INFO  - progress: 10707 of 32669 (32%)
+INFO  - progress: 10885 of 32669 (33%)
+INFO  - progress: 11008 of 32669 (33%)
+INFO  - progress: 11258 of 32669 (34%)
+INFO  - progress: 11462 of 32669 (35%)
+INFO  - progress: 11693 of 32669 (35%)
+INFO  - progress: 11965 of 32669 (36%)
+INFO  - progress: 12243 of 32669 (37%)
+INFO  - progress: 12505 of 32669 (38%)
+INFO  - progress: 12770 of 32669 (39%)
+INFO  - progress: 12971 of 32669 (39%)
+INFO  - progress: 13614 of 32669 (41%)
+INFO  - progress: 14094 of 32669 (43%)
+INFO  - progress: 14522 of 32669 (44%)
+INFO  - progress: 14917 of 32669 (45%)
+INFO  - progress: 15176 of 32669 (46%)
+INFO  - progress: 15395 of 32669 (47%)
+INFO  - progress: 15496 of 32669 (47%)
+INFO  - progress: 15797 of 32669 (48%)
+INFO  - progress: 16026 of 32669 (49%)
+INFO  - progress: 16219 of 32669 (49%)
+INFO  - progress: 16519 of 32669 (50%)
+INFO  - progress: 16719 of 32669 (51%)
+INFO  - progress: 16926 of 32669 (51%)
+INFO  - progress: 17241 of 32669 (52%)
+INFO  - progress: 17509 of 32669 (53%)
+INFO  - progress: 17983 of 32669 (55%)
+INFO  - progress: 18188 of 32669 (55%)
+INFO  - progress: 18332 of 32669 (56%)
+INFO  - progress: 18667 of 32669 (57%)
+INFO  - progress: 18964 of 32669 (58%)
+INFO  - progress: 19105 of 32669 (58%)
+INFO  - progress: 19386 of 32669 (59%)
+INFO  - progress: 19535 of 32669 (59%)
+INFO  - progress: 19776 of 32669 (60%)
+INFO  - progress: 19947 of 32669 (61%)
+INFO  - progress: 20158 of 32669 (61%)
+INFO  - progress: 20343 of 32669 (62%)
+INFO  - progress: 20553 of 32669 (62%)
+INFO  - progress: 20824 of 32669 (63%)
+INFO  - progress: 20995 of 32669 (64%)
+INFO  - progress: 21274 of 32669 (65%)
+INFO  - progress: 21481 of 32669 (65%)
+INFO  - progress: 21624 of 32669 (66%)
+INFO  - progress: 21822 of 32669 (66%)
+INFO  - progress: 21983 of 32669 (67%)
+INFO  - progress: 22198 of 32669 (67%)
+INFO  - progress: 22347 of 32669 (68%)
+INFO  - progress: 22487 of 32669 (68%)
+INFO  - progress: 22592 of 32669 (69%)
+INFO  - progress: 22797 of 32669 (69%)
+INFO  - progress: 22888 of 32669 (70%)
+INFO  - progress: 22952 of 32669 (70%)
+INFO  - progress: 22964 of 32669 (70%)
+INFO  - progress: 22973 of 32669 (70%)
+INFO  - progress: 23003 of 32669 (70%)
+INFO  - progress: 23050 of 32669 (70%)
+INFO  - progress: 23051 of 32669 (70%)
+INFO  - progress: 23051 of 32669 (70%)
+INFO  - progress: 23206 of 32669 (71%)
+INFO  - progress: 23339 of 32669 (71%)
+INFO  - progress: 23567 of 32669 (72%)
+INFO  - progress: 23741 of 32669 (72%)
+INFO  - progress: 23936 of 32669 (73%)
+INFO  - progress: 24127 of 32669 (73%)
+INFO  - progress: 24245 of 32669 (74%)
+INFO  - progress: 24436 of 32669 (74%)
+INFO  - progress: 24614 of 32669 (75%)
+INFO  - progress: 24743 of 32669 (75%)
+INFO  - progress: 24906 of 32669 (76%)
+INFO  - progress: 25021 of 32669 (76%)
+INFO  - progress: 25143 of 32669 (76%)
+INFO  - progress: 25236 of 32669 (77%)
+INFO  - progress: 25339 of 32669 (77%)
+INFO  - progress: 25492 of 32669 (78%)
+INFO  - progress: 25599 of 32669 (78%)
+INFO  - progress: 25702 of 32669 (78%)
+INFO  - progress: 25869 of 32669 (79%)
+INFO  - progress: 26062 of 32669 (79%)
+INFO  - progress: 26242 of 32669 (80%)
+INFO  - progress: 26332 of 32669 (80%)
+INFO  - progress: 26470 of 32669 (81%)
+INFO  - progress: 26653 of 32669 (81%)
+INFO  - progress: 26938 of 32669 (82%)
+INFO  - progress: 27162 of 32669 (83%)
+INFO  - progress: 27439 of 32669 (83%)
+INFO  - progress: 27674 of 32669 (84%)
+INFO  - progress: 27811 of 32669 (85%)
+INFO  - progress: 28039 of 32669 (85%)
+INFO  - progress: 28204 of 32669 (86%)
+INFO  - progress: 28386 of 32669 (86%)
+INFO  - progress: 28632 of 32669 (87%)
+INFO  - progress: 28786 of 32669 (88%)
+INFO  - progress: 28956 of 32669 (88%)
+INFO  - progress: 29266 of 32669 (89%)
+INFO  - progress: 29336 of 32669 (89%)
+INFO  - progress: 29444 of 32669 (90%)
+INFO  - progress: 29504 of 32669 (90%)
+INFO  - progress: 29591 of 32669 (90%)
+INFO  - progress: 29740 of 32669 (91%)
+INFO  - progress: 29828 of 32669 (91%)
+INFO  - progress: 29882 of 32669 (91%)
+INFO  - progress: 29945 of 32669 (91%)
+INFO  - progress: 30007 of 32669 (91%)
+INFO  - progress: 30060 of 32669 (92%)
+INFO  - progress: 30090 of 32669 (92%)
+INFO  - progress: 30122 of 32669 (92%)
+INFO  - progress: 30156 of 32669 (92%)
+INFO  - progress: 30204 of 32669 (92%)
+INFO  - progress: 30246 of 32669 (92%)
+INFO  - progress: 30255 of 32669 (92%)
+INFO  - progress: 30255 of 32669 (92%)
+INFO  - progress: 30393 of 32669 (93%)
+INFO  - progress: 30487 of 32669 (93%)
+INFO  - progress: 30567 of 32669 (93%)
+INFO  - progress: 30619 of 32669 (93%)
+INFO  - progress: 30712 of 32669 (94%)
+INFO  - progress: 30782 of 32669 (94%)
+INFO  - progress: 30850 of 32669 (94%)
+INFO  - progress: 30912 of 32669 (94%)
+INFO  - progress: 31005 of 32669 (94%)
+INFO  - progress: 31127 of 32669 (95%)
+INFO  - progress: 31284 of 32669 (95%)
+INFO  - progress: 31338 of 32669 (95%)
+INFO  - progress: 31429 of 32669 (96%)
+INFO  - progress: 31488 of 32669 (96%)
+INFO  - progress: 31537 of 32669 (96%)
+INFO  - progress: 31564 of 32669 (96%)
+INFO  - progress: 31647 of 32669 (96%)
+INFO  - progress: 31669 of 32669 (96%)
+INFO  - progress: 31717 of 32669 (97%)
+INFO  - progress: 31775 of 32669 (97%)
+INFO  - progress: 31816 of 32669 (97%)
+INFO  - progress: 31855 of 32669 (97%)
+INFO  - progress: 31902 of 32669 (97%)
+INFO  - progress: 31925 of 32669 (97%)
+INFO  - progress: 31969 of 32669 (97%)
+INFO  - progress: 31969 of 32669 (97%)
+INFO  - progress: 31969 of 32669 (97%)
+INFO  - progress: 32013 of 32669 (97%)
+INFO  - progress: 32057 of 32669 (98%)
+INFO  - progress: 32095 of 32669 (98%)
+INFO  - progress: 32107 of 32669 (98%)
+INFO  - progress: 32121 of 32669 (98%)
+INFO  - progress: 32152 of 32669 (98%)
+INFO  - progress: 32176 of 32669 (98%)
+INFO  - progress: 32179 of 32669 (98%)
+INFO  - progress: 32189 of 32669 (98%)
+INFO  - progress: 32200 of 32669 (98%)
+INFO  - progress: 32203 of 32669 (98%)
+INFO  - progress: 32204 of 32669 (98%)
+INFO  - progress: 32224 of 32669 (98%)
+[94m
+** Scanning against 'tv.accedo.airtel.wynk'
+[0m[92m
+[Amazon_AWS_S3_Bucket]
+[0m- //s3-us-west-2.amazonaws.com/omsdk-files
+[92m
+[Amazon_AWS_S3_Bucket]
+[0m- discovery-prod-arsenal.s3.amazonaws.com
+- tvtbr.s3.amazonaws.com
+[92m
+[Artifactory_Password]
+[0m- "APADdd8231gg
+[92m
+[Authorization_Basic]
+[0m- basic information
+- basic template
+- basic template.
+- basic units
+[92m
+[Facebook_ClientID]
+[0m- FACEBOOK_APPID = "1590123454545011
+[92m
+[Firebase]
+[0m- airtel-wynkstudio-gcm.firebaseio.com
+[92m
+[Generic_API_Key]
+[0m- API_KEY_PROD, kg.k.replace$default(utils.encrypt(uid, "XvURR8lcdlOxOn3imzwrzeDNS2TDxAdu"
+[92m
+[Google_API_Key]
+[0m- AIzaSyBBEXL4BMfcegkbkTmyDQWDrKLCmWItqPQ
+- AIzaSyCnO3ZgQGNNGDw0JOtk3D4qcqEyvH9EOUc
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 916277156482-0ujrn7bp17lub1s944kn369qhgh8faap.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 0.100.1.1
+- 0.100.1.2
+- 0.4.0.1
+- 0.8.7.2
+- 0.8.8.2
+- 1.0.14.7
+- 1.1.1.1
+- 1.1.1.2
+- 1.126.0.1
+- 1.2.1.1
+- 1.2.1.2
+- 1.2.9.2
+- 1.3.132.0
+- 1.3.133.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.36.8
+- 1.3.6.1
+- 1.4.2.2
+- 1.4.3.2
+- 1.9.4.1
+- 107.155.52.3
+- 11.1.1.1
+- 11.61.1.1
+- 125.17.105.1
+- 127.0.0.1
+- 192.168.1.1
+- 192.168.1.4
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.1.2.3
+- 2.5.29.1
+- 2.5.29.2
+- 2.5.29.3
+- 2.5.29.4
+- 2.5.29.5
+- 2.5.29.9
+- 2.5.4.1
+- 2.5.4.2
+- 2.5.4.3
+- 2.5.4.4
+- 2.5.4.5
+- 2.5.4.6
+- 2.5.4.7
+- 2.5.4.8
+- 2.5.4.9
+- 2.5.8.1
+- 2.6.3.2
+- 2.9.4.2
+- 224.0.0.2
+- 3.1.2.1
+- 33.7.66.1
+- 4.7.1.1
+- 40.1.101.3
+- 47.241.174.2
+- 47.241.56.5
+- 49.1.1.4
+- 49.1.1.5
+- 49.1.12.1
+- 49.1.7.1
+- 49.1.7.2
+- 49.1.7.3
+- 49.1.7.4
+- 49.1.7.5
+- 49.1.7.6
+- 49.1.9.1
+- 6.18.0.0
+- 62.1.10.1
+- 8.8.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta01
+- 1.1.0-beta02
+- 1.1.0-beta11
+- 1.11.0-alpha02
+- 1.6.0-beta01
+- androidGradlePluginVersion=8.6.0
+- billing_client=8.0.0
+- interactivemedia_client=3.34.0
+- review_client=2.0.2
+- ver=4.3.0
+- version=1.0.0
+- version=16.0.0
+- version=16.1.0
+- version=16.2.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=18.0.10
+- version=18.1.0
+- version=18.2.0
+- version=18.5.0
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=21.1.1
+- version=21.2.0
+- version=21.3.0
+- version=21.5.0
+- version=22.0.0
+- version=22.4.0
+- version=23.5.0
+- version=3.0.0
+- version=3.34.0
+- version=8.0.0
+[92m
+[LinkFinder]
+[0m- /..
+- /...
+- /../
+- //ALLOW_IPV6
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //pagead2.googlesyndication.com/pagead/gen_204
+- //{resource.service}/{resource.name}
+- /1.126.0
+- /10000000
+- /4084849162
+- /417241724/tv_content_native_prod\
+- /417241724/tv_epg_native_slot1_prod\
+- /417241724/tv_native_masthead_epg_prod\
+- /417241724/tv_native_mediation_video_prod\
+- /417241724/tv_preroll_video_prod\
+- /417241724/tv_truepreroll_prod\
+- /Android/data/
+- /Any
+- /CBC
+- /CCM
+- /CFB
+- /GCM
+- /HMAC
+- /Landing
+- /ListShelves
+- /MiPushLog
+- /OFB
+- /Offline
+- /Reminder/
+- /Rewarded
+- /SIC
+- /Unit
+- /W2ZEuHT/JiI5/Zhh6jV6ATrrvF8IBtmITl+4IJczntAr46Ow/LitCqqOR0RyWN9
+- /account/favorites
+- /account/profile
+- /account/rails
+- /account/recent
+- /aclk
+- /activate
+- /adMetadata
+- /adMuted
+- /afs/ads/i/webview.html
+- /android?buildnumber=5.4.1&app_id=
+- /android_asset/
+- /androidevent?app_id=
+- /androidevent?buildnumber=5.4.1&app_id=
+- /api3
+- /app/v4/search/atv/query
+- /app/v4/search/atv/query\
+- /appEvent
+- /aps_override_properties/override.properties
+- /assets
+- /backButton
+- /bindPlayStoreOverlay
+- /cache/
+- /canOpenApp
+- /canOpenIntents
+- /canOpenURLs
+- /category/{categoryId}
+- /channel/{channelId}
+- /channels/
+- /clearLocalStorageKeys
+- /click
+- /clickRecorded
+- /close
+- /closePlayStoreOverlay
+- /collapsePlayStoreOverlay
+- /config/aps_mobile_client_config.json
+- /connection
+- /contentHeight
+- /cps
+- /customClose
+- /data
+- /data/data/
+- /data/local/tmp/pre_install.appsflyer
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /delayPageClosed
+- /delayPageLoaded
+- /discover/content/filters
+- /discover/delete/filter
+- /discover/filter
+- /discover/filters
+- /discover/{uid}/filters
+- /drawable/
+- /dumpapp
+- /e/msdk/ads
+- /editorji_select_preferences/preferences.json
+- /etc/pre_install.appsflyer
+- /expandPlayStoreOverlay
+- /feeds/people/{name}
+- /feeds/search/{keyword}
+- /feeds/search/{programType}/{keyword}
+- /feeds/{cpToken}/episode/{feedId}
+- /feeds/{cpToken}/program/{episodeId}
+- /feeds/{cpToken}/programs
+- /feeds/{cpToken}/season/{feedId}
+- /feeds/{cpToken}/{cpId}/related
+- /generate_did
+- /genres
+- /getLocationInfo
+- /getNativeAdViewSignals
+- /getNativeClickMeta
+- /h5ads
+- /hideOverlay
+- /hideValidatorOverlay
+- /home_container?
+- /html
+- /html/
+- /httpTrack
+- /index.html
+- /inspector
+- /inspectorNetworkExtras
+- /inspectorOutOfContextTest
+- /inspectorStorage
+- /instrument
+- /item/5
+- /jacoco-agent.properties
+- /jsLoaded
+- /json
+- /json/activate/1
+- /json/version
+- /jvm/functions/Function
+- /jvm/internal/
+- /landing_page?
+- /languages
+- /loadHtml
+- /loadNativeAdPolicyViolations
+- /log
+- /logScionEvent
+- /lumcsbtjdersaxql.png
+- /masklink
+- /mdtb_web/
+- /misc/keychain/
+- /moengage/
+- /more_listing?
+- /movie/{movieId}
+- /movies
+- /mraid
+- /mraidLoaded
+- /msdk/getConfig
+- /nativeAdCustomClick
+- /nativeImpression
+- /onehub
+- /open
+- /pagead/ads
+- /pagead/adview
+- /pass/v2/register/encrypt
+- /payment/packstatus
+- /people/{peopleId}
+- /pill_category_landing_page?pageId=
+- /ping
+- /precache
+- /presentPlayStoreOverlay
+- /proc
+- /proc/
+- /proc/meminfo
+- /proc/net/xt_qtaguid/stats
+- /proc/self/cmdline
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/net/tcp
+- /proc/self/net/tcp6
+- /proxy/distributor/v2
+- /raw/
+- /refresh
+- /report/content
+- /requestReload
+- /resetPAID
+- /result
+- /reward
+- /sdk/attribute/register
+- /sdk/campaign/trigger
+- /sdk/event/register
+- /sdk/event/track
+- /sdk/feature-flag/save-action
+- /sdk/flow/save-action
+- /sdk/init
+- /sdk/page/get-upload-url
+- /sdk/page/register
+- /sdk/page/remove-page-capture-user
+- /sdk/push/save-action
+- /sdk/push/save-permission
+- /sdk/push/token/register
+- /sdk/save-response
+- /selfcare?
+- /sendMessageToSdk
+- /setInterstitialProperties
+- /setPAIDPersonalizationEnabled
+- /shareSheet
+- /shared_prefs
+- /showOverlay
+- /showValidatorOverlay
+- /sortingOptions
+- /storyVideos/
+- /subscribe
+- /subscription/plans
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/bin/kill
+- /system/xbin/su
+- /topics/
+- /touch
+- /trackActiveViewUnit
+- /tv-shows
+- /tv/events/v1/event
+- /tvlisting/{channelId}
+- /tvlogin
+- /tvseason/{tvSeasonId}
+- /tvshow/{tvShowId}
+- /unconfirmedClick
+- /untrackActiveViewUnit
+- /updateActiveView
+- /update_dev_info
+- /v0.13/
+- /v0.18/
+- /v1/epg
+- /v1/epg/page
+- /v1/livechannel
+- /v1/messages/{message_id}
+- /v1/user/login/airtelonly
+- /v1/userPrefs/getUserPrefs
+- /v1/userPrefs/setUserPrefs
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=users/*}/operations
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/thanks/validate/token
+- /v2/user/content/interaction
+- /v2/user/login/identify
+- /v2/user/recommendation/content
+- /v2/user/session/refreshAuthToken
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /v3/user/payment
+- /v3/user/popup
+- /v5/user/content/sync
+- /video
+- /videoClicked
+- /videoMeta
+- /videos
+- /writeToLocalStorage
+- /x/px/
+- /{cpId}/login
+- /{cpId}/sortingOptions
+- /{path}
+- 100/request
+- 14/03/2020
+- 1LUIVO6lhWmBJfHw9DMAIriIU/Yodc7yYpCjENKu6ENqSuhgH3MJrJCpj/jKq6Pa
+- 2/TrxXzdli4Us4FPDPyGZmc5MrxtH8QgmFF/OAjS44SLVVLbzYRftaNDX3sVzVmu
+- 3QMMpCe3Qy9aYX2r/1o9gJHE8Rt5JbC6r/4TeFP7LHfGQR6I5KVhalpBn617MkoW
+- 4Zf4Tomu37/6FX0mX97agkSMasRCdYamHdKukE8saU8mPNW4t6cVjcP7DSXNReFp
+- 6JHAw9/xzu8LcH4q9f7Udi9sTntehS9dfukXhX8DEHhp54WYBhd6ZhWkqnOAMGmY
+- 9izW6FUFLtk62QdjeeyIqMl6xfXLTARD/lNnuQcL/Hc/sSg4XbTVIcokF7QF16TK
+- AES/CBC/PKCS5PADDING
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/ECB/PKCS5Padding
+- AES/ECB/PKCS7Padding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- America/New_York
+- AndroidManifest.xml
+- Atlantic/South_Georgia
+- Australia/Darwin
+- BeginSession.json
+- DESede/ECB/PKCS5Padding
+- Free/Subscribed
+- GC4CZUnPsyUcm5NrWw7C8gSktjb/gtBCDrSKBLlqImuOnQy7zHyo6XlIzkH3EMVH
+- GET/user-profile/v1/userDetails
+- InstanceID/Store
+- InzZioUCViOMoBpQHwvu/pIx3gXrXGOaM2JpzEjvxDIhnjzi/kaCZRYG9Kg1JwVe
+- JSON/AddBookmark
+- JSON/AddPVR
+- JSON/AllChannel
+- JSON/Authenticate
+- JSON/ContentDetail
+- JSON/DeleteBookmark
+- JSON/DeletePVR
+- JSON/HeartBit
+- JSON/Play
+- JSON/PlayBillContextEx
+- JSON/PlayBillList
+- JSON/PlayRecord
+- JSON/QueryBookmark
+- JSON/QueryPVR
+- JSON/QueryPVRSpace
+- JSON/Subscribe
+- JSON/SubscriberMgmt
+- JSON/SwitchProfile
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- META-INF/smack-config.xml
+- NA/NA/NA
+- NA/SubstituteLogger
+- OS/400
+- PLWAGuc9eGGkB7fEv1NSIajm88gMwmW2vJ/BB7MwKDlAJ1VFMqlNlChGdi0N36Sv
+- Pop/Funk
+- RSA/ECB/NOPADDING
+- RSA/ECB/NoPadding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/PKCS1Padding
+- Rx5KxmHu63h8QT7T4cYR2mu7F4LQnYkocG/Azb9HP8ZHyjUHnRxxCuB99BIp3kbl
+- SHA256withRSA/PSS
+- SHA512withRSA/PSS
+- SKSJAjN3UKeguXyEasCGg04d/yJuUN8XZYgactMp4rfMtHcIJcD0mydl5RKvI49M
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- SessionApp.json
+- SessionDevice.json
+- SessionOS.json
+- TJ62ujRRBjJb9/NqrT2Pn0c6KFZY0SF6EjGcQMXtIVccZGktu9G9qu0AxWBd9HPE
+- ThreadState-onException.txt
+- ThreadState-startActivityTimeout.txt
+- ThreadState-unstopped.txt
+- VPE/PHONE/CheckChannel
+- VPE/PHONE/CheckPVR
+- VPE/PHONE/CheckTVOD
+- VPE/PHONE/QueryRecording
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- ZFQ8Usl03GVbm6FFMmeSH7p/f/dDlZfuQw0gtftw4j1XaHWjVibn46gmN/WjoCN2
+- account/profile?uid=
+- actionButton.action
+- activity_choser_model_history.xml
+- ad-delivery/v1/config
+- androidx/compose/foundation/relocation/ScrollIntoView__ScrollIntoViewRequesterKt
+- androidx/compose/foundation/relocation/a
+- androidx/compose/runtime/SnapshotStateKt__ProduceStateKt
+- androidx/navigation/ActivityNavArgsLazyKt__ActivityNavArgsLazy_androidKt
+- androidx/navigation/NavDeepLinkDslBuilderKt__NavDeepLinkDslBuilderKt
+- androidx/navigation/a
+- androidx/savedstate/SavedStateKt__SavedState_androidKt
+- api/v1/authenticate
+- app/v1/config/appConfig
+- app/v1/config/theme
+- app/v1/content
+- app/v1/deviceUpdate/update
+- app/v1/package
+- app/v1/people
+- app/v2/content/channel/epg
+- app/v2/content/share
+- app/v2/layout
+- app/v2/package
+- app/v2/search/peopleRelated
+- app/v2/search/sports/related
+- app/v2/sports/score
+- app/v3/content/channels
+- app/v3/content/epg
+- app/v3/layout
+- app/v3/search/atv/query
+- app/v3/search/atv/related
+- app/v3/search/query
+- app/v3/search/related
+- app/v4/content
+- app/v4/search/atv/query
+- app/v4/search/autoSuggestion
+- app/v4/search/query
+- app_icon_upgrade.json
+- aps-mraid.js
+- aps_distribution_marker.json
+- aps_mobile_client_config.json
+- assets/network_cache
+- branch.json
+- bugreport/data
+- bugreport/screenshot
+- cASF9v3LVjFjcts3pzkxEpbZ/yZ0Z6rgUJw8wYZADCZYBHbsegUqurxqMOQQnwLa
+- clearcut_events.txt
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/airtel/ads/domain/base/analytics/h
+- com/airtel/ads/network/util/n
+- com/airtel/ads/video/a
+- com/airtel/ads/video/b
+- com/airtel/ads/x
+- config/app/
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.xiaomi.push.providers.TrafficProvider/traffic
+- content://statusbar.notification
+- d7YRusR2mxxBt1bBYjK2gXVvJl/MfqFw2IiZZVeFOFqksQBErGXLOKgf56kYtWpK
+- dA064m2ZUYG0yhXwELrkTlzdvl2eO4aE5sy5cB8j/bTSuEue0U48dVh9pkXbFiE1
+- data.txt
+- dd/MM/yyyy
+- debug_signals_id.txt
+- default.json
+- device.json
+- devtools.html
+- dexopt/baseline.prof
+- dots_loader.json
+- evernote_jobs.xml
+- flutter_assets/NOTICES.Z
+- gAg/p/cQzJRjYz9LhE8cRk72DVV1Cpozf/TbzvACqLcTgM3sRjMEb3DCmwYhMmhP
+- gYgEHbtWs2qrOou4Pi9x8/evNQKl7xufkAwk8FBwpKpll2nmAbj5wvKo77J2SETY
+- gatekeepersdk/v1/authenticate
+- gatekeepersdk/v1/verify
+- go/gmscore-restrictedinheritance
+- googletest/fixture_scripts/
+- googletest/internal_use/
+- googletest/test_exportproperties/
+- googletest/test_outputfiles/
+- googletest/test_runfiles/
+- hour_glass_loader.json
+- http://api.airtel.tv
+- http://api.airtel.tv/
+- http://apimaster-dev2.wynk.in/
+- http://apimaster-preprod.wynk.in/
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/5966072f23eec6000b4e42af?sessionKey=d83417bb-36d7-4eca-8c21-c3aea80de816#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/59688df9a0e845000d2111c2?sessionKey=74088396-b72a-4549-8711-aef1b2b9fae7#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/59688e4023eec6000b4e8485?sessionKey=172b87a4-760c-4950-bb05-a74db8a864a3#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/59957c4023eec6000da040dc?sessionKey=12d81406-401c-4740-a19f-67fcb6b0727c#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/5996b1281de1c4000df8d76b?sessionKey=11ae4e8e-a47e-4fdb-bae8-5e7f2fe186b9#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/599abba91de1c4000df91e14?sessionKey=820946bf-b203-4e82-a6d5-a2e86888364a#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/599abff523eec6000bba9d5a?sessionKey=6b3136c9-b711-4cdd-8136-3eda0b769ca4#asset
+- http://appgrid-api-cdn-ecs.cloud.accedo.tv/asset/file/599ac5781de1c4000df92ab4?sessionKey=6b3136c9-b711-4cdd-8136-3eda0b769ca4#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/58762799e7a5dd0212ed68e7?sessionKey=d4bcde3a-50e3-46b8-bb95-4f23495e1072#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/589311f8e7a5dd0212f06296?sessionKey=0a48664c-fa16-4c40-88ad-b03c4c71d82e#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/58a6b6ddbad68a020f20d160?sessionKey=97eecc0d-08a5-403a-b43d-476c9d405990#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/58a6b716bad68a020f20d167?sessionKey=97eecc0d-08a5-403a-b43d-476c9d405990#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/58a6c8d8bad68a020f20d231?sessionKey=8649e2e4-0677-4b8d-94cc-4ac6ed368e45#asset
+- http://appgrid-api-cdn.cloud.accedo.tv/asset/file/58be5922e6b0de02066b51ba?sessionKey=e70d4839-35aa-4d72-9493-16a67e09caad#asset
+- http://appgrid-api.cloud.accedo.tv/
+- http://appgrid-api.cloud.accedo.tv/asset/5544cab45055bd26ee44bb003ab507268b2b6bf6f7fadf34\
+- http://bsb.in
+- http://capi.wynk.in/wynk/v1/
+- http://content.airtel.tv/
+- http://contentapi-dev.wynk.in/
+- http://contentapi-dev2.wynk.in/
+- http://contentapi-preprod.wynk.in/
+- http://d1glw6jhvjjgkg.cloudfront.net/v0.16/
+- http://d1glw6jhvjjgkg.cloudfront.net/v0.18/
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://dashif.org/thumbnail_tile
+- http://dl62k3zbnyir4.cloudfront.net/v0.10/
+- http://eventapi-dev.wynk.in/
+- http://eventapi-dev2.wynk.in/
+- http://eventapi-preprod.wynk.in/
+- http://events-preprod.wynk.in/
+- http://events.airtel.tv/
+- http://example.com/some/info?color=red
+- http://game.airtel.tv/
+- http://gameapi-dev.wynk.in/
+- http://gameapi-dev2.wynk.in/
+- http://gameapi-preprod.wynk.in/
+- http://i.airtel.in/paybillspage
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://layout.airtel.tv/
+- http://layoutapi-dev.wynk.in/
+- http://layoutapi-dev2.wynk.in/
+- http://layoutapi-preprod.wynk.in/
+- http://location.wynk.in/
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://play-dev2.wynk.in/
+- http://play-dev2.wynk.in/v2/user/download/content
+- http://play.google.com/store/apps/
+- http://san-dit-singtel.quickplay.com/solr/RestApiSingTel/restapi
+- http://san-dit-singtel.quickplay.com/vstb/app?
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://schemas.xmlsoap.org/soap/encoding/\
+- http://schemas.xmlsoap.org/soap/envelope/\
+- http://search-dev2.wynk.in/
+- http://search-preprod.wynk.in/
+- http://search.airtel.tv/
+- http://static.airtel.tv/faq.html
+- http://static.airtel.tv/privacypolicy.html
+- http://static.airtel.tv/termsofuse.html
+- http://sync-dev2.wynk.in
+- http://tvimg.wynk.in/
+- http://wcfpay-dev.wynk.in/atv/plan-purchase
+- http://www.airtel.in/mnp
+- http://www.dailymotion.com/embed/video/%s?html=1&fullscreen=%s&related=0&app=%s&api=location&social=0&syndication=225549
+- http://www.dom.com/path?
+- http://www.example.com
+- http://www.facebook.com
+- http://www.google.com
+- http://www.hotstar.com/
+- http://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf
+- http://www.w3.org/2000/svg\
+- http://www.w3.org/ns/ttml#parameter
+- http://www.wynk.in/
+- http://wynkmovies.in/
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://accounts.google.com/{id}
+- https://adassets.wynk.in/mraid/mraid.js
+- https://adconfig-preprod.wynk.in/
+- https://adconfig-staging.wynk.in
+- https://adconfig.wynk.in/
+- https://admob-gmats.uc.r.appspot.com/
+- https://airtel.in/digital-store/manage
+- https://aomedia.org/emsg/ID3
+- https://api.airtel.tv
+- https://api.airtel.tv/
+- https://api.beta.sdklogger.publishers.advertising.a2z.com/logrecord/putlog
+- https://api.plotline.so
+- https://api3-eu.branch.io/
+- https://apimaster-dev.airtelxstream.in/
+- https://apimaster-dev.wynk.in/
+- https://apimaster-dev2.airtelxstream.in/
+- https://apimaster-dev2.wynk.in/
+- https://apimaster-preprod.wynk.in/
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://app.appsflyer.com/tv.accedo.airtel.wynk?pid=forcedupgrade
+- https://app.primevideo.com/watch?gti=\
+- https://assets.streamready.in/prod/images/dth/bundlePackPopUp.png
+- https://assets.streamready.in/prod/images/dth/successIcon.png
+- https://bnc.lt/a/
+- https://branch.app.link/link-settings-page
+- https://c.amazon-adsystem.com/
+- https://cdn.branch.io/
+- https://cdn.plotline.so/media/642a79bb0df16f999c3a8464/6762787dfb11370ee3f7ed3e-1734846307478.lottie
+- https://cdn.plotline.so/template-images/plotline-mute-button.png
+- https://cdn.plotline.so/template-images/plotline-unmute-button.png
+- https://channels-sdk.wynk.in
+- https://clm.airtelpayments.bank.in
+- https://clm.airtelpaymentsuat.bank.in
+- https://clmsit.airtelpaymentsuat.bank.in
+- https://cms.airtel.tv/
+- https://cmsapi-preprod.wynk.in/
+- https://console.firebase.google.com
+- https://content.airtel.tv/
+- https://contentapi-dev.wynk.in/
+- https://contentapi-dev2.wynk.in/
+- https://contentapi-preprod.wynk.in/
+- https://csi.gstatic.com/csi
+- https://default.url
+- https://demo9712718.mockable.io/
+- https://dev.wynk.in/wynk/
+- https://developer.apple.com/streaming/emsg-id3
+- https://developers.google.com/tink/design/access_control#accessing_partial_keys
+- https://dgs.adtech.wynk.in
+- https://drive.google.com/file/d/12Fjl2ozsPXyLnemwx2VjbGE27ULtxBII/view?usp=share_link\
+- https://e.crashlytics.com/spi/v2/events
+- https://epg-dev2.wynk.in/
+- https://epg-preprod.wynk.in/
+- https://epg.airtel.tv/
+- https://eventapi-dev.wynk.in/
+- https://eventapi-dev2.wynk.in/
+- https://eventapi-preprod.wynk.in/
+- https://events-preprod.wynk.in/
+- https://events.airtel.tv/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://firebaseremoteconfig.googleapis.com/v1/projects/%s/namespaces/%s:fetch
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/%s/namespaces/%s:streamFetchInvalidations
+- https://fr.register.xmpush.global.xiaomi.com
+- https://fundingchoicesmessages.google.com/a/consent
+- https://game.airtel.tv/
+- https://gameapi-dev.wynk.in/
+- https://gamma.cm.publishers.advertising.a2z.com/logrecord/putlog
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/sdk-core-v40-loader.html
+- https://graph.facebook.com/network_ads_common
+- https://help.branch.io/developers-hub/docs/android-basic-integration#section-configure-app
+- https://help.branch.io/developers-hub/docs/android-basic-integration#section-configure-branch-dashboard
+- https://help.branch.io/developers-hub/docs/android-basic-integration#section-load-branch
+- https://help.branch.io/using-branch/docs/android-app-links#section-add-intent-filter-to-manifest
+- https://i.airtel.in/XPP1
+- https://i.airtel.in/apple_tv
+- https://i.airtel.in/paybillspage
+- https://i.airtel.in/thanks
+- https://i.jsrdn.com/i/1.gif
+- https://i.postimg.cc/Jn8Gpqz5/Group-1000005492-1.png
+- https://idmb.register.xmpush.global.xiaomi.com
+- https://image.airtel.tv/grandslam/content/2019_2_12/ic_logo_tile_editorji.png\
+- https://image.airtel.tv/grandslam/content/2019_7_26/Card_-_Non-Thanks_Customer.png
+- https://image.airtel.tv/grandslam/content/2019_7_26/Card_-_Plan_Expired.png
+- https://image.airtel.tv/grandslam/content/2019_7_26/Card_-_Thanks_Customer.png
+- https://image.airtel.tv/grandslam/content/2020_10_29/content_back_(1).png
+- https://image.airtel.tv/grandslam/content/2020_12_23/5_Epicon_common_circular-logo_500x500.png
+- https://image.airtel.tv/grandslam/content/2021_10_25/switch_airtel_header.png
+- https://image.airtel.tv/grandslam/content/2021_10_8/ic_English.png\
+- https://image.airtel.tv/grandslam/content/2021_12_6/K_logo_new_C.png
+- https://image.airtel.tv/grandslam/content/2021_4_16/Onboarding_rail.mp4
+- https://image.airtel.tv/grandslam/content/2021_4_16/ic_cp_content.png
+- https://image.airtel.tv/grandslam/content/2021_5_11/ic_eros_popup_cp.png
+- https://image.airtel.tv/grandslam/content/2021_5_12/Eros_Now_Partner.png
+- https://image.airtel.tv/grandslam/content/2021_5_28/DP_Logo_800_x_800.png
+- https://image.airtel.tv/grandslam/content/2021_5_4/Erosnow_CircularLogo.png
+- https://image.airtel.tv/grandslam/content/2021_6_11/Dollywood_Circular_Logo.png
+- https://image.airtel.tv/grandslam/content/2021_6_16/Circular_Logo.png
+- https://image.airtel.tv/grandslam/content/2021_6_22/1_Xstream_Premium_Subscription_Needed-3.png
+- https://image.airtel.tv/grandslam/content/2021_6_29/Confetti_Burst.json
+- https://image.airtel.tv/grandslam/content/2021_6_3/2_Shorts_TV_Subscription_Needed.png
+- https://image.airtel.tv/grandslam/content/2021_6_3/4_Epicon_Subscription_Needed.png
+- https://image.airtel.tv/grandslam/content/2021_7_26/ic_unknown_error.png
+- https://image.airtel.tv/grandslam/content/2021_8_11/ppc_offer_popup_95_background.jpg
+- https://image.airtel.tv/grandslam/content/2021_8_19/Icon_(1).png
+- https://image.airtel.tv/grandslam/content/2021_9_16/ic_18_plus.png
+- https://image.airtel.tv/grandslam/content/2021_9_30/payment_logo.png
+- https://image.airtel.tv/grandslam/content/2022_10_14/ic_payment_error.png
+- https://image.airtel.tv/grandslam/content/2022_10_3/Mask_Group_icon_-W2sq_(2).png
+- https://image.airtel.tv/grandslam/content/2022_11_16/icon-Kanccha_Lannka2rec_(1).png
+- https://image.airtel.tv/grandslam/content/2022_11_24/ota_update_icon.png
+- https://image.airtel.tv/grandslam/content/2022_11_8/Blindspotting-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/Feels-Like-Home-Season-2-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/Jerusalem-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/Kapil-Sharma-Show-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/Minx-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/P-Valley-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/Paradise-Highway-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/The-Graham-Norton-Show-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/The-Serpent-Queen-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/White-Elephant-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_11_8/_Departure-Season-3-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_1/tanaav_portrait_thumb.jpeg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1000x1500_Mike_147344_09907993-356e-4d7a-ac43-ecd009581fda.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1000x1500_Ottu_147162_a962903b-4e9c-4e24-9e63-2d3d1c735698.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1000x1500_PriyanOttathilanu_145532_c491af79-bb5d-450a-903c-3676f9d62e7d.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1000x1500_SolamanteTheneechakal_146768_89d6c197-cd01-49de-8863-a56aeff170aa.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1666788952285_kulerachaar_1098x1626_3x4Images.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1667043534206_1098x16261_3x4Images.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1667805488273_belashuru_1098x1626_3x4Images.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/1669201348959_1098x1626_new_3x4Images.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/Bangal-Scam-Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_2/bodhon_1098x1626_3x4Images.jpeg
+- https://image.airtel.tv/grandslam/content/2022_12_27/SENORITA_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2022_12_27/THEPACT_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2022_12_27/katmanduconnection_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2022_12_29/MCI_Airtel-XMP_600x900.jpg
+- https://image.airtel.tv/grandslam/content/2022_12_29/STI2_Airtel-XMP_600x900.jpg
+- https://image.airtel.tv/grandslam/content/2022_1_17/info_icon.png
+- https://image.airtel.tv/grandslam/content/2022_3_14/black-logo.png
+- https://image.airtel.tv/grandslam/content/2022_3_16/ic_payment_cancel.png
+- https://image.airtel.tv/grandslam/content/2022_3_16/ic_payment_error.png
+- https://image.airtel.tv/grandslam/content/2022_3_29/bg-payment.png
+- https://image.airtel.tv/grandslam/content/2022_5_24/postpaid-logo-add-to-bill.png
+- https://image.airtel.tv/grandslam/content/2022_5_6/Docubay_Circular_logo.png
+- https://image.airtel.tv/grandslam/content/2022_6_28/Circular_500x500.png
+- https://image.airtel.tv/grandslam/content/2022_6_30/Bajirao_Mastani_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_6_30/Flesh_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_6_30/Haathi_Mere_Saathi_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_6_30/Ram-Leela_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_6_30/Sanam_Teri_Kasam_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_7_6/Night_Drive_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_7_6/Oh_My_Dog_Potrait.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/Hum-Dil-De-Chuke-Sanam_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_1/Mask_Group-1.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/Mask_Group-2.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/Mask_Group-3.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/Mask_Group-5.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/Omkara_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_1/Singham-Returns_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_1/Tanu-Weds-Manu-Returns_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_1/Vicky-Donor_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_1/icon-erosnow.png
+- https://image.airtel.tv/grandslam/content/2022_8_1/icon-sonyliv.png
+- https://image.airtel.tv/grandslam/content/2022_8_16/Pb_webseries_zila_sangrur_5P.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_2/Mask_Group-13.png
+- https://image.airtel.tv/grandslam/content/2022_8_2/Mask_Group-14.png
+- https://image.airtel.tv/grandslam/content/2022_8_2/Mask_Group-8.png
+- https://image.airtel.tv/grandslam/content/2022_8_29/Chaupal_(Square).png
+- https://image.airtel.tv/grandslam/content/2022_8_29/John-Luther_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_29/Karagar_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_29/Makal_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_29/Murder-by-the-Sea_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_29/icon-chaupal_(Rectangle).png
+- https://image.airtel.tv/grandslam/content/2022_8_3/Pathaam-Valavu_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_3/Rudrabinar_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_8_3/X=Prem_Portrait.jpg
+- https://image.airtel.tv/grandslam/content/2022_9_1/Hr_movie_DJ_Wale_Babu_5P.jpg
+- https://image.airtel.tv/grandslam/content/2022_9_1/Pb_Movie_Kala_Shehar_5P.jpg
+- https://image.airtel.tv/grandslam/content/2022_9_1/Pb_Movie_Naukar_Vahuti_da_5P.jpg
+- https://image.airtel.tv/grandslam/content/2022_9_11/Rajtv_Sqare512X512.png
+- https://image.airtel.tv/grandslam/content/2022_9_21/1634366307894_pgposter3ratio4_3x4Images.jpeg
+- https://image.airtel.tv/grandslam/content/2022_9_21/1659506122690_loveyoulovely_tag_1070x1585copy_3x4Images.jpeg
+- https://image.airtel.tv/grandslam/content/2022_9_21/1659702920530_poster_3x440copy_3x4Images.jpeg
+- https://image.airtel.tv/grandslam/content/2022_9_21/1660027702973_gangsofpuri10701585streamingnow_3x4Images.jpeg
+- https://image.airtel.tv/grandslam/content/2022_9_21/Poster_3_Ratio_4.jpg
+- https://image.airtel.tv/grandslam/content/2022_9_22/Kanccha_Lannka_Circle.png
+- https://image.airtel.tv/grandslam/content/2022_9_30/payment_logo_(1)_(1).png
+- https://image.airtel.tv/grandslam/content/2023_10_22/English.png\
+- https://image.airtel.tv/grandslam/content/2023_10_30/playflixCPlogo@2x_(1).png
+- https://image.airtel.tv/grandslam/content/2023_11_10/1698219409473_tirandaajshabor_1098x16261_3x4Images.jpg\
+- https://image.airtel.tv/grandslam/content/2023_12_23/aha-logo-1080x1080.jpg
+- https://image.airtel.tv/grandslam/content/2023_2_2/3cs_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_2/faadu_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_2/jehanabad_portrait.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_2/saudivellakka.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_2/storyofthings.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/AanandamParamanandam.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/AutorickshawkaranteBharya.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/Batch2013.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/LEOPARDSKIN.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/Maa_Da_Ladla.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/SHOTGUNWEDDING.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/ShefeekkinteSanthosham.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/Shikari.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/eken_babu.jpeg
+- https://image.airtel.tv/grandslam/content/2023_2_23/indu.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_16/BAGHDADCENTRAL.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_16/Gobirmaach.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_16/MINUSONE.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_16/NaalaamMura.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_16/fa35af502c168e3e5648a552b8b69fa7.jpeg
+- https://image.airtel.tv/grandslam/content/2023_3_3/AIRTEL-XMT_600X900.jpg
+- https://image.airtel.tv/grandslam/content/2023_4_3/fancode-square.png
+- https://image.airtel.tv/grandslam/content/2023_5_12/Altt.png
+- https://image.airtel.tv/grandslam/content/2023_7_20/lionsgate-channels-rail.png
+- https://image.airtel.tv/grandslam/content/2023_8_24/Group_163748.png
+- https://image.airtel.tv/grandslam/content/2024_10_11/Netflix_CP_Icons_Square.png
+- https://image.airtel.tv/grandslam/content/2024_10_11/Prime_CP_Icons_Square.png
+- https://image.airtel.tv/grandslam/content/2024_10_2/Info.png
+- https://image.airtel.tv/grandslam/content/2024_1_16/Lottie_Image_-_226.png
+- https://image.airtel.tv/grandslam/content/2024_2_27/image_FMF_(1).png
+- https://image.airtel.tv/grandslam/content/2024_2_27/image_claim_(1).png
+- https://image.airtel.tv/grandslam/content/2024_2_27/mm_logo_(1).png 
+- https://image.airtel.tv/grandslam/content/2024_2_27/mm_logo_(1).png
+- https://image.airtel.tv/grandslam/content/2024_2_28/image_(2).png
+- https://image.airtel.tv/grandslam/content/2024_2_29/Xstream_Play_App_Icon.png
+- https://image.airtel.tv/grandslam/content/2024_3_4/sun_nxt_rail_title_image.png
+- https://image.airtel.tv/grandslam/content/2024_4_10/Bottom_Sheet.png
+- https://image.airtel.tv/grandslam/content/2024_4_17/Group_1000005131.png
+- https://image.airtel.tv/grandslam/content/2024_4_17/bg_(5).jpg
+- https://image.airtel.tv/grandslam/content/2024_4_17/full_image.jpg
+- https://image.airtel.tv/grandslam/content/2024_4_23/Bottom_Sheet_(6)_(1).png
+- https://image.airtel.tv/grandslam/content/2024_4_3/claim_pending.png
+- https://image.airtel.tv/grandslam/content/2024_4_3/free_trial.png
+- https://image.airtel.tv/grandslam/content/2024_4_5/bg_(1).png
+- https://image.airtel.tv/grandslam/content/2024_4_5/icon_(2).png
+- https://image.airtel.tv/grandslam/content/2024_4_5/wordmark_free_(3).png
+- https://image.airtel.tv/grandslam/content/2024_5_1/free_text_icon.png
+- https://image.airtel.tv/grandslam/content/2024_5_28/SignOut.png
+- https://image.airtel.tv/grandslam/content/2024_5_28/WarningCircle.png
+- https://image.airtel.tv/grandslam/content/2024_6_26/Group_1000004317.png
+- https://image.airtel.tv/grandslam/content/2024_6_26/ShieldWarning.png
+- https://image.airtel.tv/grandslam/content/2024_6_26/Vector.png
+- https://image.airtel.tv/grandslam/content/2024_6_26/WifiX.png
+- https://image.airtel.tv/grandslam/content/2024_7_17/strip.png
+- https://image.airtel.tv/grandslam/content/2024_7_4/amazon-logo.png
+- https://image.airtel.tv/grandslam/content/2024_8_2/image_(6)_1.png
+- https://image.airtel.tv/grandslam/content/2024_8_6/Group_1639296.png
+- https://image.airtel.tv/grandslam/content/2024_8_7/Group_1000004980.png
+- https://image.airtel.tv/grandslam/content/2024_9_15/Group_1000004900.png
+- https://image.airtel.tv/grandslam/content/2024_9_15/Group_1000004904.png
+- https://image.airtel.tv/grandslam/content/2025_02_05/DTH.png
+- https://image.airtel.tv/grandslam/content/2025_02_14/Frame_1000005971.png
+- https://image.airtel.tv/grandslam/content/2025_02_17/Xpp3mAccBg.png
+- https://image.airtel.tv/grandslam/content/2025_02_17/Xpp3mFree.png
+- https://image.airtel.tv/grandslam/content/2025_04_10/PV_Remote%20Button_Square_Prime%20Blue.png
+- https://image.airtel.tv/grandslam/content/2025_05_01/pc_lock.png
+- https://image.airtel.tv/grandslam/content/2025_05_06/Profile_Icon_1.png\
+- https://image.airtel.tv/grandslam/content/2025_05_08/JioHotstar-1X1%20%285%29.png
+- https://image.airtel.tv/grandslam/content/2025_05_19/HS_New_2.png
+- https://image.airtel.tv/grandslam/content/2025_06_03/Z5-without-BG_logo_1X1.png
+- https://image.airtel.tv/grandslam/content/2025_06_20/sunnxt.png
+- https://image.airtel.tv/grandslam/content/2025_11_12/ic_playstore%20%282%29.png\
+- https://image.airtel.tv/grandslam/content/2025_2_10/OnehubActivationConfetti.json
+- https://image.airtel.tv/grandslam/content/2025_2_12/updateImage.png
+- https://image.airtel.tv/grandslam/content/2026_01_08/%202_otts.png
+- https://image.airtel.tv/pages/rails/59ce1672e4b08402e4ab63a4/ic_bottomnav_tvshows_normal.png\
+- https://image.airtel.tv/pages/rails/59df1694e4b075ba34f9e921/ic_bottomnav_premium_redbg.png
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://imasdk.googleapis.com/native/sdkloader/native_sdk_v3.html
+- https://imasdk.googleapis.com/native/sdkloader/native_sdk_v3_debug.html
+- https://imasdk.googleapis.com/pal/key/public.json
+- https://img.airtel.tv/unsafe/filters:quality(100)/https://discovery-prod-arsenal.s3.amazonaws.com/arsenal/annabelle/tarot/axhyb_himz57031715938564690/1f81e42a-b106-4da0-9759-a0abe3307859.png\
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://itunes.apple.com/in/app/wynk-movies/id1000556753?mt=8
+- https://layout.airtel.tv/
+- https://layoutapi-dev.wynk.in/
+- https://layoutapi-dev2.wynk.in/
+- https://layoutapi-preprod.wynk.in/
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://livetv-staging.wynk.in/
+- https://livetv.airtel.tv
+- https://livetv.airtel.tv/
+- https://location.wynk.in/
+- https://package-dev2.wynk.in/
+- https://package-preprod.wynk.in/
+- https://package.airtel.tv/
+- https://pagead2.googlesyndication.com/pagead/gen_204
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://partner-sso-preprod.wynk.in/
+- https://partner-sso.airtel.tv/
+- https://play-dev.wynk.in/
+- https://play-dev2.wynk.in/
+- https://play-preprod.wynk.in/
+- https://play.airtel.tv/
+- https://play.google.com/d
+- https://play.google.com/store
+- https://play.google.com/store/apps/
+- https://play.google.com/store/apps/details?id=
+- https://play.google.com/store/apps/details?id=in.startv.hotstar&referrer=utm_source=
+- https://play.google.com/store/apps/details?id=tv.accedo.airtel.wynk
+- https://play.google.com/store/apps/details?id=tv.accedo.airtel.wynk\
+- https://plus.google.com/
+- https://preprod.airtelxstream.in/
+- https://prod.cm.publishers.advertising.a2z.com/logrecord/putlog
+- https://prod.tahoe-analytics.publishers.advertising.a2z.com/logevent/putRecord
+- https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_ad_samples&sz=640x480&cust_params=sample_ct%3Dlinear&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s&correlator=
+- https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_preroll_skippable&sz=640x480&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s&correlator=
+- https://raw.githubusercontent.com/InteractiveAdvertisingBureau/VAST_Samples/master/VAST%203.0%20Samples/Inline_Companion_Tag-test.xml
+- https://register.xmpush.global.xiaomi.com
+- https://resolver.msg.global.xiaomi.net/psc/?t=a
+- https://ru.register.xmpush.global.xiaomi.com
+- https://s3-us-west-2.amazonaws.com/omsdk-files/compliance-js/omid-validation-verification-script-v1.js
+- https://s3.ap-south-1.amazonaws.com/airteltv-play-along-game/dev-t20-live-match/
+- https://s3.ap-south-1.amazonaws.com/airteltv-play-along-game/prod-t20-live-match/
+- https://score.airtel.tv/
+- https://search-dev.wynk.in/
+- https://search-dev2.wynk.in/
+- https://search-preprod.wynk.in/
+- https://search.airtel.tv/
+- https://settings.crashlytics.com/spi/v2/platforms/android/apps/%s/settings
+- https://singtelhawk.quickplay.com/solr/RestApiSingTel/restapi
+- https://singtelhawk.quickplay.com/vstb/app
+- https://sms-xstream.airtel.tv/
+- https://static-00.iconduck.com/assets.00/netflix-icon-icon-2048x2048-yj41gpvr.png
+- https://static.airtelxstream.in/static/fallbacks/layoutfallback/mobility_android/{pageId}.json\
+- https://support.google.com/dfp_premium/answer/7160685#push
+- https://sync-dev2.wynk.in
+- https://sync-preprod.wynk.in
+- https://sync.airtel.tv
+- https://tvtbr.s3.amazonaws.com/grandslam/content/2019_5_9/2-Popup-App-Upgrade-592X832.jpg\
+- https://video-player.aps.amazon-adsystem.com/apsvid.js
+- https://wcf-middleware-prod.wynk.in/
+- https://wcfpay.wynk.in/atv/help-and-support
+- https://webview.airtel.tv/help-support/dev/help-support.html
+- https://webview.airtel.tv/help-support/prod/help-support.html
+- https://www.airtel.in/airtel-black/
+- https://www.airtel.in/app/DTH/
+- https://www.airtelxstream.in/
+- https://www.airtelxstream.in/account-deletion?viewType=webview
+- https://www.airtelxstream.in/static/airtel-logo.svg
+- https://www.airtelxstream.in/static/button-appstore.svg
+- https://www.amazon.com/dp/
+- https://www.amazon.com/gp/mas/dl/android?
+- https://www.example.com
+- https://www.facebook.com/
+- https://www.facebook.com/adnw_logging/
+- https://www.facebook.com/audience_network/server_side_reward
+- https://www.google.co.in
+- https://www.google.com
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/monitoring
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.netflix.com/
+- https://wynk.onelink.me/3330602766/tvpromo3
+- iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAQAAABKfvVzAAAAqElEQVR4AWMYAMDBkM9wnOEzwxcgmQ/kEQAyDBcY/iPBC0ARPIANqvwGQx8Q3gSzzwNFcYIcsJKpDCwgDpCcAubn4NZwDGQ6RDlUyw2gyAncGr4CpftQRHqBIt9xqgc7oAFFpAEshhPcZvjLEIcsAOT9BYpSA3Ay7GL4jwsCbdnGwIWqIQuP8v/YAreBoIYG0jWMasgkqCENPWNuZfiLU/Evhs1AFXQCAH3W5UuHBl1nAAAAAElFTkSuQmCC
+- integration/send_report_add_call
+- io/ktor/util/CryptoKt__CryptoJvmKt
+- io/ktor/websocket/a
+- iptv://xstreamiptv.com?type=ANDROID_SETTINGS
+- iptv://xstreamiptv.com?type=OFFER_DIALOG%26cpId=XSTREAMPREMIUM
+- itZtoNFCmMg/dWjmiBIlGGLU2K9YPpOnkfWPvJRQsBTuwkRvFkAFf21f0YW4IJqS
+- ixYfTYsdoNOUTNdQh/wT/2cJJ79pJ44MoQEAe7G5x6Iqy1F1xj2tWQNOQTIxtV7u
+- java/lang/
+- java/lang/Boolean
+- java/lang/Byte
+- java/lang/Character
+- java/lang/Class
+- java/lang/Double
+- java/lang/Enum
+- java/lang/Float
+- java/lang/IllegalStateException
+- java/lang/Integer
+- java/lang/Long
+- java/lang/NullPointerException
+- java/lang/Number
+- java/lang/Object
+- java/lang/Record
+- java/lang/Short
+- java/lang/String
+- java/lang/System
+- java/lang/Throwable
+- java/lang/UnknownError
+- java/lang/UnsupportedOperationException
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/lang/invoke/MethodHandle
+- java/lang/invoke/MethodType
+- java/lang/runtime/ObjectMethods
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/Properties
+- java/util/function/
+- java/util/logging/Level
+- java/util/logging/Logger
+- live/vod/catchup
+- live_lottie.json
+- log0.txt
+- log1.txt
+- manifest.json
+- market://details?id=com.google.ads.interactivemedia.v3
+- market://details?id=com.google.android.gms.ads
+- market://details?id=com.netflix.mediaclient
+- messages/123456
+- metadata.json
+- mkxT9wGwpYvc37eJUy/mO8MzFK5vy/fyoqxDYyLTauyqugfjwzRoZnGwCYMOffWM
+- mraid.js
+- music/heartbeat?service=atv
+- omsdk-v1.js
+- org/jacoco/agent/rt/internal_3570298/asm/
+- org/objectweb/asm/
+- org/slf4j/impl/StaticLoggerBinder
+- overrides.txt
+- paWE2wqxriEOnjKmZda4l7aMFrHfqXX/fY1F1oJ1dgH9mE52a/hg9qIyflHpJMem
+- payment/packstatus?uid=
+- privacy-sandbox/register-app-conversion
+- projects/123
+- pubkey_blacklist.txt
+- ref/Reference
+- reflect/KFunction
+- sRvs7rrxgUqnt6rOYz625yim51I2BBWZtfI/VjF2kvlR7oyE9ojjxvT7968cQJmj
+- sdk_csi_data.txt
+- serial_blacklist.txt
+- shaders/fragment_shader_copy_es2.glsl
+- shaders/fragment_shader_oetf_es3.glsl
+- shaders/fragment_shader_transformation_hdr_internal_es3.glsl
+- shaders/fragment_shader_transformation_sdr_oetf_es2.glsl
+- shaders/fragment_shader_transformation_ultra_hdr_es3.glsl
+- shaders/insert_overlay_fragment_shader_methods.glsl
+- shaders/insert_ultra_hdr.glsl
+- shaders/vertex_shader_transformation_es2.glsl
+- shaders/vertex_shader_transformation_es3.glsl
+- share_history.xml
+- shelves/SHELF_ID/books
+- shelves/SHELF_ID/books/BOOK_ID
+- stream/Stream
+- subscriptions/rush
+- subscriptions/rush?
+- subscriptions/subscribe/my-account?viewType=webview
+- subscriptions/subscribe/my-account?viewType=webview&
+- subscriptions/subscribe/plans?viewType=webview
+- subscriptions/subscribe/plans?viewType=webview&
+- tnRfJM39LV6MDlXml8e8fAfi5JhKcsRyFSmagsP97rbE/0XgA5fRVLlLbAYUcu57
+- transaction.txt
+- transactions.txt
+- tv/events/v1/event
+- tv/layout/v1/page
+- user.json
+- user/content/reportContent
+- user/persona
+- v1/app-link-settings
+- v1/cache/icaching/clear
+- v1/content-events
+- v1/cpid/latd
+- v1/device/activate
+- v1/getAndroidInboxMessages
+- v1/install
+- v1/link/
+- v1/livechannel/top
+- v1/open
+- v1/qr-code
+- v1/sdk/customer/delete
+- v1/sdk_logging/android
+- v1/url
+- v1/user/login/airtelonly
+- v2/auth/sso/chatbot/token
+- v2/bill/accountDetails
+- v2/bill/charge
+- v2/bill/paymentModes
+- v2/bill/status
+- v2/channels/add
+- v2/channels/info
+- v2/device/derol
+- v2/device/enrol
+- v2/event/custom
+- v2/event/standard
+- v2/geoLocation
+- v2/hub/activate
+- v2/hub/all
+- v2/hub/status
+- v2/next/episode
+- v2/plans/eligible
+- v2/playback/trailer
+- v2/primeTime/login
+- v2/sdk/device
+- v2/sdk/report
+- v2/user/account/info
+- v2/user/callback/wcf/event
+- v2/user/callback/wcf/payment
+- v2/user/config
+- v2/user/content/contentByType?type=FAVORITE
+- v2/user/content/contentByType?type=RECENT
+- v2/user/content/contentDetail
+- v2/user/content/cpPlayback
+- v2/user/content/favorite
+- v2/user/content/heartbeat
+- v2/user/content/playback
+- v2/user/content/recent
+- v2/user/content/reportContent
+- v2/user/device/register
+- v2/user/device/verify
+- v2/user/devices
+- v2/user/download/content
+- v2/user/login/migrate
+- v2/user/onBoarding
+- v2/user/profile
+- v2/user/profile/addProfile
+- v2/user/profile/deviceData
+- v2/user/profile/deviceData/current
+- v2/user/profile/generateOtp
+- v2/user/profile/getCurrentPlan
+- v2/user/profile/otpOnCall
+- v2/user/profile/switch
+- v2/user/profile/userConfig
+- v2/user/profile/userData
+- v2/user/recharge/info
+- v2/user/session/deleteCurrentSession
+- v2/user/session/migrate
+- v2/user/sub/activate
+- v2/user/sub/availablePlans
+- v2/user/sub/basePlanPurchase
+- v2/user/sub/dth/subscribedChannels
+- v2/user/sub/incBundleCounter
+- v2/user/sub/purchase
+- v2/user/sub/unsubscribe
+- v2/user/syncDownload/sync
+- v2/user/thanks/claim
+- v2/user/variant
+- v3/campaigns/inapp/
+- v3/sdkconfig/android/
+- v3/user/content/playback
+- v3/user/login
+- v3/user/profile/getDthAccount
+- v4/dth/channel
+- v4/dth/selfcare/generateToken
+- v4/user/content/delete/history
+- v4/user/content/playback
+- v4/user/content/recent/search
+- v4/user/content/sync
+- v4/user/playback
+- v4/user/sub/manage
+- v4/user/sub/manage/redirection
+- v4/user/sub/manage?appId=MOBILITY&ingressIntent=
+- v4/user/sub/purchase
+- v4/user/sub/purchase?appId=MOBILITY&cp=
+- v5/user/login
+- v5/user/profile
+- v7/user/login
+- v8/user/login
+- v9/user/login
+- watchlist.json
+- welcome_lottie.json
+- xpp_claim_lottie.json
+- xstream://airtelxstream.com?type=AIRTEL_THANKS_APP_CLAIM&cpId=XSTREAMPREMIUM
+- xstream://airtelxstream.com?type=FREE_PLAN_PAYMENT&cpId=XSTREAMPREMIUM
+- xstream://airtelxstream.com?type=OTT_PURCHASE&cpId=0&subtype=RECHARGE
+- xstream://airtelxstream.com?type=VIEW_PACKS%26page_id=plansPage
+- xstream://xstreamplay.com?type=OPEN_TAB&tabId=homepage2
+- /.well-known/omid/omloader-v1.html#
+- /proc/[pid]/stat
+- gmsg://mobileads.google.com/contentHeight?
+- http://www.cs.caltech.edu/~adam/schemas/bCard
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Airtel_Xstream_Play/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

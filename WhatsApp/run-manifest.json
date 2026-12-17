@@ -1,0 +1,159 @@
+{
+  "apk_name": "WhatsApp.apk",
+  "apk_slug": "WhatsApp",
+  "completed": true,
+  "completed_at": "2026-12-16T18:02:09Z",
+  "engines": {
+    "androguard": {
+      "duration_ms": 3352,
+      "exit_code": 0,
+      "observation_count": 1160,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 6479164,
+      "retained_bytes": 6373603,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkeditor": {
+      "duration_ms": 243351,
+      "exit_code": 0,
+      "observation_count": 1192,
+      "raw_artifact_count": 141346,
+      "raw_output_bytes": 1147977074,
+      "retained_bytes": 1125663,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkid": {
+      "duration_ms": 16024,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 5512,
+      "retained_bytes": 12373,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkleaks": {
+      "duration_ms": 371674,
+      "exit_code": 0,
+      "observation_count": 6,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 267070,
+      "retained_bytes": 266475,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apktool": {
+      "duration_ms": 29624,
+      "exit_code": 0,
+      "observation_count": 20000,
+      "raw_artifact_count": 141308,
+      "raw_output_bytes": 1216937857,
+      "retained_bytes": 9981924,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "blutter": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "Blutter requires a Flutter AOT libapp.so.",
+        "Optional Blutter executable is not provisioned in tooling/blutter."
+      ]
+    },
+    "bundletool": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "No compatibility rule is defined for this engine.",
+        "bundletool supports AAB and APKS inputs, not standalone APK files."
+      ]
+    },
+    "exodus-standalone": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional Exodus Standalone checkout is not provisioned in tooling/exodus-standalone."
+      ]
+    },
+    "ghidra": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "No native ELF shared libraries were found in the APK.",
+        "Optional Ghidra 12.2 distribution is not provisioned in tooling/ghidra."
+      ]
+    },
+    "hermes-dec": {
+      "duration_ms": 0,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 2,
+      "raw_output_bytes": 332,
+      "retained_bytes": 332,
+      "status": "incompatible",
+      "warnings": [
+        "No Hermes HBC bundle magic was found in the APK."
+      ]
+    },
+    "jadx": {
+      "duration_ms": 154695,
+      "exit_code": 232,
+      "observation_count": 20000,
+      "raw_artifact_count": 69149,
+      "raw_output_bytes": 165933301,
+      "retained_bytes": 10043115,
+      "status": "failed",
+      "warnings": [
+        "Command 1 exited with code 232"
+      ]
+    },
+    "mobsf": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional self-hosted MobSF service (MOBSF_URL/MOBSF_API_KEY) is not configured."
+      ]
+    }
+  },
+  "input_sha256": "c131e2faf761c341e1044c6da0435b65aae9be7b80c481e2f3c3575b2cb2f2e4",
+  "input_size_bytes": 164039967,
+  "run_id": "run-78ce26c26e58",
+  "runtime_profile": {
+    "abis": [],
+    "classifier_version": "1.0.0",
+    "dex_count": 15,
+    "evidence": [
+      "DEX files:15"
+    ],
+    "flutter_libapp_abis": [],
+    "hermes_bundle_path": null,
+    "hermes_bytecode_version": null,
+    "native_libraries": [],
+    "native_library_count": 0,
+    "runtime_families": [
+      "android-java-kotlin"
+    ],
+    "warnings": []
+  },
+  "schema_version": "1.0.0",
+  "source_origin": "drive-download-20261215T191410Z-1-002.zip",
+  "total_duration_ms": 922171,
+  "total_retained_bytes": 27803485
+}

@@ -1,0 +1,19 @@
+{
+  "abis": [],
+  "classifier_version": "1.0.0",
+  "dex_count": 24,
+  "evidence": [
+    "DEX files:24"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [],
+  "native_library_count": 0,
+  "runtime_families": [
+    "android-java-kotlin"
+  ],
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

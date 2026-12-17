@@ -1,0 +1,94 @@
+{
+  "activities": [
+    "com.google.android.apps.classroom.classroomflutter.MainActivity",
+    "com.google.android.apps.classroom.classroomflutter.share.ShareIntentHandlerActivity",
+    "com.google.android.flutter.plugins.projector.FileActionActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.libraries.abuse.reporting.ReportAbuseActivity",
+    "com.google.android.libraries.abuse.reportingwidget.ReportingWidgetActivity",
+    "com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayActivity",
+    "com.google.android.libraries.surveys.internal.view.SurveyActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity",
+    "com.google.mlkit.vision.documentscanner.internal.GmsDocumentScanningDelegateActivity",
+    "io.flutter.plugins.urllauncher.WebViewActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 172724
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 8305524
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 378952
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.google.android.apps.classroom",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.google.android.providers.gsf.permission.WRITE_GSERVICES"
+  ],
+  "providers": [
+    "androidx.core.content.FileProvider",
+    "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+    "com.google.android.flutter.plugins.projector.ProjectorFileProvider",
+    "com.google.android.libraries.notifications.platform.media.GnpFileProvider",
+    "com.google.mlkit.common.internal.MlKitInitProvider",
+    "dev.fluttercommunity.plus.share.ShareFileProvider",
+    "io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+  ],
+  "receivers": [
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.google.android.libraries.appdoctor.AppDoctorReceiver",
+    "com.google.android.libraries.notifications.entrypoints.blockstatechanged.BlockStateChangedReceiver",
+    "com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayBroadcastReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.localechanged.LocaleChangedReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.push.PushReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.restart.RestartReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.timezonechanged.TimezoneChangedReceiver",
+    "com.google.android.libraries.notifications.platform.entrypoints.update.UpdateReceiver",
+    "com.google.android.libraries.performance.primes.transmitter.LifeboatReceiver",
+    "com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver",
+    "com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "dev.fluttercommunity.plus.share.SharePlusPendingIntent"
+  ],
+  "services": [
+    "android.net.http.MetaDataHolder",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.google.android.build.data.PropertiesServiceHolder",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.android.gms.metadata.ModuleDependencies",
+    "com.google.android.libraries.notifications.entrypoints.scheduled.ScheduledTaskService",
+    "com.google.android.libraries.notifications.platform.entrypoints.firebase.FirebaseMessagingServiceImpl",
+    "com.google.android.libraries.notifications.platform.executor.impl.GnpExecutorApiService",
+    "com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+    "com.google.research.ink.pdf.PdfService"
+  ],
+  "version_code": "300054209",
+  "version_name": "3.72.1030041337"
+}

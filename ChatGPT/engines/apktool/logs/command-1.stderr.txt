@@ -1,0 +1,64 @@
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080214, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080212, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080214, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080212, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0802ca, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0802cb, type=ref}
+W: Unresolved attr reference: ns=android, name=usesAssistData, id=0x010106b1
+W: Could not decode attribute value: ns=android, name=usesAssistData, type=0x12, value=0xffffffff
+W: Unresolved attr reference: ns=android, name=usesAssistScreenshots, id=0x010106b2
+W: Could not decode attribute value: ns=android, name=usesAssistScreenshots, type=0x12, value=0xffffffff
+W: Unresolved attr reference: ns=android, name=usesAssistStructureScreenContent, id=0x010106b3
+W: Could not decode attribute value: ns=android, name=usesAssistStructureScreenContent, type=0x12, value=0xffffffff
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080076, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080075, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080070, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08006f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b4, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b4, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b3, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080092, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080091, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080097, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080097, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080090, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080096, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080096, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080090, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08009f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08009f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a1, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a0, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080097, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080097, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080090, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080096, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080096, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080090, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080093, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080091, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800ae, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080078, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080077, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b4, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a7, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b3, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a7, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a3, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a2, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800a2, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b5, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b5, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b6, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800b6, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08008f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08008f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08009a, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08008f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08008f, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08009a, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08006a, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f0800ac, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f080082, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08021c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=com.openai.chatgpt}, id=0x7f08021d, type=ref}

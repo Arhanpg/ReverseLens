@@ -1,0 +1,1364 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 44266 (0%)
+INFO  - progress: 2112 of 44266 (4%)
+INFO  - progress: 4719 of 44266 (10%)
+INFO  - progress: 5589 of 44266 (12%)
+INFO  - progress: 5592 of 44266 (12%)
+INFO  - progress: 5618 of 44266 (12%)
+INFO  - progress: 5655 of 44266 (12%)
+INFO  - progress: 5710 of 44266 (12%)
+INFO  - progress: 5839 of 44266 (13%)
+INFO  - progress: 5898 of 44266 (13%)
+INFO  - progress: 6198 of 44266 (14%)
+INFO  - progress: 6678 of 44266 (15%)
+INFO  - progress: 7296 of 44266 (16%)
+INFO  - progress: 7732 of 44266 (17%)
+INFO  - progress: 8080 of 44266 (18%)
+INFO  - progress: 8312 of 44266 (18%)
+INFO  - progress: 8448 of 44266 (19%)
+INFO  - progress: 8576 of 44266 (19%)
+INFO  - progress: 8892 of 44266 (20%)
+INFO  - progress: 8984 of 44266 (20%)
+INFO  - progress: 9237 of 44266 (20%)
+INFO  - progress: 9548 of 44266 (21%)
+INFO  - progress: 9901 of 44266 (22%)
+INFO  - progress: 10311 of 44266 (23%)
+INFO  - progress: 10406 of 44266 (23%)
+INFO  - progress: 10446 of 44266 (23%)
+INFO  - progress: 10648 of 44266 (24%)
+INFO  - progress: 10824 of 44266 (24%)
+INFO  - progress: 11071 of 44266 (25%)
+INFO  - progress: 11643 of 44266 (26%)
+INFO  - progress: 11902 of 44266 (26%)
+INFO  - progress: 12067 of 44266 (27%)
+INFO  - progress: 12067 of 44266 (27%)
+INFO  - progress: 12367 of 44266 (27%)
+INFO  - progress: 12849 of 44266 (29%)
+INFO  - progress: 13011 of 44266 (29%)
+INFO  - progress: 13238 of 44266 (29%)
+INFO  - progress: 13596 of 44266 (30%)
+INFO  - progress: 13797 of 44266 (31%)
+INFO  - progress: 14090 of 44266 (31%)
+INFO  - progress: 14185 of 44266 (32%)
+INFO  - progress: 14385 of 44266 (32%)
+INFO  - progress: 14585 of 44266 (32%)
+INFO  - progress: 14781 of 44266 (33%)
+INFO  - progress: 14941 of 44266 (33%)
+INFO  - progress: 15025 of 44266 (33%)
+INFO  - progress: 15145 of 44266 (34%)
+INFO  - progress: 15312 of 44266 (34%)
+INFO  - progress: 15387 of 44266 (34%)
+INFO  - progress: 16021 of 44266 (36%)
+INFO  - progress: 16318 of 44266 (36%)
+INFO  - progress: 16823 of 44266 (38%)
+INFO  - progress: 17015 of 44266 (38%)
+INFO  - progress: 17256 of 44266 (38%)
+INFO  - progress: 17715 of 44266 (40%)
+INFO  - progress: 17999 of 44266 (40%)
+INFO  - progress: 18156 of 44266 (41%)
+INFO  - progress: 18462 of 44266 (41%)
+INFO  - progress: 18812 of 44266 (42%)
+INFO  - progress: 19048 of 44266 (43%)
+INFO  - progress: 19259 of 44266 (43%)
+INFO  - progress: 19598 of 44266 (44%)
+INFO  - progress: 19830 of 44266 (44%)
+INFO  - progress: 20197 of 44266 (45%)
+INFO  - progress: 20499 of 44266 (46%)
+INFO  - progress: 20862 of 44266 (47%)
+INFO  - progress: 21110 of 44266 (47%)
+INFO  - progress: 21433 of 44266 (48%)
+INFO  - progress: 21647 of 44266 (48%)
+INFO  - progress: 21816 of 44266 (49%)
+INFO  - progress: 22044 of 44266 (49%)
+INFO  - progress: 22337 of 44266 (50%)
+INFO  - progress: 22572 of 44266 (50%)
+INFO  - progress: 22736 of 44266 (51%)
+INFO  - progress: 22989 of 44266 (51%)
+INFO  - progress: 23178 of 44266 (52%)
+INFO  - progress: 23333 of 44266 (52%)
+INFO  - progress: 23490 of 44266 (53%)
+INFO  - progress: 23706 of 44266 (53%)
+INFO  - progress: 23859 of 44266 (53%)
+INFO  - progress: 24147 of 44266 (54%)
+INFO  - progress: 24471 of 44266 (55%)
+INFO  - progress: 24622 of 44266 (55%)
+INFO  - progress: 24782 of 44266 (55%)
+INFO  - progress: 24889 of 44266 (56%)
+INFO  - progress: 24946 of 44266 (56%)
+INFO  - progress: 25047 of 44266 (56%)
+INFO  - progress: 25141 of 44266 (56%)
+INFO  - progress: 25215 of 44266 (56%)
+INFO  - progress: 25215 of 44266 (56%)
+INFO  - progress: 25280 of 44266 (57%)
+INFO  - progress: 25330 of 44266 (57%)
+INFO  - progress: 25330 of 44266 (57%)
+INFO  - progress: 25397 of 44266 (57%)
+INFO  - progress: 25856 of 44266 (58%)
+INFO  - progress: 26005 of 44266 (58%)
+INFO  - progress: 26110 of 44266 (58%)
+INFO  - progress: 26325 of 44266 (59%)
+INFO  - progress: 26544 of 44266 (59%)
+INFO  - progress: 26692 of 44266 (60%)
+INFO  - progress: 26973 of 44266 (60%)
+INFO  - progress: 27124 of 44266 (61%)
+INFO  - progress: 27294 of 44266 (61%)
+INFO  - progress: 27436 of 44266 (61%)
+INFO  - progress: 27545 of 44266 (62%)
+INFO  - progress: 27611 of 44266 (62%)
+INFO  - progress: 27723 of 44266 (62%)
+INFO  - progress: 27751 of 44266 (62%)
+INFO  - progress: 27775 of 44266 (62%)
+INFO  - progress: 27775 of 44266 (62%)
+INFO  - progress: 27945 of 44266 (63%)
+INFO  - progress: 28158 of 44266 (63%)
+INFO  - progress: 28335 of 44266 (64%)
+INFO  - progress: 28546 of 44266 (64%)
+INFO  - progress: 28756 of 44266 (64%)
+INFO  - progress: 28902 of 44266 (65%)
+INFO  - progress: 29085 of 44266 (65%)
+INFO  - progress: 29713 of 44266 (67%)
+INFO  - progress: 32119 of 44266 (72%)
+INFO  - progress: 34409 of 44266 (77%)
+INFO  - progress: 37135 of 44266 (83%)
+INFO  - progress: 39637 of 44266 (89%)
+INFO  - progress: 40020 of 44266 (90%)
+INFO  - progress: 40315 of 44266 (91%)
+INFO  - progress: 41054 of 44266 (92%)
+INFO  - progress: 41170 of 44266 (93%)
+INFO  - progress: 41279 of 44266 (93%)
+INFO  - progress: 41405 of 44266 (93%)
+INFO  - progress: 41474 of 44266 (93%)
+INFO  - progress: 41574 of 44266 (93%)
+INFO  - progress: 41676 of 44266 (94%)
+INFO  - progress: 41736 of 44266 (94%)
+INFO  - progress: 41816 of 44266 (94%)
+INFO  - progress: 41865 of 44266 (94%)
+INFO  - progress: 41908 of 44266 (94%)
+INFO  - progress: 41913 of 44266 (94%)
+INFO  - progress: 41913 of 44266 (94%)
+INFO  - progress: 41913 of 44266 (94%)
+INFO  - progress: 42069 of 44266 (95%)
+INFO  - progress: 42173 of 44266 (95%)
+INFO  - progress: 42304 of 44266 (95%)
+INFO  - progress: 42451 of 44266 (95%)
+INFO  - progress: 42556 of 44266 (96%)
+INFO  - progress: 42659 of 44266 (96%)
+INFO  - progress: 42766 of 44266 (96%)
+INFO  - progress: 42844 of 44266 (96%)
+INFO  - progress: 42941 of 44266 (97%)
+INFO  - progress: 43066 of 44266 (97%)
+INFO  - progress: 43176 of 44266 (97%)
+INFO  - progress: 43357 of 44266 (97%)
+INFO  - progress: 43447 of 44266 (98%)
+INFO  - progress: 43586 of 44266 (98%)
+INFO  - progress: 43676 of 44266 (98%)
+INFO  - progress: 43724 of 44266 (98%)
+INFO  - progress: 43752 of 44266 (98%)
+INFO  - progress: 43771 of 44266 (98%)
+INFO  - progress: 43772 of 44266 (98%)
+INFO  - progress: 43789 of 44266 (98%)
+INFO  - progress: 43851 of 44266 (99%)
+INFO  - progress: 43913 of 44266 (99%)
+INFO  - progress: 43963 of 44266 (99%)
+INFO  - progress: 44032 of 44266 (99%)
+INFO  - progress: 44122 of 44266 (99%)
+INFO  - progress: 44190 of 44266 (99%)
+INFO  - progress: 44214 of 44266 (99%)
+INFO  - progress: 44226 of 44266 (99%)
+INFO  - progress: 44249 of 44266 (99%)
+INFO  - progress: 44257 of 44266 (99%)
+INFO  - progress: 44260 of 44266 (99%)
+INFO  - progress: 44260 of 44266 (99%)
+INFO  - progress: 44261 of 44266 (99%)
+INFO  - progress: 44262 of 44266 (99%)
+INFO  - progress: 44262 of 44266 (99%)
+INFO  - progress: 44262 of 44266 (99%)
+INFO  - progress: 44262 of 44266 (99%)
+INFO  - progress: 44262 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44263 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+INFO  - progress: 44264 of 44266 (99%)
+[94m
+** Scanning against 'com.Version1'
+[0m[92m
+[Amazon_AWS_Access_Key_ID]
+[0m- uAIDAEIQAACENC4QL
+[92m
+[Amazon_AWS_S3_Bucket]
+[0m- //s3-ap-south-1.amazonaws.com/hv-central-config
+[92m
+[Amazon_AWS_S3_Bucket]
+[0m- //s3.amazonaws.com/doc
+[92m
+[Authorization_Basic]
+[0m- basic =
+- basic constraint
+- basic constraints
+- basic constraints.
+- basic library
+[92m
+[Generic_Secret]
+[0m- SecretAnswer", "onSelectSecretQuestionAnswer", "onDeviceAuthManagementStatus", "onAccessTokenRefreshed", "onUserEnrollmentResponse", "getUserConsentForLDA", "onAuthenticateUserAndSignData", "getFrameworkName", "onSessionTimeOutNotification", "onSessionExtensionResponse", "onGetUserDetailsForSimBinding", "onGetUserConsentForSimBinding", "onGetUserAccountConfirmationForSimBinding"
+- SecretQuestionAnswer", "secretQuestionAnswerArr", "Lcom/facebook/react/bridge/ReadableArray;", "forgotPassword", "resendActivationCode", "requestNewAccessToken", "reasonToRequest", "authenticateUserAndSignData", "payload", "authLevel", "authenticatorType", "reason", "getServiceByServiceName", "serviceName", "getServiceByTargetCoordinate", "targetHNIP", "targetPort", "getAllServices", "serviceAccessStart", "serviceAccessStop", "serviceAccessStartAll", "serviceAccessStopAll", "getAllChallenges", "logOff", "setCredentials", HintConstants.AUTOFILL_HINT_USERNAME, "action", "setIDVConfirmDocumentDetails", "isConfirmData", SDKConstants.SIGN_DATA_MODE, "pauseRuntime", "resumeRuntime", "state", "setIDVDocumentScanProcessStartConfirmation", "isConfirm", "setIDVSelfieProcessStartConfirmation", "useDeviceBackCamera", "idvWorkflow", "setIDVSelfieConfirmation", "setIDVBiometricOptInConsent", "isOptIn", "checkIDVUserBiometricTemplateStatus", "initiateIDVServerBiometricAuthentication", "initiateIDVBiometricOptIn", "setIDVBiometricOptInConfirmation", "status", "initiateIDVBiometricOptOut", "initiateIDVAdditionalDocumentScan"
+- secretKey", "setSecretKey", "clientId", "setClientID", "getRefreshToken", "getAccessToken", "Lcom/mgs/webapilibrary/model/request/OAuthRequest;", "oAuthRequest", "setOAuthParams", "(Lcom/mgs/webapilibrary/model/request/OAuthRequest;)V", "isLoggedIn", "setIsLoggedIn", "startSession", "resetSession", "endSession", "", "sessionTimeout", "setSessionTimeout", "(Ljava/lang/Long;)V", "onTerminate", "Ljava/util/ArrayList;", "Lcom/mgs/webapilibrary/model/DelegateUserDetail;", "Lkotlin/collections/ArrayList;", "delegateUserDetailsList", "filterPrimaryUserDetail", "(Ljava/util/ArrayList;)Ljava/util/ArrayList;", "hasNoAccounts", "Landroid/content/Context;", "context", "getNotificationData", "(Landroid/content/Context;)V", "Lcom/mgs/webapilibrary/model/HandshakeRequest;", "getHandShakeRequestDetails", "()Lcom/mgs/webapilibrary/model/HandshakeRequest;", "Lcom/mgs/webapilibrary/model/SDKInitParams;", "getSdkInitParam", "()Lcom/mgs/webapilibrary/model/SDKInitParams;", "gotoCollection", "finishOtherActivityIfSessionTimeOut", "Z", "getFinishOtherActivityIfSessionTimeOut", "setFinishOtherActivityIfSessionTimeOut", "bypassMiniMizing", "getBypassMiniMizing", "ENABLE_T_PIN_CALLBACK", "getENABLE_T_PIN_CALLBACK", "setENABLE_T_PIN_CALLBACK", "senderIds", "Ljava/util/List;", "getSenderIds", "()Ljava/util/List;", "setSenderIds", "senderId", "Ljava/lang/String;", "getSenderId", "setSenderId", "SHOULD_UPDATE_VOUCHER", "getSHOULD_UPDATE_VOUCHER", "setSHOULD_UPDATE_VOUCHER", "voucherData", "getVoucherData", "setVoucherData", "isWorkerRunning", "setWorkerRunning", "IS_VALID_SESSION", "getIS_VALID_SESSION", "setIS_VALID_SESSION", "IS_NOTIFICATION_SESSION", "getIS_NOTIFICATION_SESSION", "setIS_NOTIFICATION_SESSION", "IS_INTERNAL_PAUSE", "getIS_INTERNAL_PAUSE", "setIS_INTERNAL_PAUSE", "DASHBOARD_PROMPT", "getDASHBOARD_PROMPT", "setDASHBOARD_PROMPT", "upiData", "Lcom/mgs/webapilibrary/model/UpiData;", "getUpiData", "()Lcom/mgs/webapilibrary/model/UpiData;", "setUpiData", "(Lcom/mgs/webapilibrary/model/UpiData;)V", "IS_FROM_DEEP_LINK_SCAN_PAY", "getIS_FROM_DEEP_LINK_SCAN_PAY", "setIS_FROM_DEEP_LINK_SCAN_PAY", "profileData", "Lcom/mgs/webapilibrary/model/request/CommonResponse;", "getProfileData", "()Lcom/mgs/webapilibrary/model/request/CommonResponse;", "setProfileData", "(Lcom/mgs/webapilibrary/model/request/CommonResponse;)V", "liteProfileData", "getLiteProfileData", "setLiteProfileData", "originalCoreData", "getOriginalCoreData", "setOriginalCoreData", "Lcom/mgs/webapilibrary/model/response/banking/AccountDetail;", "liteAccountDetails", "Lcom/mgs/webapilibrary/model/response/banking/AccountDetail;", "getLiteAccountDetails", "()Lcom/mgs/webapilibrary/model/response/banking/AccountDetail;", "setLiteAccountDetails", "(Lcom/mgs/webapilibrary/model/response/banking/AccountDetail;)V", "Lcom/mgs/webapilibrary/model/response/BannerItem;", "bannerList", "getBannerList", "setBannerList", "Lcom/mgs/webapilibrary/model/request/BeneficiaryDetail;", "beneficiaryData", "Ljava/util/ArrayList;", "getBeneficiaryData", "()Ljava/util/ArrayList;", "setBeneficiaryData", "(Ljava/util/ArrayList;)V", "INTENT_URI", "getINTENT_URI", "setINTENT_URI", "QR_SOURCE", "getQR_SOURCE", "setQR_SOURCE", "NOTIFICATION_URI", "getNOTIFICATION_URI", "setNOTIFICATION_URI", "NOTIFICATION_TYPE", "getNOTIFICATION_TYPE", "setNOTIFICATION_TYPE", "IS_MERCHANT", "getIS_MERCHANT", "setIS_MERCHANT", "IS_CONSUMER", "getIS_CONSUMER", "setIS_CONSUMER", "SHOULD_UPDATE_CORE_DATA", "getSHOULD_UPDATE_CORE_DATA", "setSHOULD_UPDATE_CORE_DATA", "IS_MERCHANT_ENABLED", "getIS_MERCHANT_ENABLED", "setIS_MERCHANT_ENABLED", "IS_CUSTOMER_ENABLED", "getIS_CUSTOMER_ENABLED", "setIS_CUSTOMER_ENABLED", "IS_DOWNLOAD", "getIS_DOWNLOAD", "setIS_DOWNLOAD", "BBPS_CALLBACK", "getBBPS_CALLBACK", "setBBPS_CALLBACK", "IS_SCAN_PAY_FLOW", "getIS_SCAN_PAY_FLOW", "setIS_SCAN_PAY_FLOW", "IS_LITE_PAYMENT", "getIS_LITE_PAYMENT", "setIS_LITE_PAYMENT", "BBPS_MINIMIZE_CALLBACK", "getBBPS_MINIMIZE_CALLBACK", "setBBPS_MINIMIZE_CALLBACK", "FRIDA_DETECTED", "getFRIDA_DETECTED", "setFRIDA_DETECTED", "IS_NFC_AVAILABLE", "getIS_NFC_AVAILABLE", "setIS_NFC_AVAILABLE", "HELLO_UPI_PAY", "getHELLO_UPI_PAY", "setHELLO_UPI_PAY", "PLAY_INTEGRITY_FAIL", "getPLAY_INTEGRITY_FAIL", "setPLAY_INTEGRITY_FAIL", "Lcom/mgs/upisdk/common/UpiInteractor;", "value", "instance", "Lcom/mgs/upisdk/common/UpiInteractor;", "getInstance", "()Lcom/mgs/upisdk/common/UpiInteractor;", "Landroid/app/Application;", "getApplication", "()Landroid/app/Application;", "setApplication", "(Landroid/app/Application;)V", "Lcom/mgs/upisdk/common/UpiInteractor$EventListner;", "getEventListner", "()Lcom/mgs/upisdk/common/UpiInteractor$EventListner;", "setEventListner", "(Lcom/mgs/upisdk/common/UpiInteractor$EventListner;)V", "IS_LANGUAGE_CHANGED", "getIS_LANGUAGE_CHANGED", "setIS_LANGUAGE_CHANGED", "updateTransactionHistory", "getUpdateTransactionHistory", "setUpdateTransactionHistory", "Landroid/os/CountDownTimer;", "countDownTimer", "Landroid/os/CountDownTimer;", "getCountDownTimer", "()Landroid/os/CountDownTimer;", "setCountDownTimer", "(Landroid/os/CountDownTimer;)V", "Landroid/app/Activity;", "currentActivityInstance", "Landroid/app/Activity;", "getCurrentActivityInstance", "()Landroid/app/Activity;", "setCurrentActivityInstance", "(Landroid/app/Activity;)V", "Lcom/mgs/upisdk/common/t;", "resetSessionTimeoutBroadcastReceiver", "Lcom/mgs/upisdk/common/t;", "getResetSessionTimeoutBroadcastReceiver", "()Lcom/mgs/upisdk/common/t;", "setResetSessionTimeoutBroadcastReceiver"
+[92m
+[Google_API_Key]
+[0m- AIzaSyAogJydWMec_12y6cMsRafra02k46LhkOE
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 0.100.1.1
+- 0.100.1.2
+- 0.4.0.1
+- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.1.3.1
+- 1.1.3.2
+- 1.1.3.3
+- 1.1.3.4
+- 1.1.3.5
+- 1.1.3.6
+- 1.1.3.7
+- 1.1.3.8
+- 1.1.3.9
+- 1.2.1.1
+- 1.2.156.1
+- 1.2.2.1
+- 1.2.2.2
+- 1.2.2.3
+- 1.2.2.4
+- 1.2.2.5
+- 1.2.2.6
+- 1.2.250.1
+- 1.3.1.1
+- 1.3.132.0
+- 1.3.132.1
+- 1.3.133.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.36.8
+- 1.3.6.1
+- 1.9.4.1
+- 10.0.1.1
+- 10.0.2.1
+- 10.0.2.2
+- 10.0.3.2
+- 11.61.1.1
+- 120.0.0.0
+- 123.1.6.1
+- 127.0.0.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.1.2.2
+- 2.1.2.3
+- 2.5.1.1
+- 2.5.1.5
+- 2.5.29.1
+- 2.5.29.2
+- 2.5.29.3
+- 2.5.29.4
+- 2.5.29.5
+- 2.5.29.6
+- 2.5.29.9
+- 2.5.4.1
+- 2.5.4.2
+- 2.5.4.3
+- 2.5.4.4
+- 2.5.4.5
+- 2.5.4.6
+- 2.5.4.7
+- 2.5.4.8
+- 2.5.4.9
+- 2.5.8.1
+- 3.1.2.1
+- 33.7.66.1
+- 33.7.66.3
+- 4.2.1.1
+- 4.7.1.1
+- 40.1.101.3
+- 49.1.1.2
+- 49.1.1.4
+- 49.1.1.5
+- 49.1.12.1
+- 49.1.7.1
+- 49.1.7.2
+- 49.1.7.3
+- 49.1.7.4
+- 49.1.7.5
+- 49.1.7.6
+- 49.1.9.1
+- 5.1.1.1
+- 5.1.1.2
+- 6.1.1.1
+- 62.1.10.1
+- 7.5.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-alpha03
+- 1.1.0-alpha03
+- 1.1.0-beta11
+- 1.2.0-alpha04
+- 1.4.0-alpha02
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- androidGradlePluginVersion=8.2.1
+- c.cdn77.org
+- common_client=18.9.0
+- eastus2.azurestaticapps.net
+- image_client=1.0.0-beta1
+- integrity_client=1.4.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.de.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- rsc.cdn77.org
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.0.0-beta1
+- version=1.4.0
+- version=16.0.0
+- version=16.2.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.3.0
+- version=18.0.0
+- version=18.0.10
+- version=18.1.0
+- version=18.2.0
+- version=18.3.0
+- version=18.5.0
+- version=18.9.0
+- version=19.1.3
+- version=2.0.4
+- version=20.0.1
+- version=20.1.3
+- version=21.1.0
+- version=21.1.1
+- version=21.3.0
+- version=21.5.0
+- version=22.4.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ../images/big-1d.png
+- ../images/big-datamatrix.png
+- ../images/big-qr.png
+- ../images/contact-results-screen.jpg
+- ../images/demo-yes.png
+- ../images/scan-example.png
+- ../images/scan-from-phone.png
+- ../images/search-book-contents.jpg
+- ../style.css
+- ././@LongLink
+- ./0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+- ./PaxHeaders.X/
+- ./assets/resources/assets/image.png
+- /- 
+- /.*
+- /..
+- /...
+- /../
+- /./
+- /.fonts
+- /.well-known/est
+- /.well-known/est/
+- /1000
+- /10000000
+- /Android/data/
+- /Annotation
+- /Any
+- /Array
+- /Boolean
+- /BooleanArray
+- /Byte
+- /ByteArray
+- /CBC
+- /CCM
+- /CFB
+- /CIDInit /ProcSet findresource begin
+- /CIDSystemInfo
+- /CMapName /Adobe-Identity-UCS def
+- /CMapType 2 def\n
+- /Capability=
+- /Char
+- /CharArray
+- /CharSequence
+- /Cloneable
+- /Comparable
+- /DA is a required entry
+- /DR is a required entry
+- /Double
+- /DoubleArray
+- /EAX
+- /Enum
+- /FACE_CROP_256_test
+- /Float
+- /FloatArray
+- /GCM
+- /GCTR
+- /HIGH_RES_CROPPED_
+- /HIGH_RES_FULL_
+- /HMAC
+- /Int
+- /IntArray
+- /JOC
+- /KCCM
+- /KCTR
+- /KGCM
+- /Library/Fonts/
+- /Library/Frameworks/
+- /Long
+- /LongArray
+- /META-INF
+- /NULL 
+- /NULL
+- /Nothing
+- /Number
+- /OCB
+- /OFB
+- /OpenPGPCFB
+- /PGPCFB
+- /PGPCFBwithIV
+- /RFC3211Wrap
+- /RSA
+- /ReactNativeBlobUtilTmp_
+- /Role=
+- /SIC
+- /SSL3MAC
+- /Short
+- /ShortArray
+- /String
+- /Supplement 
+- /System
+- /Throwable
+- /Unit
+- /W array is missing in Xref stream
+- /WMode /
+- /adeum_native_crash_reports
+- /android_asset/
+- /api/client/v1/journeys/consent
+- /api/client/v1/journeys/events
+- /api/client/v1/journeys/fail
+- /api/client/v1/journeys/finalize
+- /api/client/v1/sdk/face/authenticate
+- /api/client/v1/sdk/face/check
+- /api/client/v1/sdk/face/register
+- /api/client/v1/sdk/face/search
+- /api/client/v1/sdk/media/videos
+- /api/client/v1/sdk/otp/generate
+- /api/client/v1/sdk/otp/verify
+- /api/client/v1/sdk/session/exchange
+- /api/client/v1/sdk/settings
+- /api/equity/additionaldata/
+- /api/equity/api/eqm/downtime/all
+- /api/equity/api/eqm/eqpayments/start/payment
+- /api/equity/gettoken
+- /api/iam/mpin/v2/forgot
+- /api/iam/mpin/v2/get/obscured_auth
+- /api/iam/mpin/v2/modify
+- /api/iam/mpin/v2/set
+- /api/iam/mpin/v2/verify
+- /api/iam/ping
+- /api/logout
+- /api/partner/{partner_code}/logo
+- /api/partner/{partner_code}/user/login/v2
+- /api/user/getaccountsnapshot
+- /app/logs
+- /appdynamics/crash-reports
+- /applications/analyze
+- /aws4_request
+- /books?id=
+- /books?vid=isbn
+- /cacerts
+- /capture.json
+- /collections/Collection
+- /collections/Iterable
+- /collections/Iterator
+- /collections/List
+- /collections/ListIterator
+- /collections/Map
+- /collections/Map.Entry
+- /collections/MutableCollection
+- /collections/MutableIterable
+- /collections/MutableIterator
+- /collections/MutableList
+- /collections/MutableListIterator
+- /collections/MutableMap
+- /collections/MutableMap.MutableEntry
+- /collections/MutableSet
+- /collections/Set
+- /com/amazonaws/services/cognitoidentity/request.handler2s
+- /com/amazonaws/services/cognitoidentity/request.handlers
+- /com/amazonaws/services/kms/request.handler2s
+- /com/amazonaws/services/kms/request.handlers
+- /com/amazonaws/services/s3/request.handler2s
+- /com/amazonaws/services/s3/request.handlers
+- /com/amazonaws/services/securitytoken/request.handler2s
+- /com/amazonaws/services/securitytoken/request.handlers
+- /com/sun/jna/
+- /com/tom_roush/fontbox/resources/cmap/
+- /cpufreq/cpuinfo_max_freq
+- /crash-
+- /csrattrs
+- /data
+- /data/local/
+- /data/local/tmp/exopackage/%s//secondary-dex
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /deeplink-fetch-card-details
+- /deeplink-launch-payment-status
+- /dev.expo.modules.core.logging.
+- /dev/__properties__/u:object_r:
+- /dev/socket/qemud
+- /display_photo
+- /events
+- /files/my_images/
+- /finacleprod
+- /fullcmc
+- /html
+- /html/
+- /hv_
+- /hyperlive
+- /index.html
+- /journeys/consent
+- /journeys/events
+- /journeys/fail
+- /journeys/finalize
+- /jvm/functions/Function
+- /jvm/internal/
+- /lib
+- /lib/
+- /m/products/scan
+- /m/products?ie=utf8&oe=utf8&scoring=p&source=zxing&q=
+- /m/products?q=
+- /mVgKogfBlfew?
+- /malware_up/
+- /maps
+- /maps?f=d&daddr=
+- /moengage/
+- /open-stack-frame
+- /page/eqm/eqpayments/pg/status/failed
+- /page/eqm/eqpayments/pg/status/success
+- /part/
+- /photo
+- /proc/
+- /proc/%d/attr/prev
+- /proc/cpuinfo
+- /proc/meminfo
+- /proc/self/exe
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/tty/drivers
+- /proc/version
+- /qXiAtMvkNR?
+- /raw/
+- /re/frida/HostSessioo
+- /reflect/KFunction
+- /sbin/ldconfig -p
+- /scan
+- /sdcard/certificates
+- /sdcard/certificates/pkdCertificate.ldif
+- /sdcard/db
+- /sdcard/db/
+- /sdcard/saved/
+- /sdk/face/authenticate
+- /sdk/face/check
+- /sdk/face/register
+- /sdk/face/search
+- /sdk/media/videos
+- /sdk/otp/generate
+- /sdk/otp/verify
+- /sdk/session/exchange
+- /sdk/settings
+- /search?tbm=bks&source=zxing&q=
+- /sensorData/
+- /serverkeygen
+- /signVerifyIntent
+- /simpleenroll
+- /simplereenroll
+- /splash-view?userId=
+- /state/
+- /storage/emulated/0/
+- /sylfaen 0 Tf 0 g
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq
+- /sys/devices/system/cpu/possible
+- /sys/devices/system/cpu/present
+- /system
+- /system/
+- /system/app/Superuser.apk
+- /system/bin/getprop
+- /system/fonts
+- /system/fonts/DroidSans-Bold.ttf
+- /system/fonts/DroidSans.ttf
+- /system/fonts/DroidSansMono.ttf
+- /system/lib64:/vendor/lib64
+- /system/xbin/su
+- /system/xbin/which
+- /topics/
+- /transfers
+- /usr/lib
+- /usr/lib/
+- /usr/local/fonts
+- /usr/xpg4/bin/df
+- /v1.1/readNID
+- /voucher.png
+- /year
+- 11/21/0/9/22/Delivered
+- 13/12/2024
+- 17/05/2023
+- 19/08/2023-19/11/2023
+- 19/11/2023
+- AES-128/CBC
+- AES-128/CFB
+- AES-128/ECB
+- AES-128/OFB
+- AES-192/CBC
+- AES-192/CFB
+- AES-192/ECB
+- AES-192/OFB
+- AES-256/CBC
+- AES-256/CFB
+- AES-256/ECB
+- AES-256/OFB
+- AES/CBC/ISO10126Padding
+- AES/CBC/NoPadding
+- AES/CBC/PKCS5PADDING
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CCM/NoPadding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- ATTRIBUTECERTIFICATE/LDAP
+- AWSSDK/Java
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Area/Locality
+- Blowfish/CBC
+- Blowfish/CFB
+- Blowfish/ECB
+- Blowfish/OFB
+- CAMELLIA-128/CBC
+- CAMELLIA-192/CBC
+- CAMELLIA-256/CBC
+- CAST5/CBC
+- CAST5/CBC/PKCS5Padding
+- CERTIFICATE/LDAP
+- CERTIFICATEPAIR/LDAP
+- CRL/LDAP
+- Camellia/CBC/PKCS5Padding
+- DES/CBC/PKCS5Padding
+- DESEDE-3KEY/CBC
+- DESEDE/CBC/PKCS5Padding
+- DESEDEMAC/CFB8
+- DESMAC/CFB8
+- DESede/CBC/ISO10126Padding
+- ELGAMAL/PKCS1
+- Egypt/Masr
+- Error/Code
+- Error/HostId
+- Error/Message
+- Error/RequestId
+- ErrorResponse/Error/
+- ErrorResponse/Error/Code
+- ErrorResponse/Error/Message
+- ErrorResponse/Error/Type
+- ErrorResponse/RequestId
+- HMACSHA512/224
+- HMACSHA512/256
+- IDEA/CBC
+- IDEAMAC/CFB8
+- Impression/InsertImpressionDetails
+- InstanceID/Store
+- JNA/temp
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- MM/dd/yyyy
+- Morocco/al-Maghrib
+- NA/SubstituteLogger
+- PinCode/ZipCode
+- Pop/Funk
+- RC2/CBC
+- RC2/CBC/PKCS5Padding
+- RC2MAC/CFB8
+- RC5MAC/CFB8
+- RIPEMD160withRSA/ISO9796-2
+- RSA/ECB/NOPADDING
+- RSA/ECB/NoPadding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/OAEPWithSHA1AndMGF1Padding
+- RSA/ECB/OAEPwithSHA-256andMGF1Padding
+- RSA/ECB/PKCS1Padding
+- RSA/ISO9796-1
+- RSA/NONE/PKCS1Padding
+- RSA/OAEP
+- RSA/PKCS1
+- RTP/AVP
+- ReactNativeDevBundle.js
+- Regula/certificates
+- Regula/certificates/
+- Regula/db.dat
+- Resources/afm
+- Response/Errors/Error/
+- Response/Errors/Error/Code
+- Response/Errors/Error/Message
+- Response/Errors/Error/Type
+- Response/RequestID
+- ResponseMetadata/RequestId
+- SEED/CBC
+- SEED/CBC/PKCS5Padding
+- SHA-512/224
+- SHA-512/256
+- SHA512/224
+- SHA512/256
+- SHA512withRSA/PSS
+- SKIPJACKMAC/CFB8
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- Serpent-128/CBC
+- Serpent-128/CFB
+- Serpent-128/ECB
+- Serpent-128/OFB
+- Serpent-192/CBC
+- Serpent-192/CFB
+- Serpent-192/ECB
+- Serpent-192/OFB
+- Serpent-256/CBC
+- Serpent-256/CFB
+- Serpent-256/ECB
+- Serpent-256/OFB
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- WITHRSA/ISO9796-2
+- WithRSA/ISO9796-2
+- WithRSA/PSS
+- XMLSignatureInput/Element/
+- XMLSignatureInput/NodeSet/
+- XMLSignatureInput/OctetStream/
+- XMLSignatureInput/OctetStream//
+- XMSSMT_SHA2_20/2_256
+- XMSSMT_SHA2_20/2_512
+- XMSSMT_SHA2_20/4_256
+- XMSSMT_SHA2_20/4_512
+- XMSSMT_SHA2_40/2_256
+- XMSSMT_SHA2_40/2_512
+- XMSSMT_SHA2_40/4_256
+- XMSSMT_SHA2_40/4_512
+- XMSSMT_SHA2_40/8_256
+- XMSSMT_SHA2_40/8_512
+- XMSSMT_SHA2_60/12_256
+- XMSSMT_SHA2_60/12_512
+- XMSSMT_SHA2_60/3_256
+- XMSSMT_SHA2_60/3_512
+- XMSSMT_SHA2_60/6_256
+- XMSSMT_SHA2_60/6_512
+- XMSSMT_SHAKE_20/2_256
+- XMSSMT_SHAKE_20/2_512
+- XMSSMT_SHAKE_20/4_256
+- XMSSMT_SHAKE_20/4_512
+- XMSSMT_SHAKE_40/2_256
+- XMSSMT_SHAKE_40/2_512
+- XMSSMT_SHAKE_40/4_256
+- XMSSMT_SHAKE_40/4_512
+- XMSSMT_SHAKE_40/8_256
+- XMSSMT_SHAKE_40/8_512
+- XMSSMT_SHAKE_60/12_256
+- XMSSMT_SHAKE_60/12_512
+- XMSSMT_SHAKE_60/3_256
+- XMSSMT_SHAKE_60/3_512
+- XMSSMT_SHAKE_60/6_256
+- XMSSMT_SHAKE_60/6_512
+- Zhongguo/China
+- about1d.html
+- about2d.html
+- accelerometerSensorData.json
+- activity_choser_model_history.xml
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- app.json
+- assets/cert/pnb_prod_cert.pem
+- assets/logback.xml
+- assets/native_deps.txt
+- bar_yellow.json
+- cart.json
+- cheg_notify_lottie.json
+- chemical/x-pdb
+- chemical/x-xyz
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/sun/jna/
+- com/sun/jna/darwin
+- com/tom_roush/fontbox/resources/cmap/
+- com/tom_roush/pdfbox/resources/afm/
+- com/tom_roush/pdfbox/resources/glyphlist/
+- com/tom_roush/pdfbox/resources/glyphlist/additional.txt
+- com/tom_roush/pdfbox/resources/ttf/LiberationSans-Regular.ttf
+- com/upi/webapilibrary/A1
+- com/upi/webapilibrary/Dd
+- com/upi/webapilibrary/G3
+- com/upi/webapilibrary/Na
+- com/upi/webapilibrary/Oa
+- com/upi/webapilibrary/Q2
+- com/upi/webapilibrary/Ta
+- com/upi/webapilibrary/Wb
+- com/upi/webapilibrary/Zh
+- com/upi/webapilibrary/ag
+- com/upi/webapilibrary/ce
+- com/upi/webapilibrary/df
+- com/upi/webapilibrary/gb
+- com/upi/webapilibrary/ii
+- com/upi/webapilibrary/lb
+- com/upi/webapilibrary/o6
+- com/upi/webapilibrary/p1
+- com/upi/webapilibrary/w7
+- com/upi/webapilibrary/y
+- config/app/
+- configuration/appender
+- configuration/appender/appender-ref
+- configuration/appender/sift
+- configuration/contextListener
+- configuration/contextName
+- configuration/conversionRule
+- configuration/define
+- configuration/include
+- configuration/includes
+- configuration/includes/include
+- configuration/logger
+- configuration/logger/appender-ref
+- configuration/logger/level
+- configuration/newRule
+- configuration/property
+- configuration/receiver
+- configuration/root
+- configuration/root/appender-ref
+- configuration/root/level
+- configuration/shutdownHook
+- configuration/statusListener
+- configuration/substitutionProperty
+- configuration/timestamp
+- content://%s.transfer1.mc2.provider/data
+- content://com.android.externalstorage.documents/document/primary%3AAndroid%2Fdata%2F
+- content://com.android.externalstorage.documents/tree/primary%3AAndroid%2Fdata/document/primary%3AAndroid%2Fdata%2F
+- content://com.google.android.gallery3d
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://org.npci.upi.security.pinactivitycomponent.clservices/execute
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getChallenge
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getCredential
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getCredentialIntent
+- content://org.npci.upi.security.pinactivitycomponent.clservices/registerApp
+- crashes.txt
+- d/M/yyyy
+- dc/challenge
+- dc/verify/attestation
+- dd/M/yyyy
+- dd/MM/YYYY
+- dd/MM/yyyy
+- device.json
+- dexopt/baseline.prof
+- error/NonExistentClass
+- eumcollector/mobileMetrics?version=2
+- expo_installation_uuid.txt
+- fail.json
+- flutter/accessibility
+- flutter/backgesture
+- flutter/deferredcomponent
+- flutter/isolate
+- flutter/keyboard
+- flutter/keydata
+- flutter/keyevent
+- flutter/lifecycle
+- flutter/localization
+- flutter/mousecursor
+- flutter/navigation
+- flutter/platform
+- flutter/platform_views
+- flutter/platform_views_2
+- flutter/processtext
+- flutter/restoration
+- flutter/scribe
+- flutter/sensitivecontent
+- flutter/settings
+- flutter/spellcheck
+- flutter/system
+- flutter/textinput
+- flutter_assets/NOTICES.Z
+- generic/sdk/generic
+- geomagneticSensorData.json
+- giftcard/vouchers
+- glyphlist.txt
+- gnu/kfreebsd
+- go/gmscore-restrictedinheritance
+- google/sdk_gphone
+- gyroscopeSensorData.json
+- http://acs.amazonaws.com/groups/global/AllUsers
+- http://acs.amazonaws.com/groups/global/AuthenticatedUsers
+- http://acs.amazonaws.com/groups/s3/LogDelivery
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://books.google.
+- http://code.google.com/p/zxing
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://google.com/books
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://logback.qos.ch/codes.html
+- http://logback.qos.ch/codes.html#1andOnly1
+- http://logback.qos.ch/codes.html#earlier_fa_collision
+- http://logback.qos.ch/codes.html#missingRightParenthesis
+- http://logback.qos.ch/codes.html#null_CS
+- http://logback.qos.ch/codes.html#renamingError
+- http://logback.qos.ch/codes.html#rfa_collision
+- http://logback.qos.ch/codes.html#rfa_collision_in_dateFormat
+- http://logback.qos.ch/codes.html#rfa_file_after
+- http://logback.qos.ch/codes.html#rfa_no_rp
+- http://logback.qos.ch/codes.html#rfa_no_tp
+- http://logback.qos.ch/codes.html#sbtp_size_format
+- http://logback.qos.ch/codes.html#syslog_layout
+- http://logback.qos.ch/css/classic.css
+- http://logback.qos.ch/manual/
+- http://maps.google.
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://ns.adobe.com/xfdf/\
+- http://s3.amazonaws.com/doc/2006-03-01/
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://send-beacons.com
+- http://uri.etsi.org/01903/v1.1.1#
+- http://www.android.com/
+- http://www.google
+- http://www.google.
+- http://www.google.com/books?id=
+- http://www.google.com/books?vid=isbn
+- http://www.ietf.org/internet-drafts/draft-eastlake-xmldsig-uri-02.txt
+- http://www.nue.et-inf.uni-siegen.de/~geuer-pollmann/#xpathFilter
+- http://www.slf4j.org/codes.html#no_static_mdc_binder
+- http://www.slf4j.org/codes.html#null_MDCA
+- http://www.w3.org/1999/02/22-rdf-syntax-ns#
+- http://www.w3.org/1999/XSL/Transform
+- http://www.w3.org/2000/09/xmldsig#
+- http://www.w3.org/2000/09/xmldsig#Manifest
+- http://www.w3.org/2000/09/xmldsig#base64
+- http://www.w3.org/2000/09/xmldsig#dsa-sha1
+- http://www.w3.org/2000/09/xmldsig#enveloped-signature
+- http://www.w3.org/2000/09/xmldsig#hmac-sha1
+- http://www.w3.org/2000/09/xmldsig#rsa-sha1
+- http://www.w3.org/2000/09/xmldsig#sha1
+- http://www.w3.org/2000/svg
+- http://www.w3.org/2000/xmlns/
+- http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha1
+- http://www.w3.org/2001/04/xmldsig-more#hmac-md5
+- http://www.w3.org/2001/04/xmldsig-more#hmac-ripemd160
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha256
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha384
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha512
+- http://www.w3.org/2001/04/xmldsig-more#md5
+- http://www.w3.org/2001/04/xmldsig-more#rsa-md5
+- http://www.w3.org/2001/04/xmldsig-more#rsa-ripemd160
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha384
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha512
+- http://www.w3.org/2001/04/xmldsig-more#sha384
+- http://www.w3.org/2001/04/xmlenc#
+- http://www.w3.org/2001/04/xmlenc#aes128-cbc
+- http://www.w3.org/2001/04/xmlenc#aes192-cbc
+- http://www.w3.org/2001/04/xmlenc#aes256-cbc
+- http://www.w3.org/2001/04/xmlenc#dh
+- http://www.w3.org/2001/04/xmlenc#kw-aes128
+- http://www.w3.org/2001/04/xmlenc#kw-aes192
+- http://www.w3.org/2001/04/xmlenc#kw-aes256
+- http://www.w3.org/2001/04/xmlenc#kw-tripledes
+- http://www.w3.org/2001/04/xmlenc#ripemd160
+- http://www.w3.org/2001/04/xmlenc#rsa-1_5
+- http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p
+- http://www.w3.org/2001/04/xmlenc#sha256
+- http://www.w3.org/2001/04/xmlenc#sha512
+- http://www.w3.org/2001/04/xmlenc#tripledes-cbc
+- http://www.w3.org/2001/10/xml-exc-c14n#
+- http://www.w3.org/2001/10/xml-exc-c14n#WithComments
+- http://www.w3.org/2001/XMLSchema
+- http://www.w3.org/2001/XMLSchema-datatypes
+- http://www.w3.org/2001/XMLSchema-instance
+- http://www.w3.org/2001/XMLSchema.dtd
+- http://www.w3.org/2002/04/xmldsig-filter2
+- http://www.w3.org/2002/06/xmldsig-filter2
+- http://www.w3.org/2006/12/xml-c14n11
+- http://www.w3.org/2006/12/xml-c14n11#WithComments
+- http://www.w3.org/Signature/Drafts/xmldsig-core/xmldsig-core-schema.rng
+- http://www.w3.org/TR/1999/REC-xpath-19991116
+- http://www.w3.org/TR/1999/REC-xslt-19991116
+- http://www.w3.org/TR/2001/REC-xml-c14n-20010315
+- http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments
+- http://www.w3.org/TR/2001/WD-xptr-20010108
+- http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\
+- http://www.w3.org/XML/1998/namespace
+- http://www.w3.org/ns/ttml#parameter
+- http://www.xmlsecurity.org/NS/#configuration
+- http://www.xmlsecurity.org/experimental#
+- http://xml.org/sax/features/namespaces
+- http://xml.org/sax/features/validation
+- http://zxing.appspot.com/generator/
+- http://zxing.appspot.com/scan
+- https://5f0c7fd2678f44beba342ffbd306984e@o435277.ingest.sentry.io/api/6019750/store/
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://aomedia.org/emsg/ID3
+- https://apac-faceid.hyperverge.co/v1/
+- https://apac-faceid.hyperverge.co/v2/
+- https://api.finity.in
+- https://api.rudderlabs.com
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://app.finity.in/
+- https://app.fisdom.com/
+- https://app.gaeuat.finwizard.co.in/
+- https://armxjib6ub.execute-api.ap-southeast-1.amazonaws.com/prod/
+- https://bankapi.cheggout.com/api/v1.1/
+- https://bom-col.eum-appdynamics.com
+- https://bom-image.eum-appdynamics.com
+- https://calebfenton.github.io/2016/12/01/building-with-and-detecting-jack/
+- https://ccmobileapp.pnb.bank.in/GeniusMobileCCService_PNB_V3.0.7/Genius
+- https://chegtermsconditionsprod.z29.web.core.windows.net?
+- https://click.cheggout.com/?type=
+- https://completion.amazon.com/search/complete?search-alias=aps&client=amazon-search-ui&mkt=1
+- https://dashboard-mukham.signzy.app
+- https://dashboard-staging-dev-mukham.signzy.app
+- https://dashboard-staging-mukham.signzy.app
+- https://developer.apple.com/streaming/emsg-id3
+- https://example.com/biometric-policy\
+- https://example.com/p1
+- https://example.com/policy
+- https://example.com/privacy-policy
+- https://expo.dev
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://forms.cheggout.com/cheg-transaction/
+- https://github.com/google/brotli/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://github.com/luben/zstd-jni
+- https://google.com/search?
+- https://hosted.rudderlabs.com
+- https://hypersnapweb.hyperverge.co/api/proxy/geoIP/
+- https://hyperverge.co/
+- https://hypervergekrba.dataplane.rudderstack.com
+- https://image.eum-appdynamics.com
+- https://impression-api-prod.cheggout.com/api/v1.0/
+- https://ind-faceid.hyperverge.co/v1/
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://mobile.eum-appdynamics.com
+- https://mock.local
+- https://my.fisdom.com
+- https://my.gaeuat.finwizard.co.in
+- https://oauth2.googleapis.com/token
+- https://offerapi.cheggout.com/api/v1.1/
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details
+- https://play.google.com/store/apps/details?id=
+- https://play.google.com/store/apps/details?id=com.sbi.upi
+- https://playintegrity.googleapis.com/v1/%s:decodeIntegrityToken
+- https://restapi.cheggout.com/api/v1.3/
+- https://s3-ap-south-1.amazonaws.com
+- https://s3-ap-south-1.amazonaws.com/hv-central-config/sdk-client-config/hypersnapsdk/v1/
+- https://s3-us-west-1.amazonaws.com
+- https://s3.ap-south-1.amazonaws.com/hv-sdk-device-configs/hypersnap/android/
+- https://scratchcard.cheggout.com/api/v1.1/
+- https://termsandconditions.cheggout.com/?
+- https://tracking.cheggout.com/Tracker/Impression?RequestId=40006ead-0001-ea00-b63f-84710c7967bb&ImpressionId=946614e2-715a-4913-ad47-a3304acf364b.1737450554&UserId=bank_user&BannerId=baner_id&Lid=475&Cid=470&BankName=bank_name&AdUnitId=4&State=&Country=&City=&Timestamp=1737450554&FCap=False&FCapMinute=0
+- https://tukaani.org/xz/java.html
+- https://userprofilepwauiprod.z29.web.core.windows.net/help?token=tokenvalue/defaultpage=true
+- https://www.example.com
+- https://www.facebook.com/
+- https://www.google.com
+- https://www.google.com/
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/playintegrity
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.googleapis.com/books/v1/volumes?q=isbn:
+- https://www.pnbindia.in
+- https://www.pnbindia.in/UPI.html
+- https://www.slf4j.org/codes.html
+- https://www.slf4j.org/codes.html#ignoredBindings
+- https://www.slf4j.org/codes.html#loggerNameMismatch
+- https://www.slf4j.org/codes.html#multiple_bindings
+- https://www.slf4j.org/codes.html#noProviders
+- https://www.slf4j.org/codes.html#replay
+- https://www.slf4j.org/codes.html#substituteLogger
+- https://www.slf4j.org/codes.html#unsuccessfulInit
+- https://www.slf4j.org/codes.html#version_mismatch
+- https://zaf-face.hyperverge.co/v1/
+- https://zaf-face.hyperverge.co/v2/
+- hv/sensorData
+- index.html
+- inklist/gesture
+- integration/send_report_add_call
+- international/requestActivation
+- international/requestValQr
+- io/ktor/util/CryptoKt
+- io/ktor/util/CryptoKt__CryptoJvmKt
+- io/ktor/websocket/UtilsKt
+- io/ktor/websocket/UtilsKt__UtilsJvmKt
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/lang/String
+- java/lang/Throwable
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/lang/invoke/MethodHandle
+- java/lang/invoke/MethodType
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/function/
+- kotlin.js
+- labels.txt
+- lex/cn-north-1
+- lex/eu-central-1
+- like/dislike
+- live/fc-user-activity
+- live/stats
+- live/v2/stats
+- loading.json
+- mandate/myMandateList
+- mandate/pendingMandateList
+- mandate/pendingMandateProcessor
+- manifest.json
+- market://details?id=com.google.android.apps.shopper&referrer=utm_source%3Dbarcodescanner%26utm_medium%3Dapps%26utm_campaign%3Dscan
+- market://details?id=com.sbi.upi
+- market://details?id=com.srowen.bs.android
+- model/gltf-binary
+- model/iges
+- model/mesh
+- model/vrml
+- nfc_scanner.json
+- npci_otp_rules.json
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- org/apache/commons/codec/language/dmrules.txt
+- org/apache/xml/security/resource/xmlsecurity
+- org/objectweb/asm/
+- orientationSensorData.json
+- os.json
+- overrides.txt
+- photo/liveness
+- photo/verifyPair
+- pnb_loader.json
+- polly/cn-north-1
+- polly/eu-central-1
+- pref_moe.xml
+- pref_moe_common.xml
+- pref_moe_encrypted.xml
+- pressureSensorData.json
+- privacy-sandbox/register-app-conversion
+- processing.json
+- ref/Reference
+- reflect/KFunction
+- resource/config.xml
+- s3/ap-northeast-2
+- s3/ap-south-1
+- s3/ca-central-1
+- s3/cn-north-1
+- s3/eu-central-1
+- s3/eu-west-2
+- s3/us-east-2
+- scanning.html
+- sdk.json
+- sensor_data_events.json
+- sent.json
+- session.json
+- share_history.xml
+- sharing.html
+- stream/Stream
+- success.json
+- success_green.json
+- success_yellow.json
+- test/events
+- thuglife.json
+- transfers/part/#
+- v1/batch
+- v1/cards/get
+- v1/cards/user
+- v1/cards/user/delete
+- v1/sdk/customer/delete
+- v1/sdk/track/click
+- v1/sdk_logging/android
+- v2/device/derol
+- v2/device/enrol
+- v2/sdk/device
+- v2/sdk/report
+- v3/campaigns/inapp/
+- v3/sdkconfig/android/
+- whatsnew.html
+- withRSA/ISO9796-2
+- withRSA/PSS
+- x-conference/x-cooltalk
+- zapfdingbats.txt
+- /mVgKogfBlfew
+- /proc/self/exe
+- /qXiAtMvkNR
+- /��z�`�p����=�yf�� ���0Q��5���
+- /��NB����w��Y�R^��H�Ku��E����Gq��pb׏�2�
+- data/log4j.xml
+- http://relaxng.org/ns/structure/1.0
+- http://www.oasis-open.org/committees/relax-ng/compatibility.html#id
+- http://www.w3.org/2000/09/xmldsig#
+- http://www.w3.org/2001/04/xmlenc#
+- http://www.w3.org/2001/XMLSchema
+- http://www.w3.org/2001/XMLSchema-datatypes
+- http://www.w3.org/2001/XMLSchema-instance
+- http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd
+- http://www.xmlsecurity.org/NS/#configuration
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/PNB_ONE/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

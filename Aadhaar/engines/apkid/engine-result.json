@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T08:49:20Z",
+  "cpu_time_ms": 3307,
+  "duration_ms": 3685,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "Aadhaar-apkid-c351dee0",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "b75d2849755291e8b877b4de9ad462752ddc0482c2ce40049435bae167def1b5",
+  "observation_count": 0,
+  "output_bytes": 2532,
+  "output_file_count": 6,
+  "peak_rss_bytes": 191447040,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 2532,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "73d83346c0141061aa822ef1861350be2d0ed44e25ce79b22d35e8679ecdd81d",
+      "size_bytes": 443
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "76a37bf2876906e44f8f50b2fea96e3ad1c5feb7f4dbba5bfd06c17cc8a9ed41",
+      "size_bytes": 2491
+    },
+    {
+      "path": "raw/matches/var/tmp/reverselens_batch_scratch/Aadhaar/input/Aadhaar.apk",
+      "sha256": "7da468ac03a1db840c64ddd7888829aae6383c170e950fba8959e524f99e7c30",
+      "size_bytes": 1759
+    }
+  ],
+  "retained_bytes": 5023,
+  "run_id": "run-f0932bb2fa9b",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

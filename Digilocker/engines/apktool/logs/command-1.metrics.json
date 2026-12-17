@@ -1,0 +1,20 @@
+{
+  "cpu_time_ms": 89474,
+  "peak_rss_bytes": 889618432,
+  "user_cpu_ms": 75530,
+  "system_cpu_ms": 13944,
+  "wall_time_ms": 8133,
+  "timed_out": false,
+  "stdout_truncated": false,
+  "stderr_truncated": false,
+  "stdout_bytes_captured": 472,
+  "stderr_bytes_captured": 10080,
+  "exit_code": 0,
+  "limits": {
+    "cpu_seconds": 900,
+    "file_bytes": 1073741824,
+    "open_files": 256,
+    "processes": 128,
+    "capture_bytes_per_stream": 8388608
+  }
+}

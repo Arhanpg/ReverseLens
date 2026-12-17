@@ -1,0 +1,34 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Home/input/Home.apk       
+                  -o = /tmp/reverselens_batch_scratch/Home/engines/apkeditor/raw
+                     = /apkeditor/decoded                                       
+ ______________________________________________________________________________ 
+00.023 I: [DECOMPILE] Loading ...
+00.421 I: [DECOMPILE] Decompiling to xml ...
+01.094 I: [DECOMPILE] Initializing android framework ...
+01.095 I: [DECOMPILE] Loading android framework for version: 37
+01.224 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.285 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.354 I: [DECOMPILE] Validating resource names ...
+01.567 I: [DECOMPILE] All resource names are valid
+01.568 I: [DECOMPILE] Decode: archive-info.json
+01.574 I: [DECOMPILE] Decode: uncompressed-files.json
+01.596 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.784 I: [DECOMPILE] public.xml: com.google.android.apps.chromecast.app -> package_1
+01.971 I: [DECOMPILE] Res files: resources
+06.708 I: [DECOMPILE] Dex files: 8
+08.039 I: [DECOMPILE] Baksmali: v035<7033> classes.dex
+21.447 I: [DECOMPILE] Baksmali: v035<8660> classes2.dex
+30.078 I: [DECOMPILE] Baksmali: v035<8503> classes3.dex
+38.941 I: [DECOMPILE] Baksmali: v035<9073> classes4.dex
+50.750 I: [DECOMPILE] Baksmali: v035<9651> classes5.dex
+01:02.150 I: [DECOMPILE] Baksmali: v035<7015> classes6.dex
+01:07.675 I: [DECOMPILE] Baksmali: v035<5384> classes7.dex
+01:11.974 I: [DECOMPILE] Baksmali: v035<773> classes8.dex
+01:12.750 I: [DECOMPILE] Extracting root files ...
+01:13.630 I: [DECOMPILE] Dumping signatures ...
+01:13.630 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Home/engines/apkeditor/raw/apkeditor/decoded

@@ -1,0 +1,1203 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:sharedUserId="com.microsoft.office"
+          android:versionCode="2005532485"
+          android:versionName="16.0.20729.20020"
+          android:sharedUserLabel="@string/sharedUserLabel"
+          android:installLocation="auto"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__density"
+          android:splitTypes=""
+          package="com.microsoft.office.powerpoint"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="33"
+            android:targetSdkVersion="36" />
+  <permission android:name="com.microsoft.office.powerpoint.permission.CONTENT_WRITE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+  <uses-permission android:name="android.permission.READ_USER_DICTIONARY" />
+  <uses-permission android:name="android.permission.WRITE_USER_DICTIONARY" />
+  <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="false" />
+  <uses-feature android:glEsVersion="0x00020000"
+                android:required="true" />
+  <uses-feature android:name="android.hardware.screen.landscape"
+                android:required="true" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <permission android:name="com.microsoft.office.powerpoint.permission.C2D_MESSAGE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.microsoft.office.powerpoint.permission.C2D_MESSAGE" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="com.microsoft.cloudswitcher.PERMISSION_READ" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.OPEN_DOCUMENT" />
+      <category android:name="android.intent.category.OPENABLE" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.VIDEO_CAPTURE" />
+    </intent>
+    <provider android:authorities="com.microsoft.cloudswitcher.provider" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <package android:name="com.microsoft.office.word" />
+    <package android:name="com.microsoft.office.excel" />
+    <package android:name="com.microsoft.office.powerpoint" />
+    <package android:name="com.microsoft.office.onenote" />
+    <package android:name="com.microsoft.loop" />
+    <package android:name="com.azure.authenticator" />
+    <package android:name="com.microsoft.identity.testuserapp" />
+    <package android:name="com.microsoft.windowsintune.companyportal" />
+    <package android:name="com.microsoft.mockauthapp" />
+    <package android:name="com.microsoft.mockcp" />
+    <package android:name="com.microsoft.mockltw" />
+    <package android:name="com.microsoft.appmanager" />
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.microsoft.tokenshare.TokenSharingService" />
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.CAMERA"
+                   android:required="true" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <permission android:name="com.microsoft.office.powerpoint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.microsoft.office.powerpoint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <permission android:name="com.microsoft.office.appwarmup.permission.NOTIFICATION_PREFETCH"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.microsoft.office.appwarmup.permission.NOTIFICATION_PREFETCH" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.GET_PACKAGE_SIZE" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-feature android:name="android.hardware.usb.host"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.nfc"
+                android:required="false" />
+  <supports-screens android:largeScreens="true"
+                    android:xlargeScreens="true" />
+  <application android:theme="@style/PPTAppTheme"
+               android:label="@string/pptapp_name"
+               android:icon="@mipmap/ic_powerpoint"
+               android:name="com.microsoft.office.powerpoint.PPTApplication"
+               android:testOnly="false"
+               android:allowBackup="false"
+               android:largeHeap="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:requestLegacyExternalStorage="true">
+    <meta-data android:name="appStore"
+               android:value="GP" />
+    <meta-data android:name="appType"
+               android:value="full" />
+    <meta-data android:name="devapk"
+               android:value="false" />
+    <meta-data android:name="bundleapk"
+               android:value="true" />
+    <meta-data android:name="MSACobrandID"
+               android:value="90007" />
+    <meta-data android:name="com.microsoft.accounts.accountType"
+               android:value="com.microsoft.office" />
+    <meta-data android:name="com.microsoft.accounts.accountLabel"
+               android:value="Microsoft 365" />
+    <meta-data android:name="android.allow_multiple_resumed_activities"
+               android:value="true" />
+    <meta-data android:name="firebase_analytics_collection_deactivated"
+               android:value="true" />
+    <meta-data android:name="firebase_analytics_collection_enabled"
+               android:value="false" />
+    <activity android:theme="@style/PPTSplashTheme"
+              android:label="@string/pptapp_name"
+              android:name="com.microsoft.office.powerpoint.PPTActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden">
+      <intent-filter android:priority="10">
+        <data android:scheme="office" />
+        <data android:scheme="ms-powerpoint" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.NOTIFICATION_PREFERENCES" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/vnd.oasis.opendocument.presentation" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.slideshow" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.template" />
+        <data android:mimeType="application/vnd.ms-powerpoint" />
+        <data android:mimeType="application/ppsm" />
+        <data android:mimeType="application/pptm" />
+        <data android:mimeType="application/odp" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*"
+              android:scheme="content"
+              android:host="*" />
+        <data android:pathPattern="/.*\.pptm" />
+        <data android:pathPattern="/.*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\.ppsm" />
+        <data android:pathPattern="/.*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\.odp" />
+        <data android:pathPattern="/.*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.odp" />
+        <data android:mimeType="*/*"
+              android:scheme="file"
+              android:host="*" />
+        <data android:pathPattern="/.*\.pptm" />
+        <data android:pathPattern="/.*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\.ppsm" />
+        <data android:pathPattern="/.*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\.odp" />
+        <data android:pathPattern="/.*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.odp" />
+      </intent-filter>
+      <intent-filter android:priority="10"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="1drv.ms" />
+        <data android:pathPrefix="/p" />
+      </intent-filter>
+      <intent-filter android:priority="10"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="onedrive.cloud.microsoft" />
+        <data android:pathPrefix="/:p:" />
+      </intent-filter>
+      <intent-filter android:priority="10"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="*.sharepoint.com" />
+        <data android:host="*.sharepoint.de" />
+        <data android:host="*.sharepoint-df.com" />
+        <data android:pathPrefix="/:p:" />
+      </intent-filter>
+      <intent-filter android:priority="10"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="*.safelinks.protection.outlook.com" />
+        <data android:pathPrefix="/ap/p-59584e83" />
+      </intent-filter>
+      <intent-filter android:priority="10"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="*.sharepoint.com" />
+        <data android:host="*.sharepoint.de" />
+        <data android:host="*.sharepoint-df.com" />
+        <data android:pathPattern="/.*\.odp" />
+        <data android:pathPattern="/.*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern="/.*\.pps" />
+        <data android:pathPattern="/.*\..*\.pps" />
+        <data android:pathPattern="/.*\..*\..*\.pps" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pps" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pps" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pps" />
+        <data android:pathPattern="/.*\.ppsm" />
+        <data android:pathPattern="/.*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern="/.*\.ppsx" />
+        <data android:pathPattern="/.*\..*\.ppsx" />
+        <data android:pathPattern="/.*\..*\..*\.ppsx" />
+        <data android:pathPattern="/.*\..*\..*\..*\.ppsx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.ppsx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.ppsx" />
+        <data android:pathPattern="/.*\.ppt" />
+        <data android:pathPattern="/.*\..*\.ppt" />
+        <data android:pathPattern="/.*\..*\..*\.ppt" />
+        <data android:pathPattern="/.*\..*\..*\..*\.ppt" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.ppt" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.ppt" />
+        <data android:pathPattern="/.*\.pot" />
+        <data android:pathPattern="/.*\..*\.pot" />
+        <data android:pathPattern="/.*\..*\..*\.pot" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pot" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pot" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pot" />
+        <data android:pathPattern="/.*\.pptm" />
+        <data android:pathPattern="/.*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern="/.*\.pptx" />
+        <data android:pathPattern="/.*\..*\.pptx" />
+        <data android:pathPattern="/.*\..*\..*\.pptx" />
+        <data android:pathPattern="/.*\..*\..*\..*\.pptx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.pptx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.pptx" />
+        <data android:pathPattern="/.*\.potx" />
+        <data android:pathPattern="/.*\..*\.potx" />
+        <data android:pathPattern="/.*\..*\..*\.potx" />
+        <data android:pathPattern="/.*\..*\..*\..*\.potx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\.potx" />
+        <data android:pathPattern="/.*\..*\..*\..*\..*\..*\.potx" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.samsung.android.support.REMOTE_ACTION" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="krs.microsoft.com" />
+        <data android:pathPrefix="/AppGroupRedirect/77591bb9-a4ff-45be-bcba-c51e69a5d544/at" />
+      </intent-filter>
+      <meta-data android:name="com.samsung.android.support.REMOTE_ACTION"
+                 android:resource="@xml/remote_action_samsung" />
+    </activity>
+    <activity-alias android:theme="@style/PPTSplashTheme"
+                    android:label="@string/pptapp_name"
+                    android:name="com.microsoft.office.apphost.LaunchActivity"
+                    android:exported="true"
+                    android:launchMode="singleTask"
+                    android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+                    android:targetActivity="com.microsoft.office.powerpoint.PPTActivity"
+                    android:windowSoftInputMode="adjustResize|stateHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.samsung.android.support.REMOTE_ACTION" />
+      </intent-filter>
+      <meta-data android:name="com.samsung.android.support.REMOTE_ACTION"
+                 android:resource="@xml/remote_action_samsung" />
+    </activity-alias>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.microsoft.office.docsui.DocumentWebViewActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|layoutDirection|orientation|screenSize|uiMode"
+              android:noHistory="true"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.microsoft.office.powerpoint.embedded.PPTEmbeddedActivity"
+              android:exported="true"
+              android:process="com.microsoft.office.powerpoint.embedded"
+              android:launchMode="standard"
+              android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode">
+      <intent-filter>
+        <action android:name="com.microsoft.office.action.VIEW_EMBEDDED" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*"
+              android:scheme="content"
+              android:host="*" />
+        <data android:mimeType="application/vnd.oasis.opendocument.presentation" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.slideshow" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation" />
+        <data android:mimeType="application/vnd.ms-powerpoint" />
+        <data android:mimeType="application/ppsm" />
+        <data android:mimeType="application/pptm" />
+        <data android:mimeType="application/odp" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.microsoft.office.hockeyapp.activities.HockeyWebViewActivity" />
+    <activity android:name="net.hockeyapp.android.UpdateActivity" />
+    <activity android:name="net.hockeyapp.android.FeedbackActivity" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent.NoActionBar"
+              android:name="com.microsoft.office.insertpictureui.AudioRecorder"
+              android:excludeFromRecents="true"
+              android:configChanges="density|fontScale|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" />
+    <activity android:name="com.microsoft.office.powerpoint.YouTubePlayerActivity"
+              android:screenOrientation="landscape"
+              android:configChanges="density|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen" />
+    <activity android:name="com.microsoft.office.powerpoint.VideoPlayerActivityEx"
+              android:screenOrientation="landscape"
+              android:configChanges="density|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen" />
+    <activity android:name="com.microsoft.office.powerpoint.VideoPlayerActivity"
+              android:screenOrientation="landscape"
+              android:configChanges="density|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen" />
+    <activity android:name="com.microsoft.office.msohttp.AddAccountInSettingsActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="density|fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|smallestScreenSize|touchscreen|uiMode"
+              android:windowSoftInputMode="adjustPan|stateHidden" />
+    <activity android:name="com.dropbox.client2.android.AuthActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode">
+      <intent-filter>
+        <data android:scheme="db-u9kswg0h35qjs11" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <service android:name="com.microsoft.office.playStoreDownloadManager.DownloaderServiceImp" />
+    <receiver android:name="com.microsoft.office.playStoreDownloadManager.BroadcastReceiverImp" />
+    <service android:name="com.microsoft.office.msohttp.keystore.OfficeAuthenticationService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.accounts.AccountAuthenticator" />
+      </intent-filter>
+      <meta-data android:name="android.accounts.AccountAuthenticator"
+                 android:resource="@xml/office_authenticator" />
+    </service>
+    <service android:name="com.microsoft.office.onepipe.OnepipeFirebaseMessagingService"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <provider android:name="com.microsoft.office.clipboard.ClipContentProvider"
+              android:exported="true"
+              android:authorities="com.microsoft.office.powerpoint"
+              android:grantUriPermissions="true"
+              android:forceUriPermissions="true" />
+    <provider android:name="com.microsoft.office.powerpoint.embedded.PowerPointEmbeddedClipContentProvider"
+              android:exported="false"
+              android:process="com.microsoft.office.powerpoint.embedded"
+              android:authorities="com.microsoft.office.powerpoint.embedded"
+              android:grantUriPermissions="true" />
+    <provider android:name="com.microsoft.office.officehub.PowerPointFileContentProvider"
+              android:writePermission="com.microsoft.office.powerpoint.permission.CONTENT_WRITE"
+              android:exported="true"
+              android:authorities="com.microsoft.office.powerpoint.officeFileContentProvider"
+              android:grantUriPermissions="true" />
+    <provider android:name="com.microsoft.office.docsui.provider.PowerpointProvider"
+              android:exported="false"
+              android:authorities="com.microsoft.office.powerpoint.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/fileprovider_paths" />
+    </provider>
+    <provider android:name="com.microsoft.office.dragdrop.DropFileContentProvider"
+              android:exported="true"
+              android:authorities="com.microsoft.office.powerpoint.PPTApplication.fileprovider"
+              android:grantUriPermissions="true"
+              android:forceUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/dropprovider_paths" />
+    </provider>
+    <provider android:name="com.microsoft.office.dragservice.DragFileProvider"
+              android:authorities="com.microsoft.office.powerpoint.dragservice.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/drag_file_paths" />
+    </provider>
+    <receiver android:name="com.microsoft.office.officehub.util.OHubBroadcastReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.microsoft.office.asyncdatapointreporting.InstallBroadcastReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.PACKAGE_FULLY_REMOVED" />
+        <data android:scheme="package" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.microsoft.office.onepipe.NotificationDismissedReceiver" />
+    <service android:name="com.microsoft.office.backstage.prefetch.PrefetchBackgroundService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false"
+             android:process="com.microsoft.office.powerpoint.prefetch" />
+    <receiver android:name="com.microsoft.office.backstage.prefetch.PrefetchAlarmReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.microsoft.office.prefetch.action.ACTION_PREFETCH_DAILY" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <meta-data android:name="ANDROIDID"
+               android:value="ON" />
+    <meta-data android:name="USEHTTPS"
+               android:value="ON" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <uses-library android:name="android.test.base"
+                  android:required="false" />
+    <activity android:name="com.microsoft.office.onecopilotmobile.integration.keyhighlights.KeyHighlightsActivity"
+              android:exported="true"
+              android:launchMode="singleTop" />
+    <provider android:name="com.microsoft.copilot.inputboxextensions.uploadimage.presentation.CameraFileProvider"
+              android:exported="false"
+              android:authorities="com.microsoft.office.powerpoint.inputboxextensions.camera.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/input_box_extensions_camera_file_paths" />
+    </provider>
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <service android:name="com.microsoft.copilot.audiooverview.player.service.OCMAudioPlayerService"
+             android:permission="FOREGROUND_SERVICE"
+             android:exported="false"
+             android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="androidx.media3.session.MediaSessionService" />
+      </intent-filter>
+    </service>
+    <provider android:name="com.microsoft.copilot.chat.AgentShareFileProvider"
+              android:exported="false"
+              android:authorities="com.microsoft.office.powerpoint.agent.share.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/agent_share_file_paths" />
+    </provider>
+    <activity android:name="androidx.compose.ui.tooling.PreviewActivity"
+              android:exported="true" />
+    <service android:name="com.microsoft.copilot.augloopaudiooverviewservice.api.notification.AudioOverviewPodcastService"
+             android:permission="FOREGROUND_SERVICE"
+             android:exported="false"
+             android:foregroundServiceType="dataSync">
+      <intent-filter>
+        <action android:name="androidx.media3.session.MediaSessionService" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.microsoft.aad.adal.AuthenticationActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.microsoft.identity.common.internal.providers.oauth2.AuthorizationActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/TransparentActivityTheme"
+              android:name="com.microsoft.identity.common.internal.providers.oauth2.SilentAuthorizationActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.microsoft.identity.common.internal.providers.oauth2.CurrentTaskAuthorizationActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.microsoft.identity.common.internal.broker.BrokerActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Light"
+              android:name="com.microsoft.identity.common.internal.broker.InstallCertActivityLauncher"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:name="com.microsoft.identity.common.internal.providers.oauth2.SwitchBrowserActivity"
+              android:taskAffinity=""
+              android:launchMode="singleTask"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.microsoft.identity.common.internal.providers.oauth2.SwitchBrowserRedirectActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/OpenIdVcReturnActivityTheme"
+              android:name="com.microsoft.identity.common.internal.ui.OpenIdVcReturnActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:noHistory="true" />
+    <activity android:theme="@style/feedback_theme"
+              android:label="Feedback"
+              android:name="com.microsoft.office.feedback.inapp.MainActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenSize" />
+    <activity android:name="com.microsoft.feedback.activity.FeedbackMainActivity"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenSize" />
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="9.1.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <service android:name="androidx.work.multiprocess.RemoteWorkManagerService"
+             android:exported="false" />
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <service android:label=""
+             android:name="com.microsoft.intune.mam.client.notification.MAMNotificationReceiverService"
+             android:exported="true" />
+    <service android:label=""
+             android:name="com.microsoft.intune.mam.client.service.MAMBackgroundService"
+             android:exported="false" />
+    <service android:label=""
+             android:name="com.microsoft.intune.mam.client.service.MAMBackgroundJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.microsoft.intune.mam.client.service.MAMBackgroundReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+      </intent-filter>
+    </receiver>
+    <activity android:name="com.microsoft.intune.mam.client.app.offline.OfflineStartupBlockedActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:name="com.microsoft.intune.mam.client.app.offline.OfflineRestartRequiredActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:name="com.microsoft.intune.mam.client.app.startup.MAMStartupActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:theme="@style/MAMDialogTheme"
+              android:name="com.microsoft.intune.mam.client.app.resolver.MAMResolverActivity"
+              android:exported="false"
+              android:taskAffinity="" />
+    <activity android:theme="@style/MAMDialogTheme"
+              android:name="com.microsoft.intune.mam.client.app.offline.OfflineInstallCompanyPortalDialogActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:name="com.microsoft.intune.mam.client.app.offline.OfflineNotifyWipeActivity"
+              android:exported="false" />
+    <activity android:label="ComplianceBlock"
+              android:name="com.microsoft.intune.mam.client.app.startup.MAMComplianceBlockActivity"
+              android:exported="false" />
+    <meta-data android:name="com.microsoft.intune.mam.MAMSDKVersion"
+               android:value="12.5.0" />
+    <provider android:name="ru.noties.jlatexmath.JLatexMathInitProvider"
+              android:exported="false"
+              android:authorities="com.microsoft.office.powerpoint.jlatexmathinitprovider" />
+    <meta-data android:name="com.facebook.soloader.enabled"
+               android:value="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <activity android:label="@string/ah"
+              android:name="com.microsoft.moderninput.voiceactivity.voicesettings.LanguageSettingsActivity" />
+    <activity android:label="@string/af"
+              android:name="com.microsoft.moderninput.voiceactivity.voicesettings.SettingsActivity" />
+    <activity android:name="com.microsoft.moderninput.voiceactivity.HelpPageActivity" />
+    <service android:name="com.microsoft.office.appwarmup.service.WarmUpService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.microsoft.office.appwarmup.service.HubCommunicationService"
+             android:exported="true" />
+    <receiver android:name="com.microsoft.office.appwarmup.service.AppWarmUpBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.microsoft.office.appwarmup.action.WARMUP" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.microsoft.office.appwarmup.service.NotificationBroadcastReceiver"
+              android:permission="com.microsoft.office.appwarmup.permission.NOTIFICATION_PREFETCH"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.microsoft.office.appwarmup.action.NOTIFICATION_RECEIVED" />
+      </intent-filter>
+    </receiver>
+    <activity android:label="@string/crosssell_install_powerpoint_label"
+              android:icon="@mipmap/crosssell_icon_officemobile"
+              android:name="com.microsoft.android.crosssell.activities.PowerpointCrossSellHandlerActivity"
+              android:enabled="false"
+              android:exported="true"
+              android:noHistory="true"
+              android:extractNativeLibs="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/vnd.oasis.opendocument.presentation" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.slideshow.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.slideshow" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-powerpoint.presentation.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation" />
+        <data android:mimeType="application/vnd.ms-powerpoint" />
+        <data android:mimeType="application/ppsm" />
+        <data android:mimeType="application/pptm" />
+        <data android:mimeType="application/odp" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*"
+              android:scheme="content"
+              android:host="*" />
+        <data android:pathPattern=".*\.pptm" />
+        <data android:pathPattern=".*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\.ppsm" />
+        <data android:pathPattern=".*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\.odp" />
+        <data android:pathPattern=".*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.odp" />
+        <data android:mimeType="*/*"
+              android:scheme="file"
+              android:host="*" />
+        <data android:pathPattern=".*\.pptm" />
+        <data android:pathPattern=".*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.pptm" />
+        <data android:pathPattern=".*\.ppsm" />
+        <data android:pathPattern=".*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.ppsm" />
+        <data android:pathPattern=".*\.odp" />
+        <data android:pathPattern=".*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.odp" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.odp" />
+      </intent-filter>
+    </activity>
+    <activity android:label="@string/crosssell_install_excel_label"
+              android:icon="@mipmap/crosssell_icon_officemobile"
+              android:name="com.microsoft.android.crosssell.activities.ExcelCrossSellHandlerActivity"
+              android:enabled="false"
+              android:exported="true"
+              android:noHistory="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/vnd.ms-excel.sheet.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-excel.sheet.macroEnabled.12" />
+        <data android:mimeType="application/vnd.ms-excel.sheet.binary.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-excel.sheet.binary.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" />
+        <data android:mimeType="application/vnd.oasis.opendocument.spreadsheet" />
+        <data android:mimeType="text/csv" />
+        <data android:mimeType="text/comma-separated-values" />
+        <data android:mimeType="application/vnd.ms-excel" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.template" />
+        <data android:mimeType="application/vnd.ms-excel.template.macroEnabled.12" />
+        <data android:mimeType="application/vnd.ms-excel" />
+        <data android:mimeType="application/xlsb" />
+        <data android:mimeType="application/xlsm" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*"
+              android:scheme="content"
+              android:host="*" />
+        <data android:pathPattern=".*\.xlsb" />
+        <data android:pathPattern=".*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\.xlsm" />
+        <data android:pathPattern=".*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.xlsm" />
+        <data android:mimeType="*/*"
+              android:scheme="file"
+              android:host="*" />
+        <data android:pathPattern=".*\.xlsb" />
+        <data android:pathPattern=".*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.xlsb" />
+        <data android:pathPattern=".*\.xlsm" />
+        <data android:pathPattern=".*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.xlsm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.xlsm" />
+      </intent-filter>
+    </activity>
+    <activity android:label="@string/crosssell_install_word_label"
+              android:icon="@mipmap/crosssell_icon_officemobile"
+              android:name="com.microsoft.android.crosssell.activities.WordCrossSellHandlerActivity"
+              android:enabled="false"
+              android:exported="true"
+              android:noHistory="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/msword" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.template" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/vnd.ms-word.document.macroenabled.12" />
+        <data android:mimeType="application/vnd.ms-word.document.macroEnabled.12" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.template" />
+        <data android:mimeType="application/msword" />
+        <data android:mimeType="application/vnd.oasis.opendocument.text" />
+        <data android:mimeType="application/vnd.ms-word.document.12" />
+        <data android:mimeType="application/rtf" />
+        <data android:mimeType="text/rtf" />
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="application/docm" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="*/*"
+              android:scheme="content"
+              android:host="*" />
+        <data android:pathPattern=".*\.docm" />
+        <data android:pathPattern=".*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.docm" />
+        <data android:mimeType="*/*"
+              android:scheme="file"
+              android:host="*" />
+        <data android:pathPattern=".*\.docm" />
+        <data android:pathPattern=".*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\.docm" />
+        <data android:pathPattern=".*\..*\..*\..*\..*\..*\.docm" />
+      </intent-filter>
+    </activity>
+    <activity android:label="@string/crosssell_install_pdf_label"
+              android:icon="@mipmap/crosssell_icon_officemobile"
+              android:name="com.microsoft.android.crosssell.activities.PdfCrossSellHandlerActivity"
+              android:enabled="false"
+              android:exported="true"
+              android:noHistory="true">
+      <intent-filter>
+        <data android:scheme="office" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_EDIT" />
+        <action android:name="com.dropbox.android.intent.action.DBXC_VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="application/pdf" />
+        <data android:mimeType="application/x-pdf" />
+      </intent-filter>
+    </activity>
+    <service android:name="com.microsoft.android.crosssell.CrossSellAgentMarker"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="com.microsoft.android.crosssell.key.VERSION"
+                 android:value="@integer/version_code" />
+      <intent-filter>
+        <action android:name="com.microsoft.android.crosssell.action.AGENT_CHECK" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.microsoft.android.crosssell.CrossSellReceiver"
+              android:enabled="false"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.microsoft.android.crosssell.action.REFRESH_CROSS_SELL" />
+        <action android:name="com.microsoft.android.crosssell.action.STOP_CROSS_SELL" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.microsoft.android.crosssell.PackageStateReceiver"
+              android:enabled="false"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.PACKAGE_ADDED" />
+        <action android:name="android.intent.action.PACKAGE_REMOVED" />
+        <action android:name="android.intent.action.PACKAGE_CHANGED" />
+        <action android:name="android.intent.action.PACKAGE_FULLY_REMOVED" />
+        <data android:scheme="package" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.microsoft.android.crosssell.SelfReplacementReceiver"
+              android:enabled="false"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/ShareChooserActivityTheme"
+              android:name="com.microsoft.office.sharecontrollauncher.ShareIntentLauncher$ChooserActivity"
+              android:multiprocess="true"
+              android:configChanges="keyboard|orientation|screenSize" />
+    <activity android:theme="@style/FloodgateDynamicUx.Transparent"
+              android:name="com.microsoft.office.floodgate.launcher.FloodgateDynamicUxActivity"
+              android:exported="false"
+              android:configChanges="density|fontScale|keyboardHidden|layoutDirection|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/oneauth_theme"
+              android:name="com.microsoft.authentication.internal.OneAuthNavigationActivity"
+              android:multiprocess="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/oneauth_theme"
+              android:name="com.microsoft.authentication.internal.SignInActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/LensActivityTheme"
+              android:name="com.microsoft.office.lens.lenscommon.ui.LensActivity"
+              android:multiprocess="true"
+              android:windowSoftInputMode="adjustPan|stateAlwaysHidden" />
+    <receiver android:name="com.microsoft.office.BackgroundTaskHost.SystemBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.microsoft.office.Notification.ACTION_APP_FIRST_LAUNCH" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.microsoft.office.Notification.ACTION_AUTOMATION_RUN" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.microsoft.office.Notification.DELAYED_PACKAGE_UPGRADE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.microsoft.office.action.OFF_PEAK_HOURS_DAILY" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.microsoft.office.BackgroundTaskHost.BackgroundTaskService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false"
+             android:process=":remote" />
+    <receiver android:name="com.microsoft.office.messagingirispush.IrisPushNotificationDismissHandler" />
+    <activity android:name="com.microsoft.office.plat.appupgrade.ForcedAppUpgradeActivity"
+              android:exported="false"
+              android:launchMode="singleTop" />
+    <service android:name="com.microsoft.office.plat.sharedprefservice.SharedPrefService"
+             android:enabled="true"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.microsoft.office.plat.sharedprefservice.BIND" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.microsoft.intune.mam.aad.Authority"
+               android:value="https://login.windows.net/common/" />
+    <meta-data android:name="com.microsoft.intune.mam.aad.ClientID"
+               android:value="d3590ed6-52b3-4102-aeff-aad2292ab01c" />
+    <meta-data android:name="com.microsoft.intune.mam.aad.NonBrokerRedirectURI"
+               android:value="urn:ietf:wg:oauth:2.0:oob" />
+    <meta-data android:name="com.microsoft.intune.mam.aad.SkipBroker"
+               android:value="false" />
+    <meta-data android:name="com.microsoft.intune.mam.MAMMultiIdentity"
+               android:value="true" />
+    <meta-data android:name="android.content.APP_RESTRICTIONS"
+               android:resource="@xml/app_restrictions_config" />
+    <service android:name="com.microsoft.tokenshare.TokenSharingService"
+             android:enabled="true"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.microsoft.tokenshare.TokenSharingService" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="token_share_sdk_version"
+               android:value="2" />
+    <meta-data android:name="token_share_build_version"
+               android:value="1.6.12" />
+    <meta-data android:name="token_share_parcelable_version"
+               android:value="3" />
+    <activity android:theme="@style/YubiKitPromptDialogTheme"
+              android:label="@string/yubikit_otp_activity_title"
+              android:name="com.yubico.yubikit.android.ui.OtpActivity"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/YubiKitPromptDialogTheme"
+              android:label="@string/yubikit_prompt_activity_title"
+              android:name="com.yubico.yubikit.android.ui.YubiKeyPromptActivity"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/PaywallSDKTheme.Transparent"
+              android:name="com.microsoft.mobile.paywallsdk.ui.PaywallActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:theme="@style/PaywallSDKTheme.Transparent"
+              android:name="com.microsoft.mobile.paywallsdk.ui.compliance.PaywallPrivacyActivity"
+              android:exported="false"
+              android:multiprocess="true" />
+    <activity android:theme="@style/CommercialPaywallSDKTheme.Transparent"
+              android:name="com.microsoft.mobile.commercialpaywallsdk.ui.CommercialPaywallActivity"
+              android:exported="false"
+              android:multiprocess="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/AppLauncher"
+              android:label="@string/app_launcher"
+              android:name="com.microsoft.o365suite.o365shell.applauncher.activities.AppLauncherActivity" />
+    <receiver android:name="com.microsoft.office.notificationscheduler.trigger.NotificationTriggerReceiver"
+              android:exported="false" />
+    <receiver android:name="com.microsoft.office.notificationprocessor.NotificationTapReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="growth.notification.action.tap" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="1" />
+  </application>
+</manifest>

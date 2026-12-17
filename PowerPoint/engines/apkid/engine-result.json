@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T12:47:44Z",
+  "cpu_time_ms": 12983,
+  "duration_ms": 13227,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "PowerPoint-apkid-3813846e",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "9a24954a6016a3bf9981fc33d0c5d0d556f3607d09a71d49e72d041563990c60",
+  "observation_count": 0,
+  "output_bytes": 6609,
+  "output_file_count": 6,
+  "peak_rss_bytes": 604774400,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 6609,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "2377a98ea34b8cb4291466bf01f736a9f1b78930004909d5e8f79784d50f8495",
+      "size_bytes": 447
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "a89116d45d22337ae44b2ca2853cfef89d95fe089f343edbcf80b322328c372d",
+      "size_bytes": 2852
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "c2b3907cb27d36e27e13f8d96999c22e3fb4c5b3ec88c76c37b11695e0db5580",
+      "size_bytes": 4586
+    },
+    {
+      "path": "raw/matches/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk",
+      "sha256": "928e0ae072cfa1596fd7a6631eb1c70f4cc31338a11223e7e6e1dca8418b57f1",
+      "size_bytes": 3308
+    }
+  ],
+  "retained_bytes": 11195,
+  "run_id": "run-ca6513ac4576",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

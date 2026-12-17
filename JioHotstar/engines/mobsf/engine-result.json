@@ -1,0 +1,21 @@
+{
+  "adapter_version": "0.2.0",
+  "completed_at": "2026-12-17T09:16:21Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "mobsf",
+  "engine_version": "self-hosted",
+  "execution_id": "0433d421-12fb-4bc7-a54c-3234621fdb35",
+  "exit_code": 0,
+  "input_sha256": "47c5c8e1c1595df2a69d2d05dedd057beac33da7aa50b42a0f037b5ccce48a0e",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-466665d2eb03",
+  "schema_version": "1.0.0",
+  "status": "skipped",
+  "warnings": [
+    "Optional self-hosted MobSF service (MOBSF_URL/MOBSF_API_KEY) is not configured."
+  ]
+}

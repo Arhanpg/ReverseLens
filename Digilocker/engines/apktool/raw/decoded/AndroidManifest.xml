@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.digilocker.android" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="com.google.android.apps.photos.permission.GOOGLE_PHOTOS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <package android:name="com.mantra.rdservice"/>
+        <package android:name="com.scl.rdservice"/>
+        <package android:name="com.secugen.rdservice"/>
+        <package android:name="com.precision.pb510.rdservice"/>
+        <package android:name="com.acpl.registersdk"/>
+        <package android:name="com.tatvik.bio.tmf20"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <package android:name="in.gov.uidai.facerd"/>
+        <package android:name="QUERY_ALL_PACKAGES"/>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <category android:name="android.intent.category.OPENABLE"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+        </intent>
+        <package android:name="com.huawei.hwid"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:host="mmrl.dev" android:scheme="https"/>
+        </intent>
+        <provider android:authorities="com.tsng.hidemyapplist.ServiceProvider"/>
+        <provider android:authorities="org.frknkrc44.hma_oss.ServiceProvider"/>
+        <intent>
+            <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+        </intent>
+        <intent>
+            <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.NEW_OUTGOING_CALL"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="sms"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+    </queries>
+    <queries>
+        <package android:name="in.gov.umang.negd.g2c"/>
+    </queries>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.USB_PERMISSION"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.digilocker.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <permission android:name="com.digilocker.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:fullBackupContent="false" android:hardwareAccelerated="true" android:icon="@drawable/digilocker_logo" android:label="@string/app_name" android:largeHeap="true" android:name="in.gov.digilocker.DigilockerMain" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/Theme.Digilocker.Default" android:usesCleartextTraffic="false">
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="@string/digilocker_default_msg_channel_id"/>
+        <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.sachet.RssFeedDetailedActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.sachet.RssFeedActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.pulldoc.DocumentFetchProgressActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Digilocker.Default"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.authenticator.AuthenticatorActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.pulldoc.AnnadataPullDocActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.govtdocs.GovernmentDocumentActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaUploadDocumentActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.EitherPdfOrImageActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaCrsStatusActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.SearchHipFacilityActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.LinkedHealthFacilitiesActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaProfileDownloadActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaProfileActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaUploadedRecordsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaUploadedRecordFilesActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaUploadFileActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.LoginAbhaViaAbhaNumberActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.LoginAbhaViaAbhaAddressActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.LoginAbhaViaMobileActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.CreateNewAbhaAddressActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.FetchAbhaActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.RegisterAbhaActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.abha.activity.AbhaServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.CredentialWalletActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.SelectVCIssuerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.CreateVCActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.PreviewVCActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.PreviewVcPdfActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.ViewVCActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.ViewVCJwtActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.SelectiveDisclosureActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.PresentVCActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.vcredentials.VCInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.VCScannedResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.PlainTextReaderActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.addressupdate.AddressUpdateVerifyOTPActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.addressupdate.AddressUpdateProcessActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.addressupdate.AddressUpdateActivity" android:screenOrientation="fullSensor"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.dlservices.DLServicesActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.issueddoc.AadhaarVerificationActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.sharedprofile.SharedProfileAddEmailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.sharedprofile.SharedProfileActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.sharedprofile.AddDetailsToShareActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.AddMobileActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.splitscreen.SplitScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.upload.esign.EsignActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.resources.ResourceListActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.AcademicDynamicQRActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.CBSEClassIxQRCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.DynamicQrActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.IndianNavyCertificateQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.IndianNavyMarksheetQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.IsroQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.NdrfQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.NegdInternQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.NegdQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.NTAQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.PcdaQrCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.qrscanner.PreScanActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.TextResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.UrlResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.EmailResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.SMSResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.WiFiResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.VCardResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.qrcode.EventResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.qrscannerml.QrScannerMLActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.accsettings.AccountSettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.help.HelpActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.applock.MPINResetActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.applock.MPINConfirmActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.applock.MPINActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.applock.SettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.applock.SecurityActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.aadhaar.verification.AadhaarActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.issueddoc.IssuedDocDetailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.issueddoc.ActivityViewPdf" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.issueddoc.metapacks.MetaViewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.issueddoc.IssuedDocActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.activities.MyActivitiesActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.welcome.WelcomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing|stateVisible"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.browse.BrowseDocumentActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.categories.DocTypeContainerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.pulldoc.PullDocumentActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.pulldoc.OCRCameraActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.categories.RecordsContainerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.resources.ResourcesWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.localization.LanguageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.browse.StateListActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.home.HomeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.onboarding.OnBoardActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="in.gov.digilocker.views.mainactivity.SplashScreenActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.digilocker.gov.in" android:pathPrefix="/app/" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.mainactivity.NoInternetActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.OTPNomineeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.AddNomineeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.NomineeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.NomineeNewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.NominatorActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.NominatorDriveFolderActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.NominatorViewFileActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.nominee.ViewNomineeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.EmailEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.ShareVCardActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.settings.accsettings.SecurityPinEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.MobileEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.ProfileEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.profile.ProfileActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.upload.DocViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.consent.MyConsentActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.consent.UpdateConsentActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.consent.ConsentUpdateSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.searchnew.SearchNewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.searchnew.SearchViewAllActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.govtdocs.SearchGovtDocsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.govtdocs.GovtDocsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.upload.UploadActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Digilocker.Default.NoActionBar"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.upload.MoveToActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Digilocker.Default.NoActionBar"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.LoginSignupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.ChooseLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.VerifyOtpLoginSignupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.EnterSecurityPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.SelectLoginProfileActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.EnterUserDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.EnterIdentityActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.VerifyIdentityActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.SetSecurityPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.ForgotPinActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.ForgotPinEnterAadhaarActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.LoginProfileActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.AddMobileSignUpActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.VerifyAddMobileSignupActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.SwitchAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.login.AadhaarFaceAuthInfoActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.views.upload.service.UploadService">
+            <intent-filter>
+                <action android:name="startservice"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchIssuedDocService">
+            <intent-filter>
+                <action android:name="startserviceissued"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchIssuedDocChildService" android:stopWithTask="true">
+            <intent-filter>
+                <action android:name="startserviceissuedchild"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.LogoutService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchVCIssuerListService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchStatisticsCountService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchProfilePhotoService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchMobileDashboardTemplateService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchLanguageFileService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchQrMapStringService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchMetaTemplateService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.FetchProfileService"/>
+        <service android:enabled="true" android:exported="false" android:name="in.gov.digilocker.services.RegisterFcmTokenService"/>
+        <provider android:authorities="com.digilocker.android.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="in.gov.digilocker.network.notification.FirebaseMessagingReceiverService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.authenticator.QrLoginApprovalActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="in.gov.digilocker.views.authenticator.QRSucceesLoginDialog" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.negd.umangwebview.ui.BarCodeScannerActivity"/>
+        <activity android:exported="false" android:launchMode="standard" android:name="com.negd.umangwebview.ui.UmangWebActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="true" android:name="com.canhub.cropper.CropImageActivity" android:theme="@style/Base.Theme.AppCompat"/>
+        <activity android:exported="false" android:name="com.negd.umangwebview.ui.jeevan_pramaan.JPDeviceSelectActivity"/>
+        <activity android:exported="false" android:name="com.negd.umangwebview.ui.jeevan_pramaan.DeviceInfoActivity"/>
+        <activity android:exported="false" android:name="com.negd.umangwebview.ui.jeevan_pramaan.OtherDeviceActivity"/>
+        <provider android:authorities="com.digilocker.android.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.negd.umangwebview.utils.UmangFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="com.digilocker.android.cropper.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.canhub.cropper.CropFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/library_file_paths"/>
+        </provider>
+        <activity android:name="com.karumi.dexter.DexterActivity" android:theme="@style/Dexter.Internal.Theme.Transparent"/>
+        <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.digilocker.android.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.firebase.auth.internal.GenericIdpActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="firebase.auth" android:path="/" android:scheme="genericidp"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.firebase.auth.internal.RecaptchaActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="firebase.auth" android:path="/" android:scheme="recaptcha"/>
+            </intent-filter>
+        </activity>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.digilocker.android.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="okhttp3.internal.platform.PlatformInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="com.digilocker.android.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.digilocker.android.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:clearTaskOnLaunch="true" android:name="com.journeyapps.barcodescanner.CaptureActivity" android:screenOrientation="sensorLandscape" android:stateNotNeeded="true" android:theme="@style/zxing_CaptureTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.digilocker.android.AgentWebFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.just.agentweb.AgentWebFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/web_files_public"/>
+        </provider>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.just.agentweb.AgentActionFragment" android:theme="@style/actionActivity" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.digilocker.android.DownloadFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.download.library.DownloadFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/download_files_public"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+    </application>
+</manifest>

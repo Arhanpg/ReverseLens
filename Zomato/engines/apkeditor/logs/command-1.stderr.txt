@@ -1,0 +1,36 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Zomato/input/Zomato.apk   
+                  -o = /tmp/reverselens_batch_scratch/Zomato/engines/apkeditor/r
+                     = aw/apkeditor/decoded                                     
+ ______________________________________________________________________________ 
+00.025 I: [DECOMPILE] Loading ...
+00.404 I: [DECOMPILE] Decompiling to xml ...
+00.883 I: [DECOMPILE] Initializing android framework ...
+00.883 I: [DECOMPILE] Loading android framework for version: 37
+00.989 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.036 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.106 I: [DECOMPILE] Validating resource names ...
+01.255 I: [DECOMPILE] All resource names are valid
+01.255 I: [DECOMPILE] Decode: archive-info.json
+01.261 I: [DECOMPILE] Decode: uncompressed-files.json
+01.308 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.481 I: [DECOMPILE] public.xml: com.application.zomato -> package_1
+01.598 I: [DECOMPILE] Res files: resources
+05.412 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+05.863 I: [DECOMPILE] Dex files: 9
+07.427 I: [DECOMPILE] Baksmali: v037<10709> classes.dex
+24.860 I: [DECOMPILE] Baksmali: v037<8289> classes2.dex
+41.199 I: [DECOMPILE] Baksmali: v037<9173> classes3.dex
+57.900 I: [DECOMPILE] Baksmali: v037<14856> classes4.dex
+01:20.298 I: [DECOMPILE] Baksmali: v037<5705> classes5.dex
+01:34.841 I: [DECOMPILE] Baksmali: v037<3839> classes6.dex
+01:45.525 I: [DECOMPILE] Baksmali: v037<6109> classes7.dex
+01:58.973 I: [DECOMPILE] Baksmali: v037<6977> classes8.dex
+02:13.832 I: [DECOMPILE] Baksmali: v037<7336> classes9.dex
+02:35.055 I: [DECOMPILE] Extracting root files ...
+02:35.238 I: [DECOMPILE] Dumping signatures ...
+02:35.239 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Zomato/engines/apkeditor/raw/apkeditor/decoded

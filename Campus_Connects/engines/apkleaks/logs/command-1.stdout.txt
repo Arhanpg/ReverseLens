@@ -1,0 +1,270 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 9033 (0%)
+INFO  - progress: 652 of 9033 (7%)
+INFO  - progress: 657 of 9033 (7%)
+INFO  - progress: 669 of 9033 (7%)
+INFO  - progress: 687 of 9033 (7%)
+INFO  - progress: 734 of 9033 (8%)
+INFO  - progress: 850 of 9033 (9%)
+INFO  - progress: 1133 of 9033 (12%)
+INFO  - progress: 1275 of 9033 (14%)
+INFO  - progress: 1429 of 9033 (15%)
+INFO  - progress: 1584 of 9033 (17%)
+INFO  - progress: 1775 of 9033 (19%)
+INFO  - progress: 1958 of 9033 (21%)
+INFO  - progress: 2135 of 9033 (23%)
+INFO  - progress: 2511 of 9033 (27%)
+INFO  - progress: 2864 of 9033 (31%)
+INFO  - progress: 3069 of 9033 (33%)
+INFO  - progress: 3214 of 9033 (35%)
+INFO  - progress: 3416 of 9033 (37%)
+INFO  - progress: 3572 of 9033 (39%)
+INFO  - progress: 3683 of 9033 (40%)
+INFO  - progress: 3841 of 9033 (42%)
+INFO  - progress: 3976 of 9033 (44%)
+INFO  - progress: 4079 of 9033 (45%)
+INFO  - progress: 4203 of 9033 (46%)
+INFO  - progress: 4310 of 9033 (47%)
+INFO  - progress: 4430 of 9033 (49%)
+INFO  - progress: 4525 of 9033 (50%)
+INFO  - progress: 4605 of 9033 (50%)
+INFO  - progress: 4695 of 9033 (51%)
+INFO  - progress: 4712 of 9033 (52%)
+INFO  - progress: 4723 of 9033 (52%)
+INFO  - progress: 4730 of 9033 (52%)
+INFO  - progress: 4769 of 9033 (52%)
+INFO  - progress: 4891 of 9033 (54%)
+INFO  - progress: 5031 of 9033 (55%)
+INFO  - progress: 5201 of 9033 (57%)
+INFO  - progress: 5268 of 9033 (58%)
+INFO  - progress: 5464 of 9033 (60%)
+INFO  - progress: 5633 of 9033 (62%)
+INFO  - progress: 5688 of 9033 (62%)
+INFO  - progress: 5725 of 9033 (63%)
+INFO  - progress: 5851 of 9033 (64%)
+INFO  - progress: 5965 of 9033 (66%)
+INFO  - progress: 6037 of 9033 (66%)
+INFO  - progress: 6050 of 9033 (66%)
+INFO  - progress: 6093 of 9033 (67%)
+INFO  - progress: 6157 of 9033 (68%)
+INFO  - progress: 6210 of 9033 (68%)
+INFO  - progress: 6248 of 9033 (69%)
+INFO  - progress: 6313 of 9033 (69%)
+INFO  - progress: 6494 of 9033 (71%)
+INFO  - progress: 6651 of 9033 (73%)
+INFO  - progress: 6722 of 9033 (74%)
+INFO  - progress: 6725 of 9033 (74%)
+INFO  - progress: 6726 of 9033 (74%)
+INFO  - progress: 6726 of 9033 (74%)
+INFO  - progress: 6734 of 9033 (74%)
+INFO  - progress: 6914 of 9033 (76%)
+INFO  - progress: 7053 of 9033 (78%)
+INFO  - progress: 7178 of 9033 (79%)
+INFO  - progress: 7269 of 9033 (80%)
+INFO  - progress: 7307 of 9033 (80%)
+INFO  - progress: 7325 of 9033 (81%)
+INFO  - progress: 7335 of 9033 (81%)
+INFO  - progress: 7384 of 9033 (81%)
+INFO  - progress: 7444 of 9033 (82%)
+INFO  - progress: 7446 of 9033 (82%)
+INFO  - progress: 7446 of 9033 (82%)
+INFO  - progress: 7507 of 9033 (83%)
+INFO  - progress: 7635 of 9033 (84%)
+INFO  - progress: 8095 of 9033 (89%)
+INFO  - progress: 8292 of 9033 (91%)
+INFO  - progress: 8444 of 9033 (93%)
+INFO  - progress: 8539 of 9033 (94%)
+INFO  - progress: 8662 of 9033 (95%)
+INFO  - progress: 8783 of 9033 (97%)
+INFO  - progress: 8823 of 9033 (97%)
+INFO  - progress: 8843 of 9033 (97%)
+INFO  - progress: 8890 of 9033 (98%)
+INFO  - progress: 8947 of 9033 (99%)
+INFO  - progress: 8953 of 9033 (99%)
+INFO  - progress: 8986 of 9033 (99%)
+INFO  - progress: 9025 of 9033 (99%)
+                                                             
+ERROR - finished with errors, count: 259
+[94m
+** Scanning against 'com.example.gmail'
+[0m[92m
+[Google_API_Key]
+[0m- AIzaSyDQiA0AcZ5vmrnFMDF3sRmgzC1qH6GirSg
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 595808403098-51096iteaaunk52a9d30nn4dt0va7q45.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.2.1.1
+- 127.0.0.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.3
+- 5.1.1.1
+- 5.1.1.2
+- 6.1.1.1
+- 8.1.2.1
+- 8.1.2.2
+- 8.1.2.3
+[92m
+[JSON_Web_Token]
+[0m- androidGradlePluginVersion=8.13.2
+- integrity_client=1.1.0
+- recaptcha_client=18.1.2
+- version=1.1.0
+- version=16.2.0
+- version=18.0.0
+- version=18.0.1
+- version=18.0.2
+- version=18.0.4
+- version=18.1.2
+- version=18.2.0
+- version=20.0.0
+- version=20.0.1
+- version=20.7.0
+- version=22.3.0
+[92m
+[LinkFinder]
+[0m- /..
+- /...
+- /../
+- /10000000
+- /FirebaseCore-Android
+- /FirebaseUI-Android
+- /accounts/mfaEnrollment:finalize
+- /accounts/mfaEnrollment:start
+- /accounts/mfaEnrollment:withdraw
+- /accounts/mfaSignIn:finalize
+- /accounts/mfaSignIn:start
+- /accounts:revokeToken
+- /assets/
+- /createAuthUri
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /databases/
+- /deleteAccount
+- /emailLinkSignin
+- /fd/
+- /getAccountInfo
+- /getOobConfirmationCode
+- /getRecaptchaParam
+- /index.html
+- /json
+- /mal
+- /mlg
+- /mwv
+- /proc/
+- /proc/cpuinfo
+- /proc/self/fd/
+- /recaptchaConfig
+- /resetPassword
+- /sendVerificationCode
+- /setAccountInfo
+- /signupNewUser
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /sys/devices/system/cpu/cpu0/cpufreq/cpu_temp
+- /sys/devices/system/cpu/possible
+- /sys/devices/system/cpu/present
+- /token
+- /upload_evidence
+- /v1/{database=projects/*/databases/*}/documents:batchGet
+- /v1/{database=projects/*/databases/*}/documents:beginTransaction
+- /v1/{database=projects/*/databases/*}/documents:commit
+- /v1/{database=projects/*/databases/*}/documents:listen
+- /v1/{database=projects/*/databases/*}/documents:rollback
+- /v1/{database=projects/*/databases/*}/documents:write
+- /v1/{document.name=projects/*/databases/*/documents/*/**}
+- /v1/{name=projects/*/databases/*/documents/*/**}
+- /v1/{parent=projects/*/databases/*/documents/**}/{collection_id}
+- /v1/{parent=projects/*/databases/*/documents/*/**}/{collection_id}
+- /v1/{parent=projects/*/databases/*/documents/*/**}:listCollectionIds
+- /v1/{parent=projects/*/databases/*/documents/*/**}:runAggregationQuery
+- /v1/{parent=projects/*/databases/*/documents/*/**}:runQuery
+- /v1/{parent=projects/*/databases/*/documents}:listCollectionIds
+- /v1/{parent=projects/*/databases/*/documents}:runAggregationQuery
+- /v1/{parent=projects/*/databases/*/documents}:runQuery
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /verifyAssertion
+- /verifyCustomToken
+- /verifyPassword
+- /verifyPhoneNumber
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- LauncherVersion.txt
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- __bundle__/docs/
+- activity_choser_model_history.xml
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- auth/invalid-cert-hash
+- auth/invalid-provider-id
+- auth/network-request-failed
+- auth/operation-not-allowed
+- auth/web-storage-unsupported
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- dexopt/baseline.prof
+- emulator/auth/handler
+- go/gmscore-restrictedinheritance
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- https://accounts.google.com
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://jarvis-unulcerated-changeably.ngrok-free.dev/upload_evidence
+- https://login.live.com
+- https://login.yahoo.com
+- https://play.google.com/store/search?q=otpauth&c=apps
+- https://plus.google.com/
+- https://twitter.com
+- https://www.example.com
+- https://www.facebook.com
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.linkedin.com
+- https://www.paypal.com
+- https://www.recaptcha.net/recaptcha/api3
+- overrides.txt
+- profile/4096
+- profile/8192
+- share_history.xml
+- worm_signature.txt
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Campus_Connects/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

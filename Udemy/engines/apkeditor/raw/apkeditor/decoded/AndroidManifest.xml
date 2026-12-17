@@ -1,0 +1,676 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="655"
+          android:versionName="9.76.0"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.udemy.android"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="32"
+            android:targetSdkVersion="36" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="23" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="text/plain" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.facebook.orca" />
+    <package android:name="com.facebook.mlite" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="http" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.PICK" />
+      <data android:mimeType="image/*" />
+    </intent>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.OPEN_DOCUMENT" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <package android:name="com.google.android.gms.policy_cast_dynamite" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="https" />
+    </intent>
+    <package android:name="com.google.android.apps.maps" />
+  </queries>
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.AD_SERVICES_CONFIG" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-feature android:glEsVersion="0x00020000"
+                android:required="true" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+  <permission android:name="com.udemy.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.udemy.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <application android:theme="@style/Theme.Udemy"
+               android:label="@string/app_name"
+               android:icon="@mipmap/ic_launcher"
+               android:name="com.udemy.android.CombinedApplication"
+               android:allowBackup="false"
+               android:hardwareAccelerated="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:resizeableActivity="true"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:allowAudioPlaybackCapture="false"
+               android:localeConfig="@xml/locale_config"
+               android:enableOnBackInvokedCallback="true">
+    <meta-data android:name="firebase_performance_logcat_enabled"
+               android:value="false" />
+    <meta-data android:name="firebase_crashlytics_collection_enabled"
+               android:value="false" />
+    <activity android:name="com.udemy.android.CombinedDeepLinkActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.udemy.android.NOTIFICATIONPRESSED" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter android:label="@string/filter_title_deep_linking">
+        <data android:scheme="udemy" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+      </intent-filter>
+      <intent-filter android:label="@string/filter_title_deep_linking"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="www.udemy.com"
+              android:path="/deeplink" />
+      </intent-filter>
+      <intent-filter android:label="@string/filter_title_deep_linking"
+                     android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="udemy.app.link"
+              android:pathPattern="/.*" />
+        <data android:scheme="https"
+              android:host="udemy.test-app.link"
+              android:pathPattern="/.*" />
+      </intent-filter>
+      <intent-filter android:label="@string/filter_title_deep_linking">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="udemy"
+              android:host="www.udemy.com"
+              android:path="/deeplink" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="com.udemy.android.receivers.AppUpdateReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.SplashActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.MarketplaceMainActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.CourseTaking"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:icon="@mipmap/ic_launcher"
+              android:name="com.udemy.android.coursetaking.CourseTakingActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustPan"
+              android:parentActivityName="com.udemy.android.activity.MarketplaceMainActivity"
+              android:autoRemoveFromRecents="true"
+              android:supportsPictureInPicture="true" />
+    <activity android:theme="@style/Theme.Udemy.CourseTaking"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:icon="@mipmap/ic_launcher"
+              android:name="com.udemy.android.coursetakingnew.NewCourseTakingActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize"
+              android:parentActivityName="com.udemy.android.activity.MarketplaceMainActivity"
+              android:autoRemoveFromRecents="true"
+              android:supportsPictureInPicture="true" />
+    <meta-data android:name="io.branch.sdk.BranchKey"
+               android:value="key_live_dkmkLOFE7jz8nKqIcFl0hliaamb5MyJ6" />
+    <meta-data android:name="io.branch.sdk.BranchKey.test"
+               android:value="key_test_odgEKD7HeY8pCwFbkosrribgArahL8zN" />
+    <meta-data android:name="io.branch.sdk.TestMode"
+               android:value="false" />
+    <receiver android:name="com.udemy.android.BrazeBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.braze.push.intent.NOTIFICATION_RECEIVED" />
+        <action android:name="com.braze.push.intent.NOTIFICATION_OPENED" />
+        <action android:name="com.braze.push.intent.NOTIFICATION_DELETED" />
+      </intent-filter>
+    </receiver>
+    <activity android:name="com.udemy.android.student.learninggoal.LearningGoalActivity"
+              android:launchMode="singleInstance" />
+    <activity android:name="com.udemy.android.student.occupationdata.OccupationDataActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.student.coursetaking.discussion.list.DiscussionActivity"
+              android:configChanges="orientation|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.student.coursetaking.announcements.AnnouncementActivity" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.InstructorMainActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.unpublished.UnpublishedInstructorActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.inbox.details.MessageDetailsActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.reviews.details.ReviewDetailsActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.student.StudentProfileActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.udemy.android.instructor.account.PushNotificationsActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:label="@string/app_name"
+              android:name="com.udemy.android.instructor.onboarding.InstructorOnboardingActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/instructor_community"
+              android:name="com.udemy.android.instructor.community.CommunityWebViewActivity" />
+    <activity android:name="com.udemy.android.login.onboarding.OnboardingActivity"
+              android:configChanges="keyboardHidden|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.WebAuthSso"
+              android:name="com.udemy.android.login.LoginActivity"
+              android:configChanges="keyboardHidden|screenSize"
+              android:windowSoftInputMode="adjustResize|stateVisible" />
+    <activity android:theme="@style/com_facebook_activity_theme"
+              android:label="@string/app_name"
+              android:name="com.facebook.FacebookActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:name="com.facebook.CustomTabActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="@string/fb_login_protocol_scheme" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="fbconnect"
+              android:host="cct.com.udemy.android" />
+      </intent-filter>
+    </activity>
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <service android:name="com.braze.push.BrazeFirebaseMessagingService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.udemy.android.account.AccountOptionsActivity"
+              android:configChanges="keyboardHidden|screenSize" />
+    <activity android:name="com.udemy.android.learningreminders.LearningRemindersActivity"
+              android:configChanges="keyboardHidden|screenSize" />
+    <activity android:name="com.udemy.android.learningremindersredesign.LearningRemindersNewActivity"
+              android:configChanges="keyboardHidden|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.LogoutActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.login.WebAuthEntryActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.postenrollment.PostEnrollmentActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.WebViewActivity" />
+    <activity android:label="@string/about_this_course_"
+              android:name="com.udemy.android.coursetaking.about.AboutCourseActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.coursetaking.resources.CourseResourcesContainerActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.coursetaking.quiztaking.presentation.QuizActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.subscriptions.SubscriptionInfoActivity" />
+    <activity android:label="@string/about_lecture"
+              android:name="com.udemy.android.coursetaking.about.AboutLectureActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.coursetaking.nonvideo.NonVideoLectureContainerActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.coursetaking.nonvideo.ebook.dropbox.DropboxPdfActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.ExpandedController"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.cast.ExpandedControlsActivity"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Theme.Zendesk.WhiteCursor"
+              android:label="@string/support_activity_title"
+              android:name="zendesk.support.guide.HelpCenterActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Zendesk"
+              android:name="zendesk.support.request.RequestActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Zendesk"
+              android:label="@string/zs_view_article_loading_title"
+              android:name="zendesk.support.guide.ViewArticleActivity"
+              android:exported="false"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/Theme.Zendesk"
+              android:label="@string/request_list_activity_title"
+              android:name="zendesk.support.requestlist.RequestListActivity"
+              android:exported="false" />
+    <activity android:name="com.udemy.android.learningassistant.LearningAssistantChatScreenActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|screenLayout|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <service android:label="@string/app_name"
+             android:name="com.udemy.android.player.exoplayer.UdemyExoplayerService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="com.udemy.android.player.exoplayer.UdemyExoplayerService" />
+      </intent-filter>
+    </service>
+    <service android:label="@string/app_name"
+             android:name="com.udemy.android.videonew.UdemyPlayerService"
+             android:exported="false"
+             android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="androidx.media3.session.MediaSessionService" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+               android:value="com.udemy.android.cast.CastOptionsProvider" />
+    <meta-data android:name="com.facebook.sdk.ApplicationId"
+               android:value="@string/facebook_app_id" />
+    <meta-data android:name="com.facebook.sdk.ClientToken"
+               android:value="@string/facebook_client_token" />
+    <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+               android:value="false" />
+    <meta-data android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled"
+               android:value="false" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <activity android:theme="@style/Theme.Udemy.CourseTaking"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.LecturePreviewActivity"
+              android:launchMode="singleTask"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.Clp.DayNight"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.clp.ClpActivity"
+              android:screenOrientation="behind"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.Clp.DayNight"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.clp.ClpCurriculumActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.clp.ClpSeeAllActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.Udemy.Showcase"
+              android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.FullScreenImageActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.shoppingcart.ShoppingCartActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.shoppingcart.ShoppingCartSeeAllActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.course.CourseForwardingActivity"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.udemy.android.action.SHOW_COURSE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="udemy"
+              android:host="course" />
+      </intent-filter>
+    </activity>
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.clp.paidcourses.ClpViewPaidCoursesActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.activity.AccountOptionsTextViewActivity" />
+    <activity android:label="@string/activity_name_no_talkback_voice"
+              android:name="com.udemy.android.assessment.myassessments.MyAssessmentsActivity" />
+    <receiver android:name="com.udemy.android.receivers.TimeChangeBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+        <action android:name="android.intent.action.TIME_SET" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.udemy.android.learningremindersredesign.LearningReminderBroadcastReceiver" />
+    <service android:name="com.udemy.android.downloads.hls.AdaptiveStreamDownloadService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.exoplayer.downloadService.action.RESTART" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.udemy.android.reportabuse.ReportAbuseActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Udemy"
+              android:name="com.udemy.android.diagnostics.ui.DiagnosticsInfoActivity"
+              android:configChanges="keyboardHidden|screenSize" />
+    <activity android:name="com.udemy.onetrust.impl.view.activity.OneTrustDebugConsoleActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.udemy.consentmanager.impl.view.activity.ConsentDebugActivity"
+              android:screenOrientation="portrait" />
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="9.0.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <receiver android:name="zendesk.support.DeepLinkingBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="zendesk.support" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="zendesk.support.SupportSdkStartupProvider"
+              android:enabled="true"
+              android:exported="false"
+              android:authorities="com.udemy.android.zendesk.support.SupportSdkStartupProvider" />
+    <activity android:name="com.rajat.pdfviewer.PdfViewerActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <provider android:name="zendesk.support.guide.GuideSdkStartupProvider"
+              android:enabled="true"
+              android:exported="false"
+              android:authorities="com.udemy.android.zendesk.support.GuideSdkStartupProvider" />
+    <activity android:name="zendesk.classic.messaging.MessagingActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <receiver android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.cast.framework.ReconnectionService"
+             android:exported="false" />
+    <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+               android:value="true" />
+    <activity android:name="com.facebook.CustomTabMainActivity" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <activity android:name="com.braze.ui.BrazeWebViewActivity"
+              android:exported="false" />
+    <activity android:name="com.braze.ui.activities.ContentCardsActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Braze.PushTrampoline.Transparent"
+              android:name="com.braze.push.NotificationTrampolineActivity"
+              android:exported="false"
+              android:taskAffinity=".NotificationTrampolineActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:autoRemoveFromRecents="true" />
+    <receiver android:name="com.braze.push.BrazePushReceiver"
+              android:exported="false" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="false"
+             android:exported="false" />
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.udemy.android.firebaseinitprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.udemy.android.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="okhttp3.internal.platform.PlatformInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <provider android:name="com.facebook.internal.FacebookInitProvider"
+              android:exported="false"
+              android:authorities="com.udemy.android.FacebookInitProvider" />
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.braze.BrazeFlushPushDeliveryReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.braze.FLUSH_EVENTS" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="zendesk.core.MediaFileProvider"
+              android:exported="false"
+              android:authorities="com.udemy.android.zendesk.sdk.user.attachments"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/zendesk_user_attachments" />
+    </provider>
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <provider android:name="com.squareup.picasso.PicassoProvider"
+              android:exported="false"
+              android:authorities="com.udemy.android.com.squareup.picasso" />
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="4" />
+  </application>
+</manifest>

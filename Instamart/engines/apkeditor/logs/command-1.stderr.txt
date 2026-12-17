@@ -1,0 +1,42 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Instamart/input/Instamart.
+                     = apk                                                      
+                  -o = /tmp/reverselens_batch_scratch/Instamart/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.022 I: [DECOMPILE] Loading ...
+00.347 I: [DECOMPILE] Decompiling to xml ...
+00.787 I: [DECOMPILE] Initializing android framework ...
+00.788 I: [DECOMPILE] Loading android framework for version: 37
+00.897 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.941 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.957 I: [DECOMPILE] Validating resource names ...
+01.050 I: [DECOMPILE] All resource names are valid
+01.050 I: [DECOMPILE] Decode: archive-info.json
+01.057 I: [DECOMPILE] Decode: uncompressed-files.json
+01.083 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.190 I: [DECOMPILE] public.xml: in.swiggy.android.instamart -> package_1
+01.282 I: [DECOMPILE] Res files: resources
+04.303 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+04.303 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+04.313 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_da_keep.xml
+04.313 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_hyper_sdk_res.xml
+04.314 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_hyper_upi_res.xml
+04.314 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_static_res.xml
+04.314 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+04.551 I: [DECOMPILE] Dex files: 8
+06.039 I: [DECOMPILE] Baksmali: v037<8713> classes.dex
+21.352 I: [DECOMPILE] Baksmali: v037<144> classes2.dex
+22.176 I: [DECOMPILE] Baksmali: v037<8402> classes3.dex
+37.405 I: [DECOMPILE] Baksmali: v037<11777> classes4.dex
+52.096 I: [DECOMPILE] Baksmali: v037<9864> classes5.dex
+01:05.259 I: [DECOMPILE] Baksmali: v037<10707> classes6.dex
+01:25.731 I: [DECOMPILE] Baksmali: v037<11275> classes7.dex
+01:41.141 I: [DECOMPILE] Baksmali: v037<503> classes8.dex
+01:41.628 I: [DECOMPILE] Extracting root files ...
+01:41.778 I: [DECOMPILE] Dumping signatures ...
+01:41.779 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Instamart/engines/apkeditor/raw/apkeditor/decoded

@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T07:43:10Z",
+  "cpu_time_ms": 3204,
+  "duration_ms": 3413,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "Suzuki_Connect-apkid-2802dce0",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "53fad21d718fb0cf6f0dc5028239108941e8cebed346b5a80764846e7f921e53",
+  "observation_count": 0,
+  "output_bytes": 1728,
+  "output_file_count": 6,
+  "peak_rss_bytes": 304173056,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 1728,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "feb32b6fc730af2b2c81b1c1a798827a0e11d0efb04964d146e6a74717820e04",
+      "size_bytes": 443
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "703b7520003c3969114fbf9fc687448d964a1a2f1ad6719018fe2e5ff83b630d",
+      "size_bytes": 1353
+    },
+    {
+      "path": "raw/matches/var/tmp/reverselens_batch_scratch/Suzuki_Connect/input/Suzuki Connect.apk",
+      "sha256": "7329ff6b1660c886482fe46f4765bb7d1e7be5ac4686b6441699ff9c037d6c20",
+      "size_bytes": 955
+    }
+  ],
+  "retained_bytes": 3081,
+  "run_id": "run-94454b4b58da",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

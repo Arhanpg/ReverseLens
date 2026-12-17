@@ -1,0 +1,37 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Landeed/input/Landeed.
+                     = apk                                                      
+                  -o = /var/tmp/reverselens_batch_scratch/Landeed/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.226 I: [DECOMPILE] Decompiling to xml ...
+00.637 I: [DECOMPILE] Initializing android framework ...
+00.637 I: [DECOMPILE] Loading android framework for version: 36
+00.749 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.778 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.792 I: [DECOMPILE] Validating resource names ...
+00.855 I: [DECOMPILE] All resource names are valid
+00.856 I: [DECOMPILE] Decode: archive-info.json
+00.863 I: [DECOMPILE] Decode: uncompressed-files.json
+00.922 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.027 I: [DECOMPILE] public.xml: com.landeed -> package_1
+01.065 I: [DECOMPILE] Res files: resources
+02.502 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+02.502 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+02.503 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+02.618 I: [DECOMPILE] Ignore non bin xml: res/raw/places_keep.xml
+02.932 I: [DECOMPILE] Dex files: 6
+04.715 I: [DECOMPILE] Baksmali: v037<7620> classes.dex
+15.651 I: [DECOMPILE] Baksmali: v037<38> classes2.dex
+16.156 I: [DECOMPILE] Baksmali: v037<10585> classes3.dex
+28.209 I: [DECOMPILE] Baksmali: v037<7413> classes4.dex
+37.604 I: [DECOMPILE] Baksmali: v037<8497> classes5.dex
+47.866 I: [DECOMPILE] Baksmali: v037<4981> classes6.dex
+53.860 I: [DECOMPILE] Extracting root files ...
+54.044 I: [DECOMPILE] Dumping signatures ...
+54.046 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Landeed/engines/apkeditor/raw/apkeditor/decoded

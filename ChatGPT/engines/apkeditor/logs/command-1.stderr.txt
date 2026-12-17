@@ -1,0 +1,36 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/ChatGPT/input/ChatGPT.apk 
+                  -o = /tmp/reverselens_batch_scratch/ChatGPT/engines/apkeditor/
+                     = raw/apkeditor/decoded                                    
+ ______________________________________________________________________________ 
+00.039 I: [DECOMPILE] Loading ...
+00.377 I: [DECOMPILE] Decompiling to xml ...
+00.887 I: [DECOMPILE] Initializing android framework ...
+00.887 I: [DECOMPILE] Loading android framework for version: 37
+01.018 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.063 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.088 I: [DECOMPILE] Validating resource names ...
+01.325 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 8195, removed specs
+01.325 I: [DECOMPILE] Decode: archive-info.json
+01.331 I: [DECOMPILE] Decode: uncompressed-files.json
+01.367 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.482 I: [DECOMPILE] public.xml: com.openai.chatgpt -> package_1
+01.555 I: [DECOMPILE] Res files: resources
+03.996 I: [DECOMPILE] Dex files: 10
+05.571 I: [DECOMPILE] Baksmali: v037<9381> classes.dex
+25.498 I: [DECOMPILE] Baksmali: v037<9110> classes2.dex
+38.125 I: [DECOMPILE] Baksmali: v037<10733> classes3.dex
+51.554 I: [DECOMPILE] Baksmali: v037<10004> classes4.dex
+01:13.799 I: [DECOMPILE] Baksmali: v037<11996> classes5.dex
+01:27.916 I: [DECOMPILE] Baksmali: v037<11146> classes6.dex
+01:46.265 I: [DECOMPILE] Baksmali: v037<12688> classes7.dex
+02:06.241 I: [DECOMPILE] Baksmali: v037<10471> classes8.dex
+02:15.896 I: [DECOMPILE] Baksmali: v037<12629> classes9.dex
+02:28.716 I: [DECOMPILE] Baksmali: v037<158> classes10.dex
+02:29.062 I: [DECOMPILE] Extracting root files ...
+02:30.287 I: [DECOMPILE] Dumping signatures ...
+02:30.288 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/ChatGPT/engines/apkeditor/raw/apkeditor/decoded

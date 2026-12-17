@@ -1,0 +1,255 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 21650 (0%)
+INFO  - progress: 588 of 21650 (2%)
+INFO  - progress: 597 of 21650 (2%)
+INFO  - progress: 651 of 21650 (3%)
+INFO  - progress: 948 of 21650 (4%)
+INFO  - progress: 1102 of 21650 (5%)
+INFO  - progress: 1383 of 21650 (6%)
+INFO  - progress: 1544 of 21650 (7%)
+INFO  - progress: 1728 of 21650 (7%)
+INFO  - progress: 2292 of 21650 (10%)
+INFO  - progress: 2623 of 21650 (12%)
+INFO  - progress: 3127 of 21650 (14%)
+INFO  - progress: 3317 of 21650 (15%)
+INFO  - progress: 3548 of 21650 (16%)
+INFO  - progress: 3762 of 21650 (17%)
+INFO  - progress: 4045 of 21650 (18%)
+INFO  - progress: 4134 of 21650 (19%)
+INFO  - progress: 4299 of 21650 (19%)
+INFO  - progress: 4340 of 21650 (20%)
+INFO  - progress: 4417 of 21650 (20%)
+INFO  - progress: 4446 of 21650 (20%)
+INFO  - progress: 4446 of 21650 (20%)
+INFO  - progress: 4672 of 21650 (21%)
+INFO  - progress: 4890 of 21650 (22%)
+INFO  - progress: 5062 of 21650 (23%)
+INFO  - progress: 5317 of 21650 (24%)
+INFO  - progress: 5501 of 21650 (25%)
+INFO  - progress: 5650 of 21650 (26%)
+INFO  - progress: 5883 of 21650 (27%)
+INFO  - progress: 6078 of 21650 (28%)
+INFO  - progress: 6215 of 21650 (28%)
+INFO  - progress: 6393 of 21650 (29%)
+INFO  - progress: 6584 of 21650 (30%)
+INFO  - progress: 6752 of 21650 (31%)
+INFO  - progress: 6812 of 21650 (31%)
+INFO  - progress: 7030 of 21650 (32%)
+INFO  - progress: 7219 of 21650 (33%)
+INFO  - progress: 7264 of 21650 (33%)
+INFO  - progress: 7264 of 21650 (33%)
+INFO  - progress: 7266 of 21650 (33%)
+INFO  - progress: 7397 of 21650 (34%)
+INFO  - progress: 7637 of 21650 (35%)
+INFO  - progress: 7840 of 21650 (36%)
+INFO  - progress: 7975 of 21650 (36%)
+INFO  - progress: 8095 of 21650 (37%)
+INFO  - progress: 8222 of 21650 (37%)
+INFO  - progress: 8318 of 21650 (38%)
+INFO  - progress: 8360 of 21650 (38%)
+INFO  - progress: 8360 of 21650 (38%)
+INFO  - progress: 8441 of 21650 (38%)
+INFO  - progress: 8687 of 21650 (40%)
+INFO  - progress: 9116 of 21650 (42%)
+INFO  - progress: 11020 of 21650 (50%)
+INFO  - progress: 13464 of 21650 (62%)
+INFO  - progress: 15902 of 21650 (73%)
+INFO  - progress: 18052 of 21650 (83%)
+INFO  - progress: 19461 of 21650 (89%)
+INFO  - progress: 20355 of 21650 (94%)
+INFO  - progress: 20521 of 21650 (94%)
+INFO  - progress: 20742 of 21650 (95%)
+INFO  - progress: 20834 of 21650 (96%)
+INFO  - progress: 20927 of 21650 (96%)
+INFO  - progress: 21049 of 21650 (97%)
+INFO  - progress: 21135 of 21650 (97%)
+INFO  - progress: 21235 of 21650 (98%)
+INFO  - progress: 21305 of 21650 (98%)
+INFO  - progress: 21404 of 21650 (98%)
+INFO  - progress: 21454 of 21650 (99%)
+INFO  - progress: 21532 of 21650 (99%)
+INFO  - progress: 21577 of 21650 (99%)
+INFO  - progress: 21596 of 21650 (99%)
+INFO  - progress: 21645 of 21650 (99%)
+INFO  - progress: 21648 of 21650 (99%)
+                                                             
+ERROR - finished with errors, count: 323
+[94m
+** Scanning against 'com.aistudio.skillforge.kxmpzq'
+[0m[92m
+[Google_API_Key]
+[0m- AIzaSyCy5AWo8EG7fbaNfTK7lL4UFEwve1TrKUo
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 259330895731-vetdpb4dvn2kl38drkns8krq6ato5ps2.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 2.1.1.2
+- 4.1.1.1
+[92m
+[JSON_Web_Token]
+[0m- androidGradlePluginVersion=9.1.1
+- googleid_client=1.2.0
+- integrity_client=1.3.0
+- recaptcha_client=18.6.1
+- version=1.2.0
+- version=1.3.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.2.0
+- version=16.4.0
+- version=17.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.2.0
+- version=18.5.0
+- version=18.6.1
+- version=18.9.0
+- version=2.0.3
+- version=20.0.0
+- version=20.0.1
+- version=21.0.0
+- version=21.1.1
+- version=24.1.0
+[92m
+[LinkFinder]
+[0m- /...
+- /10000000
+- /FirebaseCore-Android
+- /FirebaseUI-Android
+- /accounts/mfaEnrollment:finalize
+- /accounts/mfaEnrollment:start
+- /accounts/mfaEnrollment:withdraw
+- /accounts/mfaSignIn:finalize
+- /accounts/mfaSignIn:start
+- /accounts:revokeToken
+- /android_asset/
+- /cmdline
+- /createAuthUri
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /deleteAccount
+- /emailLinkSignin
+- /getAccountInfo
+- /getOobConfirmationCode
+- /getRecaptchaParam
+- /index.html
+- /mlg
+- /mri
+- /mrr
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /recaptchaConfig
+- /resetPassword
+- /sendVerificationCode
+- /setAccountInfo
+- /signupNewUser
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /token
+- /verifyAssertion
+- /verifyCustomToken
+- /verifyPassword
+- /verifyPhoneNumber
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- Pause/Resume
+- activity_choser_model_history.xml
+- analytics/summary
+- androidx/compose/foundation/draganddrop/AndroidDragAndDropSource_androidKt
+- androidx/compose/foundation/draganddrop/AndroidDragAndDropSource_androidKt__LegacyDragAndDropSourceWithDefaultPainter_androidKt
+- androidx/compose/foundation/draganddrop/DragAndDropSourceKt
+- androidx/compose/foundation/draganddrop/DragAndDropSourceKt__DragAndDropSourceKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt__BringIntoViewRequesterKt
+- androidx/compose/runtime/ActualAndroid_androidKt
+- androidx/compose/runtime/ActualAndroid_androidKt__MonotonicFrameClock_androidKt
+- androidx/compose/runtime/ActualJvm_jvmKt
+- androidx/compose/runtime/ActualJvm_jvmKt__OldSynchronization_jvmKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- androidx/savedstate/SavedStateKt
+- androidx/savedstate/SavedStateKt__SavedStateKt
+- androidx/savedstate/SavedStateReaderKt
+- androidx/savedstate/SavedStateReaderKt__SavedStateReaderKt
+- androidx/savedstate/SavedStateWriterKt
+- androidx/savedstate/SavedStateWriterKt__SavedStateWriter_androidKt
+- auth/invalid-cert-hash
+- auth/invalid-provider-id
+- auth/network-request-failed
+- auth/operation-not-allowed
+- auth/web-storage-unsupported
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- dexopt/baseline.prof
+- emulator/auth/handler
+- environments/neutral/neutral_ibl.ktx
+- flutter_assets/NOTICES.Z
+- go/gmscore-restrictedinheritance
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.w3.org/2000/svg\
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://play.google.com/store/search?q=otpauth&c=apps
+- https://skill-forge-2-5.onrender.com
+- https://support.google.com/accounts/answer/6208650
+- https://www.example.com
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.recaptcha.net/recaptcha/api3
+- model/gltf-binary
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- overrides.txt
+- plan/items
+- plan/leaderboard
+- sessions/start
+- share_history.xml
+- skills/tree
+- social/friends
+- social/request
+- users/badges
+- users/bootstrap
+- users/consent
+- users/profile
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Skill_Forge/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

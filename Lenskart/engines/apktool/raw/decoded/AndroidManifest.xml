@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="auto" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.lenskart.app" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-feature android:name="android.hardware.camera.any"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.lenskart.app.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.health.READ_STEPS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <queries>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <package android:name="com.google.ar.core"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="jp.naver.line.android"/>
+        <package android:name="com.google.android.youtube"/>
+        <intent>
+            <action android:name="com.google.android.youtube.api.service.START"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="vipps"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="vippsmt"/>
+        </intent>
+        <package android:name="com.android.systemui"/>
+        <package android:name="com.google.android.apps.nbu.paisa.user"/>
+        <package android:name="in.amazon.mShop.android.shopping"/>
+        <package android:name="com.phonepe.app"/>
+        <package android:name="net.one97.paytm"/>
+        <package android:name="com.sbi.upi"/>
+        <package android:name="com.csam.icici.bank.imobile"/>
+        <package android:name="in.org.npci.upiapp"/>
+        <package android:name="com.msf.kbank.mobile"/>
+        <package android:name="com.upi.axispay"/>
+        <package android:name="com.myairtelapp"/>
+        <package android:name="com.mipay.in.wallet"/>
+        <package android:name="com.bankofbaroda.upi"/>
+        <package android:name="com.rblbank.upi"/>
+        <package android:name="com.mgs.induspsp"/>
+        <package android:name="com.upi.federalbank.org.lotza"/>
+        <package android:name="com.YesBank"/>
+        <package android:name="com.citiuat"/>
+        <package android:name="com.dbs.in.digitalbank"/>
+        <package android:name="com.mgs.hsbcupi"/>
+        <package android:name="com.SIBMobile"/>
+        <intent>
+            <data android:host="pay" android:pathPattern=".*" android:scheme="upi"/>
+        </intent>
+        <intent>
+            <data android:host="pay" android:pathPattern=".*" android:scheme="nb"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <data android:host="mandate" android:pathPattern=".*" android:scheme="upi"/>
+        </intent>
+        <intent>
+            <data android:pathPattern=".*" android:scheme="upi"/>
+        </intent>
+        <intent>
+            <data android:host="pay" android:pathPattern=".*" android:scheme="juspay"/>
+        </intent>
+        <intent>
+            <data android:host="checkout" android:pathPattern=".*" android:scheme="credpay"/>
+        </intent>
+        <package android:name="com.tatadigital.tcp.dev"/>
+        <package android:name="com.tatadigital.tcp"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="application/uri"/>
+        </intent>
+        <intent>
+            <action android:name="com.amazon.identity.auth.device.authorization.MapAuthorizationService"/>
+        </intent>
+        <intent>
+            <action android:name="com.amazon.dcp.sso.action.session.users.changed"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <intent>
+            <action android:name="com.amazon.mShop.kuber.service.PREFETCH_SERVICE"/>
+        </intent>
+        <package android:name="com.android.chrome"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.facebook.lite"/>
+        <package android:name="com.samsung.android.mapsagent"/>
+        <package android:name="com.android.vending"/>
+        <intent>
+            <action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE"/>
+        </intent>
+    </queries>
+    <permission android:name="com.lenskart.app.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.lenskart.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
+    <permission android:name="com.lenskart.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.lenskart.app.misc.utils.AppBackUpAgent" android:dataExtractionRules="@xml/appsflyer_data_extraction_rules" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:fullBackupContent="@xml/backup_rules" android:fullBackupOnly="false" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:isAccessibilityTool="false" android:label="@string/app_name" android:largeHeap="true" android:name="com.pairip.application.Application" android:networkSecurityConfig="@xml/network_security_config" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/Theme.Lenskart" android:usesCleartextTraffic="false">
+        <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        <meta-data android:name="google_analytics_deferred_deep_link_enabled" android:value="true"/>
+        <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="ocr"/>
+        <activity android:exported="true" android:name="com.lenskart.app.LKHomeActivity" android:theme="@style/LenskartLauncherTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.lenskart.com" android:scheme="lenskart"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.lenskart.com" android:scheme="http"/>
+                <data android:host="@string/deep_link_host_ae" android:scheme="http"/>
+                <data android:host="@string/deep_link_host_sg" android:scheme="http"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="lenskart.onelink.me" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.gms.actions.SEARCH_ACTION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_splash" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_splash" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_splash" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_maintenance_mode" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_maintenance_mode" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_maintenance_mode" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_pride" android:name="com.lenskart.app.main.ui.PrideIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher" android:name="com.lenskart.app.main.ui.UsIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_th" android:name="com.lenskart.app.main.ui.ThIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_sa" android:name="com.lenskart.app.main.ui.SaIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_ae" android:name="com.lenskart.app.main.ui.UaeIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_sg" android:name="com.lenskart.app.main.ui.SgIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher_in" android:name="com.lenskart.app.main.ui.InIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/ic_launcher" android:name="com.lenskart.app.main.ui.CloneDefaultIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher" android:name="com.lenskart.app.main.ui.DefaultIconActivityAlias" android:targetActivity="com.lenskart.app.LKHomeActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.lenskart.app.product.ui.review.ReviewOtherOrdersActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_review_other_orders_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_review_other_orders_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_review_other_orders_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.google.android.backup.api_key" android:value="unused"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="invitereferrals_bid" android:value="@integer/invitereferrals_bid"/>
+        <meta-data android:name="invitereferrals_bid_e" android:value="@string/invitereferrals_bid_e"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@null"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/background_primary"/>
+        <meta-data android:name="CLEVERTAP_NOTIFICATION_ICON" android:value="ic_stat_portrait"/>
+        <meta-data android:name="com.google.ar.core" android:value="optional"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <meta-data android:name="com.facebook.sdk.AutoInitEnabled" android:value="false"/>
+        <activity android:exported="false" android:name="com.lenskart.app.onboardingv2.ui.verification.OtpVerificationClarityActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_otp_verification"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.profile.loginflow.ProfilePhoneAuthActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:path="@string/action_view_profile_phone_auth"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.profile.loginflow.ProfileFlowAuthActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar"/>
+        <activity android:exported="false" android:name="com.lenskart.app.profile.loginflow.ProfileFlowActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_profile_flow_info"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.liveness.FaceScanCheckActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_liveness_face_scan"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.liveness.LivenessWebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_liveness_webview" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_liveness_webview" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_liveness_webview" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.onboardingv2.ui.profile.ProfileClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_add_profile_info"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_edit_profile" android:name="com.lenskart.app.editprofile.ui.edit.EditProfileActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_edit_user_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_edit_user_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_edit_user_profile" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.baselayer.ui.DeepLinkHandlerActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar"/>
+        <activity android:exported="true" android:name="com.lenskart.app.home.ui.profile.MyProfileV2Activity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_profile_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_profile_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_profile_v2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_home" android:name="com.lenskart.app.home.ui.HomeBottomNavActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.ExtendedToolbar" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_home_bottom_nav" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_home_bottom_nav" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_home_bottom_nav" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_collection" android:name="com.lenskart.app.collection.ui.collection.CollectionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_collection" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_collection" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_collection" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_promotion" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_promotion" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_promotion" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.collection.CollectionsTabActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_collections" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_collections" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_collections" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.product.ui.prescriptionV2.SubmitPrescriptionActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_prescription_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_prescription_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_prescription_v2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.category.ui.productlist.ProductListingActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_listing_new" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_listing_new" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_listing_new" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.category.ui.recommendation.RecommendationActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_recommendation_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_recommendation_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_recommendation_listing" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_saved_prescriptions" android:name="com.lenskart.app.product.ui.prescription.SavedPrescriptionsActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_saved_prescription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_saved_prescription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_saved_prescription" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_saved_prescriptions" android:name="com.lenskart.app.product.ui.prescription.subscription.PrescriptionActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_prescription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_prescription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_prescription" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.product.ui.prescription.pd.PdCaptureActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_pd_capture" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_pd_capture" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_pd_capture" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_cart" android:name="com.lenskart.app.cartclarity.ui.CartClarityActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_cart_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_cart_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_cart_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_order_details" android:name="com.lenskart.app.order.ui.order.OrderActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_order" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_order" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_order" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_my_orders" android:name="com.lenskart.app.order2.ui.MyOrderActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_my_order" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_my_order" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_my_order" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_my_orders" android:name="com.lenskart.app.orderclarity.OrderClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_order_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_order_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_order_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.core.ui.web.WebViewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_web_view" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_web_view" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_web_view" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_cygnus_screen" android:name="com.lenskart.app.misc.ui.ditto.CreateCygnusActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_create_cygnus" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_create_cygnus" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_create_cygnus" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/title_activity_wishlist" android:name="com.lenskart.app.core.ui.wishlist.WishlistActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:label="@string/title_activity_wishlist" android:name="com.lenskart.app.core.ui.wishlist.WishlistRecentActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_wishlist" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_recently_viewed" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_wishlist" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_recently_viewed" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_wishlist" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_recently_viewed" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.baselayer.ui.CrashHandleActivity" android:process=":newprocess" android:screenOrientation="portrait"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.lenskart.app.core.receiver.AppUpdateReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_maps_api_key"/>
+        <meta-data android:name="com.google.android.nearby.messages.API_KEY" android:value="@string/google_maps_api_key"/>
+        <activity android:exported="true" android:label="@string/title_activity_product_description" android:name="com.lenskart.app.product.ui.product.ProductDetailPagerActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_detail_pager" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_detail_pager" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_detail_pager" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_activity_product_details_clarity" android:name="com.lenskart.app.pdpclarity.ui.ProductDetailsClarity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_detail_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_detail_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_detail_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_tbyb" android:name="com.lenskart.app.categoryclarity.category.TbybPlpActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_omni_hto_kit"/>
+                <data android:path="@string/action_view_hto_kit"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_rfid" android:name="com.lenskart.app.rfid.RfidPlpActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_rfid"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_review_images" android:name="com.lenskart.app.pdpclarity.ui.ReviewGalleryClarityActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_contact_us" android:name="com.lenskart.app.misc.ui.ContactUsActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_contact_us" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_contact_us" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_contact_us" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_about_app" android:name="com.lenskart.app.misc.ui.AboutLenskartActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_about_us" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_about_us" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_about_us" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_advanced_options" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_advanced_options" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_advanced_options" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_offers" android:name="com.lenskart.app.misc.ui.campaigns.CampaignWebActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_campaign_web" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_campaign_web" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_campaign_web" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Payment" android:name="com.lenskart.app.checkout.ui.payment.PaymentWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:label="Enter OTP" android:name="com.lenskart.app.checkout.ui.payment.PaymentOTPActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="true" android:label="Placing Order" android:name="com.lenskart.app.checkout.ui.payment2.TransactionActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_transaction" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_transaction" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_transaction" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Rate Product" android:name="com.lenskart.app.product.ui.product.ProductRateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_rate" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_rate" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_rate" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_visual_search" android:name="com.lenskart.app.search.ui.VisualSearchActivityV2" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_visual_search" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_visual_search" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_visual_search" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.product.ui.product.ProductListingGuideActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light.NoActionBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_listing_guide" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_listing_guide" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_listing_guide" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.lenskart.app.core.receiver.CampaignReferrerReceiver">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="com.lenskart.app.misc.service.SuperShareService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.lenskart.app.contactsync" android:enabled="true" android:exported="false" android:name="com.lenskart.app.misc.db.ContactsSyncProvider"/>
+        <activity android:exported="true" android:name="com.lenskart.app.product.ui.prescription.subscription.SubscriptionActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_subscription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_subscription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_subscription" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/cl_subscription_list_title" android:name="com.lenskart.app.subscription.CLSubscriptionActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_cl_subscription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:pathPrefix="@string/action_view_cl_subscription_path_prefix" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_cl_subscription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:pathPrefix="@string/action_view_cl_subscription_path_prefix" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_cl_subscription" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:pathPrefix="@string/action_view_cl_subscription_path_prefix" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.app.product.ui.product.lensolution.LensSolutionActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:label="@string/title_product_gallery" android:name="com.lenskart.app.product.ui.product.ImageGalleryActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_image_gallery" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_image_gallery" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_image_gallery" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/image_gallery" android:name="com.lenskart.app.imagegallery.ui.ImageGalleryClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_image_gallery_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_image_gallery_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_image_gallery_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/_360_product_view" android:name="com.lenskart.app.pdpclarity.ui.ModelViewClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_360_model_view_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_360_model_view_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_360_model_view_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.misc.ui.account.AccountActivityNew" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_account" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_account" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_account" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/title_filter" android:name="com.lenskart.app.category.ui.filter.FilterActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_filter" android:name="com.lenskart.app.filterclarity.ProductFilterActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.onboardingv2.ui.login.LoginActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_login"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.onboardingv2.ui.login.LoginBottomSheetActivity" android:theme="@style/Theme.Lenskart.TranslucentActivityTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.recommendation.ui.intro.RecommendationIntroActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusNavigationBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_recommendation_intro"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.stepper.ui.ModularVideoActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusNavigationBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_modular_flow"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.recommendation.ui.recommendation.RecommendationActivityV2" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusNavigationBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_recommendation_v2"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.recommendation.ui.purchaseflow.questions.HustlerQuestionsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusNavigationBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_hustlr_recommendation"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.recommendation.ui.camera.ClarityCameraActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_clarity_camera"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_wallet" android:name="com.lenskart.app.misc.ui.wallet.WalletActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_wallet" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_wallet" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_wallet" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_wallet" android:name="com.lenskart.app.walletv2.WalletActivityClarity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_wallet_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_wallet_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_wallet_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.misc.ui.referEarn.ReferEarnActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_refer_earn" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_refer_earn" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_refer_earn" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/title_package_list" android:name="com.lenskart.app.product.ui.product.lensPackage.LensPackageActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_package_list" android:name="com.lenskart.app.packageclarity.ui.LensPackageClarityActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar"/>
+        <activity android:label="@string/title_package_list" android:name="com.lenskart.app.product.ui.product.lens_package_video.VideoCarouselActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar"/>
+        <meta-data android:name="COBROWSE_LICENSE_KEY" android:value="wVZ6CaY9z3PCNzyNA+Adf06YyLQ2YE6nmnZAVyt7vSg="/>
+        <meta-data android:name="CLEVERTAP_ACCOUNT_ID" android:value="AHQeU0AqmRF4MjfiUGJm80M83JF7yqiMvavf6NZeY54="/>
+        <meta-data android:name="CLEVERTAP_TOKEN" android:value="Ej8mDo92wKbIjMk/FyFlu0LvX0XvIOmbsHf5FpTz3Rc="/>
+        <meta-data android:name="AES_CRYPT_KEY" android:value="B6m67yIXSpIwtdKz"/>
+        <meta-data android:name="SCANDIT_API_KEY" android:value="TAbO7pnhfI8T42YVUbYpvXqFN+dGgTN1Z8zhJc08910QiCPQQtjafhr9g1dv4C/39yEy8fqoSxoIR+ZrmeUERsHzzkc/zAyeUc8/2+tMuwTMDjgjw3YQM7P5imMrT008mJuXY7TQ+CQ7fNS+OwREfuWU6tNW3RB8gMHdHqzlzgFiS8Zbrebnmy/svTCkeOOnO7ek+GsbcqogdYlZc0CuzBGr2WmCHBkM9hB1x7+VBDn7Ruzikw4qkacgVwCHvW1I1C1kLyN6Zc09wglZulsZhUvaJo6fRpMaXL02bHVC2GQpKCcMwUFmU3usjg2yzDBOY3i3BFI0eN0RGVj+uxge6YCqs4+jTLQ3qVha49eQRnt3s4jUPERKa5IPFHFPop/XjE/H7zdPzrI8Zz2xjk+Sfadr3sC431Pb00wwh0CU1nxrGMxvU+d/Hprvx8J5RkMf+qdPG7RvtI+Tt+HZgy7s445DF8epPNZyudqkM4wxqKXGxeL3u90+g/HuJBNdDInepbNeptmT/k5yyM7iFOxXdGxPIuag8RH/eHPbBloK86PJPQWwMDBycC5VemYjqdU3ITUyxHC0zCfYDJ9/FywmvPngGCoQbB+orWjCgPYSHACgz9ZJ6Easvom5C3Sd48QlvR8VqiMDXfGST+s2LCgOn2s9zZmDKGOKt3jeGyx2p2ZFbe1MdWbE7wf2L1RsRvWB3dAGwITtDywZVrGXs0MqKgG+AFqutN4wrEDzp6mpYFv1UXSI60vuhQctLyFVw7J6eqp9+Id2X+oAefdiqd+DUuundarqpcmSn0Kmo9l89A4QC5YiUolqb2mbZQnSX9GCjNUYOXaB5th2MjN15Gu7ANT8EopoeBjPeKpu21mhFd9AXijI0qzpG2ooHPU9VgHNXl3pkIH+KYFDJF9eCm6dIu6V6VIunHN6s3WNnBnUvntnqym8tFLpf80yj1Dg/Ujawp7sjvI2b0kpyEE8+53wlKII3b0+6Z7PpvOTa9cioGYxl1ER/XpXGZ9GVAd7LAGW5QTGi4WN+HmJB8IhNUBFDUCSM1dRqAB3eim+5dC+drBlh6yZuFCr61JYcG9WQ1XuycN8HGbtU0QL6Eu/OY2QELAo62F//7GJiH0ehKfVcdq6qqaWToM4VX9f3NUBzNIh"/>
+        <meta-data android:name="PLOTLINE_API_KEY_PROD" android:value="q+uXWCAOlsvbrJAO5oe/DOgScucud41DgGrKMDXukXs9GIcgQ8YTLd0Aua0/dfcxB4e7RNA6ZSuvSLhJrzvTpwVvIUWCNB5XGfUz87I8YEk="/>
+        <meta-data android:name="PLOTLINE_API_KEY_PREPROD" android:value="40hd0Ktbl1HyNNoCz46+ZbpIsn0ElnhLY92PBMyLcYpaWgRk9kN3SGkUpTzS7kMXuNwY5vCZrWK60ExEE17IhAhDiWvyzaHvbE5AWyV1i+k="/>
+        <meta-data android:name="PROD_ASSERTION_PASSWORD" android:value="k6k/uQihNpFU1Zf+0hlFKqj5oSEnoP01ZBKqMLqdrUM="/>
+        <meta-data android:name="PROD_ASSERTION_SALT" android:value="avtsu6I4V79+BsHJ5CmZId/nPk5Yyyw96//cqkeUSLRZMDqCFauoqnkGoOMov+aG"/>
+        <meta-data android:name="PRE_PROD_ASSERTION_PASSWORD" android:value="eT9HbkkoD4Wf/EOhwHqdHSGCBcFkQaom1j2ZhjtTsjE="/>
+        <meta-data android:name="PRE_PROD_ASSERTION_SALT" android:value="THAj1BtVSjXG2AEruocFRVrsvQkh6cPLRs5861NgUXlVXaEvwzfg2xr3+JJ51ux8"/>
+        <service android:exported="false" android:name="com.lenskart.app.main.fcm.FcmMessageListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="ALGOLIA_API_KEY" android:value="3x9Km1aU8krwERSzH98TIXjwROmyIuuecih1jODeYjjz6dGWphyrKxau8NS1RkP8yCG4pIM58SDq6MDNBwvG1Q=="/>
+        <meta-data android:name="ALGOLIA_APPLICATION_ID" android:value="CSG4Ja9IPylLcUTj3PFCDM8vO1bb34P2L40L4drTs2g="/>
+        <activity android:exported="true" android:name="com.lenskart.app.category.ui.productlist.SearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_search" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_search" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_search" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_eye_power" android:name="com.lenskart.app.product.ui.prescription.SubmitPowerLaterActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_submit_power_later" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_submit_power_later" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_submit_power_later" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_eye_power" android:name="com.lenskart.app.product.ui.prescription.SubmitPowerLaterClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_submit_power_later_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_submit_power_later_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_submit_power_later_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.collection.ui.gold.GoldMembershipSummary" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_gold_membership" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_gold_membership" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_gold_membership" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.collection.ui.gold.GoldForStoreActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_gold_unlock" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_gold_unlock_2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_gold_unlock" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_gold_unlock_2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_gold_unlock" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_gold_unlock_2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.gold.GoldActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_gold"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="" android:name="com.lenskart.app.product.ui.product.ReviewGalleryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:name="com.lenskart.app.misc.ui.review.MyReviewRatingActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:label="Review Images" android:name="com.lenskart.app.product.ui.review.RatingReviewThumbnailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <provider android:authorities="com.lenskart.app.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="com.lenskart.app.core.service.StoreGeoFenceIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.lenskart.app.core.service.CityGeoFenceService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.lenskart.app.core.receiver.BootCompletedIntentReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.lenskart.app.core.receiver.GeofenceStoreBroadcastReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.lenskart.app.core.receiver.GeofenceCityBroadcastReceiver"/>
+        <activity android:label="@string/title_reviews" android:name="com.lenskart.app.product.ui.review.ProductReviewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.lenskart.app.misc.ui.TextDisplayActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_text_display" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_text_display" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_text_display" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_specky" android:name="com.lenskart.app.chatbot2.ChatBotActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_chat" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_chat" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_chat" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_profile" android:name="com.lenskart.app.misc.ui.account.UserProfileActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_user_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_user_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_user_profile" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/title_edit_profile" android:name="com.lenskart.app.misc.ui.account.EditProfileActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light"/>
+        <activity android:exported="true" android:name="com.lenskart.app.onboarding.ui.onboarding.CameraActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_camera_ui" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_camera_ui" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_camera_ui" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.misc.ui.account.InputNameActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_create_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_create_profile" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_create_profile" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.misc.ui.StylesAndThemeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/title_ar" android:name="com.lenskart.ar.ui.cl.ArLensActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_ar_lens" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_ar_lens" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_ar_lens" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.ar.ui.campaign.ArEyeSunCampaignActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_ar_campaign"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/title_ar" android:name="com.lenskart.ar.ui.eyesun.v2.ArEyeSunActivityV2" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.NoActionBar.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_ar_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_ar_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_ar_listing" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.ar.ui.compare.ArGlassCompareActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_ar_compare"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.product.ui.prescription.PrescriptionListActivityV3" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:path="@string/action_view_prescription_v3"/>
+                <data android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_confirm_reorder_details" android:name="com.lenskart.app.reorder.ReorderActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_reorder" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_reorder" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_reorder" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_previous_orders" android:name="com.lenskart.app.reorder.ReorderViewAllActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_reorder_view_all" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_reorder_view_all" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_reorder_view_all" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.store.ui.store.AppointmentAtStoreActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_appointment_at_store" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_appointment_at_store" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_appointment_at_store" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_store_locator" android:name="com.lenskart.store.ui.storelocator.StoreLocatorActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_store_locator" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_store_locator" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_store_locator" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_store_locator" android:name="com.lenskart.app.storelocatorv2.StoreLocatorActivityV2" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.ExtendedToolbar" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_store_locator_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_store_locator_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_store_locator_v2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.store.ui.store.StoreDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_store_detail" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_store_detail" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_store_detail" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.baselayer.ui.autocomplete.AutoCompleteActivity" android:theme="@style/Theme.Lenskart.TranslucentActivityTheme"/>
+        <activity android:exported="true" android:label="Select Address" android:name="com.lenskart.store.ui.address.AddressActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_address" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_address" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_address" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Select Address" android:name="com.lenskart.store.ui.addressclarity.AddressActivityClarity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.SelfManagedInsets" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_address_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_address_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_address_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Express Delivery" android:name="com.lenskart.store.ui.addressclarity.ExpressDeliverySearchActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.store.ui.hec.AtHomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_at_home" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_at_home" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_at_home" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.store.ui.hec.HTORepeatUserActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_at_home_repeat" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_at_home_repeat" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_at_home_repeat" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Select Offer" android:name="com.lenskart.app.lead.ui.LeadActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_lead" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_lead" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_lead" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Studio Appointment" android:name="com.lenskart.store.ui.studio.StudioAppointmentActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TranslucentActivityTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_studio" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_studio" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_studio" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_barcode_scanner" android:name="com.lenskart.app.barcode.ui.BarcodeScannerActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_barcode_scanner" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_barcode_scanner" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_barcode_scanner" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.onboarding.ui.onboarding.ChooseFrameSizeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_choose_fs" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_choose_fs" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_choose_fs" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.lenskart.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="io.primer.android.analytics.AnalyticsInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <activity android:exported="true" android:label="@string/title_manage_notifications" android:name="com.lenskart.app.unsubscribe.UnsubscribeActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_unsubscribe" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_unsubscribe" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_unsubscribe" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_apply_coupon" android:name="com.lenskart.app.checkout.ui.checkout2.ApplyCouponActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_apply_coupon" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_apply_coupon" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_apply_coupon" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_mode_of_deliver" android:name="com.lenskart.store.ui.store.ModeOfDeliveryActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_mode_of_delivery" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_eye_checkup_appointment" android:name="com.lenskart.store.ui.order.OrderAppointmentActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TranslucentActivityTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_order_appointment" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_order_appointment" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_order_appointment" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.onboarding.ui.onboarding.LocationPermissionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_location_permission" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.onboarding.ui.onboarding.CameraPermissionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_camera_permission" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.lenskart.app.quiz.ui.frontpage.ui.QuizFrontPageActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_front_page" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_front_page" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_front_page" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.quiz.ui.home.ui.QuizHomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_home" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_home" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_home" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.lenskart.app.quiz.ui.pitch.ui.PitchListingScreenActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_pitch_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_pitch_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_pitch_listing" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.lenskart.app.quizv2.ui.match.QuizV2MatchListingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_matches" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_matches" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_matches" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.lenskart.app.quizv2.ui.questions.QuizV2QuestionsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_quiz_matches_question"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.quizv2.ui.result.QuizV2ResultActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_matches_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_matches_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_matches_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.quiz.ui.pitch.ui.QuizPitchDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_pitch_details" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_pitch_details" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_pitch_details" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.lenskart.app.quiz.ui.questions.QuizQuestionsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_question" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_question" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_question" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.quiz.ui.user.ui.QuizUserActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_user" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_user" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_user" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.lenskart.app.quiz.ui.results.QuizResultActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_quiz_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_quiz_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_quiz_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.misc.ui.ditto.myditto.MyDittoListingActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_ditto_delete" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_ditto_delete" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_ditto_delete" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_make_payment" android:name="com.lenskart.app.checkoutv2.ui.CheckoutActivityV2" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_payment_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_payment_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_payment_v2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.checkoutv2.ui.TransactionResultActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_transaction_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_transaction_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_transaction_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_video" android:name="com.lenskart.app.videoplayer.VideoActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_video" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_video" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_video" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_youtube_player" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_youtube_player" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_youtube_player" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.categoryclarity.category.CategoryListingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_listing" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_listing" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_notification" android:name="com.lenskart.app.notification.NotificationActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_notification" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_notification" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_notification" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.storelocatorv2.StoreAppointmentActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_store_appointment" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_store_appointment" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_store_appointment" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.app.pdpclarity.ui.PrescriptionPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/label_confirm_reorder_details" android:name="com.lenskart.app.pdpclarity.ui.ConfirmReorderClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_confirm_reorder_clarity"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/cl_pdp_subscription_purchase_options_title" android:name="com.lenskart.app.pdpclarity.ui.ClSubscriptionPurchaseOptionsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:label="Story" android:name="com.lenskart.app.storybook.ui.StoryBookActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar.Black">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_story" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_story" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_story" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Reels" android:name="com.lenskart.app.reels.ui.ReelsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar.Black">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_reels" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_reels" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_reels" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:name="com.lenskart.app.instagram.InstaReelsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar.Black">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_insta_reels" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_insta_reels" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_insta_reels" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.search.ui.SearchNoResultActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_search_no_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_search_no_result" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_search_no_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.home.ui.ViewAllBentoGridActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_all_bento_grid" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_all_bento_grid" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_all_bento_grid" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.ruler.ui.RulerActivity" android:screenOrientation="landscape">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_ruler" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_ruler" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_ruler" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="Rate Product" android:name="com.lenskart.app.product.ui.review.ProductRateV2Activity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_product_rate_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_product_rate_v2" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_product_rate_v2" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.app.home.PreHomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_pre_home_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_pre_home_clarity" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_pre_home_clarity" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.app.stepper.ui.LensStepperClarityActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="true" android:name="com.lenskart.app.quickcommerce.ui.QuickCommerceStepperActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="adjustPan">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_quick_commerce"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.returnexchange.ui.ReturnExchangeActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_return_exchange"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.returnexchange.ui.ReturnExchangeCartActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_return_cart"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_claire" android:name="com.lenskart.app.ai.ui.activity.LKGeoAIActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_geo_ai"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.ai.ui.activity.BAiChatActivity" android:parentActivityName="com.lenskart.app.home.ui.HomeBottomNavActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.BAiChat.Translucent.SelfManagedInsets" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_bai_chat"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.lenskart.app.yeagerchat.ui.activity.YeagerChatActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.YeagerChat.Translucent.SelfManagedInsets" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_yeager_chat"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/label_store_detail" android:name="com.lenskart.app.storedetail.ui.StoreDetailClarityActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_store_detail_clarity"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_store_credit" android:name="com.lenskart.app.storedetail.ui.StoreCreditActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_store_credit"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_health" android:name="com.lenskart.app.healthdetail.ui.HealthActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar.Black">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_health"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.lenskart.app.ViewHealthPermissionUsage" android:permission="android.permission.START_VIEW_PERMISSION_USAGE" android:targetActivity="com.lenskart.app.healthdetail.ui.HealthActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="com.lenskart.app.HealthPermissionsRationale" android:targetActivity="com.lenskart.app.healthdetail.ui.HealthActivity">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="false" android:name="com.lenskart.app.runforvision.ui.RFVActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar.Black">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_rfv_campaign"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_ai_app_update" android:name="com.lenskart.app.ai.ui.activity.AIAppUpdateActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_app_update"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.lenskart.app.personalisation.ui.PersonalisationListingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_personalisation"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.lenskart.app.trackorder.ui.TrackingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.BlackStatusBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_track_order"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.lenskart.app.profile.ProfileSwitcherActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_switch_profile"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="" android:name="com.lenskart.app.profile.hustlrclub.PromotionClaimedActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.TransparentStatusNavigationBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_view_promotion_claimed"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.lenskart.framesize.ui.FaceAnalysisGuideActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_frame_size_guide" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_campaign_smile" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.lenskart.framesize.ui.SmileScoreActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/title_face_analysis" android:name="com.lenskart.framesize.ui.FaceAnalysisActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_face_analysis" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/title_face_analysis" android:name="com.lenskart.framesize.ui.RecommendedFaceAnalysisActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.SelfManagedInsets">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_recommended_face_analysis" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/title_face_analysis" android:name="com.lenskart.framesize.ui.FaceAnalysisResultActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.Light">
+            <intent-filter>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_frame_size_result" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/title_cancel_order" android:name="com.lenskart.order.OrderCancellationActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Lenskart.SelfManagedInsets">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host" android:path="@string/action_view_order_cancel" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_ae" android:path="@string/action_view_order_cancel" android:scheme="@string/action_view_scheme"/>
+                <data android:host="@string/deep_link_host_sg" android:path="@string/action_view_order_cancel" android:scheme="@string/action_view_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/label_manage_profile" android:name="com.lenskart.profile.ManageProfilesActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="action_navigate"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="@string/deep_link_host"/>
+                <data android:host="@string/deep_link_host_ae"/>
+                <data android:host="@string/deep_link_host_sg"/>
+                <data android:scheme="@string/action_view_scheme"/>
+                <data android:path="@string/action_manage_profiles"/>
+            </intent-filter>
+        </activity>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:exported="false" android:name="com.clevertap.android.sdk.pushnotification.CTNotificationIntentService">
+            <intent-filter>
+                <action android:name="com.clevertap.PUSH_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.lenskart.datalayer.services.PrefetchJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.adyen.checkout.dropin.ui.DropInActivity" android:theme="@style/AdyenCheckout.Translucent">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.lenskart.app" android:scheme="adyencheckout"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="parentApplicationId" android:value="com.lenskart.app"/>
+        <activity android:exported="true" android:label="" android:launchMode="singleTask" android:name="io.primer.android.CheckoutSheetActivity" android:theme="@style/Theme.AppCompat.PrimerUniversalCheckout" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.linecorp.linesdk.openchat.ui.CreateOpenChatActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.linecorp.linesdk.auth.internal.LineAuthenticationActivity" android:theme="@style/LineSdk_AuthenticationActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.linecorp.linesdk.auth.internal.LineAuthenticationCallbackActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="lineauth"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="" android:launchMode="singleTop" android:name="io.primer.android.webRedirectShared.implementation.composer.ui.activity.WebRedirectActivity" android:theme="@style/Theme.AppCompat.WebView">
+            <intent-filter>
+                <data android:host="requestor.com.lenskart.app" android:pathPrefix="/async" android:scheme="primer"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.google.android.gms.wallet.api.enabled" android:value="true"/>
+        <activity android:exported="true" android:label="" android:launchMode="singleTask" android:name="io.primer.android.threeds.ui.ThreeDsActivity" android:theme="@style/Theme.AppCompat.PrimerUniversalCheckout.NonTransparent"/>
+        <activity android:label="" android:name="io.primer.android.processor3ds.ui.Processor3dsWebViewActivity" android:theme="@style/Theme.AppCompat.WebView"/>
+        <activity android:exported="true" android:label="" android:launchMode="singleTask" android:name="io.primer.paymentMethodCoreUi.core.ui.HeadlessActivity" android:theme="@style/Theme.AppCompat.WebView">
+            <intent-filter>
+                <data android:host="requestor.com.lenskart.app" android:pathPrefix="/paypal" android:scheme="primer"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="" android:name="io.primer.paymentMethodCoreUi.core.ui.webview.WebViewActivity" android:theme="@style/Theme.AppCompat.WebView"/>
+        <activity android:exported="false" android:label="" android:launchMode="singleTask" android:name="io.primer.paymentMethodCoreUi.core.ui.mock.PaymentMethodMockActivity" android:theme="@style/Theme.AppCompat.WebView"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="in.juspay.hypernfc.NfcActivity">
+            <intent-filter>
+                <action android:name="android.nfc.action.TECH_DISCOVERED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="true" android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService">
+            <intent-filter>
+                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaProjection" android:name="io.cobrowse.CobrowseService"/>
+        <service android:exported="true" android:label="@string/cobrowse_service_name" android:name="io.cobrowse.DeviceRegistrationLoop$CobrowseRegistrationJob" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="io.cobrowse.CobrowseAccessibilityService">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+                <action android:name="io.cobrowse.REMOTE_CONTROL"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/cobrowse_accessibility_service"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="io.cobrowse.FullDeviceFrameSource$PermissionRequestActivity" android:theme="@style/Theme.Cobrowse.Transparent"/>
+        <receiver android:exported="false" android:name="io.cobrowse.CobrowseService$Receiver"/>
+        <provider android:authorities="com.lenskart.app.cobrowseioinitprovider" android:enabled="true" android:exported="false" android:name="io.cobrowse.CobrowseInitProvider"/>
+        <receiver android:exported="false" android:name="so.plotline.insights.ProgressUpdateReceiver" android:permission="android.permission.SCHEDULE_EXACT_ALARM"/>
+        <receiver android:exported="false" android:name="so.plotline.insights.PlotlinePushDismissReceiver"/>
+        <activity android:label="Flow Activity" android:launchMode="singleTop" android:name="so.plotline.insights.FlowViews.FullPageDialog.FlowActivity"/>
+        <provider android:authorities="com.lenskart.app.plotline.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="so.plotline.insights.Helpers.PlotlineFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/plotline_file_paths"/>
+        </provider>
+        <activity android:exported="true" android:name="com.gokwik.sdk.WebCheckoutActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/gk_app_name" android:name="com.gokwik.sdk.GoKwikActivity" android:screenOrientation="portrait" android:theme="@style/Gokwik.Translucent"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:exported="false" android:label="@string/places_autocomplete_label" android:name="com.google.android.libraries.places.widget.AutocompleteActivity" android:theme="@style/PlacesAutocompleteOverlay" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="in.juspay.hypersdk.core.CustomtabActivity"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="in.juspay.hypersdk.core.CustomtabResult">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.lenskart.app" android:scheme="juspay"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="in.juspay.hypersdk.core.RedirectResponseActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.lenskart.app" android:scheme="juspayexternalapp"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|uiMode|screenSize" android:exported="false" android:name="com.amazon.identity.auth.apay.activity.AuthActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Translucent"/>
+        <activity android:allowTaskReparenting="true" android:exported="true" android:launchMode="singleTask" android:name="com.amazon.identity.auth.device.workflow.WorkflowActivity" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.lenskart.app" android:scheme="amzn"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="false" android:name="com.clevertap.android.pushtemplates.PTPushNotificationReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.clevertap.android.pushtemplates.PushTemplateReceiver"/>
+        <provider android:authorities="com.lenskart.app.clevertap.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.clevertap.android.sdk.CleverTapFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/clevertap_notification_file_paths"/>
+        </provider>
+        <activity android:configChanges="keyboardHidden" android:name="com.clevertap.android.sdk.InAppNotificationActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.clevertap.android.sdk.inbox.CTInboxActivity" android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver"/>
+        <receiver android:exported="true" android:name="com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter android:priority="-1">
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.lenskart.app" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.adyen.threeds2.internal.ui.activity.ChallengeActivity" android:theme="@style/ThreeDS2Theme.Internal" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.lenskart.app" android:scheme="adyen3ds2"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.adyen.threeds2.internal.AppUpgradeBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.tagmanager.TagManagerService"/>
+        <activity android:exported="true" android:name="com.google.android.gms.tagmanager.TagManagerPreviewActivity" android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="tagmanager.c.com.lenskart.app"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.lenskart.app.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:configChanges="orientation|uiMode|screenSize" android:exported="false" android:name="com.amazon.android.apay.commonlibrary.browsinglib.activity.BrowsingActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.Translucent"/>
+        <activity android:exported="true" android:name="com.amazon.android.apay.commonlibrary.browsinglib.activity.RedirectUriReceiverActivity">
+            <intent-filter>
+                <data android:host="amazonpay.amazon.in" android:path="/com.lenskart.app" android:scheme="amzn"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.lenskart.app.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
+            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="20202"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="com.lenskart.app.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:foregroundServiceType="mediaProjection" android:name="io.livekit.android.room.track.screencapture.ScreenCaptureService" android:stopWithTask="true"/>
+        <service android:name="com.adyen.checkout.components.analytics.AnalyticsDispatcher" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="com.google.ar.core.min_apk_version" android:value="260760000"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.ar.core.InstallActivity" android:theme="@android:style/Theme.Material.Light.Dialog.Alert"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.lenskart.app.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <service android:exported="false" android:name="com.microsoft.clarity.jobs.UploadSessionJob" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:clearTaskOnLaunch="true" android:name="com.journeyapps.barcodescanner.CaptureActivity" android:screenOrientation="sensorLandscape" android:stateNotNeeded="true" android:theme="@style/zxing_CaptureTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:name="com.pairip.licensecheck.LicenseActivity"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="5"/>
+    </application>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+</manifest>

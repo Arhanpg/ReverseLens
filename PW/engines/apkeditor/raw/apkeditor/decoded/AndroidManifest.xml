@@ -1,0 +1,1557 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="156301"
+          android:versionName="15.63.01"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="xyz.penpencil.physicswala"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="23"
+            android:targetSdkVersion="36" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+  <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+  <uses-permission android:name="android.permission.READ_CONTACTS" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+  <uses-permission android:name="android.webkit.PermissionRequest" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+  <uses-feature android:name="android.hardware.telephony"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <queries>
+    <package android:name="com.truecaller" />
+    <package android:name="com.android.vending" />
+    <package android:name="com.newswarajya.noswipe.reelshortblocker" />
+    <package android:name="ai.regainapp" />
+    <package android:name="cz.mobilesoft.appblock" />
+    <package android:name="cc.forestapp" />
+    <package android:name="com.unacademyapp" />
+    <package android:name="com.byjus.thelearningapp" />
+    <package android:name="com.vedantu.app" />
+    <package android:name="com.testbook.tbapp" />
+    <package android:name="com.adda247.app" />
+    <package android:name="com.duolingo" />
+    <package android:name="co.brainly" />
+    <package android:name="com.microblink.photomath" />
+    <package android:name="com.upgrad.student" />
+    <package android:name="digital.allen.study" />
+    <package android:name="com.nexttoppers.app" />
+    <package android:name="com.scoremarks.marks" />
+    <package android:name="com.drishti.academy.app" />
+    <package android:name="com.vision.visionias.app" />
+    <package android:name="com.darwinbox.darwinbox" />
+    <package android:name="com.doubtnutapp" />
+    <package android:name="com.melvanostudent" />
+    <package android:name="com.supercop.ncert" />
+    <package android:name="in.gov.epathshala" />
+    <package android:name="com.logiqids" />
+    <package android:name="com.utkarshnew.android" />
+    <package android:name="com.sarthiias" />
+    <package android:name="com.openai.chatgpt" />
+    <package android:name="com.google.android.apps.bard" />
+    <package android:name="ai.perplexity.app.android" />
+    <package android:name="com.anthropic.claude" />
+    <package android:name="com.google.android.apps.labs.language.tailwind" />
+    <package android:name="com.nextbillion.groww" />
+    <package android:name="com.zerodha.kite3" />
+    <package android:name="in.indwealth" />
+    <package android:name="com.myntra.android" />
+    <package android:name="com.fsn.nykaa" />
+    <package android:name="com.grofers.customerapp" />
+    <package android:name="com.meesho.supply" />
+    <package android:name="in.swiggy.android" />
+    <package android:name="com.application.zomato" />
+    <package android:name="com.urbanclap.urbanclap" />
+    <package android:name="com.fampay.in" />
+    <package android:name="com.google.android.apps.nbu.paisa.user" />
+    <package android:name="com.phonepe.app" />
+    <package android:name="net.one97.paytm" />
+    <package android:name="com.seekho.android" />
+    <package android:name="com.spotify.music" />
+    <package android:name="com.google.android.youtube" />
+    <package android:name="com.crunchyroll.crunchyroid" />
+    <package android:name="com.mxtech.videoplayer.ad" />
+    <package android:name="com.pocketfm.app" />
+    <package android:name="com.kukufm" />
+    <package android:name="com.kukutv.app" />
+    <package android:name="com.storymatrix.drama" />
+    <package android:name="com.crazy.reelshort" />
+    <package android:name="com.newleaf.app.android.victor" />
+    <package android:name="com.freereels.app" />
+    <package android:name="com.freedrama.app" />
+    <package android:name="com.snapchat.android" />
+    <package android:name="in.mohalla.sharechat" />
+    <package android:name="com.reddit.frontpage" />
+    <package android:name="org.telegram.messenger" />
+    <package android:name="com.discord" />
+    <package android:name="co.hinge.app" />
+    <package android:name="com.roblox.client" />
+    <package android:name="com.pubg.imobile" />
+    <package android:name="com.dts.freefireth" />
+    <package android:name="com.dts.freefiremax" />
+    <package android:name="com.ludo.king" />
+    <package android:name="com.chess" />
+    <package android:name="org.lichess.mobileV2" />
+    <package android:name="com.chesskid" />
+    <package android:name="com.vlv.aravali" />
+    <package android:name="com.wonder" />
+    <package android:name="com.brainbow.peak.app" />
+    <package android:name="com.foxit.mobile.pdf.lite" />
+    <package android:name="com.kdanmobile.android.pdfreader.google.pad" />
+    <package android:name="com.jio.myjio" />
+    <package android:name="com.myairtelapp" />
+    <package android:name="com.mventus.selfcare.activity" />
+    <package android:name="com.owebso.svs.xylemlern" />
+    <package android:name="com.saarthiedu" />
+    <package android:name="ai.ncert.physicswala" />
+    <package android:name="live.pw.pilens" />
+    <package android:name="com.curiousjr" />
+    <package android:name="com.appx.rojgar_with_ankit" />
+    <package android:name="com.pw.pwtalk" />
+    <package android:name="xyz.penpencil.neetPG" />
+    <package android:name="xyz.penpencil.gyaane" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="upi" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="tez" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="paytmmp" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="phonepe" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="credpay" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.OPEN_DOCUMENT" />
+      <category android:name="android.intent.category.OPENABLE" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+      <category android:name="android.intent.category.OPENABLE" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.DEFAULT" />
+      <data android:scheme="upi"
+            android:host="pay" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <package android:name="com.whatsapp" />
+    <package android:name="com.whatsapp.w4b" />
+    <package android:name="com.otpless.app" />
+    <package android:name="jp.naver.line.android" />
+    <package android:name="com.michatapp.im" />
+    <package android:name="com.Slack" />
+    <package android:name="com.viber.voip" />
+    <package android:name="org.thoughtcrime.securesms" />
+    <package android:name="im.thebot.messenger" />
+    <package android:name="com.android.chrome" />
+    <package android:name="com.microsoft.emmx" />
+    <package android:name="org.mozilla.firefox" />
+    <package android:name="com.brave.browser" />
+    <package android:name="com.opera.mini.native" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="nb"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="mandate"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="juspay"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="credpay"
+            android:host="checkout"
+            android:pathPattern=".*" />
+    </intent>
+    <package android:name="com.tatadigital.tcp.dev" />
+    <package android:name="com.tatadigital.tcp" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="application/uri" />
+    </intent>
+    <intent>
+      <action android:name="androidx.camera.extensions.action.VENDOR_ACTION" />
+    </intent>
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.samsung.android.mapsagent" />
+    <package android:name="com.truecaller.debug" />
+    <package android:name="androidx.test.orchestrator" />
+    <package android:name="androidx.test.services" />
+    <package android:name="com.google.android.apps.common.testing.services" />
+  </queries>
+  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+  <permission android:name="xyz.penpencil.physicswala.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="xyz.penpencil.physicswala.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-permission android:name="android.permission.GET_SIGNATURES" />
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO" />
+  <uses-permission android:name="com.truecaller.permission.sdk.internal.read_account_state" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.REORDER_TASKS" />
+  <uses-feature android:name="android.hardware.camera.front"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.flash"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.screen.landscape"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.wifi"
+                android:required="false" />
+  <application android:theme="@style/AppTheme"
+               android:label="@string/app_name"
+               android:icon="@mipmap/app_logo"
+               android:name="com.penpencil.physicswallah.utils.MyApplication"
+               android:allowBackup="false"
+               android:hardwareAccelerated="true"
+               android:largeHeap="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:fullBackupContent="@xml/appsflyer_backup_rules"
+               android:usesCleartextTraffic="false"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:roundIcon="@mipmap/app_logo"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:requestLegacyExternalStorage="true"
+               android:preserveLegacyExternalStorage="true"
+               android:dataExtractionRules="@xml/appsflyer_data_extraction_rules"
+               android:enableOnBackInvokedCallback="false">
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+              android:value="true" />
+    <provider android:name="com.microsoft.cognitiveservices.speech.util.InternalContentProvider"
+              android:enabled="false"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.speech.provider" />
+    <provider android:name="androidx.core.content.FileProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.fileProvider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/provider_paths" />
+    </provider>
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.androidx-startup">
+      <meta-data android:name="com.penpencil.physicswallah.startup.initializers.StartupTimeInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.penpencil.pw.ui.initializer.JLatexInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.gun0912.tedpermission.provider.TedPermissionInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="io.github.vinceglb.filekit.initializer.FileKitInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.plusmobileapps.konnectivity.KonnectivityInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="okhttp3.internal.platform.PlatformInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <activity android:name="com.penpencil.ai.personalisation.AIPersonalisationActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.k8kmm.K8MainActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.uxcc.accountdeletion.presentation.ui.AccountDeletionActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.gyanguru.ai.evaluation.AIEvaluationActivity"
+              android:exported="true" />
+    <activity android:name="com.penpencil.uxcc.profile.AdditionalSettingsActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.physicswallah.feature.threeDModels.ui.ThreeDModelActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.ip.InfinitePracticeLandingActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation" />
+    <activity android:name="com.battleground.BattlegroundLandingActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.sahayak.ui.SahayakMainActivity"
+              android:exported="true"
+              android:configChanges="uiMode"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.ts.ui.feature.testseries.TestSeriesActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false">
+      <meta-data android:name="android.app.lib_name"
+                 android:value="" />
+    </activity>
+    <activity android:name="com.penpencil.uxncc.feature.studypage.StudyPageDetailActivity"
+              android:exported="false"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.penpencil.unknown.contactus.contactus.ContactUsWebViewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.dashboard.mypurchase.MyPurchaseWebViewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.dashboard.infinitelearning.ui.landing.OtherOfferingsActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.penpencil.core.ui.fragment.ZoomAppLaunchBottomSheet$ZoomReceiver"
+              android:exported="true">
+      <intent-filter android:priority="999">
+        <action android:name="android.intent.action.PACKAGE_INSTALL" />
+        <data android:scheme="package" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.penpencil.uxcc.player.audioservice.PWAudioService"
+             android:exported="false"
+             android:stopWithTask="true"
+             android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="android.intent.action.MEDIA_BUTTON" />
+      </intent-filter>
+    </service>
+    <service android:name="com.penpencil.core.utils.downloadHelper.DownloadService"
+             android:exported="false" />
+    <service android:name="physicswallah.ai.azure_speech.AzureSdkDownloadService"
+             android:exported="false"
+             android:stopWithTask="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="com.penpencil.physicswallah.feature.pwstudentmaster.StudentMasterActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.test_series_common.DppTestSeriesChooseActivity"
+              android:exported="false">
+      <meta-data android:name="android.app.lib_name"
+                 android:value="" />
+    </activity>
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.uxncc.feature.testseries.objective.MarkSeriesNavigationActivity"
+              android:exported="false">
+      <meta-data android:name="android.app.lib_name"
+                 android:value="" />
+    </activity>
+    <activity android:name="com.penpencil.scholar.PWScholarWebViewActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.penpencil.landingPage.LandingPageActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.landingPage.MoreByPwActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.dashboard.activity.PowerBatchActivity"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.batchlisting.RedirectBatchListingActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:stopWithTask="false"
+             android:directBootAware="false"
+             android:foregroundServiceType="dataSync|location" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.test_series_common.TestSeriesChooseActivity"
+              android:exported="false">
+      <meta-data android:name="android.app.lib_name"
+                 android:value="" />
+    </activity>
+    <activity android:name="com.penpencil.uepod.askdoubt.MyDoubtChapterActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.physicswallah.feature.serverdown.ServerDownActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.penpencil.order.ezpay.ui.EzPayActivity"
+              android:exported="false" />
+    <activity android:name="com.dashboard.contentsearch.ContentSearchActivity"
+              android:exported="false">
+      <meta-data android:name="android.app.lib_name"
+                 android:value="" />
+    </activity>
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.dashboard.revenue.ScpPwStoreActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.dashboard.activity.RegistrationFormDialog"
+              android:exported="false" />
+    <activity android:name="com.penpencil.uxcc.doubts.ui.DoubtBaseActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.khazana.ui.KhazanaPlansActivity"
+              android:exported="false" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:label="@string/title_activity_all_content"
+              android:name="com.penpencil.khazana.ui.AllContentActivity"
+              android:exported="false"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:label="@string/title_activity_all_teachers_listing"
+              android:name="com.penpencil.khazana.ui.AllTeachersListingActivity"
+              android:exported="false" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.example.library.oldLibrary.LibraryActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.uepod.askdoubt.MyDoubtActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.physicswallah.activity.ServerDownStatusActivity"
+              android:exported="false"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.example.library.oldLibrary.RecentChapterActivity"
+              android:exported="true" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.example.library.oldLibrary.SubjectContentActivity" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.example.library.oldLibrary.TopicContentActivity" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.dashboard.khazana.batchorder.BatchOrderSummaryActivity" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.player.ui.activity.ExoPlayerActivity"
+              android:taskAffinity="xyz.penpencil.physicswala.lecture"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:hardwareAccelerated="true"
+              android:supportsPictureInPicture="true" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.dashboard.khazana.payment.PaymentSuccessfulActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme13"
+              android:name="com.penpencil.uxncc.feature.dppomr.ui.QuizOMRActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme13"
+              android:name="com.dashboard.infinitelearning.ui.offerning.InfiniteLearningOfferingActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.dashboard.khazana.payment.OrderDetailActivity" />
+    <activity android:name="com.dashboard.khazana.payment.OrderSummary" />
+    <activity android:name="com.dashboard.khazana.EditAddressActivity" />
+    <activity android:name="com.ip.ui.InfinitePracticeActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="physicswallah.ai.mentor.AIMentorActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.disha.DishaActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="physicswallah.ai.mentor.StudyMaterialActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.community.ui.CommunityActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.ip.ui.sessionsummary.SessionSummaryActivity" />
+    <activity android:name="com.ip.ui.mydashboard.MyDashboardActivity" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon"
+               android:resource="@mipmap/app_logo" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color"
+               android:resource="@color/colorWhite" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id"
+               android:value="@string/default_notification_channel_id" />
+    <service android:name="com.penpencil.physicswallah.fcm.MyFirebaseMessagingService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.penpencil.uxncc.feature.feed.FeedComments" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.unknown.extras.TermsAndCondition2" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.unknown.AboutUs" />
+    <activity android:name="com.dashboard.offers.OffersActivity" />
+    <activity android:name="com.dashboard.wallet.WalletActivity"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.OfflineVideos"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.mydownloads.OfflineVideosActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme13"
+              android:name="com.dashboard.offers.BuyStore" />
+    <activity android:theme="@style/AppTheme2"
+              android:name="com.penpencil.uxcc.profile.ProfileActivityNew" />
+    <activity android:name="com.penpencil.unknown.bookmark.BookmarksActivity" />
+    <activity android:name="com.penpencil.unknown.bookmark.BookmarksQuestionMode" />
+    <activity android:theme="@style/AppTheme2"
+              android:name="com.penpencil.unknown.bookmark.BookmarksSubjectActivity" />
+    <activity android:name="com.penpencil.uxncc.feature.feed.FeedDetail"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.penpencil.uxncc.feature.studypage.WeeklyScheduleActivity" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.penpencil.uxncc.feature.studypage.StudyPageWebViewActivity" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.penpencil.physicswallah.activity.k8.ClassActivity" />
+    <activity android:name="com.penpencil.physicswallah.activity.k8.ClassActivityK8" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.physicswallah.activity.PDFActivity" />
+    <activity android:theme="@style/AppTheme.Transparent"
+              android:name="com.penpencil.physicswallah.AppNavigationActivity" />
+    <activity android:name="com.penpencil.refer_earn.ui.ReferEarnActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.markTech.deeplink.DeepLinkDispatchActivity"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:scheme="http" />
+        <data android:host="@string/app_deeplink_link_url" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:scheme="http" />
+        <data android:host="@string/app_deeplink_link_url_without_www" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="@string/app_small_name"
+              android:host="@string/app_deeplink_link_url_without_www" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:scheme="http" />
+        <data android:host="@string/store_link_host" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:scheme="http" />
+        <data android:host="@string/app_dynamic_link_url" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:theme="@style/AppTheme.Main"
+                    android:label="AI Quiz"
+                    android:icon="@mipmap/app_logo"
+                    android:name="com.penpencil.physicswallah.DeeplinkActivityAliasAIQuiz"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:launchMode="singleTask"
+                    android:targetActivity="com.penpencil.markTech.deeplink.DeepLinkDispatchActivity"
+                    android:logo="@mipmap/app_logo"
+                    android:roundIcon="@mipmap/app_logo">
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/Theme.App.Starting"
+              android:label="Physics Wallah"
+              android:name="com.penpencil.physicswallah.activity.navigation.AppNavigationContainerActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden">
+      <intent-filter>
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:theme="@style/Theme.App.Starting"
+                    android:label="@string/app_name"
+                    android:icon="@mipmap/ic_launcher_vishwas_diwas"
+                    android:name="com.penpencil.physicswallah.SplashActivityAliasVishwasDiwas"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.penpencil.physicswallah.activity.navigation.AppNavigationContainerActivity"
+                    android:roundIcon="@mipmap/ic_launcher_vishwas_diwas_round">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:theme="@style/Theme.App.Starting"
+                    android:label="@string/app_name"
+                    android:icon="@mipmap/ic_launcher_15_aug"
+                    android:name="com.penpencil.physicswallah.SplashActivityAliasIndependenceDay"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.penpencil.physicswallah.activity.navigation.AppNavigationContainerActivity"
+                    android:roundIcon="@mipmap/ic_launcher_15_aug_round">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:theme="@style/Theme.App.Starting"
+                    android:label="@string/app_name"
+                    android:icon="@mipmap/app_logo"
+                    android:name="com.penpencil.physicswallah.SplashActivityAliasNormal"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:targetActivity="com.penpencil.physicswallah.activity.navigation.AppNavigationContainerActivity"
+                    android:roundIcon="@mipmap/app_logo">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/AppTheme.Main"
+              android:label="@string/app_name"
+              android:name="com.penpencil.markTech.deeplink.DeepLinkActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:noHistory="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="@string/appsflyer_template_id"
+              android:host="mainactivity" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="physicswallah.onelink.me" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.uxncc.PWMainTestActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustPan|stateAlwaysHidden" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:label="@string/app_name"
+              android:name="com.penpencil.uxcc.login.LoginActivity2"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.physicswallah.fragments.login.loginNew.ui.LoginSignUpActivity"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.apponboarding.NewLoginSignUpActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="@string/appIdProduction"
+              android:host="otpless" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.loginsignupkmp.entrypoint.LoginSignUpKmpActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="@string/appIdProduction"
+              android:host="otpless" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.penpencil.uxncc.feature.feed.FeedActivity" />
+    <activity android:name="com.penpencil.physicswallah.feature.common.ui.ImageViewerActivity" />
+    <activity android:theme="@style/AppTheme13"
+              android:name="com.penpencil.sarthi.ui.chat.FileViewActivity" />
+    <activity android:theme="@style/AppTheme3"
+              android:name="com.dashboard.khazana.payment.PaymentFailureActivity"
+              android:exported="true" />
+    <meta-data android:name="preloaded_fonts"
+               android:resource="@array/preloaded_fonts" />
+    <receiver android:name="com.penpencil.markTech.localNotification.NotificationPublisher"
+              android:exported="false" />
+    <meta-data android:name="com.truecaller.android.sdk.ClientId"
+               android:value="@string/partnerKeyRelease" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.dashboard.revenue.AllBatchContainerActivity"
+              android:exported="true"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.penpencil.player_engagement.misc_engagement.hundredms.ui.HundredMSMeetingActivity"
+              android:screenOrientation="behind" />
+    <service android:name="com.penpencil.sarthi.chatDocument.ChatFileUploadService"
+             android:enabled="true"
+             android:exported="true"
+             android:stopWithTask="true" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.uxncc.StudyPageActivity"
+              android:exported="true"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.penpencil.uxncc.StudyPageQuickAccessHostActivity"
+              android:exported="false"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.dashboard.order.OrderActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:windowSoftInputMode="adjustResize|stateVisible" />
+    <activity android:name="com.example.library.LibraryRevampActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.reels.ui.MicroLearningActivity"
+              android:exported="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.uxcc.mentee.ui.MenteeActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode" />
+    <activity android:name="com.penpencil.uxncc.feature.studypage.HistoryActivity"
+              android:exported="true" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.vidhyapeeth.VidhyapeethActivity"
+              android:exported="true"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <meta-data android:name="delivery_metrics_exported_to_big_query_enabled"
+               android:value="true" />
+    <meta-data android:name="google_analytics_deferred_deep_link_enabled"
+               android:value="true" />
+    <meta-data android:name="SMT_APP_ID"
+               android:value="@string/netcore_smart_id" />
+    <meta-data android:name="HANSEL_APP_ID"
+               android:value="@string/hansel_app_id" />
+    <meta-data android:name="HANSEL_APP_KEY"
+               android:value="@string/hansel_app_key" />
+    <meta-data android:name="SMT_USE_ENCRYPTION"
+               android:value="true" />
+    <meta-data android:name="FRESH_CHAT_APP_ID"
+               android:value="@string/fresh_chat_app_id" />
+    <meta-data android:name="FRESH_CHAT_APP_KEY"
+               android:value="@string/fresh_chat_app_key" />
+    <meta-data android:name="FRESH_CHAT_DOMAIN"
+               android:value="@string/fresh_chat_domain" />
+    <service android:name="com.penpencil.player.manager.offline.DRMVideoDownloadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync">
+      <intent-filter>
+        <action android:name="com.google.android.exoplayer.downloadService.action.RESTART" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.penpencil.uxcc.utils.SmsBroadcastReceiver"
+              android:permission="com.google.android.gms.auth.api.phone.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.penpencil.loginsignupkmp.otpHelper.SmsBroadcastReceiver"
+              android:permission="com.google.android.gms.auth.api.phone.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <activity android:name="com.penpencil.uxncc.feature.studypage.ExerciseRatingActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.penpencil.uxncc.feature.studypage.ui.ThirdPartyWebViewActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.ts.ui.feature.dpp.DppActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.dashboard.revenue.batchlanding.ui.study.DeepLinkWebViewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.penpencil.uxncc.feature.testseries.subjectiveTestSeries.SubjectiveTestActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.penpencil.ts.ui.subjective.SubjectiveTestActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.player.composePlayer.FullScreenComposePlayerActivity"
+              android:exported="true"
+              android:screenOrientation="landscape" />
+    <activity android:name="com.penpencil.learn2earn.Learn2EarnActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.penpencil.ts.ui.feature.bookmark.BookmarkActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.penpencil.uxncc.feature.studypage.AnnouncementActivity"
+              android:exported="false"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.penpencil.uxncc.feature.studypage.MyHistoryActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.penpencil.uxncc.feature.studypage.CatchUpActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.penpencil.uxncc.feature.studypage.ChessPuzzleActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.penpencil.marktech.ui.MWebToAppWebViewActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.revenue.storecheckout.StoreCheckoutActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.penpencil.marktech.notification.TimerNotificationDismissReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.revenue.khazana.KhazanaActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.revenue.revenueActivity.BatchDescriptionActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.dashboard.activity.MahaPackBatchHost"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.dashboard.fragments.premium.LandscapePlayerActivity"
+              android:exported="false"
+              android:screenOrientation="landscape" />
+    <activity android:name="com.penpencil.revenue.revenueActivity.CheckoutOrderSummaryActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.checkoutOrderSummary.careerpass.CareerPassWebViewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.revenue.revenueActivity.ThankYouPageActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.ottPlay.PwPlayActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.player.ui.activity.ComposeYoutubePlayerActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.ads.AdsActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.uxcc.player.ui.activity.PlayerAppUpdateActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <service android:name="com.physicswalah.composesharedui.videocall.CallService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.live_class.presentation.ui.LiveClassActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/AppTheme.VideoPlayer"
+              android:name="com.penpencil.live_class.presentation.ui.LiveClassResourcesDownloadActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:hardwareAccelerated="true" />
+    <activity android:name="com.gyanguru.ai.evaluation.ImageToPDFConverterActivity" />
+    <activity android:name="com.gyanguru.ai.evaluation.webview.AiGraderWebActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/OverViewActivityTheme"
+              android:name="com.dashboard.activity.DashboardActivity"
+              android:exported="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/OverViewActivityTheme"
+              android:name="com.dashboard.activity.OverviewActivity"
+              android:exported="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme.NoDisplay"
+              android:name="com.dashboard.activity.NoDisplayCallbackFormActivity"
+              android:exported="false"
+              android:launchMode="singleInstance"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.dashboard.activity.SATWebViewActivity" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.dashboard.fragments.mahapack.FreeScheduleActivity"
+              android:exported="true" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.dashboard.activity.WebViewActivity" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.dashboard.activity.VDLandingWebViewActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.mentorship.ui.MentorshipActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateVisible" />
+    <activity android:name="com.gyanguru.ui.imgrecommendation.ImageRecommendationActivity"
+              android:exported="false" />
+    <activity android:name="com.gyanguru.ui.GyanGuruActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenSize" />
+    <activity android:name="com.gyanguru.ui.fullimage.GyanGuruFullImageActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/AppTheme.Transparent2"
+              android:name="com.gyanguru.ui.onboarding.GyanGuruOnboardingActivity" />
+    <activity android:theme="@style/AppTheme.Transparent2"
+              android:name="com.gyanguru.ui.video.AIGuruPlayerActivity"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.vidhyapeeth.sat.ui.IsatPdfPreviewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.vidhyapeeth.scholarship.ScholarshipWebViewActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@android:style/Theme.Material.Light.NoActionBar"
+              android:name="physicswallah.ai.arena.ArenaHostActivity"
+              android:exported="false" />
+    <service android:name="com.penpencil.network.services.FileDownloadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:label="@string/app_name"
+              android:name="com.onboarding.OnboardActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:label="@string/app_name"
+              android:name="com.onboarding.ChangeGoalActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.onboarding.QuestionnaireEntryActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.Main"
+              android:name="com.penpencil.centerPage.centrepage.host.CentrePageActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.testSeriesKmm.TestSeriesPageActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:name="com.penpencil.pwcash.PwCashDashboardActivity"
+              android:exported="false"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.penpencil.opensession.host.OpenSessionWebViewActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.example.learntoearn_lib.streak.StreakInfoActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.penpencil.core.ui.activity.ZoomWebViewActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/TransparentActivity"
+              android:name="physicswallah.ai.video_copilot.VideoCopilotActivity"
+              android:exported="true" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.pwcamerax.container.CameraXActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:enableOnBackInvokedCallback="false" />
+    <receiver android:name="com.penpencil.widgets.core.broadcast.PWGlanceWidgetReceiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/counter_widget_info" />
+    </receiver>
+    <receiver android:name="com.penpencil.widgets.core.broadcast.WidgetInstallReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.penpencil.widgets.core.WIDGET_INSTALLED" />
+      </intent-filter>
+    </receiver>
+    <activity android:label="AI Quiz"
+              android:icon="@drawable/ic_aiq_avatar"
+              android:name="physicswallah.ai.ai_quiz.AIQuizActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize"
+              android:roundIcon="@drawable/ic_aiq_avatar" />
+    <service android:name="com.penpencil_kmp.video_player.audio_service.PWAudioService"
+             android:exported="false"
+             android:stopWithTask="true"
+             android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="android.intent.action.MEDIA_BUTTON" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.penpencil.purchase.PlansActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.orderShared.com.penpencil.order.ezpay.EzPayActivity"
+              android:exported="true" />
+    <activity android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+              android:name="com.penpencil.powerBatch.web.PbQuizWebViewActivity"
+              android:exported="false" />
+    <activity android:name="com.penpencil.onboardingkmp.entrypoint.OnboardingKmpActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.penpencil.onboardingkmp.entrypoint.ChangeGoalKmpActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.penpencil.onboardingkmp.entrypoint.QuestionnaireEntryKmpActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Light.Dialog"
+              android:name="com.penpencil.onboardingkmp.entrypoint.UserDetailsKmpActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/Theme.AppCompat.NoActionBar"
+              android:name="com.penpencil.revenueShared.presentation.platform.OrientationVideoPlayerActivity"
+              android:screenOrientation="landscape"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:hardwareAccelerated="true" />
+    <service android:name="org.eclipse.paho.android.service.MqttService"
+             android:exported="false" />
+    <activity android:name="pw.sd.ui.SDUIActivity" />
+    <activity android:name="live.pw.kmp.common.player.composePlayer.FullScreenComposePlayerActivity"
+              android:exported="true"
+              android:screenOrientation="landscape"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/ByocHostTheme"
+              android:name="live.pw.pilens.byoc.ui.host.ByocHostActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+              android:name="live.pw.pilens.byoc.ui.webview.ByocWebViewActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:theme="@style/BattleHostTheme"
+              android:name="live.pw.pilens.battle.ui.host.BattleHostActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <provider android:name="live.pw.pilens.battle.ui.capture.BattleFileProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.battle.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/battle_file_paths" />
+    </provider>
+    <activity android:theme="@style/Theme.Transparent.Permission"
+              android:name="com.gun0912.tedpermission.TedPermissionActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|orientation|screenLayout|screenSize|uiMode"
+              android:enableOnBackInvokedCallback="false" />
+    <provider android:name="com.gun0912.tedpermission.provider.TedPermissionProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.tedpermissionprovider"
+              android:initOrder="100" />
+    <activity android:name="com.otpless.loginpage.main.ConnectCloseActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.google.androidbrowserhelper.trusted.LauncherActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <service android:name="androidx.browser.customtabs.PostMessageService"
+             android:exported="true" />
+    <receiver android:name="com.otpless.loginpage.impl.OtplessZeroTapReceiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.whatsapp.otp.OTP_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.otpless.loginpage.socketio.OtplessSocketIoService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="in.juspay.hypersdk.core.CustomtabActivity"
+              android:exported="false"
+              android:launchMode="singleTask" />
+    <activity android:name="in.juspay.hypersdk.core.CustomtabResult"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juspay"
+              android:host="xyz.penpencil.physicswala" />
+      </intent-filter>
+    </activity>
+    <activity android:name="in.juspay.hypersdk.core.RedirectResponseActivity"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juspayexternalapp"
+              android:host="xyz.penpencil.physicswala" />
+      </intent-filter>
+    </activity>
+    <provider android:name="dev.icerock.moko.media.MokoMediaFileProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.moko.media.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <activity android:theme="@style/MFP_BaseTheme"
+              android:name="com.nbsp.materialfilepicker.ui.FilePickerActivity" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.moengage.inapp.internal.activity.MoEInAppActivity"
+              android:exported="false"
+              android:banner="@drawable/moengage_inapp_close" />
+    <service android:name="com.moengage.richnotification.internal.MoERichPushIntentService"
+             android:exported="false" />
+    <receiver android:name="com.moengage.richnotification.internal.MoERichPushReceiver"
+              android:exported="false" />
+    <service android:name="net.gotev.uploadservice.UploadService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="in.juspay.hypernfc.NfcActivity"
+              android:exported="false"
+              android:launchMode="singleTop">
+      <intent-filter>
+        <action android:name="android.nfc.action.TECH_DISCOVERED" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/MoEPushPermissionTheme"
+              android:name="com.moengage.pushbase.internal.activity.PermissionActivity"
+              android:exported="false" />
+    <receiver android:name="com.moengage.pushbase.internal.MoEPushReceiver"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.moengage.pushbase.activities.PushTracker"
+              android:configChanges="orientation|screenSize"
+              android:noHistory="true" />
+    <service android:name="com.moengage.pushbase.internal.MoEPushWorker"
+             android:exported="false" />
+    <activity android:theme="@style/Theme.AppCompat.NoActionBar"
+              android:label="@string/moe_debugger_activity_label"
+              android:name="com.moengage.sdk.debugger.MoEDebuggerActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="moengage"
+              android:host="debugger" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="com.otpless.autoread.main.OtplessAutoReadZeroTapReceiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.whatsapp.otp.OTP_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <uses-library android:name="androidx.camera.extensions.impl"
+                  android:required="false" />
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+               android:value="GlideModule" />
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"
+             android:enabled="false"
+             android:exported="true">
+      <meta-data android:name="com.google.android.play.core.assetpacks.versionCode"
+                 android:value="20300" />
+    </service>
+    <service android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"
+             android:enabled="false"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <receiver android:name="com.google.android.play.core.assetpacks.SessionStateBroadcastReceiver"
+              android:permission="android.permission.INSTALL_PACKAGES"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.play.core.assetpacks.receiver.ACTION_SESSION_UPDATE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="false"
+             android:exported="false" />
+    <activity android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"
+              android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+              android:launchMode="singleInstance"
+              android:noHistory="true" />
+    <receiver android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+             android:permission="android.permission.BIND_REMOTEVIEWS"
+             android:exported="true" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <provider android:name="org.jetbrains.compose.resources.AndroidContextProvider"
+              android:enabled="true"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.resources.AndroidContextProvider" />
+    <activity android:name="androidx.compose.ui.tooling.PreviewActivity"
+              android:exported="true" />
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundDialogTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <service android:name="androidx.core.widget.RemoteViewsCompatService"
+             android:permission="android.permission.BIND_REMOTEVIEWS" />
+    <provider android:name="io.github.vinceglb.filekit.dialogs.FileKitFileProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.filekit.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/filekit_file_paths" />
+    </provider>
+    <service android:name="com.google.android.gms.metadata.ModuleDependencies"
+             android:enabled="false"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+      </intent-filter>
+      <meta-data android:name="photopicker_activity:0:required"
+                 android:value="" />
+    </service>
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:label="@string/moe_core_rich_landing_title"
+              android:name="com.moe.pushlibrary.activities.MoEActivity"
+              android:exported="false" />
+    <provider android:name="com.moengage.core.internal.storage.providers.MoEngageFileProvider"
+              android:exported="false"
+              android:authorities="xyz.penpencil.physicswala.moengage.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/moengage_file_path" />
+    </provider>
+    <meta-data android:name="io.sentry.gradle-plugin-integrations"
+               android:value="AppStartInstrumentation,ComposeInstrumentation,FileIOInstrumentation,OkHttpInstrumentation" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="5" />
+  </application>
+</manifest>

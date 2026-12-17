@@ -1,0 +1,22 @@
+{
+  "adapter_version": "0.2.0",
+  "completed_at": "2026-12-17T12:17:10Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "ghidra",
+  "engine_version": "12.2",
+  "execution_id": "3e42337e-d0c1-4549-b544-b762c54839c2",
+  "exit_code": 0,
+  "input_sha256": "7b7ccdf9365414f2df3ac5c4e8d0fcd8619eb83cbd184ff7b28cdc25d1f7b597",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-81a50463e08f",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "warnings": [
+    "No native ELF shared libraries were found in the APK.",
+    "Optional Ghidra 12.2 distribution is not provisioned in tooling/ghidra."
+  ]
+}

@@ -1,0 +1,41 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Spotify/input/Spotify.
+                     = apk                                                      
+                  -o = /var/tmp/reverselens_batch_scratch/Spotify/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.027 I: [DECOMPILE] Loading ...
+00.322 I: [DECOMPILE] Decompiling to xml ...
+00.943 I: [DECOMPILE] Initializing android framework ...
+00.943 I: [DECOMPILE] Loading android framework for version: 37
+01.096 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.155 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.170 I: [DECOMPILE] Validating resource names ...
+01.397 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1, removed specs
+01.398 I: [DECOMPILE] Decode: archive-info.json
+01.410 I: [DECOMPILE] Decode: uncompressed-files.json
+01.436 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.650 I: [DECOMPILE] public.xml: com.spotify.music -> package_1
+01.790 I: [DECOMPILE] Res files: resources
+06.070 I: [DECOMPILE] Dex files: 14
+07.324 I: [DECOMPILE] Baksmali: v037<7944> classes.dex
+21.034 I: [DECOMPILE] Baksmali: v037<8434> classes2.dex
+32.652 I: [DECOMPILE] Baksmali: v037<9292> classes3.dex
+48.133 I: [DECOMPILE] Baksmali: v037<9126> classes4.dex
+01:07.759 I: [DECOMPILE] Baksmali: v037<10799> classes5.dex
+01:23.364 I: [DECOMPILE] Baksmali: v037<8677> classes6.dex
+01:36.920 I: [DECOMPILE] Baksmali: v037<11108> classes7.dex
+01:54.609 I: [DECOMPILE] Baksmali: v037<11573> classes8.dex
+02:12.360 I: [DECOMPILE] Baksmali: v037<9918> classes9.dex
+02:28.596 I: [DECOMPILE] Baksmali: v037<6436> classes10.dex
+02:37.153 I: [DECOMPILE] Baksmali: v037<11280> classes11.dex
+02:54.262 I: [DECOMPILE] Baksmali: v037<5965> classes12.dex
+03:01.270 I: [DECOMPILE] Baksmali: v037<3131> classes13.dex
+03:04.762 I: [DECOMPILE] Baksmali: v037<282> classes14.dex
+03:05.310 I: [DECOMPILE] Extracting root files ...
+03:05.360 I: [DECOMPILE] Dumping signatures ...
+03:05.362 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Spotify/engines/apkeditor/raw/apkeditor/decoded

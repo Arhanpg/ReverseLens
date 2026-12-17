@@ -1,0 +1,98 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "manipulator": [
+          "Resources Confusion"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes.dex",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "dexlib 1.x",
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes2.dex",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "dexlib 1.x",
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes3.dex",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes5.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk!classes6.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

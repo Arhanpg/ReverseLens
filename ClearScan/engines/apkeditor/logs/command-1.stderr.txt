@@ -1,0 +1,40 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.
+                     = apk                                                      
+                  -o = /tmp/reverselens_batch_scratch/ClearScan/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.028 I: [DECOMPILE] Loading ...
+00.259 I: [DECOMPILE] Decompiling to xml ...
+00.823 I: [DECOMPILE] Initializing android framework ...
+00.824 I: [DECOMPILE] Loading android framework for version: 36
+00.966 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.012 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.032 I: [DECOMPILE] Validating resource names ...
+01.082 I: [DECOMPILE] All resource names are valid
+01.082 I: [DECOMPILE] Decode: archive-info.json
+01.091 I: [DECOMPILE] Decode: uncompressed-files.json
+01.142 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.262 I: [DECOMPILE] public.xml: com.aistudio.clearscan.pxrztv -> package_1
+01.289 I: [DECOMPILE] Res files: resources
+02.017 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+02.270 I: [DECOMPILE] Dex files: 12
+12.506 I: [DECOMPILE] Baksmali: v037<17653> classes.dex
+45.245 I: [DECOMPILE] Baksmali: v037<304> classes2.dex
+45.442 I: [DECOMPILE] Baksmali: v037<4> classes3.dex
+45.456 I: [DECOMPILE] Baksmali: v037<9> classes4.dex
+45.467 I: [DECOMPILE] Baksmali: v037<6> classes5.dex
+45.489 I: [DECOMPILE] Baksmali: v037<147> classes6.dex
+45.680 I: [DECOMPILE] Baksmali: v037<16> classes7.dex
+45.715 I: [DECOMPILE] Baksmali: v037<30> classes8.dex
+46.680 I: [DECOMPILE] Baksmali: v037<7435> classes9.dex
+58.412 I: [DECOMPILE] Baksmali: v037<12669> classes10.dex
+01:10.392 I: [DECOMPILE] Baksmali: v037<7530> classes11.dex
+01:20.081 I: [DECOMPILE] Baksmali: v037<9470> classes12.dex
+01:30.219 I: [DECOMPILE] Extracting root files ...
+01:30.417 I: [DECOMPILE] Dumping signatures ...
+01:30.417 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/ClearScan/engines/apkeditor/raw/apkeditor/decoded

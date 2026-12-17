@@ -1,0 +1,95 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes2.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes8.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes7.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes5.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes6.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes3.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/FrugalCCTV/input/FrugalCCTV.apk!classes9.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

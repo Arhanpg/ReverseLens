@@ -1,0 +1,286 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 6502 (0%)
+INFO  - progress: 960 of 6502 (14%)
+INFO  - progress: 961 of 6502 (14%)
+INFO  - progress: 990 of 6502 (15%)
+INFO  - progress: 1039 of 6502 (15%)
+INFO  - progress: 1510 of 6502 (23%)
+INFO  - progress: 1739 of 6502 (26%)
+INFO  - progress: 1871 of 6502 (28%)
+INFO  - progress: 1918 of 6502 (29%)
+INFO  - progress: 1993 of 6502 (30%)
+INFO  - progress: 2078 of 6502 (31%)
+INFO  - progress: 2211 of 6502 (34%)
+INFO  - progress: 2337 of 6502 (35%)
+INFO  - progress: 2426 of 6502 (37%)
+INFO  - progress: 2576 of 6502 (39%)
+INFO  - progress: 2674 of 6502 (41%)
+INFO  - progress: 2800 of 6502 (43%)
+INFO  - progress: 2965 of 6502 (45%)
+INFO  - progress: 3068 of 6502 (47%)
+INFO  - progress: 3213 of 6502 (49%)
+INFO  - progress: 3347 of 6502 (51%)
+INFO  - progress: 3618 of 6502 (55%)
+INFO  - progress: 3638 of 6502 (55%)
+INFO  - progress: 3672 of 6502 (56%)
+INFO  - progress: 3818 of 6502 (58%)
+INFO  - progress: 3923 of 6502 (60%)
+INFO  - progress: 4044 of 6502 (62%)
+INFO  - progress: 4117 of 6502 (63%)
+INFO  - progress: 4260 of 6502 (65%)
+INFO  - progress: 4389 of 6502 (67%)
+INFO  - progress: 4550 of 6502 (69%)
+INFO  - progress: 4734 of 6502 (72%)
+INFO  - progress: 4830 of 6502 (74%)
+INFO  - progress: 4914 of 6502 (75%)
+INFO  - progress: 4983 of 6502 (76%)
+INFO  - progress: 5283 of 6502 (81%)
+INFO  - progress: 5457 of 6502 (83%)
+INFO  - progress: 5560 of 6502 (85%)
+INFO  - progress: 5654 of 6502 (86%)
+INFO  - progress: 5827 of 6502 (89%)
+INFO  - progress: 5996 of 6502 (92%)
+INFO  - progress: 6151 of 6502 (94%)
+INFO  - progress: 6290 of 6502 (96%)
+INFO  - progress: 6449 of 6502 (99%)
+INFO  - progress: 6501 of 6502 (99%)
+                                                             
+ERROR - finished with errors, count: 28
+[94m
+** Scanning against 'com.google.android.apps.authenticator2'
+[0m[92m
+[Generic_Secret]
+[0m- SecretEncryptorImpl", "getOrCreateCipherEncryptionKeyPair"
+[92m
+[LinkFinder]
+[0m- /..
+- /De=
+- /Lis=
+- /Msg=
+- /NDM=
+- /android/icumessageformat/ICUConfig.properties
+- /client_streamz/og_android/add_account/account_manager_flow/completions
+- /client_streamz/og_android/add_account/flow_initiations
+- /client_streamz/og_android/ads_migration_parity
+- /client_streamz/og_android/anchor_view_is_shown_on_screen_data
+- /client_streamz/og_android/bento_unbound_flow_crash
+- /client_streamz/og_android/g1_capability_latency
+- /client_streamz/og_android/g1_capability_parity
+- /client_streamz/og_android/invalid_user_profile_switch
+- /client_streamz/og_android/lazy_provider_count
+- /client_streamz/og_android/legacy/load_owners
+- /client_streamz/og_android/load_owner_avatar_count
+- /client_streamz/og_android/load_owner_avatar_latency
+- /client_streamz/og_android/load_owner_count
+- /client_streamz/og_android/load_owners_count
+- /client_streamz/og_android/load_owners_latency
+- /client_streamz/og_android/profile_cache/get_people_me
+- /client_streamz/og_android/safety_exp_account_menu_refresh
+- /client_streamz/og_android/safety_exp_color_resolve_crash
+- /client_streamz/og_android/safety_exp_default_entry_point
+- /client_streamz/og_android/shared_prefs_access_before_unlock_crash
+- /client_streamz/og_android/switch_profile
+- /client_streamz/og_android/visual_elements_usage
+- /client_streamz/tiktok/grpc/auth/expiry_null
+- /client_streamz/tiktok/grpc/auth/get_token_duration
+- /client_streamz/tiktok/grpc/auth/refresh
+- /client_streamz/tiktok/grpc/auth/unauthenticated_method
+- /client_streamz/tiktok/grpc/global/duration
+- /client_streamz/tiktok/grpc/global/transport
+- /client_streamz/tiktok/package_replaced/listener/count
+- /client_streamz/tiktok/package_replaced/listener/duration
+- /client_streamz/tiktok/package_replaced/system/count
+- /client_streamz/tiktok/sync/synclet/configured_interval
+- /client_streamz/tiktok/sync/synclet/count
+- /client_streamz/tiktok/sync/synclet/duration
+- /client_streamz/tiktok/sync/synclet/observed_interval
+- /client_streamz/tiktok/sync/system/count
+- /client_streamz/tiktok/sync/worker/actual_wakeup_delay
+- /client_streamz/tiktok/sync/worker/configured_wakeup_delay
+- /client_streamz/tiktok/work/worker/count
+- /client_streamz/tiktok/work/worker/duration
+- /com.google.osmigration.systemappapi.TargetService
+- /phenotype/shared/
+- /proc/
+- /proc/%d/oom_score_adj
+- /proc/%s/%s
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/stat
+- /proc/self/task/%d/schedstat
+- /seed/
+- /system/bin/trigger_perfetto
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- America/Los_Angeles
+- Australia/Darwin
+- RSA/ECB/PKCS1Padding
+- com/google/android/apps/authenticator2/addfirstotp/AddFirstOtpFragmentPeer
+- com/google/android/apps/authenticator2/db/OtpLocalDatabaseImpl
+- com/google/android/apps/authenticator2/db/localencryption/SecretEncryptorImpl
+- com/google/android/apps/authenticator2/editotp/EditOtpFragmentPeer
+- com/google/android/apps/authenticator2/enterkey/EnterKeyFragmentPeer
+- com/google/android/apps/authenticator2/loginrequirement/LoginRequirement
+- com/google/android/apps/authenticator2/loginrequirement/LoginRequirementFragmentPeer
+- com/google/android/apps/authenticator2/loginrequirement/ariconsent/AriLoggerImpl
+- com/google/android/apps/authenticator2/main/DisplayedOtp
+- com/google/android/apps/authenticator2/main/IntroWizardHostFragmentPeer
+- com/google/android/apps/authenticator2/main/MainActivityPeer
+- com/google/android/apps/authenticator2/main/OtpListFragmentPeer
+- com/google/android/apps/authenticator2/main/dataservice/OtpSyncOnStartDataServiceImpl
+- com/google/android/apps/authenticator2/main/dataservice/OtpsDataServiceImpl
+- com/google/android/apps/authenticator2/migration/MigrationNavigationFragmentPeer
+- com/google/android/apps/authenticator2/migration/exports/ExportFragmentPeer
+- com/google/android/apps/authenticator2/migration/exports/RemoveExportedCodesFragmentPeer
+- com/google/android/apps/authenticator2/migration/imports/ImportFragmentPeer
+- com/google/android/apps/authenticator2/migration/payloadprocessor/MigrationPayloadUtils
+- com/google/android/apps/authenticator2/osmigrationtargetservice/CxfParser
+- com/google/android/apps/authenticator2/osmigrationtargetservice/TargetServiceImpl
+- com/google/android/apps/authenticator2/osmigrationtargetservice/dataservice/StagedMigrationImporterImpl
+- com/google/android/apps/authenticator2/passbox/PassboxServiceClientImpl
+- com/google/android/apps/authenticator2/pretiktokdbmigration/PreTikTokDatabaseMigrationImpl
+- com/google/android/apps/authenticator2/util/PackageUtils
+- com/google/android/gms/auth/aang/migration/GoogleAuthClientWrapper
+- com/google/android/gms/auth/aang/migration/MigrationUtils
+- com/google/android/libraries/androidatgoogle/privacy/PrivacyScreenImpl
+- com/google/android/libraries/androidatgoogle/privacy/lifecycle/PrivacyScreenProcessObserver
+- com/google/android/libraries/androidatgoogle/privacy/settings/PrivacyScreenSettingsFragment
+- com/google/android/libraries/concurrent/monitoring/ThreadMonitoring
+- com/google/android/libraries/concurrent/threadpool/ProcSchedStatUtils
+- com/google/android/libraries/logging/ve/ViewNode
+- com/google/android/libraries/logging/ve/handlers/result/flogger/FloggerResultDaggerModule
+- com/google/android/libraries/performance/primes/CrashOnBadPrimesConfiguration
+- com/google/android/libraries/performance/primes/DeferrableExecutor
+- com/google/android/libraries/performance/primes/Primes
+- com/google/android/libraries/performance/primes/PrimesApiImpl
+- com/google/android/libraries/performance/primes/PrimesCronetExtension
+- com/google/android/libraries/performance/primes/PrimesLoggerHolder
+- com/google/android/libraries/performance/primes/Shutdown
+- com/google/android/libraries/performance/primes/flightrecorder/FlightRecordReaderImpl
+- com/google/android/libraries/performance/primes/flightrecorder/FlightRecordWriterImpl
+- com/google/android/libraries/performance/primes/flightrecorder/FlightRecorderImpl
+- com/google/android/libraries/performance/primes/flightrecorder/datasources/trace/TraceFilter
+- com/google/android/libraries/performance/primes/foreground/AbstractForegroundSignalAdapter
+- com/google/android/libraries/performance/primes/foreground/ProcessImportanceForegroundSignalAdapter
+- com/google/android/libraries/performance/primes/lifecycle/AppLifecycleTracker
+- com/google/android/libraries/performance/primes/metrics/battery/BatteryCapture
+- com/google/android/libraries/performance/primes/metrics/battery/BatteryMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/battery/HashingNameSanitizer
+- com/google/android/libraries/performance/primes/metrics/core/MetricDispatcher
+- com/google/android/libraries/performance/primes/metrics/core/PrimesCoreMetricDaggerModule
+- com/google/android/libraries/performance/primes/metrics/cpuprofiling/CpuProfilingService
+- com/google/android/libraries/performance/primes/metrics/crash/CrashCounter
+- com/google/android/libraries/performance/primes/metrics/crash/CrashMetricFactory
+- com/google/android/libraries/performance/primes/metrics/crash/CrashMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/crash/applicationexit/ApplicationExitInfoCaptureImpl
+- com/google/android/libraries/performance/primes/metrics/crash/applicationexit/ApplicationExitMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/cui/CuiMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/jank/ActivityLevelJankMonitor
+- com/google/android/libraries/performance/primes/metrics/jank/FrameMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/jank/FrameTimeHistogram
+- com/google/android/libraries/performance/primes/metrics/jank/JankPerfettoTrigger
+- com/google/android/libraries/performance/primes/metrics/jank/WindowTracker
+- com/google/android/libraries/performance/primes/metrics/memory/MemoryMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/memory/MemoryUsageCapture
+- com/google/android/libraries/performance/primes/metrics/network/NetworkCapture
+- com/google/android/libraries/performance/primes/metrics/network/NetworkMetricCollector
+- com/google/android/libraries/performance/primes/metrics/network/NetworkMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/network/RequestFinishedListener
+- com/google/android/libraries/performance/primes/metrics/startup/StartupMetricRecordingService
+- com/google/android/libraries/performance/primes/metrics/startup/StartupMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/storage/PackageStatsCaptureO
+- com/google/android/libraries/performance/primes/metrics/storage/StorageMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/timer/TimerMetricServiceImpl
+- com/google/android/libraries/performance/primes/metrics/trace/TraceMetricServiceImpl
+- com/google/android/libraries/performance/primes/persistent/PersistentStorage
+- com/google/android/libraries/performance/primes/sampling/PersistentRateLimiting
+- com/google/android/libraries/performance/primes/sampling/Sampler
+- com/google/android/libraries/performance/primes/transmitter/clearcut/ClearcutMetricSnapshotBuilder
+- com/google/android/libraries/performance/primes/transmitter/clearcut/ClearcutMetricSnapshotTransmitter
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/android/libraries/storage/sqlite/AsyncSQLiteOpenHelper
+- com/google/android/libraries/toolkit/monogram/impl/MonogramData
+- com/google/apps/tiktok/account/api/controller/AccountControllerImpl
+- com/google/apps/tiktok/account/api/controller/AccountIntents
+- com/google/apps/tiktok/account/api/controller/AccountRequirementManagerImpl
+- com/google/apps/tiktok/account/api/controller/ActivityAccountState
+- com/google/apps/tiktok/account/api/controller/Config
+- com/google/apps/tiktok/account/data/AccountDataServiceImpl
+- com/google/apps/tiktok/account/data/AccountInvalidator
+- com/google/apps/tiktok/account/data/device/DeviceAccountsChangedMonitor
+- com/google/apps/tiktok/account/data/device/DeviceAccountsChangedReceiver
+- com/google/apps/tiktok/account/data/google/GmsAccounts
+- com/google/apps/tiktok/account/data/manager/AccountDataStoreIOExceptionHandler
+- com/google/apps/tiktok/account/storage/WipeoutAccountsSynclet
+- com/google/apps/tiktok/account/ui/intentselector/IntentAccountSelector
+- com/google/apps/tiktok/account/ui/onegoogle/expresssignin/selector/core/ExpressSignInFragmentPeer
+- com/google/apps/tiktok/cache/CacheNames
+- com/google/apps/tiktok/cache/OrphanCacheAccountSynclet
+- com/google/apps/tiktok/cache/OrphanCacheSingletonSynclet
+- com/google/apps/tiktok/concurrent/AndroidFutures
+- com/google/apps/tiktok/concurrent/AndroidFuturesServiceCounter
+- com/google/apps/tiktok/concurrent/DefaultForegroundServiceType
+- com/google/apps/tiktok/concurrent/ForegroundServiceTracker
+- com/google/apps/tiktok/concurrent/SuspendableUiThreadExecutor
+- com/google/apps/tiktok/concurrent/futuresmixin/FuturesMixinImpl
+- com/google/apps/tiktok/concurrent/futuresmixin/ParcelableFuture
+- com/google/apps/tiktok/contrib/work/TikTokListenableWorker
+- com/google/apps/tiktok/contrib/work/impl/DefaultProcessValidator
+- com/google/apps/tiktok/contrib/work/impl/TikTokWorkManagerImpl
+- com/google/apps/tiktok/contrib/work/impl/TikTokWorkerFactory
+- com/google/apps/tiktok/coroutines/TikTokExceptionHandler
+- com/google/apps/tiktok/coroutines/TikTokExceptionHandlerKt
+- com/google/apps/tiktok/dataservice/local/LocalSubscriptionMixinUpdater
+- com/google/apps/tiktok/experiments/phenotype/PackageChangedListener
+- com/google/apps/tiktok/inject/StartupAfterPackageReplacedWithRetryRunner
+- com/google/apps/tiktok/inject/account/ScreenAccountComponentManagers
+- com/google/apps/tiktok/inject/account/ScreenAccountRetainedComponentManager
+- com/google/apps/tiktok/inject/account/TikTokActivityAccountRetainedComponentManager
+- com/google/apps/tiktok/inject/peer/FragmentContextWrapper
+- com/google/apps/tiktok/inject/processor/generateaccount/FragmentAccountComponentManager
+- com/google/apps/tiktok/media/ImageManagerStackMonitor
+- com/google/apps/tiktok/monitoring/checkbox/TikTokCheckboxCheckerImpl
+- com/google/apps/tiktok/monitoring/feedback/HelpAndFeedbackStarter
+- com/google/apps/tiktok/monitoring/primes/PrimesStartupMetricsModule
+- com/google/apps/tiktok/receiver/IntentFilterAcledReceiver
+- com/google/apps/tiktok/sync/impl/NoOpSyncManager
+- com/google/apps/tiktok/sync/impl/SyncManagerDataStore
+- com/google/apps/tiktok/sync/impl/SyncManagerImpl
+- com/google/apps/tiktok/sync/impl/SyncModule
+- com/google/apps/tiktok/sync/impl/workmanager/SyncPeriodicWorker
+- com/google/apps/tiktok/sync/impl/workmanager/SyncWorkManagerOneTimeScheduler
+- com/google/apps/tiktok/sync/impl/workmanager/SyncWorkManagerPeriodicScheduler
+- com/google/apps/tiktok/sync/monitoring/SyncMonitoringDispatcherImpl
+- com/google/apps/tiktok/tracing/TraceManagerImpl
+- com/google/frameworks/client/data/android/auth/AuthContextInterceptor
+- com/google/frameworks/client/data/android/auth/impl/AuthContextManagerImpl
+- com/google/frameworks/client/data/android/auth/impl/FallbackGoogleTokenProvider
+- com/google/frameworks/client/data/android/cache/CachingClientInterceptor
+- com/google/frameworks/client/data/android/cronet/ExperimentalOptionMerger
+- com/google/frameworks/client/data/android/impl/CredentialStrategyInterceptor
+- com/google/frameworks/client/data/android/server/Endpoint
+- com/google/frameworks/client/data/android/server/LazyServicesHandlerRegistry
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://myaccount.google.com/
+- https://myaccount.google.com/termsofservice
+- https://play.google.com/store
+- https://policies.google.com/privacy
+- https://policies.google.com/terms
+- https://www.google.com/policies/privacy
+- https://www.googleapis.com/auth/passbox.credential
+- https://www.googleapis.com/auth/userinfo.email
+- intent://com.google.android.gms.auth.uiflows.common/
+- overrides.txt
+- primes/crash
+- profilesync/public/profile_info.pb
+- shared_prefs/accounts.xml
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Authenticator/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

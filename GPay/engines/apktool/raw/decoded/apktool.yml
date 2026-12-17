@@ -1,0 +1,100 @@
+version: 3.0.3
+apkFileName: GPay.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 32
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 3794014
+  versionName: 360.1.1 (arm64-v8a_release_flutter)
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
+doNotCompress:
+- arsc
+- dex
+- jpg
+- mp3
+- ogg
+- png
+- META-INF/services/androidx.appsearch.app.AppSearchDocumentClassMap
+- META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader
+- META-INF/services/io.grpc.LoadBalancerProvider
+- META-INF/services/io.grpc.NameResolverProvider
+- META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+- META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory
+- assets/android_release.assets/All1PIcons-Regular.otf
+- assets/android_release.assets/GoogleSans-Bold.nohints.ttf
+- assets/android_release.assets/GoogleSans-Medium.nohints.ttf
+- assets/android_release.assets/GoogleSans-MediumItalic.nohints.ttf
+- assets/android_release.assets/GoogleSans-Regular.nohints.ttf
+- assets/android_release.assets/GoogleSansText-Bold.ttf
+- assets/android_release.assets/GoogleSansText-BoldItalic.ttf
+- assets/android_release.assets/GoogleSansText-Italic.ttf
+- assets/android_release.assets/GoogleSansText-Medium.ttf
+- assets/android_release.assets/GoogleSansText-MediumItalic.ttf
+- assets/android_release.assets/GoogleSansText-Regular.ttf
+- assets/android_release.assets/GoogleSymbols%5BFILL,GRAD,ROND,opsz,wght%5D.ttf
+- assets/android_release.assets/MaterialIcons-Extended.ttf
+- assets/android_release.assets/NOTICES.Z
+- assets/android_release.assets/asset/img_reward_box_filled.vec
+- assets/android_release.assets/asset/lucky_packet/grabbed_item_km_background.vec
+- assets/android_release.assets/asset/offer/img_horizontal_progress_bar_ending.vec
+- assets/android_release.assets/asset/referral/landing/base_progress_card_ineligible.vec
+- assets/android_release.assets/asset/referral/landing/base_progress_card_ineligible_dm.vec
+- assets/android_release.assets/asset/referral/landing/base_progress_card_pending.vec
+- assets/android_release.assets/asset/referral/landing/base_progress_card_pending_dm.vec
+- assets/android_release.assets/asset/referral/landing/resurrection_progress_card_pending.vec
+- assets/android_release.assets/asset/referral/landing/resurrection_progress_card_pending_dm.vec
+- assets/android_release.assets/asset/star_full.vec
+- assets/android_release.assets/assets/GoogleSansFlexGPaySubset.ttf
+- assets/cl-app.properties
+- assets/cl-util.properties
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/empty_asset_generated_by_bazel~
+- assets/phenotype/com_google_android_gms_auth_account_client_package_metadata.binarypb
+- assets/phenotype/com_google_android_gms_gmscompliance_client_package_metadata.binarypb
+- assets/phenotype/com_google_android_gms_mdocstore_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_consentverifier_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_performance_primes_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_surveys_package_metadata.binarypb
+- assets/phenotype/com_google_privacy_ptoken_ondevice_package_metadata.binarypb
+- assets/phenotype/nbu_paisa_gpay_app_consumer_application_package_metadata.binarypb
+- assets/phenotype/nbu_paisa_gpay_app_consumer_oobe_package_metadata.binarypb
+- res/font/nunito_sans_10pt_bold.ttf
+- res/font/nunito_sans_10pt_extrabold.ttf
+- res/font/nunito_sans_10pt_regular.ttf
+- res/font/nunito_sans_10pt_semibold.ttf
+- res/raw/build_data.pb
+- res/raw/com_google_android_gms_auth_account_client_heterodyne_info
+- res/raw/com_google_android_gms_auth_account_client_registration_info.binarypb
+- res/raw/com_google_android_gms_clearcut_client_heterodyne_info
+- res/raw/com_google_android_gms_constellation_heterodyne_info
+- res/raw/com_google_android_gms_droidguardclient_heterodyne_info
+- res/raw/com_google_android_gms_fido_heterodyne_info
+- res/raw/com_google_android_gms_gmscompliance_client_heterodyne_info
+- res/raw/com_google_android_gms_gmscompliance_client_registration_info.binarypb
+- res/raw/com_google_android_gms_gmscompliance_heterodyne_info
+- res/raw/com_google_android_gms_mdocstore_heterodyne_info
+- res/raw/com_google_android_gms_mdocstore_registration_info.binarypb
+- res/raw/com_google_android_gms_measurement_heterodyne_info
+- res/raw/com_google_android_gms_ulr_heterodyne_info
+- res/raw/com_google_android_gms_usagereporting_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_registration_info.binarypb
+- res/raw/com_google_android_libraries_mdi_sync_heterodyne_info
+- res/raw/com_google_android_libraries_notifications_platform_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_registration_info.binarypb
+- res/raw/com_google_android_libraries_social_connections_heterodyne_info
+- res/raw/com_google_android_libraries_social_populous_heterodyne_info
+- res/raw/com_google_android_libraries_surveys_registration_info.binarypb
+- res/raw/com_google_privacy_ptoken_ondevice_heterodyne_info
+- res/raw/com_google_privacy_ptoken_ondevice_registration_info.binarypb
+- res/raw/nbu_paisa_gpay_app_consumer_application_registration_info_RELEASE.binarypb
+- res/raw/nbu_paisa_gpay_app_consumer_oobe_registration_info_RELEASE.binarypb
+- signer-erupee.crt
+- signer-upi.crt

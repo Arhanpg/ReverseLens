@@ -1,0 +1,226 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 8779 (0%)
+INFO  - progress: 488 of 8779 (5%)
+INFO  - progress: 513 of 8779 (5%)
+INFO  - progress: 593 of 8779 (6%)
+INFO  - progress: 968 of 8779 (11%)
+INFO  - progress: 1114 of 8779 (12%)
+INFO  - progress: 1467 of 8779 (16%)
+INFO  - progress: 1695 of 8779 (19%)
+INFO  - progress: 1877 of 8779 (21%)
+INFO  - progress: 2073 of 8779 (23%)
+INFO  - progress: 2696 of 8779 (30%)
+INFO  - progress: 2957 of 8779 (33%)
+INFO  - progress: 3448 of 8779 (39%)
+INFO  - progress: 3690 of 8779 (42%)
+INFO  - progress: 3886 of 8779 (44%)
+INFO  - progress: 4087 of 8779 (46%)
+INFO  - progress: 4209 of 8779 (47%)
+INFO  - progress: 4275 of 8779 (48%)
+INFO  - progress: 4402 of 8779 (50%)
+INFO  - progress: 4607 of 8779 (52%)
+INFO  - progress: 4932 of 8779 (56%)
+INFO  - progress: 5017 of 8779 (57%)
+INFO  - progress: 5330 of 8779 (60%)
+INFO  - progress: 5585 of 8779 (63%)
+INFO  - progress: 5834 of 8779 (66%)
+INFO  - progress: 5995 of 8779 (68%)
+INFO  - progress: 6109 of 8779 (69%)
+INFO  - progress: 6230 of 8779 (70%)
+INFO  - progress: 6367 of 8779 (72%)
+INFO  - progress: 6443 of 8779 (73%)
+INFO  - progress: 6524 of 8779 (74%)
+INFO  - progress: 6628 of 8779 (75%)
+INFO  - progress: 6819 of 8779 (77%)
+INFO  - progress: 6941 of 8779 (79%)
+INFO  - progress: 7028 of 8779 (80%)
+INFO  - progress: 7028 of 8779 (80%)
+INFO  - progress: 7028 of 8779 (80%)
+INFO  - progress: 7081 of 8779 (80%)
+INFO  - progress: 7187 of 8779 (81%)
+INFO  - progress: 7379 of 8779 (84%)
+INFO  - progress: 7505 of 8779 (85%)
+INFO  - progress: 7571 of 8779 (86%)
+INFO  - progress: 7648 of 8779 (87%)
+INFO  - progress: 7778 of 8779 (88%)
+INFO  - progress: 7806 of 8779 (88%)
+INFO  - progress: 7837 of 8779 (89%)
+INFO  - progress: 7970 of 8779 (90%)
+INFO  - progress: 8136 of 8779 (92%)
+INFO  - progress: 8323 of 8779 (94%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8376 of 8779 (95%)
+INFO  - progress: 8384 of 8779 (95%)
+INFO  - progress: 8550 of 8779 (97%)
+INFO  - progress: 8663 of 8779 (98%)
+INFO  - progress: 8778 of 8779 (99%)
+                                                             
+ERROR - finished with errors, count: 115
+[94m
+** Scanning against 'com.dare2compete.app'
+[0m[92m
+[Authorization_Basic]
+[0m- basic template
+- basic template.
+[92m
+[Google_API_Key]
+[0m- AIzaSyD1aZnDaF6SSMCyziAw8kij9taEu2-H7ak
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 920336535972-v7sfejm728iv9nkn5qbuu6ortaphlsba.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 10.0.1.1
+- 10.0.2.2
+- 10.0.3.2
+- 123.1.6.1
+- 127.0.0.1
+- 192.168.1.6
+- 2.1.2.1
+- 5.1.1.1
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- androidGradlePluginVersion=8.12.0
+- googleid_client=1.1.0
+- version=1.1.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.2.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.2.0
+- version=18.5.0
+- version=20.0.1
+- version=21.0.0
+- version=21.3.0
+- version=22.4.0
+[92m
+[LinkFinder]
+[0m- /..
+- /...
+- /../
+- /CL0/
+- /CL1/
+- /ReactNativeBlobUtilTmp_
+- /app/
+- /data/local/tmp/exopackage/
+- /data/local/tmp/exopackage/%s//secondary-dex
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /debugger-proxy?role=client
+- /display_photo
+- /html
+- /html/
+- /index.html
+- /lib
+- /moengage/
+- /open-stack-frame
+- /photo
+- /proc/
+- /proc/cpuinfo
+- /proc/self/exe
+- /proc/self/fd
+- /proc/self/fd/
+- /raw/
+- /sys/class/thermal
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/bin/getprop
+- /system/lib64:/vendor/lib64
+- /system/xbin/su
+- /topics/
+- AES/CBC/PKCS7Padding
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- ReactNativeDevBundle.js
+- activity_choser_model_history.xml
+- app.json
+- assets/native_deps.txt
+- config/app/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- device.json
+- dexopt/baseline.prof
+- flutter_assets/NOTICES.Z
+- go/gmscore-restrictedinheritance
+- google/sdk_gphone
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.android.com/
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://appleid.apple.com/auth/authorize
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://google.com/search?
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://plus.google.com/
+- https://support.google.com/accounts/answer/6208650
+- https://www.example.com
+- https://www.google.com
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- integration/send_report_add_call
+- live/fc-user-activity
+- live/stats
+- live/v2/stats
+- metadata.txt
+- model/gltf-binary
+- moe_app.xml
+- moe_keys.xml
+- moe_push_prefs.xml
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- os.json
+- overrides.txt
+- pref_moe.xml
+- pref_moe_common.xml
+- pref_moe_encrypted.xml
+- privacy-sandbox/register-app-conversion
+- res/raw/
+- session.json
+- share_history.xml
+- test/events
+- v1/sdk/customer/delete
+- v1/sdk/track/click
+- v1/sdk_logging/android
+- v2/device/derol
+- v2/device/enrol
+- v2/sdk/device
+- v2/sdk/report
+- v3/campaigns/inapp/
+- v3/sdkconfig/android/
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Unstop/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

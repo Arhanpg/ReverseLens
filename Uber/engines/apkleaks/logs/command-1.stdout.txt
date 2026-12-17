@@ -1,0 +1,952 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 116242 (0%)
+INFO  - progress: 2014 of 116242 (1%)
+INFO  - progress: 4083 of 116242 (3%)
+INFO  - progress: 6350 of 116242 (5%)
+INFO  - progress: 8273 of 116242 (7%)
+INFO  - progress: 10573 of 116242 (9%)
+INFO  - progress: 12218 of 116242 (10%)
+INFO  - progress: 12218 of 116242 (10%)
+INFO  - progress: 12219 of 116242 (10%)
+INFO  - progress: 12244 of 116242 (10%)
+INFO  - progress: 12283 of 116242 (10%)
+INFO  - progress: 12305 of 116242 (10%)
+INFO  - progress: 12341 of 116242 (10%)
+INFO  - progress: 12381 of 116242 (10%)
+INFO  - progress: 12423 of 116242 (10%)
+INFO  - progress: 12461 of 116242 (10%)
+INFO  - progress: 12506 of 116242 (10%)
+INFO  - progress: 12546 of 116242 (10%)
+INFO  - progress: 12575 of 116242 (10%)
+INFO  - progress: 12610 of 116242 (10%)
+INFO  - progress: 12641 of 116242 (10%)
+INFO  - progress: 12680 of 116242 (10%)
+INFO  - progress: 12718 of 116242 (10%)
+INFO  - progress: 12750 of 116242 (10%)
+INFO  - progress: 12776 of 116242 (10%)
+INFO  - progress: 12801 of 116242 (11%)
+INFO  - progress: 12831 of 116242 (11%)
+INFO  - progress: 12859 of 116242 (11%)
+INFO  - progress: 12876 of 116242 (11%)
+INFO  - progress: 12914 of 116242 (11%)
+INFO  - progress: 12932 of 116242 (11%)
+INFO  - progress: 12964 of 116242 (11%)
+INFO  - progress: 13476 of 116242 (11%)
+INFO  - progress: 14106 of 116242 (12%)
+INFO  - progress: 14765 of 116242 (12%)
+INFO  - progress: 15395 of 116242 (13%)
+INFO  - progress: 15795 of 116242 (13%)
+INFO  - progress: 16120 of 116242 (13%)
+INFO  - progress: 16686 of 116242 (14%)
+INFO  - progress: 17128 of 116242 (14%)
+INFO  - progress: 17619 of 116242 (15%)
+INFO  - progress: 18063 of 116242 (15%)
+INFO  - progress: 18397 of 116242 (15%)
+INFO  - progress: 18857 of 116242 (16%)
+INFO  - progress: 19040 of 116242 (16%)
+INFO  - progress: 19226 of 116242 (16%)
+INFO  - progress: 19504 of 116242 (16%)
+INFO  - progress: 19769 of 116242 (17%)
+INFO  - progress: 20077 of 116242 (17%)
+INFO  - progress: 20166 of 116242 (17%)
+INFO  - progress: 20498 of 116242 (17%)
+INFO  - progress: 20718 of 116242 (17%)
+INFO  - progress: 20967 of 116242 (18%)
+INFO  - progress: 21200 of 116242 (18%)
+INFO  - progress: 21484 of 116242 (18%)
+INFO  - progress: 21887 of 116242 (18%)
+INFO  - progress: 22309 of 116242 (19%)
+INFO  - progress: 22625 of 116242 (19%)
+INFO  - progress: 22948 of 116242 (19%)
+INFO  - progress: 23111 of 116242 (19%)
+INFO  - progress: 23233 of 116242 (19%)
+INFO  - progress: 23462 of 116242 (20%)
+INFO  - progress: 23751 of 116242 (20%)
+INFO  - progress: 23977 of 116242 (20%)
+INFO  - progress: 24233 of 116242 (20%)
+INFO  - progress: 24411 of 116242 (21%)
+INFO  - progress: 24788 of 116242 (21%)
+INFO  - progress: 25033 of 116242 (21%)
+INFO  - progress: 25308 of 116242 (21%)
+INFO  - progress: 25598 of 116242 (22%)
+INFO  - progress: 25911 of 116242 (22%)
+INFO  - progress: 26062 of 116242 (22%)
+INFO  - progress: 26268 of 116242 (22%)
+INFO  - progress: 26666 of 116242 (22%)
+INFO  - progress: 26859 of 116242 (23%)
+INFO  - progress: 27124 of 116242 (23%)
+INFO  - progress: 27390 of 116242 (23%)
+INFO  - progress: 27584 of 116242 (23%)
+INFO  - progress: 27766 of 116242 (23%)
+INFO  - progress: 27993 of 116242 (24%)
+INFO  - progress: 28216 of 116242 (24%)
+INFO  - progress: 28447 of 116242 (24%)
+INFO  - progress: 28632 of 116242 (24%)
+INFO  - progress: 28791 of 116242 (24%)
+INFO  - progress: 29026 of 116242 (24%)
+INFO  - progress: 29208 of 116242 (25%)
+INFO  - progress: 29311 of 116242 (25%)
+INFO  - progress: 29463 of 116242 (25%)
+INFO  - progress: 29652 of 116242 (25%)
+INFO  - progress: 29802 of 116242 (25%)
+INFO  - progress: 29969 of 116242 (25%)
+INFO  - progress: 30122 of 116242 (25%)
+INFO  - progress: 30238 of 116242 (26%)
+INFO  - progress: 30422 of 116242 (26%)
+INFO  - progress: 30616 of 116242 (26%)
+INFO  - progress: 30776 of 116242 (26%)
+INFO  - progress: 31015 of 116242 (26%)
+INFO  - progress: 31185 of 116242 (26%)
+INFO  - progress: 31383 of 116242 (26%)
+INFO  - progress: 31639 of 116242 (27%)
+INFO  - progress: 31815 of 116242 (27%)
+INFO  - progress: 31920 of 116242 (27%)
+INFO  - progress: 32077 of 116242 (27%)
+INFO  - progress: 32427 of 116242 (27%)
+INFO  - progress: 32688 of 116242 (28%)
+INFO  - progress: 33108 of 116242 (28%)
+INFO  - progress: 33423 of 116242 (28%)
+INFO  - progress: 33830 of 116242 (29%)
+INFO  - progress: 34228 of 116242 (29%)
+INFO  - progress: 34513 of 116242 (29%)
+INFO  - progress: 34875 of 116242 (30%)
+INFO  - progress: 35202 of 116242 (30%)
+INFO  - progress: 35613 of 116242 (30%)
+INFO  - progress: 35914 of 116242 (30%)
+INFO  - progress: 36174 of 116242 (31%)
+INFO  - progress: 36520 of 116242 (31%)
+INFO  - progress: 36778 of 116242 (31%)
+INFO  - progress: 37113 of 116242 (31%)
+INFO  - progress: 37449 of 116242 (32%)
+INFO  - progress: 37683 of 116242 (32%)
+INFO  - progress: 38014 of 116242 (32%)
+INFO  - progress: 38363 of 116242 (33%)
+INFO  - progress: 38642 of 116242 (33%)
+INFO  - progress: 39010 of 116242 (33%)
+INFO  - progress: 39291 of 116242 (33%)
+INFO  - progress: 39626 of 116242 (34%)
+INFO  - progress: 39890 of 116242 (34%)
+INFO  - progress: 40169 of 116242 (34%)
+INFO  - progress: 40496 of 116242 (34%)
+INFO  - progress: 40759 of 116242 (35%)
+INFO  - progress: 40866 of 116242 (35%)
+INFO  - progress: 41077 of 116242 (35%)
+INFO  - progress: 41168 of 116242 (35%)
+INFO  - progress: 41275 of 116242 (35%)
+INFO  - progress: 41404 of 116242 (35%)
+INFO  - progress: 41592 of 116242 (35%)
+INFO  - progress: 41700 of 116242 (35%)
+INFO  - progress: 41928 of 116242 (36%)
+INFO  - progress: 42046 of 116242 (36%)
+INFO  - progress: 42195 of 116242 (36%)
+INFO  - progress: 42389 of 116242 (36%)
+INFO  - progress: 42526 of 116242 (36%)
+INFO  - progress: 42732 of 116242 (36%)
+INFO  - progress: 42864 of 116242 (36%)
+INFO  - progress: 43081 of 116242 (37%)
+INFO  - progress: 43128 of 116242 (37%)
+INFO  - progress: 43217 of 116242 (37%)
+INFO  - progress: 43378 of 116242 (37%)
+INFO  - progress: 43632 of 116242 (37%)
+INFO  - progress: 43820 of 116242 (37%)
+INFO  - progress: 43995 of 116242 (37%)
+INFO  - progress: 44093 of 116242 (37%)
+INFO  - progress: 44326 of 116242 (38%)
+INFO  - progress: 44603 of 116242 (38%)
+INFO  - progress: 44700 of 116242 (38%)
+INFO  - progress: 44765 of 116242 (38%)
+INFO  - progress: 44822 of 116242 (38%)
+INFO  - progress: 44998 of 116242 (38%)
+INFO  - progress: 45147 of 116242 (38%)
+INFO  - progress: 45382 of 116242 (39%)
+INFO  - progress: 45447 of 116242 (39%)
+INFO  - progress: 45496 of 116242 (39%)
+INFO  - progress: 45586 of 116242 (39%)
+INFO  - progress: 45680 of 116242 (39%)
+INFO  - progress: 45814 of 116242 (39%)
+INFO  - progress: 45884 of 116242 (39%)
+INFO  - progress: 46020 of 116242 (39%)
+INFO  - progress: 46190 of 116242 (39%)
+INFO  - progress: 46346 of 116242 (39%)
+INFO  - progress: 46409 of 116242 (39%)
+INFO  - progress: 46444 of 116242 (39%)
+INFO  - progress: 46476 of 116242 (39%)
+INFO  - progress: 46591 of 116242 (40%)
+INFO  - progress: 46698 of 116242 (40%)
+INFO  - progress: 46766 of 116242 (40%)
+INFO  - progress: 46818 of 116242 (40%)
+INFO  - progress: 46906 of 116242 (40%)
+INFO  - progress: 47008 of 116242 (40%)
+[94m
+** Scanning against 'com.ubercab'
+[0m[92m
+[Amazon_AWS_S3_Bucket]
+[0m- //s3.amazonaws.com/uber-regulatory-documents
+[92m
+[Authorization_Basic]
+[0m- basic =
+- basic constraint
+- basic constraints
+- basic constraints.
+- basic features
+- basic information
+- basic units
+[92m
+[Firebase]
+[0m- uberdevmobile-api.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyA5bzbbJg0TEAQWIYvQS_WNcwNXWrpr8o4
+- AIzaSyDTrhOpIqfYqP3x9DMdbm-_GL28KBuCOGY
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 89939265457-enilmfbsacgcj2b7qq3sc7jc51u5b3ge.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.4.0.1
+- 0.7.5.2
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.6.1
+- 1.9.4.1
+- 192.168.1.1
+- 2.5.8.1
+- 27.80.4.1
+- 27.80.5.1
+- 27.80.8.1
+- 4.1.1.4
+- 40.1.101.3
+- 8.8.8.8
+- 99.6.4.1
+- 99.6.5.1
+- 99.6.6.1
+- 99.6.7.1
+- 99.6.8.1
+- 99.6.9.1
+- 99.8.1.3
+- 99.8.1.4
+- 99.8.2.3
+- 99.8.2.4
+- 99.8.3.3
+- 99.8.3.4
+- 99.8.5.3
+- 99.8.5.4
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-alpha06
+- 1.0.0-alpha12
+- 1.1.0-beta11
+- 1.8.0-beta01
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- abi_version=1.201.0
+- abi_version=1.8.0
+- abi_version=2.2.0
+- c.cdn77.org
+- compiler_version=2.0.10
+- compiler_version=2.1.10
+- compiler_version=2.2.0
+- compiler_version=2.2.20
+- eastus2.azurestaticapps.net
+- googleid_client=1.1.0
+- groupId=com.google.j2objc
+- groupId=com.jakewharton.rx2
+- groupId=com.jakewharton.rxrelay2
+- integrity_client=1.4.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- metadata_version=1.4.1
+- r.cdn77.net
+- review_client=2.0.1
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=0.0.4
+- version=0.9.3
+- version=1.0.2
+- version=1.1.0
+- version=1.11.1
+- version=1.16.1
+- version=1.3.2
+- version=1.3.5
+- version=1.4.0
+- version=1.7.4
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.0.1
+- version=16.0.2
+- version=16.2.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.4.0
+- version=18.0.1
+- version=18.0.10
+- version=18.1.0
+- version=18.10.0
+- version=18.3.2
+- version=18.4.1
+- version=19.2.0
+- version=2.0.1
+- version=2.0.16
+- version=2.0.4
+- version=2.1.0
+- version=2.1.1
+- version=2.10.1
+- version=2.11.0
+- version=2.21.2
+- version=2.36.0
+- version=20.0.1
+- version=21.0.0
+- version=21.2.0
+- version=21.4.0
+- version=22.3.0
+- version=3.0.2
+- version=3.10.0
+- version=3.12.0
+- version=3.2.1
+- version=3.6.1
+- version=4.0.5
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- /.*
+- /.*/buy
+- /.*/food-delivery/.*/.*
+- /..
+- /..-..
+- /..-../
+- /..-../.*/food-delivery/.*/.*
+- /..-../accessibility-settings
+- /..-../accessibility-settings/
+- /..-../brand/.*
+- /..-../cart
+- /..-../category-feed/shop
+- /..-../city/.*
+- /..-../closest/.*
+- /..-../collection-page
+- /..-../collection-page/
+- /..-../deals
+- /..-../feed
+- /..-../feed/
+- /..-../feeds/.*
+- /..-../giftcard
+- /..-../giftcard/
+- /..-../gifts
+- /..-../gifts/
+- /..-../home_currency_pricing
+- /..-../home_currency_pricing/
+- /..-../lists
+- /..-../lists/
+- /..-../loyalty_points
+- /..-../loyalty_points/
+- /..-../membership
+- /..-../orders
+- /..-../orders/.*/detail
+- /..-../orders/.*/receipt
+- /..-../partnerships
+- /..-../search
+- /..-../search/
+- /..-../store/.*/.*
+- /..-../ubercash
+- /..-../ubercash/
+- /../
+- /../.*/food-delivery/.*/.*
+- /../..*/r/p/cities/taxi/.*
+- /../..*/ride
+- /../..*/ride/
+- /../../ride/intercity
+- /../../ride/rentals
+- /../brand/.*
+- /../cart
+- /../category-feed/shop
+- /../city/.*
+- /../closest/.*
+- /../collection-page
+- /../collection-page/
+- /../deals
+- /../feed
+- /../feed/
+- /../feeds/.*
+- /../lists
+- /../lists/
+- /../membership
+- /../orders
+- /../orders/.*/detail
+- /../orders/.*/receipt
+- /../orginvite
+- /../orginvite/
+- /../orginvite/rider
+- /../orginvite/rider/
+- /../partnerships
+- /../search
+- /../search/
+- /../store/.*/.*
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //{resource.service}/{resource.name}
+- /10000
+- /3p
+- /ListShelves
+- /accessibility-settings
+- /accessibility-settings/.*
+- /account
+- /action
+- /active/list
+- /add_funds/amazon_pay
+- /adyen3ds2
+- /aisle-feed/.*
+- /all/.*
+- /app-install
+- /apply
+- /assured_promise
+- /brand/.*
+- /cart
+- /cashback/amex_corp
+- /category-feed/.*
+- /category-feed/shop
+- /celebration
+- /checkout
+- /city/.*
+- /client_redirect/braintree-paypal-connect.com.ubercab/paypal
+- /client_redirect/braintree-venmo-connect.com.ubercab/venmo
+- /client_redirect/com.ubercab.payment.provider.callback/unified_onboarding
+- /closest/.*
+- /collection-page
+- /collection-page/
+- /communication
+- /communication/rider
+- /commute-hub
+- /confirm
+- /connect/courier-partnership
+- /connected-accounts
+- /courier-partnership
+- /create
+- /credit-card
+- /credit-card/.*
+- /currencydialog
+- /data/local/
+- /deals
+- /delegate
+- /detail
+- /dev/socket/qemud
+- /dev/urandom
+- /directed-dispatch/education-screen
+- /dismiss_on_trip_feed
+- /dummy/path/usl/redirect
+- /easy-entrance-vehicles
+- /edit
+- /entitlements/create
+- /fare-breakdown
+- /feed
+- /feed/
+- /feeds
+- /feeds/.*
+- /flow
+- /g/m/s
+- /giftcard
+- /giftcard/.*
+- /giftcard/redeem
+- /gifts
+- /gifts/.*
+- /gifts/detail
+- /gifts/redeem
+- /gifts/uber_one
+- /global/.*/r/cities/.*
+- /global/[^/]+/r/cities/.*
+- /go
+- /go/connect/courier-partnership
+- /go/family-guest-trip
+- /go/hotels
+- /go/hotels/.*
+- /go/join-delegate-profile
+- /go/looking
+- /go/onboard-delegate-profile
+- /go/rent
+- /go/rent/.*
+- /go/reserve
+- /go/senior-hub
+- /go/teen-tso
+- /go/travel
+- /go/travel/.*
+- /group-orders/.*
+- /group-ride/join
+- /groups
+- /gsu
+- /gsu/client
+- /guest/consent
+- /guest/trips
+- /guidelines
+- /hearing-settings
+- /height=
+- /helix
+- /holding-dispatch/how-it-works
+- /home-screen
+- /home_currency_pricing
+- /home_currency_pricing/management
+- /hook
+- /hook/v1/arrive-by
+- /hub
+- /hub-pool-ride
+- /info
+- /info_dialog
+- /info_modal
+- /insights
+- /invite
+- /invite/
+- /item-delivery
+- /link
+- /list
+- /lists
+- /lists/
+- /lists/.*
+- /login-redirect
+- /login/stage
+- /login/stage/.*/.*
+- /looking
+- /loyalty_points
+- /loyalty_points/.*
+- /loyalty_points/ubercash_conversion
+- /manage
+- /management
+- /member_detail
+- /membership
+- /membership/.*
+- /nearbyResults
+- /oauth
+- /oauth/v2/riders/authorize
+- /oauth/v2/universal/authorize
+- /open-mobile-app/any/none
+- /open-mobile-app/any/partner_onboarding
+- /open-mobile-app/rider/none
+- /open-mobile-app/rider/partner_onboarding
+- /orders
+- /orders/.*/detail
+- /orders/.*/receipt
+- /package-recovery
+- /pairing
+- /partnerauth
+- /partnerships
+- /partnerships/.*
+- /pass
+- /passkeys
+- /pickup-preferences
+- /preferences
+- /proc/cpuinfo
+- /proc/loadavg
+- /proc/self/maps
+- /proc/stat
+- /product/b/.*
+- /public/
+- /public/complete-profile
+- /public/concur-v4-otp
+- /public/find-my-org
+- /public/inapp-opt-in
+- /public/onboard-business-profile
+- /public/post-linking
+- /public/push-flagged-trips
+- /public/push-inapp-invite
+- /public/redeem-employee-invite
+- /public/redeem-inapp-invite
+- /public/u4b-web
+- /public/verify-organization
+- /purchase
+- /receive-package
+- /redeem
+- /redemption
+- /refer
+- /reserve
+- /ride
+- /ride/intercity
+- /ride/rentals
+- /ride/ride-type
+- /ride/schedule-a-ride
+- /rider
+- /rides
+- /rt/health
+- /s/r/ride-uber
+- /s/r/ride-uber/
+- /search
+- /search-suggestions
+- /search/
+- /security
+- /send-package
+- /senior-hub
+- /senior_guest_ride_request
+- /shifts
+- /smsshare
+- /srcb64=
+- /start-delivery
+- /storage
+- /store/.*/.*
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /sys/devices/system/cpu/possible
+- /sys/devices/system/cpu/present
+- /system/app/Superuser.apk
+- /system/lib/libc_malloc_debug_qemu.so
+- /system/xbin/su
+- /terms
+- /transaction_detail
+- /u4b-web
+- /uber_one
+- /ubercash
+- /ubercash/cashback/amex_corp
+- /ubercash/hub
+- /ubercash/transaction_detail
+- /ubercash_conversion
+- /ul/
+- /ul/air_home
+- /ul/bigsharedrides
+- /ul/delegate/invite
+- /ul/delegate/payment
+- /ul/delegate/profile
+- /ul/launch_payment_flow
+- /ul/pay
+- /ul/payment_add
+- /ul/plus
+- /ul/safety_qr_verify
+- /ul/scheduledrides
+- /ul/scheduledrides/confirm
+- /ul/scheduledrides/list
+- /ul/support_home
+- /unfulfilled_trip_modal
+- /universal
+- /upsell_full
+- /upsell_lite
+- /v1/messages/{message_id}
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=users/*}/operations
+- /v1/{resource=**}:getAcl
+- /v2/.*/buy
+- /v2/acls/{resource=**}:getAcl
+- /v2/save
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /verify
+- /wallet
+- /wayfinding/modal
+- /web
+- /width=
+- 0b3030ee-c103-44b8-9324-eb648dadfcc2/ticketing
+- 100/request
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7PADDING
+- AES/CTR/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Africa/Abidjan
+- America/New_York
+- AppID.txt
+- AppIDPassword.txt
+- BigEqualizer.json
+- Down/Right
+- Etc/GMT
+- Etc/UTC
+- MM/dd/yy
+- MM/dd/yyyy
+- Pop/Funk
+- Pseudo/0P22a82b9fQ1M
+- Pseudo/289611
+- RSA/ECB/OAEPWithSHA1AndMGF1Padding
+- RSA/ECB/PKCS1Padding
+- SM-A715F/DSM
+- Up/Left
+- account/changePassword
+- account/create
+- account/login
+- account/loginWithDeviceChange
+- account/logout
+- account/sendReset
+- bin/genybaseband
+- cart/loe
+- category-feed/shop
+- celebration-animation-lottie.json
+- confetti-gift-falling.json
+- confetti-promo.json
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- dd/MM/yy
+- dd/MM/yyyy
+- device/install
+- device/login
+- docscan_camera_init_animation.json
+- dots.json
+- dual_android_beta-40261CC3-E23A-4908-BE71-3E5783CEC643.json
+- dual_android_nightly-40261CC3-E23A-4908-BE71-3E5783CEC643.json
+- entitlements/update
+- face-id-intro.json
+- font/ttf
+- font/woff
+- font/woff2
+- forc/public/paymentInstruments/v1
+- forc/public/purchase/v1
+- forc/public/purchase/v2
+- forc/public/refund/self/details/v1
+- forc/public/refund/self/v1
+- forc/public/sva/purchase/v1
+- forc/public/sva/topup/v1
+- forc/public/tokenizedcards/v1
+- forc/public/topupInstruments/v2
+- form-validation/formset
+- form-validation/global
+- front_center.json
+- generate-sources-build.xml
+- generate-test-sources-build.xml
+- healthline_sdk_shared_pref.xml
+- http://commons.apache.org/dtds/validator_1_4_0.dtd
+- http://crbug.com/483041824 Replaced by onResult.
+- http://earth.google.com/kml/2.2
+- http://example.com/some/info?color=red
+- http://google.github.io/dagger/
+- http://jakarta.apache.org/commons/digester/dtds/digester-rules.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_0.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_0_1.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_1.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_1_3.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_2_0.dtd
+- http://jakarta.apache.org/commons/dtds/validator_1_3_0.dtd
+- http://m.uber.com/ul/
+- http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd
+- http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd
+- http://maven.apache.org/POM/4.0.0
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://schemas.android.com/tools&gt;
+- http://www.google.com/kml/ext/2.2
+- http://www.opengis.net/kml/2.2
+- http://www.oracle.com
+- http://www.slf4j.org/license.html
+- http://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf
+- http://www.w3.org/2001/XMLSchema-instance
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://accounts.google.com/{id}
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://b.stats.paypal.com/counter.cgi
+- https://bitbucket.org/b_c/jose4j/wiki/Home
+- https://c.paypal.com/r/v1/device/client-metadata
+- https://c.paypal.com/r/v1/device/mg
+- https://c.paypal.com/r/v1/device/mg-audit
+- https://c.sandbox.paypal.com/r/v1/device/client-metadata
+- https://c.sandbox.paypal.com/r/v1/device/mg-audit
+- https://cn-geo1.uber.com
+- https://cn-geo1.uber.com/,https://cn-dc1.geixahba.com/,https://cn-dc1.shaipeeg.net/,https://cn-dc1.oojoovae.org/,https://cn-dc1.ooshahwa.biz/,https://cn-dc1.naevooda.co/
+- https://cn-geo1.uber.com/image-proc/resize/rider-wayfinding/format=
+- https://cn-geo1.uber.com/static/mobile-content/airports/pin_ftux.png
+- https://cn-geo1.uber.com/static/mobile-content/commute-hub/account_tile_free_trial_uber_one.png
+- https://cn-geo1.uber.com/static/mobile-content/family/family_invitation_make_life_easier.png
+- https://cn-geo1.uber.com/static/mobile-content/family/tween/background_check_badge.png
+- https://cn-geo1.uber.com/static/mobile-content/financial_products/gifting/neutral_zone_gift_bg.png
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_3d_preview.jpg
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_3d_preview_dark.jpg
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_3d_preview_square.png
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_aerial_preview.jpg
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_aerial_preview_square.png
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_selection_gesture_ftux_lottie.json
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_standard_preview.jpg
+- https://cn-geo1.uber.com/static/mobile-content/mapdisplay/map_type_standard_preview_dark.jpg
+- https://cn-geo1.uber.com/static/mobile-content/u4b/delegate-profile/delegated_profile_value_props_header_image.png
+- https://cn-geo1.uber.com/static/mobile-content/u4b/employee-linking/check_email_screen_image.png
+- https://cn-geo1.uber.com/static/mobile-content/u4b/employee-linking/check_email_screen_image_v2.png
+- https://cn-geo1.uber.com/static/mobile-content/u4b/employee-linking/post_linking_header_image.png
+- https://cn-geo1.uber.com/static/mobile-content/u4b/employee-linking/profile_switch_in_progress.png
+- https://cn-geo1.uber.com/static/mobile-content/u4b/employee-linking/rider_business_trip_image.png
+- https://code.google.com/p/google-gson/
+- https://code.google.com/p/libphonenumber/
+- https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/uberX_priority.png
+- https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/v1.1/ExpressPool_v1.png
+- https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/v1.1/Transit_v3.png
+- https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/v1.1/UberX_Saver.png
+- https://d1a3f4spazzrp4.cloudfront.net/car-types/haloProductImages/v1.1/UberX_v1.png
+- https://devbuilds.uber.com/
+- https://github.com/EsotericSoftware/kryo
+- https://github.com/JakeWharton/ProcessPhoenix
+- https://github.com/JakeWharton/RxBinding
+- https://github.com/JakeWharton/RxRelay
+- https://github.com/JakeWharton/timber
+- https://github.com/ReactiveX/RxAndroid
+- https://github.com/ReactiveX/RxJava/
+- https://github.com/ReactiveX/RxJavaAsyncUtil
+- https://github.com/ThreeTen/threetenbp
+- https://github.com/TooTallNate/Java-WebSocket/
+- https://github.com/adjust/android_sdk
+- https://github.com/airbnb/lottie-android
+- https://github.com/andkulikov/Transitions-Everywhere
+- https://github.com/aosp-mirror/platform_bionic
+- https://github.com/aquynh/capstone
+- https://github.com/braintree/braintree_android
+- https://github.com/braintree/braintree_android_encryption
+- https://github.com/castorflex/SmoothProgressBar
+- https://github.com/chrisjenx/Calligraphy
+- https://github.com/cocoahero/android-geojson
+- https://github.com/facebook/device-year-class/
+- https://github.com/facebook/shimmer-android
+- https://github.com/gabrielittner/lazythreetenbp
+- https://github.com/google/auto/tree/master/value
+- https://github.com/grantland/android-autofittextview
+- https://github.com/ical4j/ical4j/
+- https://github.com/javax-inject/javax-inject
+- https://github.com/jedisct1/libsodium
+- https://github.com/jhy/jsoup/
+- https://github.com/nanopb/nanopb
+- https://github.com/nhachicha/SnappyDB
+- https://github.com/nickbutcher/plaid
+- https://github.com/opentracing/opentracing-java
+- https://github.com/paypal/PayPal-Android-SDK
+- https://github.com/rharter/auto-value-gson/
+- https://github.com/rharter/auto-value-parcel/
+- https://github.com/square/leakcanary
+- https://github.com/tdunning/t-digest
+- https://github.com/trello/RxLifecycle
+- https://github.com/zxing/zxing
+- https://googlemaps.github.io/android-maps-utils/
+- https://helix-go-webview.uber.com
+- https://jakewharton.github.io/butterknife/
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://m.uber.com
+- https://mbiz.uber.com
+- https://mobile-content.uber.com/emobility/mobile-presentation/ic/ub__ic_bike.png
+- https://mobile-content.uber.com/emobility/mobile-presentation/ic/ub__ic_moped.png
+- https://mobile-content.uber.com/emobility/mobile-presentation/ic/ub__ic_scooter.png
+- https://mobile-content.uber.com/launch-experience/ride.png
+- https://mobile-content.uber.com/launch-experience/ride.png\
+- https://myprivacy.uber.com
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://payments.uber.com/3ds-web-initialize
+- https://play.google.com/store
+- https://privacy.uber.com/viewasdeliveryperson
+- https://square.github.io/okhttp/
+- https://square.github.io/okio/
+- https://square.github.io/retrofit/
+- https://t.uber.com/metro-android
+- https://tb-static.uber.com/prod/base-assets/vectors/badge/safety_record_video.xml
+- https://tb-static.uber.com/prod/hcv-datastore/event/EVENT_CATEGORY_OTHERS.png
+- https://tb-static.uber.com/prod/hcv-datastore/event/haloProductImages/EVENT_CATEGORY_OTHERS.png
+- https://tb-static.uber.com/prod/hcv-datastore/event/haloProductImagesDarkMode/EVENT_CATEGORY_OTHERS.png
+- https://tc2.uber.com/style/auto/native?o=DEFAULT
+- https://tc2.uber.com/style/default/native?o=DEFAULT
+- https://travel.uber.com/go/travel/tour/intercity-travel
+- https://wallet.uber.com/spender
+- https://www.chromium.org/
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/monitoring
+- https://www.paypalobjects.com/rdaAssets/magnes/magnes_android_rac.json
+- https://www.paypalobjects.com/rdaAssets/magnes/magnes_android_rec.json
+- https://www.uber.com/legal/en/document/?name=general-terms-of-use
+- https://www.uber.com/legal/en/document/?name=privacy-notice
+- https://www.uber.com/legal/en/document/?name=uber-gift-cards-terms-of-use
+- https://www.uber.com/legal/en/document/?name=uber-money
+- https://xlb.uber.com
+- identity_verification_card_flip.json
+- loading_white.json
+- lookup/product
+- messages/123456
+- metadata/default.json
+- mobile/account/loginWithExternalToken
+- mpg/public/savedTokens/v1
+- okhttp3/internal/publicsuffix/PublicSuffixDatabase.list
+- presidio/core/parameters
+- privacy-sandbox/register-app-conversion
+- process-lite-sources-build.xml
+- projects/123
+- release://uber.beta
+- rg_uploader_verify.json
+- rt/eats/v1/bootstrap-eater
+- selfie_photo_quality_capturing.json
+- selfie_photo_quality_error.json
+- selfie_photo_quality_loading.json
+- selfie_photo_quality_static_ring.json
+- selfie_verification_capturing.json
+- selfie_verification_error.json
+- selfie_verification_loading.json
+- selfie_verification_static_ring.json
+- shelves/SHELF_ID/books
+- shelves/SHELF_ID/books/BOOK_ID
+- signal.json
+- ub__carbon_facecamera_success_check_anim.json
+- ub__csc_direction_pill.json
+- ub__csc_dotdotdot_4fps.json
+- ub__csc_white_frame.json
+- verifying.json
+- verifying_id.json
+- walking_signal.json
+- webview-animation.json
+- /.well-known/omid/omloader-v1.html#
+- http://tizen.org/system/model_name
+- https://assets.loginwithamazon.com/sdk/eu/login1.js
+- https://assets.loginwithamazon.com/sdk/na/login1.js
+- https://payment-providers.uber.com/payment_providers/amazon_pay/authorize
+[92m
+[Mailto]
+[0m- cdi-dev@eclipse.org
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Uber/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

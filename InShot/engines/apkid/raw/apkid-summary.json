@@ -1,0 +1,105 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk!classes.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "dexlib 1.x",
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk!classes2.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.BOARD check",
+          "SIM operator check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk!classes4.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/InShot/input/InShot.apk!classes5.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "SIM operator check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "obfuscator": [
+          "unreadable field names"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

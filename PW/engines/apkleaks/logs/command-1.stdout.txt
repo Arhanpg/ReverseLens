@@ -1,0 +1,1388 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 77606 (0%)
+INFO  - progress: 894 of 77606 (1%)
+INFO  - progress: 2654 of 77606 (3%)
+INFO  - progress: 4542 of 77606 (5%)
+INFO  - progress: 6994 of 77606 (9%)
+INFO  - progress: 9125 of 77606 (11%)
+INFO  - progress: 10625 of 77606 (13%)
+INFO  - progress: 10641 of 77606 (13%)
+INFO  - progress: 10664 of 77606 (13%)
+INFO  - progress: 10700 of 77606 (13%)
+INFO  - progress: 10763 of 77606 (13%)
+INFO  - progress: 10846 of 77606 (13%)
+INFO  - progress: 11129 of 77606 (14%)
+INFO  - progress: 12202 of 77606 (15%)
+INFO  - progress: 12769 of 77606 (16%)
+INFO  - progress: 13182 of 77606 (16%)
+INFO  - progress: 13555 of 77606 (17%)
+INFO  - progress: 13897 of 77606 (17%)
+INFO  - progress: 14376 of 77606 (18%)
+INFO  - progress: 14671 of 77606 (18%)
+INFO  - progress: 14793 of 77606 (19%)
+INFO  - progress: 14919 of 77606 (19%)
+INFO  - progress: 15053 of 77606 (19%)
+INFO  - progress: 15421 of 77606 (19%)
+INFO  - progress: 15676 of 77606 (20%)
+INFO  - progress: 15823 of 77606 (20%)
+INFO  - progress: 15929 of 77606 (20%)
+INFO  - progress: 16048 of 77606 (20%)
+INFO  - progress: 16216 of 77606 (20%)
+INFO  - progress: 16379 of 77606 (21%)
+INFO  - progress: 16494 of 77606 (21%)
+INFO  - progress: 16705 of 77606 (21%)
+INFO  - progress: 16927 of 77606 (21%)
+INFO  - progress: 17089 of 77606 (22%)
+INFO  - progress: 17177 of 77606 (22%)
+INFO  - progress: 17314 of 77606 (22%)
+INFO  - progress: 17455 of 77606 (22%)
+INFO  - progress: 17561 of 77606 (22%)
+INFO  - progress: 17721 of 77606 (22%)
+INFO  - progress: 17997 of 77606 (23%)
+INFO  - progress: 18190 of 77606 (23%)
+INFO  - progress: 18641 of 77606 (24%)
+INFO  - progress: 19140 of 77606 (24%)
+INFO  - progress: 19693 of 77606 (25%)
+INFO  - progress: 20436 of 77606 (26%)
+INFO  - progress: 20915 of 77606 (26%)
+INFO  - progress: 21458 of 77606 (27%)
+INFO  - progress: 22018 of 77606 (28%)
+INFO  - progress: 22361 of 77606 (28%)
+INFO  - progress: 22480 of 77606 (28%)
+INFO  - progress: 22899 of 77606 (29%)
+INFO  - progress: 23255 of 77606 (29%)
+INFO  - progress: 23587 of 77606 (30%)
+INFO  - progress: 24002 of 77606 (30%)
+INFO  - progress: 24363 of 77606 (31%)
+INFO  - progress: 24631 of 77606 (31%)
+INFO  - progress: 24806 of 77606 (31%)
+INFO  - progress: 25157 of 77606 (32%)
+INFO  - progress: 25408 of 77606 (32%)
+INFO  - progress: 25592 of 77606 (32%)
+INFO  - progress: 25930 of 77606 (33%)
+INFO  - progress: 26170 of 77606 (33%)
+INFO  - progress: 26470 of 77606 (34%)
+INFO  - progress: 26705 of 77606 (34%)
+INFO  - progress: 26842 of 77606 (34%)
+INFO  - progress: 27130 of 77606 (34%)
+INFO  - progress: 27273 of 77606 (35%)
+INFO  - progress: 27468 of 77606 (35%)
+INFO  - progress: 27655 of 77606 (35%)
+INFO  - progress: 27877 of 77606 (35%)
+INFO  - progress: 28029 of 77606 (36%)
+INFO  - progress: 28260 of 77606 (36%)
+INFO  - progress: 28416 of 77606 (36%)
+INFO  - progress: 28612 of 77606 (36%)
+INFO  - progress: 28734 of 77606 (37%)
+INFO  - progress: 28993 of 77606 (37%)
+INFO  - progress: 29104 of 77606 (37%)
+INFO  - progress: 29209 of 77606 (37%)
+INFO  - progress: 29340 of 77606 (37%)
+INFO  - progress: 29546 of 77606 (38%)
+INFO  - progress: 29674 of 77606 (38%)
+INFO  - progress: 29879 of 77606 (38%)
+INFO  - progress: 30193 of 77606 (38%)
+INFO  - progress: 30331 of 77606 (39%)
+INFO  - progress: 30488 of 77606 (39%)
+INFO  - progress: 30710 of 77606 (39%)
+INFO  - progress: 30865 of 77606 (39%)
+INFO  - progress: 31013 of 77606 (39%)
+INFO  - progress: 31313 of 77606 (40%)
+INFO  - progress: 31463 of 77606 (40%)
+INFO  - progress: 31585 of 77606 (40%)
+INFO  - progress: 31670 of 77606 (40%)
+INFO  - progress: 31789 of 77606 (40%)
+INFO  - progress: 31995 of 77606 (41%)
+INFO  - progress: 32192 of 77606 (41%)
+INFO  - progress: 32428 of 77606 (41%)
+INFO  - progress: 33239 of 77606 (42%)
+INFO  - progress: 34494 of 77606 (44%)
+INFO  - progress: 34677 of 77606 (44%)
+INFO  - progress: 34819 of 77606 (44%)
+INFO  - progress: 34918 of 77606 (44%)
+INFO  - progress: 35085 of 77606 (45%)
+INFO  - progress: 35329 of 77606 (45%)
+INFO  - progress: 35582 of 77606 (45%)
+INFO  - progress: 35900 of 77606 (46%)
+INFO  - progress: 36035 of 77606 (46%)
+INFO  - progress: 36216 of 77606 (46%)
+INFO  - progress: 36415 of 77606 (46%)
+INFO  - progress: 36660 of 77606 (47%)
+INFO  - progress: 36863 of 77606 (47%)
+INFO  - progress: 36876 of 77606 (47%)
+INFO  - progress: 37326 of 77606 (48%)
+INFO  - progress: 37931 of 77606 (48%)
+INFO  - progress: 38343 of 77606 (49%)
+INFO  - progress: 38641 of 77606 (49%)
+INFO  - progress: 38872 of 77606 (50%)
+INFO  - progress: 39103 of 77606 (50%)
+INFO  - progress: 39255 of 77606 (50%)
+INFO  - progress: 39538 of 77606 (50%)
+INFO  - progress: 39683 of 77606 (51%)
+INFO  - progress: 39877 of 77606 (51%)
+INFO  - progress: 40143 of 77606 (51%)
+INFO  - progress: 40305 of 77606 (51%)
+INFO  - progress: 40555 of 77606 (52%)
+INFO  - progress: 40773 of 77606 (52%)
+INFO  - progress: 40960 of 77606 (52%)
+INFO  - progress: 41121 of 77606 (52%)
+INFO  - progress: 41241 of 77606 (53%)
+INFO  - progress: 41306 of 77606 (53%)
+INFO  - progress: 41344 of 77606 (53%)
+INFO  - progress: 41408 of 77606 (53%)
+[94m
+** Scanning against 'xyz.penpencil.physicswala'
+[0m[92m
+[Artifactory_Password]
+[0m-  AP1gFs68QZyscUPZyPajJ5zG4zAJ0XxRPWQiesQdRPs
+[92m
+[Authorization_Basic]
+[0m- basic information
+- basic means
+- basic template
+- basic units
+[92m
+[Firebase]
+[0m- physics-wallah-65ada.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyD5TdhE2sgjaMPOtL4CWmy5MwhyrbwbkdM
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 252537344732-9cnc3mdg2julk7qe5fbt0k886e1p2pme.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.9.37.3
+- 1.3.6.1
+- 10.0.2.2
+- 120.0.0.0
+- 192.168.1.1
+- 2.0.6.1
+- 2.5.29.1
+- 2.5.29.3
+- 2.5.4.1
+- 2.5.4.3
+- 2.5.4.6
+- 3.6.21.2
+- 45.3.1.7
+- 45.4.3.2
+- 45.4.3.3
+- 49.1.1.1
+- 49.1.1.5
+- 8.8.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta02
+- 1.1.0-beta11
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=8.13.2
+- c.cdn77.org
+- eastus2.azurestaticapps.net
+- googleid_client=1.1.0
+- integrity_client=1.6.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.1.0
+- version=1.6.0
+- version=16.0.0
+- version=16.0.1
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.4.0
+- version=18.0.1
+- version=18.0.10
+- version=18.2.0
+- version=18.4.0
+- version=18.9.0
+- version=19.1.3
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=2.3.0
+- version=20.0.1
+- version=20.1.0
+- version=20.1.3
+- version=21.3.0
+- version=23.2.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ./0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //{resource.service}/{resource.name}
+- /1000
+- /10000
+- /AMS/Regular/Arrows.js
+- /AMS/Regular/BBBold.js
+- /AMS/Regular/BoxDrawing.js
+- /AMS/Regular/CombDiacritMarks.js
+- /AMS/Regular/Dingbats.js
+- /AMS/Regular/EnclosedAlphanum.js
+- /AMS/Regular/GeneralPunctuation.js
+- /AMS/Regular/GeometricShapes.js
+- /AMS/Regular/GreekAndCoptic.js
+- /AMS/Regular/Latin1Supplement.js
+- /AMS/Regular/LatinExtendedA.js
+- /AMS/Regular/LetterlikeSymbols.js
+- /AMS/Regular/MathOperators.js
+- /AMS/Regular/MiscMathSymbolsB.js
+- /AMS/Regular/MiscSymbols.js
+- /AMS/Regular/MiscTechnical.js
+- /AMS/Regular/PUA.js
+- /AMS/Regular/SpacingModLetters.js
+- /AMS/Regular/SuppMathOperators.js
+- /Any
+- /Arrows.js
+- /AsciiMath
+- /BasicLatin.js
+- /Catalog.json
+- /CombDiacritMarks.js
+- /CombDiactForSymbols.js
+- /CommonHTML
+- /Dingbats.js
+- /Fraktur/Bold/BasicLatin.js
+- /Fraktur/Bold/Other.js
+- /Fraktur/Bold/PUA.js
+- /Fraktur/Regular/BasicLatin.js
+- /Fraktur/Regular/Other.js
+- /Fraktur/Regular/PUA.js
+- /General/Bold/AlphaPresentForms.js
+- /General/Bold/Arrows.js
+- /General/Bold/BBBold.js
+- /General/Bold/BoldFraktur.js
+- /General/Bold/BoxDrawing.js
+- /General/Bold/CombDiacritMarks.js
+- /General/Bold/CombDiactForSymbols.js
+- /General/Bold/ControlPictures.js
+- /General/Bold/CurrencySymbols.js
+- /General/Bold/Cyrillic.js
+- /General/Bold/EnclosedAlphanum.js
+- /General/Bold/GeneralPunctuation.js
+- /General/Bold/GeometricShapes.js
+- /General/Bold/GreekAndCoptic.js
+- /General/Bold/GreekBold.js
+- /General/Bold/GreekSSBold.js
+- /General/Bold/IPAExtensions.js
+- /General/Bold/Latin1Supplement.js
+- /General/Bold/LatinExtendedA.js
+- /General/Bold/LatinExtendedAdditional.js
+- /General/Bold/LatinExtendedB.js
+- /General/Bold/LatinExtendedD.js
+- /General/Bold/LetterlikeSymbols.js
+- /General/Bold/MathBold.js
+- /General/Bold/MathOperators.js
+- /General/Bold/MathSSBold.js
+- /General/Bold/MiscMathSymbolsA.js
+- /General/Bold/MiscMathSymbolsB.js
+- /General/Bold/MiscSymbols.js
+- /General/Bold/MiscTechnical.js
+- /General/Bold/NumberForms.js
+- /General/Bold/PhoneticExtensions.js
+- /General/Bold/SpacingModLetters.js
+- /General/Bold/SuperAndSubscripts.js
+- /General/Bold/SuppMathOperators.js
+- /General/BoldItalic/AlphaPresentForms.js
+- /General/BoldItalic/BasicLatin.js
+- /General/BoldItalic/BoxDrawing.js
+- /General/BoldItalic/CombDiactForSymbols.js
+- /General/BoldItalic/ControlPictures.js
+- /General/BoldItalic/CurrencySymbols.js
+- /General/BoldItalic/Cyrillic.js
+- /General/BoldItalic/EnclosedAlphanum.js
+- /General/BoldItalic/GeneralPunctuation.js
+- /General/BoldItalic/GreekAndCoptic.js
+- /General/BoldItalic/GreekBoldItalic.js
+- /General/BoldItalic/GreekSSBoldItalic.js
+- /General/BoldItalic/IPAExtensions.js
+- /General/BoldItalic/Latin1Supplement.js
+- /General/BoldItalic/LatinExtendedA.js
+- /General/BoldItalic/LatinExtendedAdditional.js
+- /General/BoldItalic/LatinExtendedB.js
+- /General/BoldItalic/LetterlikeSymbols.js
+- /General/BoldItalic/MathBoldItalic.js
+- /General/BoldItalic/MathBoldScript.js
+- /General/BoldItalic/MathOperators.js
+- /General/BoldItalic/MathSSItalicBold.js
+- /General/BoldItalic/SpacingModLetters.js
+- /General/Italic/AlphaPresentForms.js
+- /General/Italic/BoxDrawing.js
+- /General/Italic/CombDiactForSymbols.js
+- /General/Italic/ControlPictures.js
+- /General/Italic/CurrencySymbols.js
+- /General/Italic/Cyrillic.js
+- /General/Italic/EnclosedAlphanum.js
+- /General/Italic/GeneralPunctuation.js
+- /General/Italic/GreekAndCoptic.js
+- /General/Italic/GreekItalic.js
+- /General/Italic/IPAExtensions.js
+- /General/Italic/Latin1Supplement.js
+- /General/Italic/LatinExtendedA.js
+- /General/Italic/LatinExtendedAdditional.js
+- /General/Italic/LatinExtendedB.js
+- /General/Italic/LetterlikeSymbols.js
+- /General/Italic/MathItalic.js
+- /General/Italic/MathOperators.js
+- /General/Italic/MathSSItalic.js
+- /General/Italic/MathScript.js
+- /General/Italic/SpacingModLetters.js
+- /General/Italic/ij.js
+- /General/Regular/AlphaPresentForms.js
+- /General/Regular/Arrows.js
+- /General/Regular/BBBold.js
+- /General/Regular/BlockElements.js
+- /General/Regular/BoldFraktur.js
+- /General/Regular/BoxDrawing.js
+- /General/Regular/CJK.js
+- /General/Regular/CombDiacritMarks.js
+- /General/Regular/CombDiactForSymbols.js
+- /General/Regular/ControlPictures.js
+- /General/Regular/CurrencySymbols.js
+- /General/Regular/Cyrillic.js
+- /General/Regular/Dingbats.js
+- /General/Regular/EnclosedAlphanum.js
+- /General/Regular/Fraktur.js
+- /General/Regular/GeneralPunctuation.js
+- /General/Regular/GeometricShapes.js
+- /General/Regular/GreekAndCoptic.js
+- /General/Regular/GreekBold.js
+- /General/Regular/GreekBoldItalic.js
+- /General/Regular/GreekItalic.js
+- /General/Regular/GreekSSBold.js
+- /General/Regular/GreekSSBoldItalic.js
+- /General/Regular/Hiragana.js
+- /General/Regular/IPAExtensions.js
+- /General/Regular/Latin1Supplement.js
+- /General/Regular/LatinExtendedA.js
+- /General/Regular/LatinExtendedAdditional.js
+- /General/Regular/LatinExtendedB.js
+- /General/Regular/LatinExtendedD.js
+- /General/Regular/LetterlikeSymbols.js
+- /General/Regular/MathBold.js
+- /General/Regular/MathBoldItalic.js
+- /General/Regular/MathBoldScript.js
+- /General/Regular/MathItalic.js
+- /General/Regular/MathOperators.js
+- /General/Regular/MathSS.js
+- /General/Regular/MathSSBold.js
+- /General/Regular/MathSSItalic.js
+- /General/Regular/MathSSItalicBold.js
+- /General/Regular/MathScript.js
+- /General/Regular/MathTT.js
+- /General/Regular/MiscMathSymbolsA.js
+- /General/Regular/MiscMathSymbolsB.js
+- /General/Regular/MiscSymbols.js
+- /General/Regular/MiscSymbolsAndArrows.js
+- /General/Regular/MiscTechnical.js
+- /General/Regular/NumberForms.js
+- /General/Regular/PhoneticExtensions.js
+- /General/Regular/SpacingModLetters.js
+- /General/Regular/Specials.js
+- /General/Regular/SuperAndSubscripts.js
+- /General/Regular/SuppMathOperators.js
+- /General/Regular/SupplementalArrowsA.js
+- /General/Regular/SupplementalArrowsB.js
+- /General/Regular/ij.js
+- /GeneralPunctuation.js
+- /GeometricShapes.js
+- /GreekAndCoptic.js
+- /HTML-CSS
+- /IntegralsD/Bold/All.js
+- /IntegralsD/Regular/All.js
+- /IntegralsSm/Bold/All.js
+- /IntegralsSm/Regular/All.js
+- /IntegralsUp/Bold/All.js
+- /IntegralsUp/Regular/All.js
+- /IntegralsUpD/Bold/All.js
+- /IntegralsUpD/Regular/All.js
+- /IntegralsUpSm/Bold/All.js
+- /IntegralsUpSm/Regular/All.js
+- /Latin1Supplement.js
+- /LetterlikeSymbols.js
+- /ListShelves
+- /Main/Bold/Arrows.js
+- /Main/Bold/BasicLatin.js
+- /Main/Bold/CombDiacritMarks.js
+- /Main/Bold/CombDiactForSymbols.js
+- /Main/Bold/GeneralPunctuation.js
+- /Main/Bold/GeometricShapes.js
+- /Main/Bold/GreekAndCoptic.js
+- /Main/Bold/Latin1Supplement.js
+- /Main/Bold/LatinExtendedA.js
+- /Main/Bold/LatinExtendedB.js
+- /Main/Bold/LetterlikeSymbols.js
+- /Main/Bold/MathOperators.js
+- /Main/Bold/MiscMathSymbolsA.js
+- /Main/Bold/MiscSymbols.js
+- /Main/Bold/MiscTechnical.js
+- /Main/Bold/SpacingModLetters.js
+- /Main/Bold/SuppMathOperators.js
+- /Main/Bold/SupplementalArrowsA.js
+- /Main/Italic/BasicLatin.js
+- /Main/Italic/CombDiacritMarks.js
+- /Main/Italic/GeneralPunctuation.js
+- /Main/Italic/GreekAndCoptic.js
+- /Main/Italic/Latin1Supplement.js
+- /Main/Italic/LatinExtendedA.js
+- /Main/Italic/LatinExtendedB.js
+- /Main/Italic/LetterlikeSymbols.js
+- /Main/Italic/MathOperators.js
+- /Main/Regular/BasicLatin.js
+- /Main/Regular/CombDiacritMarks.js
+- /Main/Regular/GeometricShapes.js
+- /Main/Regular/GreekAndCoptic.js
+- /Main/Regular/LatinExtendedA.js
+- /Main/Regular/LatinExtendedB.js
+- /Main/Regular/LetterlikeSymbols.js
+- /Main/Regular/MathOperators.js
+- /Main/Regular/MiscSymbols.js
+- /Main/Regular/SpacingModLetters.js
+- /Main/Regular/SuppMathOperators.js
+- /MathEvents.js
+- /MathML
+- /MathOperators.js
+- /MiscMathSymbolsA.js
+- /MiscMathSymbolsB.js
+- /MiscSymbolsAndArrows.js
+- /MiscTechnical.js
+- /NativeMML
+- /NonUnicode/Bold/All.js
+- /NonUnicode/Bold/PrivateUse.js
+- /NonUnicode/BoldItalic/All.js
+- /NonUnicode/BoldItalic/PrivateUse.js
+- /NonUnicode/Italic/All.js
+- /NonUnicode/Italic/PrivateUse.js
+- /NonUnicode/Regular/All.js
+- /NonUnicode/Regular/PrivateUse.js
+- /PhysicsWallah
+- /PlainSource
+- /PreviewHTML
+- /SVG
+- /SansSerif/Bold/BasicLatin.js
+- /SansSerif/Bold/CombDiacritMarks.js
+- /SansSerif/Bold/Other.js
+- /SansSerif/Italic/BasicLatin.js
+- /SansSerif/Italic/CombDiacritMarks.js
+- /SansSerif/Italic/Other.js
+- /SansSerif/Regular/BasicLatin.js
+- /SansSerif/Regular/CombDiacritMarks.js
+- /SansSerif/Regular/Other.js
+- /Script/Regular/BasicLatin.js
+- /Script/Regular/Other.js
+- /SizeFiveSym/Regular/All.js
+- /SizeFourSym/Regular/All.js
+- /SizeOneSym/Bold/All.js
+- /SizeOneSym/Regular/All.js
+- /SizeThreeSym/Regular/All.js
+- /SizeTwoSym/Regular/All.js
+- /SpacingModLetters.js
+- /SuppMathOperators.js
+- /SupplementalArrowsA.js
+- /SupplementalArrowsB.js
+- /TeX
+- /TeX/fontdata.js
+- /Typewriter/Regular/BasicLatin.js
+- /Typewriter/Regular/CombDiacritMarks.js
+- /Typewriter/Regular/Other.js
+- /Variants/Bold/All.js
+- /Variants/Regular/All.js
+- /W 
+- /WinIE6/Regular/AMS.js
+- /WinIE6/Regular/Bold.js
+- /a.js
+- /android_asset/
+- /annotation-xml.js
+- /assets/
+- /b.js
+- /batch-service/v1/batch-plans/{batchId}/offering-data?type=BATCH
+- /batch-service/v1/batches/purchased-batches
+- /batch-service/v1/carrer-passes/purchase-status
+- /batch-service/v1/carrer-passes/{careerPassId}/batches/{batchId}/explore
+- /batch-service/v1/carrer-passes/{careerPassId}/plans
+- /batch-service/v1/carrer-passes/{careerPassId}/study/batches
+- /batch-service/v1/offerings/{batchId}
+- /batch-service/v3/batch-subject-schedules/batch/{batchId}/schedule/{scheduleId}/secondary-schedule
+- /batch_poster.jpeg
+- /batches/mentorship-form?
+- /c.js
+- /career-pass?cohortId=
+- /client-emoji/emoji
+- /client-emoji/{scheduleId}
+- /cmdline
+- /crm/issues
+- /d.js
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /e.js
+- /expanded_image_screen
+- /extensions/a11y
+- /f.js
+- /fd/
+- /fontdata-extra.js
+- /fontdata.js
+- /fr.js
+- /g.js
+- /gcms-svc/public/pages/category-cohorts
+- /h.js
+- /html
+- /i.js
+- /info
+- /j.js
+- /k.js
+- /l.js
+- /live-class-assets/libs/agora/
+- /m.js
+- /maction.js
+- /menclose.js
+- /mglyph.js
+- /mmultiscripts.js
+- /mqtt
+- /ms.js
+- /mtable.js
+- /multiline.js
+- /n.js
+- /o.js
+- /opf.js
+- /p.js
+- /physicsWallahUpload/recording
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/stat
+- /pw-live-class/v1/file-upload/get-presigned-url
+- /pw-live-class/v1/room/{scheduleId}/whiteboard
+- /q.js
+- /r.js
+- /raw/
+- /s.js
+- /sahayak/v1/feedback
+- /sahayak/v1/goals
+- /sahayak/v1/learning-paths/filters
+- /sahayak/v1/learning-paths/{batchId}/free-sessions
+- /sahayak/v1/learning-paths/{batchId}/generate-learning-path
+- /sahayak/v1/learning-paths/{batchId}/generate-practice-path
+- /sahayak/v1/learning-paths/{batchId}/non-practice
+- /sahayak/v1/learning-paths/{pathId}/chapters
+- /sahayak/v1/learning-paths/{pathId}/delete
+- /sahayak/v1/learning-paths/{pathId}/rename
+- /sahayak/v1/learning-paths/{pathId}/update-status
+- /sahayak/v1/methods
+- /sahayak/v1/objectives
+- /sahayak/v1/subjects
+- /sahayak/v1/{subjectId}/chapters
+- /sbin/su
+- /scr.js
+- /socket.io
+- /sys/devices/system/cpu
+- /sys/devices/system/cpu/cpu0/cpufreq/cpu_temp
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /system/xbin/which
+- /systemType.properties
+- /t.js
+- /thirdPartyService/api/s3/media/get-signed-url
+- /topics/
+- /u.js
+- /user-experience/lecture/subtopic/timeline/list
+- /user-experience/simulated-live/signed-url
+- /users/v1/shopify-experiment
+- /v.js
+- /v1-index_bundle.jsa
+- /v1/amb/mapping/data
+- /v1/batches/schedule/{scheduleId}/subjectIds
+- /v1/batches/{batchId}/banners
+- /v1/batches/{batchId}/date-wise-schedule
+- /v1/batches/{batchId}/get-batch-subjects
+- /v1/batches/{batchId}/subject/{batchSubjectId}/schedule/{scheduleId}/join-class
+- /v1/batches/{batchId}/subject/{subjectId}/schedule/{scheduleId}/check-watch-limit
+- /v1/cohort/recent-cohorts
+- /v1/comments
+- /v1/comments/{commentId}/comment
+- /v1/comments/{commentId}/report-comment
+- /v1/comments/{newsId}
+- /v1/comments/{typeId}/comments
+- /v1/conversation/{conversationId}/chat
+- /v1/conversation/{conversationId}/chat/pinned-chat
+- /v1/conversation/{conversationId}/room-info
+- /v1/enquiry/public-enquiry-ticket
+- /v1/faq-category/{catId}/list
+- /v1/files/get-signed-cookie
+- /v1/messages/{message_id}
+- /v1/news
+- /v1/news/{newsId}
+- /v1/news/{newsId}/vote
+- /v1/notes/{noteId}
+- /v1/notes/{scheduleId}
+- /v1/organizations/preferences?prefs=CoinReferral,WalletBankTransfer,WalletCouponCardTransfer
+- /v1/programs/program-subjects
+- /v1/programs/recent-content
+- /v1/programs/{programId}/subjects/{subjectId}/chapters/{chapterId}/topics/topic-content
+- /v1/ratings
+- /v1/ratings/
+- /v1/ratings/{typeId}/my-ratings
+- /v1/search
+- /v1/student-acquisition/ambassador/commission-structure/{cohortId}/refer-and-earn
+- /v1/tests/{testId}
+- /v1/users/seen-my-issues
+- /v1/users/update-recent-cohort
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/videos/{videoId}/generate-zip
+- /v1/videos/{videoId}/license
+- /v1/web-preference/{organizationId}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=users/*}/operations
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/batches/filter-tags
+- /v2/batches/{batchId}/subject/{batchSubjectId}/contents
+- /v2/batches/{batchId}/subject/{batchSubjectId}/contents/search
+- /v2/chess-poll/upvote-poll
+- /v2/orders/order-invoice/{orderId}
+- /v2/orders/part-payment/summary
+- /v2/orders/{orderId}/order-detail
+- /v2/organizations/fetch-cities
+- /v2/poll/upvote-poll
+- /v2/poll/{entityId}/all-poll-details
+- /v2/programs/contents
+- /v2/programs/{programId}/subjects/{subjectId}/chapters
+- /v2/tests/{testId}/mapping/{testMappingId}/preview
+- /v2/tests/{testId}/start-test
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /v3/batches/my-batches
+- /v3/batches/{batchId}/details
+- /v3/batches/{batchId}/explore
+- /v3/order-management-service/coupons/create-personalised-coupon-mapping
+- /v3/order-management-service/orders/part-payment/experiment
+- /v3/otp-app
+- /v3/otp/verify
+- /v3/reels/users/creators/{creatorId}
+- /v3/reels/users/feed-posts
+- /v3/reels/users/feed-posts-stats/{feedpostId}
+- /v3/reels/users/feed-posts/creator/{creatorId}
+- /v3/reels/users/feed-posts/metadata
+- /v3/reels/users/feed-posts/reports/{feedpostId}
+- /v3/reels/users/feed-posts/saved
+- /v3/stats/save-stats
+- /v3/test-service/test-categories/real-test/login
+- /v3/test-service/tests/explore-event
+- /v3/test-service/tests/recent-tests
+- /v3/test-service/tests?testSource=LIBRARY
+- /v3/test-service/{batchId}/infinitePractice/sessions
+- /v3/users
+- /v3/users/private/{userId}/delete-account
+- /v3/uxncc-be/user/widget/homepage/listings
+- /v3/uxncc-be/user/widget/homepage/widget-filters
+- /v3/uxncc-be/user/widget/homepage?platform=android
+- /v3/uxncc-be/user/widget/pageTitles?platform=android
+- /v3/uxncc-be/user/widget/showLibrary
+- /v3/video-stats/fetch-stats
+- /v3/video-stats/recent-watch
+- /v3/vidyapeeth-lead-events
+- /v4/order-management-service/orders/part-payment/psp-info
+- /vpservice/api/offline-vertical/v1/cohort
+- /vpservice/general-api/webinar/v1
+- /w.js
+- /woff
+- /x.js
+- /y.js
+- /z.js
+- 1/2-1/2
+- 100/request
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- AMS/Regular
+- AS/400
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- Alphabets/Bold
+- Alphabets/BoldItalic
+- Alphabets/BoldItalic/Main.js
+- Alphabets/Italic
+- Alphabets/Regular
+- Alphabets/Regular/Main.js
+- America/New_York
+- AndroidManifest.xml
+- Arrows/Bold
+- Arrows/Regular
+- Asia/Kolkata
+- Atlantic/South_Georgia
+- Australia/Darwin
+- Caligraphic/Bold
+- Caligraphic/Regular
+- Catalog.json
+- DefaultTeXFont.xml
+- DoubleStruck/Bold
+- DoubleStruck/BoldItalic
+- DoubleStruck/Italic
+- DoubleStruck/Regular
+- FormulaSettings.xml
+- Fraktur/Bold
+- Fraktur/Regular
+- General/Bold
+- General/BoldItalic
+- General/Italic
+- General/Regular
+- General/Regular/Main.js
+- GlueSettings.xml
+- Greek/Bold
+- Greek/BoldItalic
+- Greek/Italic
+- Greek/Regular
+- HTML-CSS/handle-floats
+- IntegralsD/Regular
+- IntegralsSm/Regular
+- IntegralsUp/Regular
+- IntegralsUpD/Regular
+- IntegralsUpSm/Regular
+- LauncherVersion.txt
+- M/d/yy
+- META-INF/MANIFEST.MF
+- Main/Bold
+- Main/BoldItalic
+- Main/Italic
+- Main/Regular
+- Main/Regular/Main.js
+- Marks/Bold
+- Marks/BoldItalic
+- Marks/Italic
+- Marks/Regular
+- Math/BoldItalic
+- Math/Italic
+- MathML/content-mathml
+- MathML/mml3
+- Misc/Bold
+- Misc/BoldItalic
+- Misc/Italic
+- Misc/Regular
+- Monospace/Regular
+- NA/NA/NA
+- NonUnicode/Bold
+- NonUnicode/BoldItalic
+- NonUnicode/Italic
+- NonUnicode/Regular
+- Normal/Bold
+- Normal/BoldItalic
+- Normal/Italic
+- Normal/Regular
+- OS/400
+- Operators/Bold
+- Operators/Regular
+- Pop/Funk
+- Pseudo/68059
+- Pseudo/98478
+- Pseudo/animationControl
+- RSA/ECB/OAEPWithSHA-1AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/PKCS1Padding
+- SHA256withRSA/PSS
+- SHA512withRSA/PSS
+- SM-A715F/DSM
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/SSA
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- SansSerif/Bold
+- SansSerif/BoldItalic
+- SansSerif/Italic
+- SansSerif/Regular
+- Script/BoldItalic
+- Script/Italic
+- Script/Regular
+- Shapes/Bold
+- Shapes/BoldItalic
+- Shapes/Regular
+- Size1/Regular
+- Size2/Regular
+- Size3/Regular
+- Size4/Regular
+- Size5/Regular
+- Size6/Regular
+- Size7/Regular
+- SizeFiveSym/Regular
+- SizeFourSym/Bold
+- SizeFourSym/Regular
+- SizeOneSym/Bold
+- SizeOneSym/Regular
+- SizeThreeSym/Bold
+- SizeThreeSym/Regular
+- SizeTwoSym/Bold
+- SizeTwoSym/Regular
+- Symbols/Bold
+- Symbols/Regular
+- TeX/AMS-Regular.js
+- TeX/AMScd
+- TeX/AMSmath
+- TeX/AMSsymbols
+- TeX/HTML
+- TeX/action
+- TeX/autobold
+- TeX/autoload-all
+- TeX/bbox
+- TeX/begingroup
+- TeX/boldsymbol
+- TeX/cancel
+- TeX/color
+- TeX/enclose
+- TeX/extpfeil
+- TeX/fontdata-extra
+- TeX/mediawiki-texvc
+- TeX/mhchem
+- TeX/newcommand
+- TeX/noErrors
+- TeX/noUndefined
+- TeX/unicode
+- TeX/verb
+- TeXFormulaSettings.xml
+- TeXSymbols.xml
+- Typewriter/Regular
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- Variants/Bold
+- Variants/BoldItalic
+- Variants/Italic
+- Variants/Regular
+- WinChrome/Regular
+- WinIE6/Regular
+- api/rooms
+- asset_metadata.json
+- base.html
+- batch-service/v1/ui-components/
+- batch-service/v4/batches/my-batches
+- batch//info
+- breadcrumbs.json
+- bundle/variant-faq-details-by-id
+- centre_page/bav-booking-confirmation
+- centre_page/centre-img-desc
+- centre_page/centre-img-gallery
+- centre_page/centre-video
+- centre_page/centres-list
+- centre_page/centres-list/centre-details
+- centre_page/entry
+- centre_page/event-details
+- centre_page/event-entry
+- centre_page/search-bar-screen
+- chat/group/
+- class/all-classes
+- class/catchup/chapter-listing
+- class/catchup/entry
+- class/catchup/home
+- class/catchup/intro
+- class/catchup/lecture-listing
+- class/catchup/revision
+- class/chapter-listing
+- class/content-listing
+- class/content-search-screen
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- community/community-notification
+- community/create-community-poll
+- community/create-community-post
+- community/feed-channel-create
+- community/feed-channel-create/create-discussion-channel
+- community/feed-channel-create/create-feed-channel
+- community/no-view
+- community/poll-PAGE
+- community/post-PAGE
+- community/post-comment-page
+- community/teacher-profile-from-feed
+- community/update-channel-setting
+- community/user-profile-from-feed
+- config.json
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- contexts.json
+- cpufreq/cpuinfo_max_freq
+- crm/error-tags
+- dd/MM/yyyy
+- dexopt/baseline.prof
+- dpp/engine-graph
+- dpp/engine-graph/auto-submit
+- dpp/engine-graph/grid
+- dpp/engine-graph/landing
+- dpp/engine-graph/loading
+- dpp/engine-graph/quiz-mode-grid
+- dpp/engine-graph/quiz-mode-landing
+- dpp/engine-graph/rating
+- dpp/engine-graph/summary
+- dpp/result-graph
+- dpp/result-graph/ca-result
+- dpp/result-graph/result
+- dpp/result-graph/result-entry
+- dpp/solution-graph
+- dpp/solution-graph/solution-entry
+- dpp/solution-graph/solution-filters
+- dpp/solution-graph/solutions
+- engagement/rewards/config
+- engagement/rewards/my-rewards
+- engagement/rewards/v2/expired
+- engagement/rewards/v2/my-current-reward
+- engagement/tooltips
+- flutter_assets/NOTICES.Z
+- fragment_link/landing
+- fragment_link/webview
+- gcms-svc/service/trial-kit/grant
+- http://example.com/some/info?color=red
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/aapt
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.mathjax.org/
+- http://www.stixfonts.org/
+- http://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf
+- http://www.w3.org/1998/Math/MathML
+- http://www.w3.org/1999/xhtml
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/REC-html40/strict.dtd
+- http://www.w3.org/TR/SVG11/feature#
+- http://www.w3.org/TR/html4/frameset.dtd
+- http://www.w3.org/TR/html4/loose.dtd
+- http://www.w3.org/TR/html4/strict.dtd
+- http://www.w3.org/TR/xhtml1/DTD/xhtml1-frameset.dtd
+- http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd
+- http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+- http://www.w3.org/TR/xhtml11/DTD/xhtml-basic11.dtd
+- http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd
+- http://www.youtube.com/watch?v=
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://%sassets.juspay.in/hyper/bundles/app/in.juspay.hyperos/%s/v1-boot_loader.zip
+- https://%sassets.juspay.in/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://(?:www\\.)?pw\\.live/(?:pw-)?scholarship/[^\\s<>\
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://accounts.google.com/{id}
+- https://analytics-api.penpencil.co/core-analytics/universal/events/record
+- https://analytics-api.penpencil.co/core-analytics/universal/experiments/get-variant
+- https://analytics-api.penpencil.co/core-analytics/universal/experiments/record/
+- https://analytics-api.penpencil.co/core-analytics/universal/panic-mode/report-trigger/
+- https://analytics-api.penpencil.co/core-analytics/universal/utm/post-signup-record
+- https://analytics-api.penpencil.co/core-analytics/utm/pre-signup-record
+- https://android.pw.live
+- https://aomedia.org/emsg/ID3
+- https://api-ns1.juspay.in
+- https://api-ns3.juspay.in
+- https://api.cdnjs.com/libraries/mathjax?fields=version
+- https://api.otpless.com/
+- https://api.penpencil.co
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://assets.juspay.in
+- https://assets.juspay.in/hyper/bundles/acs/in.juspay.godel/1.4.9/v1-acs.zip
+- https://assets.juspay.in/hyper/bundles/android/release/in.juspay.upiintent/2.0.0/common/2.0.148/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.dotp/7.70.1/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.ec/3.33.5/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.flyer/2.5.2/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.godel/1.14.0/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.hyperpay/4.176.4-release-20260907.5/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.upiintent/7.70.1/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/tracker/2.2.9/v1-tracker.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.ec/common/1.1.73/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.godel/1.7.2/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/physics/android/release/manifest.json
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/physics/android/release/sdk_config.json
+- https://assets.juspay.in/hyper/bundles/release/in.juspay.godel/android/1.0rc2/common/1.0.1/v1-boot_loader.zip
+- https://assets.juspay.in/hyper/configs/in.juspay.merchants/physics/android/release/unified_config.json
+- https://assets.juspay.in/hyper/configs/physics/in.juspay.hyperpay/1.163.1/v1-configuration.zip
+- https://assets.juspay.in/hyper/configs/physics/in.juspay.hyperpay/1.163.1/v1-icons.zip
+- https://assets.juspay.in/hyper/configs/physics/in.juspay.hyperpay/1.163.1/v1-strings.zip
+- https://assets.juspay.in/hyper/images/common/ic_back_arrow.png
+- https://assets.juspay.in/juspay/hyper-os/in.juspay.hyperos/release/2.0rc1/2.12.15/v1-boot_loader.zip
+- https://assets.juspay.in/juspay/hyper-os/in.juspay.hyperos/release/2.0rc1/3.6.21/v1-boot_loader.zip
+- https://assets.juspay.in/juspay/payments/2.0/release/v1-config.zip
+- https://assets.juspay.in/juspay/payments/in.juspay.dotp/release/v1-config.zip
+- https://books.pw.live/
+- https://cdn.jsdelivr.net/
+- https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/contrib/auto-render.min.js
+- https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.css
+- https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.js
+- https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+- https://cdn.mathjax.org/mathjax/contrib
+- https://cdn.shopify.com/
+- https://connect.otpless.app/
+- https://console.firebase.google.com/project/
+- https://d2bps9p1kiy4ka.cloudfront.net/5b09189f7285894d9130ccd0/c0b623a3-418d-4272-a650-a43ff9a28e59.svg
+- https://d33ftqsb9ygkos.cloudfront.net
+- https://debug.logs.juspay.net/godel/analytics
+- https://developer.apple.com/streaming/emsg-id3
+- https://down.penpencil.co/
+- https://drive.google.com/uc?export=download&id=
+- https://drive\\.google\\.com/(?:file/d/|open\\?id=|uc\\?id=)(?<fileId>[^/&?]+)
+- https://erp.pw.live\
+- https://fonts.googleapis.com/css?family=
+- https://forms-fe.pw.live
+- https://forms-fe.pw.live/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://github.com/mathjax
+- https://google.com
+- https://help-centre.pw.live
+- https://help-centre.pw.live/mypurchase
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://link-books.pw.live/y2BH/ovm7ba8o
+- https://logs.juspay.in/godel/analytics
+- https://meet.pw.live/zoom
+- https://models.betterpw.live/solenoid.glb\
+- https://netsafe\\.hdfcbank\\.com/ACSWeb/authJsp/authImprovedHopsTxnPage\\.jsp.*
+- https://olamoney.com
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://panic.penpencil.co/
+- https://payment-mf.pw.live/cash
+- https://payments.%sjuspay.io/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://payments.juspay.in
+- https://payments.sandbox.juspay.in
+- https://play.google.com/store
+- https://polyfill.io/v3/polyfill.min.js?features=es6
+- https://public.releases.juspay.in
+- https://public.releases.juspay.in/wapi
+- https://pw-api-gate.penpencil.co/
+- https://pw-batches-mfe.pw.live
+- https://pw-batches-mfe.pw.live/batches
+- https://pw-test-series.pw.live/authenticate
+- https://pw.live
+- https://pw.live/classroom/canvas-view/
+- https://pw.live/classroom/canvas-view/{SID}?mode=ldm
+- https://pw.otpless.com/v5/auth/index.html
+- https://sandbox.assets.juspay.in
+- https://sandbox.assets.juspay.in/godel/analytics
+- https://sandbox.juspay.in
+- https://sandbox\\.juspay\\.in/v2/pay/start/.*
+- https://securegw\\.paytm\\.in/instaproxy/direct/payment/payonbank/v2.*
+- https://securegw\\.paytm\\.in/instaproxy/directbank/.*
+- https://securegw\\.paytm\\.in/theia/v1/directBankCardPayment.*
+- https://securegw\\.paytm\\.in/theia/v1/transactionStatus.*
+- https://shop.pw.live/pages/authenticate
+- https://shop.pw.live/pages/authenticate/
+- https://socket-prod.penpencil.co/v1
+- https://spd.pw.live/authenticate
+- https://stage-pi-lens.pw.live
+- https://static.pw.live/study-mf/assets/svg/notes-android-1764087133.svg
+- https://static.pw.live/study-mf/assets/svg/notes-badge-android-1764131947.svg
+- https://static.pw.live/study-mf/assets/svg/play-icon-new-1767785576.svg
+- https://store-batch-books.pw.live/
+- https://store-svc.pw.live
+- https://store.pw.live/
+- https://store.pw.live/authenticate
+- https://teacher.physicswallah.live/classroom
+- https://unleash-edge-prod.penpencil.co/api/frontend
+- https://www.example.com/
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/monitoring
+- https://www.pw.live
+- https://www.pw.live/
+- https://www.pw.live/?type=
+- https://www.pw.live/batches-new
+- https://www.pw.live/nsat
+- https://www.reload.in/recharge/
+- https://www.youtube.com/embed/
+- https://www.youtube.com/iframe_api
+- https://zoom.pw.live/zoom
+- infinite-practice/engine-graph/grid
+- infinite-practice/landing-page
+- infinite-practice/loading-page
+- input/TeX
+- java/lang/
+- java/util/
+- java/util/function/
+- jax/mml
+- k8_timeless/experience
+- k8_timeless/pitara
+- k8_timeless/result
+- k8_timeless/result/feedback
+- k8_timeless/subjects
+- k8_timeless/subjects/chapters
+- k8_timeless/subjects/chapters/topics
+- local_testing_config.xml
+- main-drawer/moderator-batch-doubt
+- main-drawer/moderator-batch-feed
+- main-drawer/moderator-profile
+- main-drawer/no-view-main
+- main-drawer/student-doubt
+- main-drawer/student-profile
+- main-drawer/student-teacher-feed
+- main-drawer/teacher-doubt
+- main-drawer/teacher-feed
+- main-drawer/teacher-profile
+- manifest.json
+- mark/reset
+- math/asciimath
+- math/tex
+- mathjax/mathjax
+- mba/gmat
+- messages/123456
+- order/bundle-purchased-status
+- order/check-purchased-status
+- org/apache/commons/codec/language/bm/
+- org/apache/commons/codec/language/dmrules.txt
+- org/scilab/forge/jlatexmath/
+- org/threeten/bp/TZDB.dat
+- ott/v1/ott/category/arrangement
+- ott/v1/ott/category/search
+- ott/v1/ott/category/selection
+- ott/v1/ott/onboarding/chapters
+- ott/v1/ott/onboarding/recommendations
+- ott/v1/ott/onboarding/template
+- ott/v1/ott/save-later
+- ott/v1/ott/save-later/count
+- ott/v1/ott/search
+- ott/v1/ott/teachers/follow/status
+- ott/v1/ott/video/paywall/quota
+- ott/v1/ott/video/recent-watch
+- ott/v1/ott/welcome-message
+- ott/v1/ott/welcome-message/dismiss
+- ott/v1/ott/widget
+- privacy-sandbox/register-app-conversion
+- profile/4096
+- profile/8192
+- projects/123
+- push.json
+- pw-live-class/v1/agora/get-token
+- pw://pw.live/sarthi_plan
+- referEarn/contact
+- referEarn/trans
+- replay.json
+- sahayak/generate_path
+- sahayak/home
+- sahayak/home/learning_goal
+- sahayak/home/practice_goal
+- sahayak/learning_path
+- sahayak/onboarding
+- sahayak/reward
+- sahayak/selection/chapter
+- sahayak/selection/method
+- sahayak/selection/mode
+- sahayak/selection/objective
+- sahayak/selection/subject
+- sahayak/selection/wait
+- sdk_config.json
+- sentry-external-modules.txt
+- shelves/SHELF_ID/books
+- shelves/SHELF_ID/books/BOOK_ID
+- string/update_chrome_toast
+- student-engagement-core/private/v1/gamification/user/config
+- study-page/detail
+- study-page/detail/content
+- study-page/detail/topics
+- study-page/detail/weekly-schedule
+- subjective-test/detail
+- subjective-test/detail/question
+- test-series/booklet-pdf-screen
+- test-series/free-test-listing
+- test-series/free-test-series-listing
+- test-series/landing-screen
+- test-series/module-details-screen
+- test-series/my-attempts
+- test-series/optional-subject-details-screen
+- test-series/pass-detail-screen
+- test-series/post-purchase-my-tests
+- test-series/post-purchase-notifications
+- test-series/rts-registration-webview
+- test-series/teacher-details-screen
+- test-series/test-filtration-screen
+- test/description
+- test/engine-graph
+- test/engine-graph/auto-submit
+- test/engine-graph/grid
+- test/engine-graph/landing
+- test/engine-graph/rating
+- test/engine-graph/summary
+- test/instruction-graph
+- test/instruction-graph/loading
+- test/instruction-graph/rating
+- test/instruction-graph/test-instructions
+- test/instruction-graph/test-instructions-entry
+- test/my-passes-test
+- test/my-test
+- test/pass-comparison
+- test/payment-failed
+- test/payment-successful
+- test/purchase-graph
+- test/purchase-graph/edit-home-delivery
+- test/purchase-graph/home-delivery
+- test/purchase-graph/offline-delivery
+- test/purchase-graph/order-summary
+- test/purchase-graph/purchase-entry
+- test/result-graph
+- test/result-graph/ca_result
+- test/result-graph/detail-analysis
+- test/result-graph/result
+- test/result-graph/result-entry
+- test/result-graph/solution-entry
+- test/search-test
+- test/solution-graph
+- test/solution-graph/solution-filters
+- test/solution-graph/solutions
+- test/study-material
+- test/test-listing
+- tex2jax.js
+- thread-dump.txt
+- trace.json
+- transaction.json
+- v1/chat-policy
+- v1/chat-policy/acknowledge
+- v1/chat-policy/user/acknowledgement-status
+- v1/cohort/location-config
+- v1/doubts/addSameDoubt
+- v1/doubts/copilot/unread-doubts-count
+- v1/enquiry/public-enquiry-ticket
+- v1/organizations/preferences
+- v1/pathshala/request
+- v1/ratings
+- v1/ratings/my-ratings-by-ids
+- v1/ratings/rating-tags
+- v1/user-experience/user-block-status
+- v1/users
+- v1/users/chat-block-policy-content
+- v1/users/chat-block-policy-update
+- v1/users/get-user-details-list
+- v1/videos/get-otp
+- v1/videos/playback/refresh/encrypted
+- v1/videos/playback/start/encrypted
+- v1/videos/video-url-details
+- v2/orders/donation
+- v2/poll/join-quiz
+- v2/poll/leave-quiz
+- v3/batch-service/batches
+- v3/batch-service/batches/expired
+- v3/batches/search
+- v3/batches/trending
+- v3/pathshala/cities
+- v3/pathshala/cities/search
+- v3/pathshala/get-nearby-centers
+- v3/reels/users/feed-posts/study
+- v3/saarthi/chat-session/update-status/all-resolved
+- v3/test-service/test-categories/my-test-categories
+- v3/test-service/tests
+- v3/test-service/tests/filters
+- v3/test-service/tests/filters?isSubjective=false&isPurchased=false&testSource=LIBRARY
+- v3/test-service/tests/recent-tests
+- v3/users/private/check-account-deletion
+- v3/uxncc-be/user/widget/widgetFilters?platform=android
+- v4/session/authenticate
+- v4/session/create
+- v4/session/refresh
+- vidhyapeeth/attempt-test/confirm-test
+- vidhyapeeth/attempt-test/live
+- vidhyapeeth/attempt-test/select-exam
+- vidhyapeeth/iSatLanding
+- vidhyapeeth/iSatRegistration
+- vidhyapeeth/isat
+- vidhyapeeth/isat/entry
+- vidhyapeeth/isatBookingConfirmation
+- vidhyapeeth/isatCOE
+- vidhyapeeth/isatCategoryList
+- vidhyapeeth/isatRegistrationScreenLevelTwo
+- vidhyapeeth/isatResult
+- vidhyapeeth/isatSuccessfullScreen
+- vidhyapeeth/isatSyllabusScreen
+- vidhyapeeth/isatTermsAndCondition
+- vidhyapeeth/isatVideo
+- vidhyapeeth/isatfaq
+- vidhyapeeth/registration-levelTwo/mode-selection
+- vidhyapeeth/registration-levelTwo/select-exam
+- view-hierarchy.json
+- vpservice/general-api/offline-vertical/v1/sections
+- vpservice/general-api/offline-vertical/v1/support
+- vpservice/general-api/offline-vertical/v1/webinar-config
+- vpservice/general-api/v1/pathshala/ip-geolocation
+- workflows/erp/tickets
+- wss://central-socket.penpencil.co/central-socket/ws
+- wss://emqx.penpencil.net/mqtt
+- wss://live-class.penpencil.co/pw-live-class/ws
+- wss://search.penpencil.co/ws
+- /hG
+- DefaultTeXFont.xml
+- PredefinedTeXFormulas.xml
+- TeXSymbols.xml
+- tex2jax.js
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/PW/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

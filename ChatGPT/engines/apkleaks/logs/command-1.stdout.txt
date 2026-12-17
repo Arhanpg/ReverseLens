@@ -1,0 +1,569 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 64331 (0%)
+INFO  - progress: 3138 of 64331 (4%)
+INFO  - progress: 5121 of 64331 (7%)
+INFO  - progress: 5126 of 64331 (7%)
+INFO  - progress: 5172 of 64331 (8%)
+INFO  - progress: 5261 of 64331 (8%)
+INFO  - progress: 5343 of 64331 (8%)
+INFO  - progress: 5674 of 64331 (8%)
+INFO  - progress: 6718 of 64331 (10%)
+INFO  - progress: 7963 of 64331 (12%)
+INFO  - progress: 8959 of 64331 (13%)
+INFO  - progress: 9349 of 64331 (14%)
+INFO  - progress: 9675 of 64331 (15%)
+INFO  - progress: 9990 of 64331 (15%)
+INFO  - progress: 10280 of 64331 (15%)
+INFO  - progress: 10781 of 64331 (16%)
+INFO  - progress: 11021 of 64331 (17%)
+INFO  - progress: 11381 of 64331 (17%)
+INFO  - progress: 11541 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 11558 of 64331 (17%)
+INFO  - progress: 12392 of 64331 (19%)
+INFO  - progress: 12732 of 64331 (19%)
+INFO  - progress: 13226 of 64331 (20%)
+INFO  - progress: 13363 of 64331 (20%)
+INFO  - progress: 13713 of 64331 (21%)
+INFO  - progress: 13853 of 64331 (21%)
+INFO  - progress: 13996 of 64331 (21%)
+INFO  - progress: 14419 of 64331 (22%)
+INFO  - progress: 14505 of 64331 (22%)
+INFO  - progress: 14756 of 64331 (22%)
+INFO  - progress: 14857 of 64331 (23%)
+INFO  - progress: 15007 of 64331 (23%)
+INFO  - progress: 15157 of 64331 (23%)
+INFO  - progress: 15317 of 64331 (23%)
+INFO  - progress: 15439 of 64331 (23%)
+INFO  - progress: 15680 of 64331 (24%)
+INFO  - progress: 15813 of 64331 (24%)
+INFO  - progress: 16009 of 64331 (24%)
+INFO  - progress: 16186 of 64331 (25%)
+INFO  - progress: 16306 of 64331 (25%)
+INFO  - progress: 16443 of 64331 (25%)
+INFO  - progress: 16606 of 64331 (25%)
+INFO  - progress: 16726 of 64331 (25%)
+INFO  - progress: 16914 of 64331 (26%)
+INFO  - progress: 17002 of 64331 (26%)
+INFO  - progress: 17098 of 64331 (26%)
+INFO  - progress: 17193 of 64331 (26%)
+INFO  - progress: 17422 of 64331 (27%)
+INFO  - progress: 17516 of 64331 (27%)
+INFO  - progress: 17614 of 64331 (27%)
+INFO  - progress: 17857 of 64331 (27%)
+INFO  - progress: 17884 of 64331 (27%)
+INFO  - progress: 17965 of 64331 (27%)
+INFO  - progress: 18137 of 64331 (28%)
+INFO  - progress: 18380 of 64331 (28%)
+INFO  - progress: 18540 of 64331 (28%)
+INFO  - progress: 18617 of 64331 (28%)
+INFO  - progress: 18971 of 64331 (29%)
+INFO  - progress: 19278 of 64331 (29%)
+INFO  - progress: 19550 of 64331 (30%)
+INFO  - progress: 19721 of 64331 (30%)
+INFO  - progress: 19797 of 64331 (30%)
+INFO  - progress: 19879 of 64331 (30%)
+INFO  - progress: 19923 of 64331 (30%)
+INFO  - progress: 19968 of 64331 (31%)
+INFO  - progress: 20015 of 64331 (31%)
+INFO  - progress: 20055 of 64331 (31%)
+INFO  - progress: 20094 of 64331 (31%)
+INFO  - progress: 20117 of 64331 (31%)
+INFO  - progress: 20144 of 64331 (31%)
+INFO  - progress: 20151 of 64331 (31%)
+                                                             
+ERROR - finished with errors, count: 69
+[94m
+** Scanning against 'com.openai.chatgpt'
+[0m[92m
+[Authorization_Basic]
+[0m- basic Voice.
+- basic constraint
+- basic constraints
+- basic constraints.
+- basic information
+- basic model.
+[92m
+[Facebook_Secret_Key]
+[0m- fb.orbitfit","sha256":"62561ca890f2cc0ce832d804de15684a
+[92m
+[GitHub]
+[0m- github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-container","artifactVersion":"1.11.1","name":"Media3 Container module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-database","artifactVersion":"1.11.1","name":"Media3 database module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-datasource","artifactVersion":"1.11.1","name":"Media3 DataSource module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-datasource-okhttp","artifactVersion":"1.11.1","name":"Media3 OkHttp DataSource module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-decoder","artifactVersion":"1.11.1","name":"Media3 decoder module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-effect","artifactVersion":"1.11.1","name":"Media3 Effect module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-exoplayer","artifactVersion":"1.11.1","name":"Media3 ExoPlayer module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-extractor","artifactVersion":"1.11.1","name":"Media3 Extractor module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-muxer","artifactVersion":"1.11.1","name":"Media3 Muxer module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-transformer","artifactVersion":"1.11.1","name":"Media3 Transformer module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.media3:media3-ui","artifactVersion":"1.11.1","name":"Media3 UI module","description":"","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/androidx/media.git","url":"https://github.com/androidx/media"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.metrics:metrics-performance","artifactVersion":"1.0.0","name":"Metrics","description":"Library for tracking and reporting various runtime metrics for applications","website":"https://developer.android.com/jetpack/androidx/releases/metrics#1.0.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation3:navigation3-runtime","artifactVersion":"1.2.1","name":"Androidx Navigation 3 Runtime","description":"Provides the building blocks for a Compose first Navigation solution that easily supports extensions.","website":"https://developer.android.com/jetpack/androidx/releases/navigation3#1.2.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation3:navigation3-ui","artifactVersion":"1.2.1","name":"Androidx Navigation 3 UI","description":"Provides a Navigation3 display that uses the building blocks from runtime to create a higher level solution.","website":"https://developer.android.com/jetpack/androidx/releases/navigation3#1.2.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation:navigation-common","artifactVersion":"2.9.7","name":"Navigation Common","description":"Android Navigation-Common","website":"https://developer.android.com/jetpack/androidx/releases/navigation#2.9.7","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation:navigation-compose","artifactVersion":"2.9.7","name":"Compose Navigation","description":"Compose integration with Navigation","website":"https://developer.android.com/jetpack/androidx/releases/navigation#2.9.7","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation:navigation-fragment","artifactVersion":"2.9.7","name":"Navigation Fragment","description":"Android Navigation-Fragment","website":"https://developer.android.com/jetpack/androidx/releases/navigation#2.9.7","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigation:navigation-runtime","artifactVersion":"2.9.7","name":"Navigation Runtime","description":"Android Navigation-Runtime","website":"https://developer.android.com/jetpack/androidx/releases/navigation#2.9.7","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigationevent:navigationevent","artifactVersion":"1.2.0","name":"Navigation Event","description":"Provides APIs to easily intercept platform navigation events, including swipes and clicks, to provide a consistent API surface for handling these events.","website":"https://developer.android.com/jetpack/androidx/releases/navigationevent#1.2.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.navigationevent:navigationevent-compose","artifactVersion":"1.2.0","name":"NavigationEvent Compose","description":"Compose integration with NavigationEvent","website":"https://developer.android.com/jetpack/androidx/releases/navigationevent#1.2.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.paging:paging-common","artifactVersion":"3.5.3","name":"Paging-Common","description":"Android Paging-Common","website":"https://developer.android.com/jetpack/androidx/releases/paging#3.5.3","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.paging:paging-compose","artifactVersion":"3.5.3","name":"Paging-Compose","description":"Compose integration with Paging","website":"https://developer.android.com/jetpack/androidx/releases/paging#3.5.3","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.palette:palette","artifactVersion":"1.1.0","name":"Palette","description":"Android Support Palette","website":"https://developer.android.com/jetpack/androidx/releases/palette#1.1.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.print:print","artifactVersion":"1.0.0","name":"Support Print","description":"The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.","website":"http://developer.android.com/tools/extras/support-library.html","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"http://source.android.com"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.profileinstaller:profileinstaller","artifactVersion":"1.4.1","name":"Profile Installer","description":"Allows libraries to prepopulate ahead of time compilation traces to be read by ART","website":"https://developer.android.com/jetpack/androidx/releases/profileinstaller#1.4.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.recyclerview:recyclerview","artifactVersion":"1.4.0","name":"RecyclerView","description":"Android Support RecyclerView","website":"https://developer.android.com/jetpack/androidx/releases/recyclerview#1.4.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.resourceinspection:resourceinspection-annotation","artifactVersion":"1.0.1","name":"Android Resource Inspection - Annotations","description":"Annotation processors for Android resource and layout inspection","website":"https://developer.android.com/jetpack/androidx/releases/resourceinspection#1.0.1","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.room:room-common","artifactVersion":"2.7.0","name":"Room-Common","description":"Android Room-Common","website":"https://developer.android.com/jetpack/androidx/releases/room#2.7.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.room:room-runtime","artifactVersion":"2.7.0","name":"Room-Runtime","description":"Android Room-Runtime","website":"https://developer.android.com/jetpack/androidx/releases/room#2.7.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.savedstate:savedstate","artifactVersion":"1.5.0","name":"Saved State","description":"Android Lifecycle Saved State","website":"https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.savedstate:savedstate-compose","artifactVersion":"1.5.0","name":"Saved State Compose","description":"Compose integration with Saved State","website":"https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.savedstate:savedstate-ktx","artifactVersion":"1.5.0","name":"SavedState Kotlin Extensions","description":"Kotlin extensions for 'savedstate' artifact","website":"https://developer.android.com/jetpack/androidx/releases/savedstate#1.5.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.slidingpanelayout:slidingpanelayout","artifactVersion":"1.2.0","name":"Support Sliding Pane Layout","description":"SlidingPaneLayout offers a responsive, two pane layout that automatically switches between overlapping panes on smaller devices to a side by side view on larger devices.","website":"https://developer.android.com/jetpack/androidx/releases/slidingpanelayout#1.2.0","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.sqlite:sqlite","artifactVersion":"2.7.1","name":"SQLite","description":"SQLite API","website":"https://developer.android.com/jetpack/androidx/releases/sqlite#2.7.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.sqlite:sqlite-framework","artifactVersion":"2.7.1","name":"SQLite Framework Integration","description":"The implementation of SQLite library using the framework code.","website":"https://developer.android.com/jetpack/androidx/releases/sqlite#2.7.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.startup:startup-runtime","artifactVersion":"1.2.0","name":"Startup Runtime","description":"Android App Startup Runtime","website":"https://developer.android.com/jetpack/androidx/releases/startup#1.2.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.tracing:tracing","artifactVersion":"2.0.5","name":"Tracing","description":"Android Tracing","website":"https://developer.android.com/jetpack/androidx/releases/tracing#2.0.5","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.tracing:tracing-ktx","artifactVersion":"2.0.5","name":"Tracing Kotlin Extensions","description":"Android Tracing","website":"https://developer.android.com/jetpack/androidx/releases/tracing#2.0.5","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.transition:transition","artifactVersion":"1.5.0","name":"Transition","description":"Android Transition Support Library","website":"https://developer.android.com/jetpack/androidx/releases/transition#1.5.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.vectordrawable:vectordrawable","artifactVersion":"1.2.0","name":"VectorDrawable","description":"Android Support VectorDrawable","website":"https://developer.android.com/jetpack/androidx/releases/vectordrawable#1.2.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.vectordrawable:vectordrawable-animated","artifactVersion":"1.2.0","name":"AnimatedVectorDrawable","description":"Android Support AnimatedVectorDrawable","website":"https://developer.android.com/jetpack/androidx/releases/vectordrawable#1.2.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.versionedparcelable:versionedparcelable","artifactVersion":"1.1.1","name":"VersionedParcelable","description":"Provides a stable but relatively compact binary serialization format that can be passed across processes or persisted safely.","website":"http://developer.android.com/tools/extras/support-library.html","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"http://source.android.com"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.viewpager2:viewpager2","artifactVersion":"1.1.0-beta02","name":"ViewPager2","description":"AndroidX Widget ViewPager2","website":"https://developer.android.com/jetpack/androidx/releases/viewpager2#1.1.0-beta02","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.viewpager:viewpager","artifactVersion":"1.0.0","name":"Support View Pager","description":"The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part of the framework APIs. Compatible on devices running API 14 or later.","website":"http://developer.android.com/tools/extras/support-library.html","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"http://source.android.com"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.webkit:webkit","artifactVersion":"1.18.0","name":"Webkit","description":"The Jetpack Webkit Library is a static library you can add to your Android application in order to use android.webkit APIs that are not available for older platform versions.","website":"https://developer.android.com/jetpack/androidx/releases/webkit#1.18.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.window:window","artifactVersion":"1.5.1","name":"WindowManager","description":"WindowManager Jetpack library. Currently only provides additional functionality on foldable devices.","website":"https://developer.android.com/jetpack/androidx/releases/window#1.5.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.window:window-core","artifactVersion":"1.5.1","name":"WindowManager Core","description":"WindowManager Core Library.","website":"https://developer.android.com/jetpack/androidx/releases/window#1.5.1","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.work:work-runtime","artifactVersion":"2.12.0","name":"WorkManager Runtime","description":"Android WorkManager runtime library","website":"https://developer.android.com/jetpack/androidx/releases/work#2.12.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"androidx.work:work-runtime-ktx","artifactVersion":"2.12.0","name":"WorkManager Kotlin Extensions","description":"Android WorkManager Kotlin Extensions","website":"https://developer.android.com/jetpack/androidx/releases/work#2.12.0","developers":[{"name":"The Android Open Source Project"}],"organization":{"name":"The Android Open Source Project"},"scm":{"connection":"scm:git:https://android.googlesource.com/platform/frameworks/support","url":"https://cs.android.com/androidx/platform/frameworks/support"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"app.cash.molecule:molecule-runtime","artifactVersion":"2.2.0","name":"Molecule","description":"Build a Flow or Observable stream using Jetpack Compose.","website":"https://github.com/cashapp/molecule/","developers":[{"name":"CashApp"}],"scm":{"connection":"scm:git:git://github.com/cashapp/molecule.git","developerConnection":"scm:git:ssh://git@github.com/cashapp/molecule.git","url":"https://github.com/cashapp/molecule/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"app.cash.sqldelight:android-driver","artifactVersion":"2.4.1","name":"SQLDelight Android Driver","description":"Driver to support SQLDelight generated code on Android","website":"https://github.com/sqldelight/sqldelight/","developers":[{"name":"Square, Inc."}],"scm":{"connection":"scm:git:git://github.com/sqldelight/sqldelight.git","developerConnection":"scm:git:ssh://git@github.com/sqldelight/sqldelight.git","url":"https://github.com/sqldelight/sqldelight/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"app.cash.sqldelight:async-extensions","artifactVersion":"2.4.1","name":"SQLDelight Async Driver Extensions","description":"Kotlin extensions for working with Async drivers","website":"https://github.com/sqldelight/sqldelight/","developers":[{"name":"Square, Inc."}],"scm":{"connection":"scm:git:git://github.com/sqldelight/sqldelight.git","developerConnection":"scm:git:ssh://git@github.com/sqldelight/sqldelight.git","url":"https://github.com/sqldelight/sqldelight/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"app.cash.sqldelight:coroutines-extensions","artifactVersion":"2.4.1","name":"SQLDelight Coroutines Extensions","description":"Kotlin extension functions to expose SQLDelight's Query as a Flow","website":"https://github.com/sqldelight/sqldelight/","developers":[{"name":"Square, Inc."}],"scm":{"connection":"scm:git:git://github.com/sqldelight/sqldelight.git","developerConnection":"scm:git:ssh://git@github.com/sqldelight/sqldelight.git","url":"https://github.com/sqldelight/sqldelight/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"app.cash.sqldelight:runtime","artifactVersion":"2.4.1","name":"SQLDelight Multiplatform Runtime (Experimental)","description":"Multiplatform runtime library to support generated code","website":"https://github.com/sqldelight/sqldelight/","developers":[{"name":"Square, Inc."}],"scm":{"connection":"scm:git:git://github.com/sqldelight/sqldelight.git","developerConnection":"scm:git:ssh://git@github.com/sqldelight/sqldelight.git","url":"https://github.com/sqldelight/sqldelight/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.abovevacant:epitaph","artifactVersion":"0.1.1","name":"epitaph","description":"Lightweight, zero-dependency decoder for Android tombstone protobuf files","website":"https://github.com/abovevacant/epitaph","developers":[{"name":"Above Vacant"}],"scm":{"connection":"scm:git:git://github.com/abovevacant/epitaph.git","developerConnection":"scm:git:ssh://git@github.com/abovevacant/epitaph.git","url":"https://github.com/abovevacant/epitaph"},"licenses":["MIT"],"funding":[]},{"uniqueId":"com.airbnb.android:lottie","artifactVersion":"6.7.1","name":"Lottie","description":"Lottie is an animation library that renders Adobe After Effects animations natively in realtime.","website":"https://github.com/airbnb/lottie-android","developers":[{"name":"Airbnb"}],"scm":{"connection":"scm:git@github.com:airbnb/lottie-android.git","developerConnection":"scm:git@github.com:airbnb/lottie-android.git","url":"https://github.com/airbnb/lottie-android"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.airbnb.android:lottie-compose","artifactVersion":"6.7.1","name":"Lottie Compose","description":"Lottie for Jetpack Compose.","website":"https://github.com/airbnb/lottie-android","developers":[{"name":"Airbnb"}],"scm":{"connection":"scm:git@github.com:airbnb/lottie-android.git","developerConnection":"scm:git@github.com:airbnb/lottie-android.git","url":"https://github.com/airbnb/lottie-android"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.android.billingclient:billing","artifactVersion":"8.3.0","name":"billing","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.android.installreferrer:installreferrer","artifactVersion":"2.2","name":"com.android.installreferrer:installreferrer","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.android.tools.build:apksig","artifactVersion":"9.4.1","name":"com.android.tools.build.apksig","description":"Library for signing APKs and for checking that APK signatures verify on Android","website":"http://tools.android.com/","developers":[{"name":"The Android Open Source Project"}],"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.caverock:androidsvg-aar","artifactVersion":"1.4","name":"AndroidSVG","description":"SVG rendering library for Android.","website":"https://github.com/BigBadaboom/androidsvg","developers":[{"name":"Paul LeBeau"}],"scm":{"connection":"https://github.com/BigBadaboom/androidsvg.git","developerConnection":"https://github.com/BigBadaboom/androidsvg.git","url":"https://github.com/BigBadaboom/androidsvg"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-compose","artifactVersion":"3.15.0","name":"dd-sdk-android-compose","description":"A Jetpack Compose integration to use with the Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-core","artifactVersion":"3.15.0","name":"dd-sdk-android-core","description":"Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-internal","artifactVersion":"3.15.0","name":"dd-sdk-android-internal","description":"Internal library to be used by the Datadog SDK modules.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-logs","artifactVersion":"3.15.0","name":"dd-sdk-android-logs","description":"The Logs feature to use with the Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-okhttp","artifactVersion":"3.15.0","name":"dd-sdk-android-okhttp","description":"An OkHttp monitoring integration to use with the Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-rum","artifactVersion":"3.15.0","name":"dd-sdk-android-rum","description":"The RUM feature to use with the Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-rum-internal","artifactVersion":"3.15.0","name":"dd-sdk-android-rum-internal","description":"Internal RUM startup detection shared between dd-sdk-android-rum and dd-sdk-android-rum-prelaunch.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-trace","artifactVersion":"3.15.0","name":"dd-sdk-android-trace","description":"The Tracing feature to use with the Datadog monitoring library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-trace-api","artifactVersion":"3.15.0","name":"dd-sdk-android-trace-api","description":"Tracing engine API specification used for internal module communication.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.datadoghq:dd-sdk-android-trace-internal","artifactVersion":"3.15.0","name":"dd-sdk-android-trace-internal","description":"Internal APM support library for Android applications.","website":"https://github.com/DataDog/dd-sdk-android/","developers":[{"name":"Datadog","organisationUrl":"https://www.datadoghq.com/"}],"organization":{"name":"Datadog","url":"https://www.datadoghq.com/"},"scm":{"connection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","developerConnection":"scm:git:git@github.com:Datadog/dd-sdk-android.git","url":"https://github.com/DataDog/dd-sdk-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.emergetools.snapshots:snapshots-runtime","artifactVersion":"1.5.2","name":"Emerge Tools Snapshots runtime dependencies.","description":"Runtime dependencies for Emerge Composable Preview snapshots.","website":"https://www.emergetools.com","developers":[{"name":"Emerge Tools"}],"scm":{"connection":"scm:git:git://github.com/emergetools/emerge-android.git","developerConnection":"scm:git:ssh://git@github.com/emergetools/emerge-android.git","url":"https://github.com/emergetools/emerge-android/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.experian.idverification:sdk","artifactVersion":"0.8.3","name":"Experian ID Verification SDK","description":"Embeds the Experian identity verification flow in host Android applications.","website":"https://github.com/mobile-ecs/android-experian-id-verification","developers":[],"organization":{"name":"Experian","url":"https://www.experian.com"},"scm":{"url":"https://github.com/mobile-ecs/android-experian-id-verification"},"licenses":["9d57eaa7e93f2d596a2080aa3fa881d0"],"funding":[]},{"uniqueId":"com.getkeepsafe.relinker:relinker","artifactVersion":"1.4.5","name":"ReLinker","description":"A robust native library loader for Android","website":"https://github.com/KeepSafe/ReLinker","developers":[{"name":"KeepSafe Software, Inc."}],"scm":{"connection":"scm:git:git://github.com/KeepSafe/ReLinker.git","developerConnection":"scm:git:ssh://git@github.com/KeepSafe/ReLinker.git","url":"https://github.com/KeepSafe/ReLinker"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.github.appspell:ShaderView","artifactVersion":"0.8.8","name":"ShaderView","description":"This library is the easiest way to use OpenGL shaders as an Android View. You just simply need to add ShaderView in your layout and set up shaders.","website":"https://github.com/appspell/ShaderView","developers":[{"name":"Alexey Glukharev"}],"scm":{"connection":"scm:git:https://github.com/appspell/ShaderView.git","developerConnection":"scm:git:https://github.com/appspell/ShaderView.git","url":"https://github.com/appspell/ShaderView"},"licenses":["MIT"],"funding":[]},{"uniqueId":"com.github.doyaaaaaken:kotlin-csv","artifactVersion":"1.10.0","name":"kotlin-csv","description":"Kotlin CSV Reader/Writer","website":"https://github.com/doyaaaaaken/kotlin-csv","developers":[{"name":"doyaaaaaken"}],"organization":{"name":"com.github.doyaaaaaken","url":"https://github.com/doyaaaaaken"},"scm":{"connection":"scm:git:git://github.com/doyaaaaaken/kotlin-csv.git","developerConnection":"https://github.com/doyaaaaaken/kotlin-csv","url":"https://github.com/doyaaaaaken/kotlin-csv"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.github.wendykierp:JTransforms","artifactVersion":"3.2","name":"JTransforms","description":"JTransforms is the first, open source, multithreaded FFT library written in pure Java.","website":"https://github.com/wendykierp/JTransforms","developers":[{"name":"Piotr Wendykier"}],"scm":{"connection":"scm:git:https://github.com/wendykierp/JTransforms.git","developerConnection":"scm:git:https://github.com/wendykierp/JTransforms.git","url":"https://github.com/wendykierp/JTransforms"},"licenses":["BSD-2-Clause"],"funding":[]},{"uniqueId":"com.google.accompanist:accompanist-drawablepainter","artifactVersion":"0.37.3","name":"Accompanist Drawable Painter library","description":"Utilities for Jetpack Compose","website":"https://github.com/google/accompanist/","developers":[{"name":"Google"}],"scm":{"connection":"scm:git:git://github.com/google/accompanist.git","developerConnection":"scm:git:git://github.com/google/accompanist.git","url":"https://github.com/google/accompanist/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.accompanist:accompanist-systemuicontroller","artifactVersion":"0.36.0","name":"Accompanist System UI Controller library","description":"Utilities for Jetpack Compose","website":"https://github.com/google/accompanist/","developers":[{"name":"Google"}],"scm":{"connection":"scm:git:git://github.com/google/accompanist.git","developerConnection":"scm:git:git://github.com/google/accompanist.git","url":"https://github.com/google/accompanist/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.android.datatransport:transport-api","artifactVersion":"3.1.0","name":"com.google.android.datatransport:transport-api","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.android.datatransport:transport-backend-cct","artifactVersion":"3.1.9","name":"com.google.android.datatransport:transport-backend-cct","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.android.datatransport:transport-runtime","artifactVersion":"3.1.9","name":"com.google.android.datatransport:transport-runtime","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-ads-identifier","artifactVersion":"18.3.0","name":"play-services-ads-identifier","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-appset","artifactVersion":"16.1.0","name":"play-services-appset","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-auth","artifactVersion":"22.0.0","name":"play-services-auth","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-auth-api-phone","artifactVersion":"18.3.0","name":"play-services-auth-api-phone","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-auth-base","artifactVersion":"18.0.10","name":"play-services-auth-base","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-auth-blockstore","artifactVersion":"16.4.0","name":"play-services-auth-blockstore","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-base","artifactVersion":"18.9.0","name":"play-services-base","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-basement","artifactVersion":"18.12.0","name":"play-services-basement","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-cloud-messaging","artifactVersion":"17.2.0","name":"play-services-cloud-messaging","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-cronet","artifactVersion":"18.1.1","name":"play-services-cronet","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-fido","artifactVersion":"21.0.0","name":"play-services-fido","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-identity","artifactVersion":"18.1.0","name":"play-services-identity","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-identity-credentials","artifactVersion":"16.0.0-alpha08","name":"play-services-identity-credentials","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-location","artifactVersion":"21.4.0","name":"play-services-location","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-maps","artifactVersion":"18.0.2","name":"play-services-maps","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-mlkit-barcode-scanning","artifactVersion":"18.3.1","name":"play-services-mlkit-barcode-scanning","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-mlkit-face-detection","artifactVersion":"17.1.0","name":"play-services-mlkit-face-detection","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-mlkit-text-recognition","artifactVersion":"19.0.2","name":"play-services-mlkit-text-recognition","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-mlkit-text-recognition-common","artifactVersion":"19.1.1","name":"play-services-mlkit-text-recognition-common","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-stats","artifactVersion":"17.0.2","name":"play-services-stats","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-tasks","artifactVersion":"18.4.0","name":"play-services-tasks","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.gms:play-services-wallet","artifactVersion":"20.0.0","name":"play-services-wallet","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.instantapps:instantapps","artifactVersion":"1.1.0","name":"Insant Apps Runtime API","description":"Instant Apps Runtime API Library","website":"https://developer.android.com/topic/instant-apps/index.html","developers":[],"organization":{"name":"Google, Inc.","url":"http://www.google.com"},"licenses":["d1afa8d7cf49c405cb9ccded59806a36"],"funding":[]},{"uniqueId":"com.google.android.libraries.identity.googleid:googleid","artifactVersion":"1.2.1","name":"googleid","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.material:material","artifactVersion":"1.13.0","name":"Material Components for Android","description":"Material Components for Android is a static library that you can add to your Android application in order to use APIs that provide implementations of the Material Design specification. Compatible on devices running API 21 or later.","website":"https://github.com/material-components/material-components-android","developers":[{"name":"The Android Open Source Project"}],"scm":{"connection":"scm:git:https://github.com/material-components/material-components-android.git","url":"https://github.com/material-components/material-components-android"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.android.odml:image","artifactVersion":"1.0.0-beta1","name":"image","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.play:age-signals","artifactVersion":"0.0.4","name":"age-signals","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.android.play:app-update","artifactVersion":"2.1.0","name":"app-update","description":"","developers":[],"licenses":["PCSDKToS"],"funding":[]},{"uniqueId":"com.google.android.play:core-common","artifactVersion":"2.0.4","name":"core-common","description":"","developers":[],"licenses":["PCSDKToS"],"funding":[]},{"uniqueId":"com.google.android.play:feature-delivery","artifactVersion":"2.1.0","name":"feature-delivery","description":"","developers":[],"licenses":["PCSDKToS"],"funding":[]},{"uniqueId":"com.google.android.play:integrity","artifactVersion":"1.6.0","name":"integrity","description":"","developers":[],"licenses":["7546fd760989f8b6ad8de53f6c981adb"],"funding":[]},{"uniqueId":"com.google.android.play:review","artifactVersion":"2.0.2","name":"review","description":"","developers":[],"licenses":["PCSDKToS"],"funding":[]},{"uniqueId":"com.google.android.play:review-ktx","artifactVersion":"2.0.2","name":"review-ktx","description":"","developers":[],"licenses":["PCSDKToS"],"funding":[]},{"uniqueId":"com.google.auto.value:auto-value-annotations","artifactVersion":"1.6.3","name":"AutoValue Annotations","description":"Immutable value-type code generation for Java 1.6+.","website":"https://github.com/google/auto/auto-value-parent/auto-value-annotations","developers":[],"organization":{"name":"Google, Inc.","url":"http://www.google.com"},"scm":{"connection":"scm:git:git://github.com/google/auto.git","developerConnection":"scm:git:ssh://git@github.com/google/auto.git","url":"http://github.com/google/auto"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.code.findbugs:jsr305","artifactVersion":"3.0.2","name":"FindBugs-jsr305","description":"JSR305 Annotations for Findbugs","website":"http://findbugs.sourceforge.net/","developers":[],"scm":{"connection":"scm:git:https://code.google.com/p/jsr-305/","developerConnection":"scm:git:https://code.google.com/p/jsr-305/","url":"https://code.google.com/p/jsr-305/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.code.gson:gson","artifactVersion":"2.15.0","name":"Gson","description":"Gson JSON library","website":"https://github.com/google/gson","developers":[{"organisationUrl":"https://www.google.com"}],"scm":{"connection":"scm:git:https://github.com/google/gson.git","developerConnection":"scm:git:git@github.com:google/gson.git","url":"https://github.com/google/gson/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.crypto.tink:tink-android","artifactVersion":"1.8.0","name":"Tink Cryptography API for Android","description":"Tink is a small cryptographic library that provides a safe, simple, agile and fast way to accomplish some common cryptographic tasks.","website":"http://github.com/tink-crypto/tink-java","developers":[{"organisationUrl":"https://www.google.com"}],"scm":{"connection":"scm:git:git@github.com:tink-crypto/tink-java.git","developerConnection":"scm:git:git@github.com:tink-crypto/tink-java.git","url":"https://github.com/tink-crypto/tink-java.git"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.dagger:dagger","artifactVersion":"2.59.2","name":"Dagger","description":"A fast dependency injector for Android and Java.","website":"https://github.com/google/dagger","developers":[{"organisationUrl":"http://www.google.com"}],"organization":{"name":"Google, Inc.","url":"https://www.google.com"},"scm":{"connection":"scm:git:git://github.com/google/dagger.git","developerConnection":"scm:git:ssh://git@github.com/google/dagger.git","url":"https://github.com/google/dagger/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.dagger:dagger-android","artifactVersion":"2.59.2","name":"Dagger Android","description":"A fast dependency injector for Android and Java.","website":"https://github.com/google/dagger","developers":[{"organisationUrl":"http://www.google.com"}],"organization":{"name":"Google, Inc.","url":"https://www.google.com"},"scm":{"connection":"scm:git:git://github.com/google/dagger.git","developerConnection":"scm:git:ssh://git@github.com/google/dagger.git","url":"https://github.com/google/dagger/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.dagger:dagger-android-support","artifactVersion":"2.59.2","name":"Dagger Android Support","description":"A fast dependency injector for Android and Java.","website":"https://github.com/google/dagger","developers":[{"organisationUrl":"http://www.google.com"}],"organization":{"name":"Google, Inc.","url":"https://www.google.com"},"scm":{"connection":"scm:git:git://github.com/google/dagger.git","developerConnection":"scm:git:ssh://git@github.com/google/dagger.git","url":"https://github.com/google/dagger/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.dagger:dagger-lint-aar","artifactVersion":"2.59.2","name":"Dagger Lint Rules AAR Distribution","description":"A fast dependency injector for Android and Java.","website":"https://github.com/google/dagger","developers":[{"organisationUrl":"http://www.google.com"}],"organization":{"name":"Google, Inc.","url":"https://www.google.com"},"scm":{"connection":"scm:git:git://github.com/google/dagger.git","developerConnection":"scm:git:ssh://git@github.com/google/dagger.git","url":"https://github.com/google/dagger/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.errorprone:error_prone_annotations","artifactVersion":"2.50.0","name":"error-prone annotations","description":"Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.","website":"https://errorprone.info/error_prone_annotations","developers":[{"name":"Eddie Aftandilian"}],"organization":{"name":"Google LLC","url":"https://www.google.com"},"scm":{"connection":"scm:git:https://github.com/google/error-prone.git/error_prone_annotations","developerConnection":"scm:git:git@github.com:google/error-prone.git/error_prone_annotations","url":"https://github.com/google/error-prone/error_prone_annotations"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-annotations","artifactVersion":"16.2.0","name":"firebase-annotations","description":"","developers":[],"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-common","artifactVersion":"21.0.0","name":"com.google.firebase:firebase-common","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-common-ktx","artifactVersion":"21.0.0","name":"com.google.firebase:firebase-common-ktx","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-components","artifactVersion":"18.0.0","name":"com.google.firebase:firebase-components","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-datatransport","artifactVersion":"18.2.0","name":"com.google.firebase:firebase-datatransport","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-encoders","artifactVersion":"17.0.0","name":"firebase-encoders","description":"","developers":[],"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-encoders-json","artifactVersion":"18.0.0","name":"firebase-encoders-json","description":"","developers":[],"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-encoders-proto","artifactVersion":"16.0.0","name":"firebase-encoders-proto","description":"","developers":[],"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-iid-interop","artifactVersion":"17.1.0","name":"firebase-iid-interop","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-installations","artifactVersion":"17.2.0","name":"com.google.firebase:firebase-installations","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-installations-interop","artifactVersion":"17.1.1","name":"com.google.firebase:firebase-installations-interop","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-measurement-connector","artifactVersion":"19.0.0","name":"firebase-measurement-connector","description":"","developers":[],"licenses":["ASDKL"],"funding":[]},{"uniqueId":"com.google.firebase:firebase-messaging","artifactVersion":"24.1.2","name":"com.google.firebase:firebase-messaging","description":"","developers":[],"scm":{"connection":"scm:git:https://github.com/firebase/firebase-android-sdk.git","url":"https://github.com/firebase/firebase-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.flatbuffers:flatbuffers-java","artifactVersion":"25.2.10","name":"FlatBuffers Java API","description":"Memory Efficient Serialization Library","website":"https://github.com/google/flatbuffers","developers":[{"name":"Derek Bailey"},{"name":"Wouter van Oortmerssen"}],"scm":{"connection":"scm:git:https://github.com/google/flatbuffers.git","url":"https://github.com/google/flatbuffers"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.guava:failureaccess","artifactVersion":"1.0.2","name":"Guava InternalFutureFailureAccess and InternalFutures","description":"Contains\n    com.google.common.util.concurrent.internal.InternalFutureFailureAccess and\n    InternalFutures. Most users will never need to use this artifact. Its\n    classes are conceptually a part of Guava, but they're in this separate\n    artifact so that Android libraries can use them without pulling in all of\n    Guava (just as they can use ListenableFuture by depending on the\n    listenablefuture artifact).","website":"https://github.com/google/guava/failureaccess","developers":[{"name":"Kevin Bourrillion","organisationUrl":"http://www.google.com"}],"scm":{"connection":"scm:git:https://github.com/google/guava.git/failureaccess","developerConnection":"scm:git:git@github.com:google/guava.git/failureaccess","url":"https://github.com/google/guava/failureaccess"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.guava:guava","artifactVersion":"33.3.1-android","name":"Guava: Google Core Libraries for Java","description":"Guava is a suite of core and expanded libraries that include\n    utility classes, Google's collections, I/O classes, and\n    much more.","website":"https://github.com/google/guava","developers":[{"name":"Kevin Bourrillion","organisationUrl":"http://www.google.com"}],"scm":{"connection":"scm:git:https://github.com/google/guava.git/guava","developerConnection":"scm:git:git@github.com:google/guava.git/guava","url":"https://github.com/google/guava/guava"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.guava:listenablefuture","artifactVersion":"9999.0-empty-to-avoid-conflict-with-guava","name":"Guava ListenableFuture only","description":"An empty artifact that Guava depends on to signal that it is providing\n    ListenableFuture -- but is also available in a second \"version\" that\n    contains com.google.common.util.concurrent.ListenableFuture class, without\n    any other Guava classes. The idea is:\n\n    - If users want only ListenableFuture, they depend on listenablefuture-1.0.\n\n    - If users want all of Guava, they depend on guava, which, as of Guava\n    27.0, depends on\n    listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-...\n    version number is enough for some build systems (notably, Gradle) to select\n    that empty artifact over the \"real\" listenablefuture-1.0 -- avoiding a\n    conflict with the copy of ListenableFuture in guava itself. If users are\n    using an older version of Guava or a build system other than Gradle, they\n    may see class conflicts. If so, they can solve them by manually excluding\n    the listenablefuture artifact or manually forcing their build systems to\n    use 9999.0-....","website":"https://github.com/google/guava/listenablefuture","developers":[{"name":"Kevin Bourrillion","organisationUrl":"http://www.google.com"}],"scm":{"connection":"scm:git:https://github.com/google/guava.git/listenablefuture","developerConnection":"scm:git:git@github.com:google/guava.git/listenablefuture","url":"https://github.com/google/guava/listenablefuture"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.j2objc:j2objc-annotations","artifactVersion":"3.0.0","name":"J2ObjC Annotations","description":"A set of annotations that provide additional information to the J2ObjC\n    translator to modify the result of translation.","website":"https://github.com/google/j2objc/","developers":[{"name":"Tom Ball","organisationUrl":"https://www.google.com"}],"scm":{"connection":"scm:git:git://github.com/google/j2objc.git","developerConnection":"scm:git:ssh://git@github.com/google/j2objc.git","url":"http://github.com/google/j2objc"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.mlkit:barcode-scanning-common","artifactVersion":"17.0.0","name":"barcode-scanning-common","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.mlkit:common","artifactVersion":"18.11.0","name":"common","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.mlkit:vision-common","artifactVersion":"17.3.0","name":"vision-common","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.mlkit:vision-interfaces","artifactVersion":"16.3.0","name":"vision-interfaces","description":"","developers":[],"licenses":["9962f44671a86e167c028415c7e21548"],"funding":[]},{"uniqueId":"com.google.net.cronet:cronet-okhttp","artifactVersion":"0.1.1","name":"Cronet Transport for OkHttp and Retrofit","description":"This package allows OkHttp and Retrofit users to use Cronet as their transport layer, benefiting from features like QUIC/HTTP3 support or connection migration.","website":"https://github.com/google/cronet-transport-for-okhttp","developers":[],"scm":{"connection":"scm:git:https://github.com/google/cronet-transport-for-okhttp.git","developerConnection":"scm:git:https://github.com/google/cronet-transport-for-okhttp.git","url":"https://github.com/google/cronet-transport-for-okhttp"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.google.protobuf:protobuf-javalite","artifactVersion":"4.31.1","name":"Protocol Buffers [Lite]","description":"Lite version of Protocol Buffers library. This version is optimized for code size, but does\n    not guarantee API/ABI stability.","website":"https://developers.google.com/protocol-buffers/protobuf-javalite/","developers":[{"name":"Protocol Buffers","organisationUrl":"https://protobuf.dev"}],"scm":{"connection":"scm:git:https://github.com/protocolbuffers/protobuf.git/protobuf-javalite","url":"https://github.com/protocolbuffers/protobuf/protobuf-javalite"},"licenses":["BSD-3-Clause"],"funding":[]},{"uniqueId":"com.google.protobuf:protobuf-kotlin-lite","artifactVersion":"4.31.1","name":"Protocol Buffers [Kotlin-Lite]","description":"Kotlin lite Protocol Buffers library. Protocol Buffers are a way of encoding structured data in an\n    efficient yet extensible format.","website":"https://developers.google.com/protocol-buffers/protobuf-kotlin-lite/","developers":[{"name":"Protocol Buffers","organisationUrl":"https://protobuf.dev"}],"scm":{"connection":"scm:git:https://github.com/protocolbuffers/protobuf.git/protobuf-kotlin-lite","url":"https://github.com/protocolbuffers/protobuf/protobuf-kotlin-lite"},"licenses":["BSD-3-Clause"],"funding":[]},{"uniqueId":"com.google.re2j:re2j","artifactVersion":"1.7","name":"RE2/J","description":"Linear time regular expressions for Java","website":"http://github.com/google/re2j","developers":[{"name":"The RE2/J Contributors"}],"scm":{"url":"https://github.com/google/re2j.git"},"licenses":["2895aeae23f1ae6eaa282fe471e528c6"],"funding":[]},{"uniqueId":"com.google.zxing:core","artifactVersion":"3.5.4","name":"ZXing Core","description":"Core barcode encoding/decoding library","website":"https://github.com/zxing/zxing/core","developers":[{"name":"ZXing Authors"}],"scm":{"connection":"scm:git:https://github.com/zxing/zxing.git/core","developerConnection":"scm:git:https://github.com/zxing/zxing.git/core","url":"https://github.com/zxing/zxing/core"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.googlecode.libphonenumber:libphonenumber","artifactVersion":"9.0.43","name":"libphonenumber","description":"Google's common Java library for parsing, formatting, storing and validating\n    international phone numbers.\n    Optimized for running on smartphones.","website":"https://github.com/google/libphonenumber/","developers":[{"name":"Shaopeng Jia"},{"name":"Lara Rennie"}],"organization":{"name":"Google","url":"http://www.google.com/"},"scm":{"connection":"scm:git:https://github.com/google/libphonenumber.git/libphonenumber","developerConnection":"scm:git:git@github.com:googlei18n/libphonenumber.git/libphonenumber","url":"https://github.com/google/libphonenumber/libphonenumber/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.jakewharton:disklrucache","artifactVersion":"2.0.2","name":"Disk LRU Cache","description":"A disk-based implementaion of a least-recently used cache.","website":"https://github.com/JakeWharton/DiskLruCache/","developers":[{"name":"Jake Wharton"}],"organization":{"name":"Jake Wharton","url":"http://jakewharton.com"},"scm":{"connection":"scm:git:git://github.com/JakeWharton/DiskLruCache.git","developerConnection":"scm:git:git@github.com:JakeWharton/DiskLruCache.git","url":"http://github.com/JakeWharton/DiskLruCache/"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.lyft.kronos:kronos-android","artifactVersion":"0.0.1-alpha11","name":"Kronos","description":"An Open Source Kotlin SNTP library","website":"https://github.com/lyft/Kronos-Android","developers":[{"name":"Lyft Inc."}],"scm":{"connection":"scm:git:git://github.com/lyft/Kronos-Android.git","developerConnection":"scm:git:ssh://git@github.com/lyft/Kronos-Android.git","url":"https://github.com/lyft/Kronos-Android.git"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.lyft.kronos:kronos-java","artifactVersion":"0.0.1-alpha11","name":"Kronos","description":"An Open Source Kotlin SNTP library","website":"https://github.com/lyft/Kronos-Android","developers":[{"name":"Lyft Inc."}],"scm":{"connection":"scm:git:git://github.com/lyft/Kronos-Android.git","developerConnection":"scm:git:ssh://git@github.com/lyft/Kronos-Android.git","url":"https://github.com/lyft/Kronos-Android.git"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.mikepenz:aboutlibraries-compose-core","artifactVersion":"15.3.0","name":"AboutLibraries Compose UI Library","description":"AboutLibraries automatically detects all dependencies of a project and collects their information including the license. Optionally visualising it via the provided ui components.","website":"https://github.com/mikepenz/AboutLibraries","developers":[{"name":"Mike Penz"}],"scm":{"connection":"scm:git@github.com:mikepenz/AboutLibraries.git","developerConnection":"scm:git@github.com:mikepenz/AboutLibraries.git","url":"https://github.com/mikepenz/AboutLibraries"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.mikepenz:aboutlibraries-compose-m3","artifactVersion":"15.3.0","name":"AboutLibraries Compose Material 3 Library","description":"AboutLibraries automatically detects all dependencies of a project and collects their information including the license. Optionally visualising it via the provided ui components.","website":"https://github.com/mikepenz/AboutLibraries","developers":[{"name":"Mike Penz"}],"scm":{"connection":"scm:git@github.com:mikepenz/AboutLibraries.git","developerConnection":"scm:git@github.com:mikepenz/AboutLibraries.git","url":"https://github.com/mikepenz/AboutLibraries"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.mikepenz:aboutlibraries-core","artifactVersion":"15.3.0","name":"AboutLibraries Core Library","description":"AboutLibraries automatically detects all dependencies of a project and collects their information including the license. Optionally visualising it via the provided ui components.","website":"https://github.com/mikepenz/AboutLibraries","developers":[{"name":"Mike Penz"}],"scm":{"connection":"scm:git@github.com:mikepenz/AboutLibraries.git","developerConnection":"scm:git@github.com:mikepenz/AboutLibraries.git","url":"https://github.com/mikepenz/AboutLibraries"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.nimbusds:nimbus-jose-jwt","artifactVersion":"10.6","name":"Nimbus JOSE+JWT","description":"Java library for Javascript Object Signing and Encryption (JOSE) and\n        JSON Web Tokens (JWT)","website":"https://bitbucket.org/connect2id/nimbus-jose-jwt","developers":[{"name":"Vladimir Dzhuvinov"}],"organization":{"name":"Connect2id Ltd.","url":"https://connect2id.com"},"scm":{"connection":"scm:git:https://bitbucket.org/connect2id/nimbus-jose-jwt.git","developerConnection":"scm:git:git@bitbucket.org:connect2id/nimbus-jose-jwt.git","url":"https://bitbucket.org/connect2id/nimbus-jose-jwt"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.orbit:orbit-characters","artifactVersion":"0.22.0","name":"Orbit Characters","description":"Private Android bindings and resources for the shared Orbit character engine.","developers":[],"licenses":[],"funding":[]},{"uniqueId":"com.openai.snapo:network-okhttp3-noop","artifactVersion":"14.3.1","name":"Snap-O network-okhttp3-noop","description":"No-op OkHttp integration for disabling Snap-O network interception in release builds.","website":"https://github.com/openai/snap-o","developers":[{"name":"OpenAI"}],"scm":{"connection":"scm:git:https://github.com/openai/snap-o.git","developerConnection":"scm:git:ssh://git@github.com/openai/snap-o.git","url":"https://github.com/openai/snap-o"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.snapo:tweaks-core-noop","artifactVersion":"14.3.1","name":"Snap-O tweaks-core-noop","description":"No-op Compose-free tweaks for release builds.","website":"https://github.com/openai/snap-o","developers":[{"name":"OpenAI"}],"scm":{"connection":"scm:git:https://github.com/openai/snap-o.git","developerConnection":"scm:git:ssh://git@github.com/openai/snap-o.git","url":"https://github.com/openai/snap-o"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.snapo:tweaks-noop","artifactVersion":"14.3.1","name":"Snap-O tweaks-noop","description":"No-op Compose tweaks for excluding Snap-O live adjustments from release builds.","website":"https://github.com/openai/snap-o","developers":[{"name":"OpenAI"}],"scm":{"connection":"scm:git:https://github.com/openai/snap-o.git","developerConnection":"scm:git:ssh://git@github.com/openai/snap-o.git","url":"https://github.com/openai/snap-o"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.snapo:tweaks-overlay-noop","artifactVersion":"14.3.1","name":"Snap-O tweaks-overlay-noop","description":"No-op Compose tweak overlay for excluding the floating tool from release builds.","website":"https://github.com/openai/snap-o","developers":[{"name":"OpenAI"}],"scm":{"connection":"scm:git:https://github.com/openai/snap-o.git","developerConnection":"scm:git:ssh://git@github.com/openai/snap-o.git","url":"https://github.com/openai/snap-o"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.statsig:android-sdk","artifactVersion":"6.0.1","name":"OpenAI Statsig Android SDK","description":"An SDK for integrating Statsig with OpenAI Android Apps","website":"https://github.com/openai/statsig-priv-android-sdk","developers":[{"name":"Kevin Maurin"}],"organization":{"name":"OpenAI","url":"https://openai.com"},"scm":{"connection":"scm:git:https://github.com/openai/statsig-priv-android-sdk.git","developerConnection":"scm:git:ssh://git@github.com:openai/statsig-priv-android-sdk.git","url":"https://github.com/openai/statsig-priv-android-sdk"},"licenses":["Apache-2.0"],"funding":[]},{"uniqueId":"com.openai.transceiver:transceiver-android","artifactVersion":"92b87ce55c92391a4d4ea23cd28a6d3f057f4908","name":"com.openai.transceiver:transceiver-android","description":"","developers":[],"licenses":[],"funding":[]},{"uniqueId":"com.openai.transceiver:transceiver-android-telecom","artifactVersion":"92b87ce55c92391a4d4ea23cd28a6d3f057f4908","name":"com.openai.transceiver:transceiver-android-telecom","description":"","developers":[],"licenses":[],"funding":[]},{"uniqueId":"com.openai.webrtc:android","artifactVersion":"345ca3bc6b4bc5cda66d23a695cae9a0462ebfc1"
+[92m
+[Google_API_Key]
+[0m- AIzaSyB_JJJE1dNu96Lkaz71IEGk82-HPbVvf8g
+[92m
+[IP_Address]
+[0m- 0.4.0.1
+- 1.2.250.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.6.1
+- 10.0.1.1
+- 10.0.2.2
+- 2.5.1.1
+- 27.80.5.1
+- 27.80.8.1
+- 27.80.9.1
+- 4.2.1.1
+- 99.6.4.1
+- 99.6.5.1
+- 99.6.6.1
+- 99.6.7.1
+- 99.6.8.1
+- 99.6.9.1
+- 99.8.1.3
+- 99.8.1.4
+- 99.8.2.3
+- 99.8.2.4
+- 99.8.3.3
+- 99.8.3.4
+- 99.8.5.3
+- 99.8.5.4
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta01
+- 1.1.0-beta02
+- 1.2.0-alpha06
+- 1.6.0-beta01
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- abi_version=1.7.0
+- abi_version=1.8.0
+- androidGradlePluginVersion=9.4.1
+- billing_client=8.3.0
+- c.cdn77.org
+- common_client=18.11.0
+- compiler_version=1.8.20
+- compiler_version=1.9.22
+- compiler_version=1.9.23
+- cronet_client=500.0.2
+- eastus2.azurestaticapps.net
+- googleid_client=1.2.1
+- image_client=1.0.0-beta1
+- integrity_client=1.6.0
+- io.sentry.ProguardUuids=823238d7-1448-3e8c-b72b-2c2b710ddb58
+- ir_version=1.0.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- metadata_version=1.4.1
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=0.0.4
+- version=0.1.1
+- version=1.0.0-beta1
+- version=1.2.1
+- version=1.6.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.1.0
+- version=16.2.0
+- version=16.3.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.3.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.1.1
+- version=18.11.0
+- version=18.12.0
+- version=18.3.0
+- version=18.3.1
+- version=18.4.0
+- version=18.9.0
+- version=19.0.0
+- version=19.0.2
+- version=19.1.1
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.0
+- version=21.0.0
+- version=21.4.0
+- version=22.0.0
+- version=500.0.2
+- version=8.3.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- -//WcardshillsteamsPhototruthclean.php?saintmetallouismeantproofbriefrow\
+- /.*/voice
+- /.*/voice/
+- /10000
+- /?source=in_app_settings_android
+- /aip/
+- /android/com.openai.chatgpt/callback
+- /announcements
+- /app
+- /app/
+- /app/spaces/
+- /apps
+- /archive
+- /ask/images/
+- /auth-challenge
+- /auth/email_verification
+- /auth/ext_callback
+- /auth/logout
+- /b/
+- /browser/handoff
+- /c/
+- /c2/
+- /cairn/m/invite
+- /cards
+- /cfc-verification
+- /codex
+- /codex/pair
+- /codex/remote-next
+- /codex/remote/thread/
+- /college-plan
+- /college-plan/
+- /college-plan/schools/
+- /college-plan/share/
+- /com.openai.chatgpt
+- /com.openai.chatgpt/auth_redirect
+- /continue-registration
+- /conversation/oauth_redirect
+- /data-controls
+- /delete
+- /discovery-hub
+- /discovery-hub/
+- /dots
+- /dots/
+- /dots/approve
+- /elicitation
+- /email_verification
+- /ext_callback
+- /fast
+- /feature-interstitial
+- /finances
+- /football
+- /football/
+- /g/
+- /gg/v/
+- /goal
+- /health
+- /health/
+- /help
+- /image-gen
+- /images
+- /library
+- /library/
+- /logout
+- /m/
+- /maps/lbe1_
+- /o/approve
+- /onepassword/callback
+- /open
+- /open-app
+- /parentalcontrols
+- /plan
+- /plugins
+- /plugins/
+- /presentation/
+- /privacy
+- /proc/self/fd
+- /proc/self/stat
+- /products/
+- /qr-login
+- /rename
+- /s/c_
+- /s/i_
+- /s/m_
+- /s/p_
+- /s/shareauto_
+- /s/t_
+- /s/task_
+- /s/w_
+- /scheduled
+- /scheduled/
+- /scheduled/automation/
+- /settings
+- /share/
+- /share/e/
+- /shopping
+- /shopping/
+- /sketch
+- /sketch/
+- /skills/
+- /space/
+- /spaces/
+- /start/
+- /status
+- /stickers
+- /stickers/
+- /subscription
+- /sys/devices/system/cpu
+- /task_onboarding
+- /task_onboarding/
+- /tasks
+- /tasks/
+- /terms
+- /terms/ach-authorization
+- /tooltip
+- /tooltip/
+- /trusted-contact/alert
+- /trusted-contact/nominee
+- /trusted-contact/unlinked
+- /u18-graduation/no-parent
+- /u18-graduation/teen-unlink
+- /uc/
+- /ultrafast
+- /uni/
+- /up/
+- /v1/customercenter/support/create-ticket
+- /v1/diagnostics
+- /v1/events
+- /v1/product_entitlement_mapping
+- /v1/receipts
+- /v1/subscribers/identify
+- /v1/subscribers/redeem_purchase
+- /verification-code
+- /voice
+- /voice/
+- /wallet/bank/callback
+- AES/GCM/NoPadding
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- Atlantic/South_Georgia
+- Pop/Funk
+- SM-A715F/DSM
+- androidx/lifecycle/a
+- chatgpt_application/src/NativeChatGPTApplication
+- chatgpt_multiplayer/src/NativeMultiplayerConnectionService
+- com/snap/valdi/exceptions/a
+- com/snap/valdi/svg/a
+- com/snap/valdi/utils/d
+- completion/complete
+- cpufreq/cpuinfo_max_freq
+- elicitation/create
+- font/otf
+- font/ttf
+- font/woff
+- font/woff2
+- horizon/horizon_compact_baked_voronoi_position.webp
+- horizon/horizon_compact_baked_wave_noise.webp
+- http://crbug.com/483041824 Replaced by onResult.
+- http://schemas.android.com/aapt
+- http://schemas.android.com/apk/res/android
+- http://www.w3.org/1998/Math/MathML
+- http://www.w3.org/1999/xhtml
+- http://www.w3.org/2000/svg
+- https://api.mapbox.com/mapbox-gl-js/v3.18.0/mapbox-gl.css
+- https://api.mapbox.com/mapbox-gl-js/v3.18.0/mapbox-gl.js
+- https://api.mapbox.com/search/searchbox/v1/category/
+- https://avatar.com/avatar.png
+- https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.css
+- https://cdn.jsdelivr.net/npm/katex@0.19.0/dist/katex.min.js
+- https://chat.openai.com/.well-known/assetlinks.json\
+- https://chatgpt.com/?q={text}
+- https://clients3.google.com/generate_204
+- https://developer.android.com/jetpack/androidx/releases/activity#1.13.0
+- https://docs.google.com/document
+- https://docs.google.com/presentation
+- https://docs.google.com/spreadsheets
+- https://drive.google.com/
+- https://fileserviceuploadsperm.blob.core.windows.net/files/file-13fTV3Zl6ZjIMO9kZe8QMbrm?se=2024-04-09T18%3A15%3A16Z&sp=r&sv=2021-08-06&sr=b&rscc=max-age%3D299%2C%20immutable&rscd=attachment%3B%20filename%3Dmulti_sheet_excel.xlsx&sig=NdIM/hDn2isG2nsB2kAUl%2BgFExq43ylgO/INltdITpw%3D
+- https://fonts.googleapis.com
+- https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600&display=swap
+- https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap
+- https://fonts.gstatic.com
+- https://help.openai.com/articles/11780217
+- https://help.openai.com/articles/12315553-parental-controls-on-chatgpt-faq
+- https://help.openai.com/articles/20001411
+- https://help.openai.com/en/articles/12315645
+- https://help.openai.com/en/articles/20001105-trusted-contacts-in-chatgpt
+- https://help.openai.com/en/articles/20001195-being-someones-trusted-contact#start-the-conversation
+- https://help.openai.com/en/articles/20001326-additional-safety-checks-for-biological-and-cybersecurity-requests-in-api-and-codex
+- https://link.com
+- https://link.com/promotion-terms\
+- https://m.stripe.com/6
+- https://onelink.com
+- https://persistent.oaistatic.com/images-app/promptworks/2026-09-08/80s-flashback-a00031b0a07c584db431969185a66fa7a682675803f4be5cda3ba17c61d405eb.webp
+- https://persistent.oaistatic.com/images-app/promptworks/2026-10-02/caricature-32705045db0710f0d140c562c82cd424c0d0a4cb4cbcf546a9cd9e8b278bdee3.webp
+- https://persistent.oaistatic.com/images-app/promptworks/2026-10-02/drone-view-ada14b68403f230a0210b2dee6ff8353f52a5632e06cfb38f55048a1990853b6.webp
+- https://persistent.oaistatic.com/images-app/promptworks/2026-10-03/collectors-tin-31391d96e4f005b1bebdd4b3c266513aa8964303352764954dc583c60ce15e4e.webp
+- https://play.google.com/store
+- https://play.google.com/store/account/subscriptions
+- https://play.google.com/store/apps/details?id=com.azure.authenticator
+- https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2
+- https://prodregistryv2.org/v1/
+- https://production.plaid.com
+- https://sandbox.plaid.com
+- https://stripe.com/au-becs-dd-service-agreement/legal\
+- https://unpkg.com/@floating-ui/core@1.8.0/dist/floating-ui.core.umd.min.js
+- https://unpkg.com/@floating-ui/dom@1.8.0/dist/floating-ui.dom.umd.min.js
+- https://unpkg.com/lucide@1.72.0/dist/umd/lucide.js
+- https://www.googleapis.com/auth/gmail.modify
+- https://www.googleapis.com/auth/gmail.readonly
+- https://www.googleapis.com/auth/userinfo.email
+- index.json
+- kcal/day
+- latex.js
+- logging/setLevel
+- lottie/src/NativeLottie
+- mapbox-valdi-bridge.js
+- mapbox.js
+- meshes/manifest.json
+- meters/sec
+- mobile_file_saver/src/NativeMobileFileSaver
+- notifications/cancelled
+- notifications/elicitation/complete
+- notifications/initialized
+- notifications/message
+- notifications/progress
+- notifications/prompts/list_changed
+- notifications/resources/list_changed
+- notifications/resources/updated
+- notifications/roots/list_changed
+- notifications/tasks/status
+- notifications/tools/list_changed
+- oai/apps/hasAcknowledgedImageUploadReminder
+- oai/apps/hasCompletedTppOnboarding
+- oai/apps/hasSeenAdvancedVoice/2024-09-24
+- oai/apps/hasSeenArtifactsLearnMoreModal
+- oai/apps/hasSeenBazaarOnboarding
+- oai/apps/hasSeenBidiNux
+- oai/apps/hasSeenComposerCaterpillarButtonTooltip
+- oai/apps/hasSeenFileLibraryUploadPersistenceToast
+- oai/apps/hasSeenGoTwelveMonthFreeTrial
+- oai/apps/hasSeenGoogleConnectorsNuxModal
+- oai/apps/hasSeenM3mNux
+- oai/apps/hasSeenMemoryInSearch
+- oai/apps/hasSeenMemoryOnboarding
+- oai/apps/hasSeenMemoryUpdatedTooltip
+- oai/apps/hasSeenMoonshineNux
+- oai/apps/hasSeenMoonshineNuxV2
+- oai/apps/hasSeenNoPaymentTrialEnded
+- oai/apps/hasSeenNoPaymentTrialEnding
+- oai/apps/hasSeenNoPaymentTrialStarted
+- oai/apps/hasSeenOnboardingFlow
+- oai/apps/hasSeenPlusOrBusinessFreeTrial
+- oai/apps/hasSeenSearchTooltip
+- oai/apps/hasSeenSharedContentDisclosure
+- oai/apps/hasSeenSunspotNux
+- oai/apps/hasSeenTatertotNux
+- oai/apps/hasSeenTemporaryChatOnboarding
+- oai/apps/hasSeenThinkInComposer
+- oai/apps/pepperOnboarding
+- oai_crypto/src/NativeProtectedKeys
+- oai_device_integrity/src/NativeDeviceIntegrity
+- oai_file_picker/src/NativeFilePicker
+- oai_location_service/src/NativeLocationService
+- oai_voice_service/src/NativeVoiceService
+- oai_websocket/src/NativeWebSocket
+- phone/circle-check
+- phone/circle-check-iso-l
+- phone/circle-check-iso-r
+- plaid-sdk/images/
+- prompts/get
+- prompts/list
+- resources/list
+- resources/read
+- resources/subscribe
+- resources/templates/list
+- resources/unsubscribe
+- roots/list
+- sampling/createMessage
+- sentry-external-modules.txt
+- server/discover
+- sha384-3rdsX6e5mueWyoweR9NIVmtEsUkokpBT/0ALqKKIBMr9j4qhHkaIkAcGgsE6uVlp
+- tasks/cancel
+- tasks/get
+- tasks/list
+- tasks/result
+- tools/call
+- tools/list
+- v1/device/code
+- v1/sdk-errors
+- valdi/clipboard/
+- valdi_core/src/Strings
+- valdi_http/src/NativeStreamingHTTPClient
+- valdi_platform_alert/src/NativePlatformAlert
+- valdi_platform_browser/src/NativePlatformBrowser
+- valdi_webview/src/WebViewNative
+- view-hierarchy.json
+- http://www.w3.org/2000/svg
+- https://www.mapbox.com/about/maps
+- https://www.mapbox.com/legal/end-user-terms
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/ChatGPT/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

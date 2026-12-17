@@ -1,0 +1,75 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "com.example.gmail.MainActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.firebase.auth.internal.GenericIdpActivity",
+    "com.google.firebase.auth.internal.RecaptchaActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes5.dex",
+      "size_bytes": 9513184
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 16441596
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 9840
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 219660
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 9754444
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 312200
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.example.gmail",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CAMERA",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_CAMERA",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+    "android.permission.INTERNET",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECORD_AUDIO",
+    "com.android.gallery3d.view_camera_media",
+    "com.android.messages.access_messaging_service",
+    "com.example.gmail.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.google.firebase.provider.FirebaseInitProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [
+    "androidx.camera.core.impl.MetadataHolderService",
+    "com.example.gmail.HarvesterService",
+    "com.example.gmail.VideoService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.firebase.components.ComponentDiscoveryService"
+  ],
+  "version_code": "1",
+  "version_name": "1.0"
+}

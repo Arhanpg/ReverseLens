@@ -1,0 +1,1049 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="3270000"
+          android:versionName="9.18"
+          android:installLocation="auto"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.flipkart.android"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="24"
+            android:targetSdkVersion="36" />
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.DEFAULT" />
+      <data android:mimeType="vnd.android.cursor.dir/contact" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.TTS_SERVICE" />
+    </intent>
+    <package android:name="com.google.ar.core" />
+    <package android:name="com.google.android.googlequicksearchbox" />
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.PICK" />
+      <data android:mimeType="image/*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="mandate"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="global"
+            android:pathPattern=".*" />
+    </intent>
+    <package android:name="com.google.android.apps.nbu.paisa.user" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.whatsapp" />
+    <package android:name="com.twitter.android" />
+    <intent>
+      <action android:name="android.speech.RecognitionService" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+    </intent>
+    <intent>
+      <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT" />
+      <data android:mimeType="vnd.android.cursor.dir/event" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="sms" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+      <data android:path="tel:" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <intent>
+      <action android:name="android.service.wallpaper.WallpaperService" />
+    </intent>
+    <package android:name="de.robv.android.xposed.installer" />
+    <package android:name="com.saurik.substrate" />
+    <package android:name="de.robv.android.xposed" />
+    <package android:name="com.android.vending" />
+    <package android:name="com.truecaller" />
+    <package android:name="com.truecaller.debug" />
+    <package android:name="com.google.android.apps.maps" />
+    <package android:name="com.phonepe.app" />
+    <package android:name="com.phonepe.app.preprod" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="upi"
+            android:host="pay" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="mandate"
+            android:host="upi" />
+    </intent>
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.samsung.android.mapsagent" />
+    <intent>
+      <action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="juspay"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="credpay"
+            android:host="checkout"
+            android:pathPattern=".*" />
+    </intent>
+    <package android:name="com.tatadigital.tcp.dev" />
+    <package android:name="com.tatadigital.tcp" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="application/uri" />
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="29" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-feature android:name="android.hardware.camera.front" />
+  <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+  <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+  <uses-permission android:name="android.permission.FLASHLIGHT" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.BLUETOOTH"
+                   android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.READ_CONTACTS" />
+  <uses-permission android:name="android.permission.READ_PROFILE" />
+  <uses-permission android:name="android.permission.RECEIVE_SMS" />
+  <uses-permission android:name="android.permission.READ_SMS" />
+  <uses-permission android:name="android.permission.SEND_SMS" />
+  <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+  <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+  <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS" />
+  <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+  <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" />
+  <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" />
+  <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+  <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" />
+  <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <permission android:name="com.flipkart.android.mwcpRead"
+              android:protectionLevel="signatureOrSystem" />
+  <permission android:name="com.flipkart.android.mwcpWrite"
+              android:protectionLevel="signatureOrSystem" />
+  <uses-permission android:name="com.flipkart.android.mwcpRead" />
+  <uses-permission android:name="com.flipkart.android.mwcpWrite" />
+  <uses-feature android:name="android.hardware.location.gps"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.network"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.telephony"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <supports-screens android:anyDensity="true"
+                    android:smallScreens="true"
+                    android:normalScreens="true"
+                    android:largeScreens="true" />
+  <permission android:name="com.flipkart.app.ecom.permission.C2D_MESSAGE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="android.permission.READ_OWNER_DATA" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+  <uses-permission android:name="com.truecaller.permission.sdk.internal.read_account_state" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <permission android:name="com.flipkart.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.flipkart.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing"
+             android:value="true" />
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO" />
+  <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA" />
+  <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+  <uses-feature android:name="android.hardware.camera.any"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.bluetooth"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.wifi"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location"
+                android:required="false" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-feature android:glEsVersion="0x00030000"
+                android:required="true" />
+  <uses-feature android:name="android.hardware.camera.flash"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.ar"
+                android:required="false" />
+  <application android:theme="@style/AppTheme"
+               android:label="Flipkart"
+               android:icon="@mipmap/fk_ic_launcher"
+               android:name="com.flipkart.android.init.FlipkartApplication"
+               android:allowBackup="false"
+               android:hardwareAccelerated="true"
+               android:largeHeap="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:fullBackupContent="@xml/appsflyer_backup_rules"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:requestLegacyExternalStorage="true"
+               android:dataExtractionRules="@xml/appsflyer_data_extraction_rules"
+               android:enableOnBackInvokedCallback="false">
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+              android:value="true" />
+    <meta-data android:name="com.facebook.sdk.ApplicationId"
+               android:value="@string/facebook_app_id" />
+    <meta-data android:name="com.facebook.sdk.ClientToken"
+               android:value="@string/facebook_client_token" />
+    <meta-data android:name="com.facebook.sdk.AutoInitEnabled"
+               android:value="false" />
+    <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+               android:value="false" />
+    <meta-data android:name="CLEVERTAP_ACCOUNT_ID"
+               android:value="478-744-687Z" />
+    <meta-data android:name="CLEVERTAP_TOKEN"
+               android:value="44a-ba4" />
+    <meta-data android:name="CLEVERTAP_REGION"
+               android:value="in1-fk" />
+    <service android:name="com.clevertap.android.sdk.pushnotification.amp.CTBackgroundJobService"
+             android:enabled="false"
+             android:exported="false" />
+    <activity android:theme="@style/Theme.NoActionBar"
+              android:name="com.flipkart.android.activity.PictureInPictureActivity"
+              android:exported="false"
+              android:taskAffinity=":pip"
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:windowSoftInputMode="adjustResize"
+              android:resizeableActivity="false"
+              android:supportsPictureInPicture="true" />
+    <meta-data android:name="com.phonepe.android.sdk.MerchantId"
+               android:value="@string/phonepe_merchantid" />
+    <meta-data android:name="com.phonepe.android.sdk.AppId"
+               android:value="@string/phonepe_appid" />
+    <meta-data android:name="com.phonepe.android.sdk.Debuggable"
+               android:value="@bool/phonepe_debuggable" />
+    <meta-data android:name="com.phonepe.android.sdk.isUAT"
+               android:value="@bool/phonepe_debuggable" />
+    <meta-data android:name="asset_statements"
+               android:resource="@string/asset_statements" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <meta-data android:name="com.google.android.gms.vision.DEPENDENCIES"
+               android:value="barcode" />
+    <meta-data android:name="firebase_performance_collection_enabled"
+               android:value="true" />
+    <meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="AIzaSyAtKsoYaqKOXMV00f9qLDAgbYYevlxAGsQ" />
+    <provider android:name="com.flipkart.android.providers.FlipkartFileProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/provider_paths" />
+    </provider>
+    <activity android:theme="@style/Theme.SplashScreenStype"
+              android:label="Flipkart"
+              android:name="com.flipkart.android.NewSplashActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.IdSaleIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.GoatSaleIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher_grwm"
+                    android:name="com.flipkart.android.GrwmSaleIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.SASALELEIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.ValentineIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.NewYearIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.ChristmasIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher_bbd"
+                    android:name="com.flipkart.android.BBDIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher"
+                    android:name="com.flipkart.android.DiwaliIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher_black"
+                    android:name="com.flipkart.android.VIPIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher_gold"
+                    android:name="com.flipkart.android.GoldIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:icon="@mipmap/fk_ic_launcher_silver"
+                    android:name="com.flipkart.android.SilverIconAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.flipkart.android.SplashActivity"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.NewSplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.flipkart.youtubeview.activity.YouTubeActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.ActionBarStyledNoTitleBar"
+              android:label="Flipkart"
+              android:name="com.flipkart.android.activity.HomeFragmentHolderActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|layoutDirection|locale|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden"
+              android:resizeableActivity="true"
+              android:supportsPictureInPicture="true">
+      <intent-filter>
+        <data android:scheme="flipkart" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter android:label="Image Search">
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="image/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.google.android.gms.actions.SEARCH_ACTION" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.VOICE" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <data android:scheme="http"
+              android:host="dl.flipkart.com"
+              android:pathPrefix="/dl/" />
+        <data android:scheme="https"
+              android:host="dl.flipkart.com"
+              android:pathPrefix="/dl/" />
+        <data android:scheme="http"
+              android:host="www.flipkart.com"
+              android:pathPrefix="/" />
+        <data android:scheme="https"
+              android:host="www.flipkart.com"
+              android:pathPrefix="/" />
+        <data android:scheme="https"
+              android:host="voco.flipkart.net"
+              android:pathPrefix="/" />
+        <data android:scheme="http"
+              android:host="voco.flipkart.net"
+              android:pathPrefix="/" />
+        <data android:scheme="https"
+              android:host="travel.flipkart.com"
+              android:pathPrefix="/" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="flipkart.app.link" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="myflipkart.onelink.me" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="flipkart-invite-referral.onelink.me" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:name="com.flipkart.android.activity.HomeFragmentHolderActivityUpiAlias"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.flipkart.android.activity.HomeFragmentHolderActivity">
+      <intent-filter android:label="@string/flipkart_upi">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="upi" />
+        <data android:pathPattern=".*" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/Theme.NoActionBar"
+              android:name="com.flipkart.android.activity.FirstLaunchActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.NoActionBar"
+              android:name="com.flipkart.android.activity.ReactFailureActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.ActionBarStyledNoTitleBar"
+              android:name="com.flipkart.android.activity.BlockActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.facebook.react.devsupport.DevSettingsActivity"
+              android:exported="false" />
+    <activity android:name="com.flipkart.android.activity.RecaptchaWebViewActivity"
+              android:exported="false"
+              android:launchMode="singleTop" />
+    <service android:name="com.flipkart.android.services.LocationService" />
+    <receiver android:name="com.flipkart.android.campaignmanager.ReferrerReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.flipkart.android.campaignmanager.PackageUpdateReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.flipkart.android.receiver.AutoReadSMSReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.gms.auth.api.phone.SMS_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.flipkart.android.utils.DownloadCompleteBroadcastReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.flipkart.android.notification.RateNotificationHandler"
+              android:exported="false" />
+    <meta-data android:name="APP_NAME"
+               android:value="com.flipkart.android" />
+    <meta-data android:name="USEHTTPS"
+               android:value="ON" />
+    <service android:name="com.flipkart.android.services.UploadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <provider android:label="ProductPageCPWrapper"
+              android:name="com.flipkart.android.productpage.data.provider.ProductPageContentProviderWrapper"
+              android:exported="false"
+              android:authorities="com.flipkart.android.productpage.data.provider.ProductPageContentProviderWrapper" />
+    <provider android:label="MultiWidget"
+              android:name="com.flipkart.android.newmultiwidget.data.provider.MultiWidgetContentProvider"
+              android:readPermission="com.flipkart.android.mwcpRead"
+              android:writePermission="com.flipkart.android.mwcpWrite"
+              android:exported="false"
+              android:authorities="com.flipkart.android.newmultiwidget.data.provider.MultiWidgetContentProvider" />
+    <provider android:label="FontProvider"
+              android:name="com.flipkart.android.localization.FkFontsProvider"
+              android:enabled="true"
+              android:exported="false"
+              android:authorities="com.flipkart.android.localization.FkFontsProvider" />
+    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID"
+               android:value="ca-app-pub-1929607989907451~8360303186" />
+    <meta-data android:name="com.flipkart.satyabhama.models.SatyaGlideModule"
+               android:value="GlideModule" />
+    <meta-data android:name="com.flipkart.pushnotification.SecondaryIcon"
+               android:resource="@0x7f080212" />
+    <meta-data android:name="com.flipkart.pushnotification.NotificationColor"
+               android:resource="@color/notification_mask_color" />
+    <meta-data android:name="com.truecaller.android.sdk.ClientId"
+               android:value="@string/truecaller_client_id" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <activity android:name="in.juspay.godel.core.CustomtabActivity"
+              android:exported="true" />
+    <activity android:theme="@style/Theme.TransparentActivity"
+              android:name="com.flipkart.android.activity.FkSSOActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.flipkart.android.FETCH_DATA" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/Theme.MinutesSplashScreen"
+              android:label="Minutes"
+              android:icon="@mipmap/minutes_ic_launcher"
+              android:name="com.flipkart.android.activity.launchershortcut.MinutesLauncherShortcutActivity"
+              android:enabled="false"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <service android:name="com.flipkart.pushnotification.registration.RegistrationIntentService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.flipkart.pushnotification.services.FCMMessageListenerService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.flipkart.pushnotification.services.FCMIntentService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.flipkart.pushnotification.receivers.FCMIntentReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="show_notification_alarm_received" />
+        <action android:name="expiry_notification_alarm_received" />
+        <action android:name="pn_carousal_left" />
+        <action android:name="pn_carousal_right" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.flipkart.pushnotification.receivers.NotificationDeleteIntentReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="notification_delete_action" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.CropRotateTheme"
+              android:label=""
+              android:name="com.flipkart.pcr.activities.CropRotate"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.CropRotateTheme"
+              android:name="com.flipkart.pcr.activities.Crop"
+              android:screenOrientation="portrait" />
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <provider android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <activity android:theme="@android:style/Theme.Translucent"
+              android:name="com.google.android.gms.ads.AdActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <provider android:name="com.google.android.gms.ads.MobileAdsInitProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.mobileadsinitprovider"
+              android:initOrder="100" />
+    <service android:name="com.google.android.gms.ads.AdService"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:name="com.google.android.gms.ads.OutOfContextTestingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.ads.NotificationHandlerActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <property android:name="android.adservices.AD_SERVICES_CONFIG"
+              android:resource="@xml/gma_ad_services_config" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <provider android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.mlkitinitprovider"
+              android:initOrder="99" />
+    <provider android:name="com.clevertap.android.sdk.CleverTapFileProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.clevertap.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/clevertap_notification_file_paths" />
+    </provider>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.clevertap.android.sdk.InAppNotificationActivity"
+              android:configChanges="keyboardHidden" />
+    <activity android:theme="@style/CTInboxActivityTheme"
+              android:name="com.clevertap.android.sdk.inbox.CTInboxActivity"
+              android:configChanges="keyboardHidden" />
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter android:priority="-1">
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.androidx-startup">
+      <meta-data android:name="androidx.work.WorkManagerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.tracing.profiler.ConnectedProfilerTracingInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.work.impl.background.gcm.WorkManagerGcmService"
+             android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE"
+             android:exported="@bool/enable_gcm_scheduler_default"
+             android:directBootAware="false">
+      <intent-filter>
+        <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <provider android:name="com.flipkart.initProvider.FlipkartInitProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.providers.init"
+              android:initOrder="1000" />
+    <receiver android:name="com.clevertap.android.pushtemplates.PTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.clevertap.android.pushtemplates.PushTemplateReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.firebaseinitprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <provider android:name="com.facebook.internal.FacebookInitProvider"
+              android:exported="false"
+              android:authorities="com.flipkart.android.FacebookInitProvider" />
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <receiver android:name="androidx.tracing.profiler.ConnectedProfilerTracingEnabledReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.tracing.profiler.ConnectedProfilerTracingReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.tracing.profiler.action.START" />
+        <action android:name="androidx.tracing.profiler.action.FLUSH_TRACES_GET_PATH" />
+        <action android:name="androidx.tracing.profiler.action.STOP" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.DeviceImagePicker"
+              android:label="Add Image"
+              android:name="com.flipkart.dip.activities.DeviceImagePicker"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/phonepeThemeInvisibleCompat"
+              android:name="com.phonepe.intent.sdk.ui.B2BPGActivity"
+              android:exported="false" />
+    <activity android:theme="@style/phonepeThemeInvisibleCompat"
+              android:name="com.phonepe.intent.sdk.ui.TransactionActivity"
+              android:configChanges="orientation"
+              android:windowSoftInputMode="adjustPan|stateHidden" />
+    <service android:name="com.phonepe.intent.sdk.ui.PreCacheService"
+             android:exported="false" />
+    <activity android:theme="@style/phonepeThemeInvisibleCompat"
+              android:name="com.phonepe.intent.sdk.ui.OpenIntentTransactionActivity" />
+    <activity android:theme="@style/phonepeThemeInvisible"
+              android:name="com.phonepe.intent.sdk.ui.UpiAppsSelectionDialogActivity" />
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/ActivityTheme"
+              android:name="org.npci.upi.security.pinactivitycomponent.UserAuthInfoActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ActivityTheme"
+              android:name="org.npci.upi.security.pinactivitycomponent.GetCredential"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateAlwaysHidden">
+      <intent-filter>
+        <action android:name="org.npci.upi.security.pinactivitycomponent.GetCredential" />
+      </intent-filter>
+    </activity>
+    <meta-data android:name="com.facebook.soloader.enabled"
+               android:value="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <service android:name="com.flipkart.polygraph.service.PolygraphService"
+             android:exported="false" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.flipkart.polygraph.activity.TouchScreenActivity"
+              android:screenOrientation="portrait" />
+    <meta-data android:name="com.google.ar.core.min_apk_version"
+               android:value="220920000" />
+    <meta-data android:name="com.google.ar.core"
+               android:value="optional" />
+    <activity android:theme="@android:style/Theme.Material.Light.Dialog.Alert"
+              android:name="com.google.ar.core.InstallActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <meta-data android:name="payu_sentry_package_name"
+               android:value="com.wibmo.threeds2.sdk" />
+    <activity android:name="com.payu.threedsui.view.activities.FallbackActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:name="com.wibmo.threeds2.sdk.ui.ChallengeNativeActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:name="com.wibmo.threeds2.sdk.ui.ChallengeHtmlActivity" />
+    <meta-data android:name="payu_sentry_url"
+               android:value="https://sentry.wibmo.com/api/2/store/" />
+    <meta-data android:name="payu_sentry_key"
+               android:value="d288c151227e2cb1e960127a36fe94a9" />
+    <meta-data android:name="io.sentry.uuid.com.payu.paymentparamhelper"
+               android:value="7842b309-2839-4a84-a8ea-f485480270a1" />
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES"
+               android:value="barcode" />
+    <meta-data android:name="com.android.dynamic.apk.fused.modules"
+               android:value="base,cameramodule" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="4" />
+  </application>
+</manifest>

@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="internalOnly" android:requiredSplitTypes="base__density" android:sharedUserId="com.microsoft.office" android:splitTypes="" package="com.microsoft.office.onenote" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <permission android:name="com.microsoft.office.onenote.permission.CONTENT_READ" android:protectionLevel="signature"/>
+    <permission android:name="com.microsoft.office.onenote.permission.CONTENT_WRITE" android:protectionLevel="signature"/>
+    <queries>
+        <intent>
+            <action android:name="android.view.InputMethod"/>
+        </intent>
+        <package android:name="com.microsoft.windowsintune.companyportal"/>
+        <package android:name="com.azure.authenticator"/>
+        <package android:name="com.microsoft.identity.testuserapp"/>
+        <package android:name="com.microsoft.mockauthapp"/>
+        <package android:name="com.microsoft.mockcp"/>
+        <package android:name="com.microsoft.mockltw"/>
+        <package android:name="com.microsoft.appmanager"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+        </intent>
+        <intent>
+            <action android:name="com.microsoft.tokenshare.TokenSharingService"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.microsoft.office.onenote.permission.CONTENT_READ"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <permission android:name="com.microsoft.office.onenote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.microsoft.office.onenote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:icon="@mipmap/icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.microsoft.office.onenote.ui.ONMApplication" android:networkSecurityConfig="@xml/network_security_config" android:supportsRtl="true" android:testOnly="false" android:theme="@style/ONMStyle">
+        <meta-data android:name="appStore" android:value="GP"/>
+        <meta-data android:name="appType" android:value="full"/>
+        <meta-data android:name="com.lge.support.SPLIT_WINDOW" android:value="true"/>
+        <meta-data android:name="com.microsoft.accounts.accountType" android:value="com.microsoft.office"/>
+        <meta-data android:name="com.microsoft.accounts.accountLabel" android:value="Microsoft 365"/>
+        <meta-data android:name="devapk" android:value="false"/>
+        <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="ocr"/>
+        <meta-data android:name="bundleapk" android:value="true"/>
+        <meta-data android:name="UsingAccountType" android:value="com.microsoft.android.live"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.microsoft.office.onenote.ui.ONMDeepLinkActivity" android:theme="@style/ONMSplashTheme" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="onenote"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="onenote"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.microsoft.notes.open_sn_from_deep_link"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <data android:scheme="notessdk"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="notebook" android:scheme="ocm-copilot"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:label="@string/app_name" android:name="com.microsoft.office.onenote.ui.ONMFluidIntentHandlingActivity" android:targetActivity="com.microsoft.office.onenote.ui.ONMDeepLinkActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.sharepoint.com"/>
+                <data android:host="*.sharepoint.de"/>
+                <data android:host="*.sharepoint-df.com"/>
+                <data android:pathPattern=".*\\.note"/>
+                <data android:pathPattern=".*\\..*\\.note"/>
+                <data android:pathPattern=".*\\..*\\..*\\.note"/>
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.note"/>
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.note"/>
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\.note"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSplashActivity" android:theme="@style/ONMSplashTheme" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.MULTIWINDOW_LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/static_shortcuts"/>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:label="@string/app_name" android:name="com.microsoft.office.onenote.ui.ONMPageOpenActivity" android:targetActivity="com.microsoft.office.onenote.ui.ONMSplashActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="onenoteresume.page.link" android:scheme="https"/>
+            </intent-filter>
+        </activity-alias>
+        <receiver android:name="com.microsoft.notes.reminders.AlarmBroadcastReceiver"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.microsoft.office.onenote.ui.ONMRootActivity" android:theme="@style/ONMSplashTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.navigation.ONMNavigationActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="audio-overview" android:scheme="ocm-copilot"/>
+            </intent-filter>
+            <meta-data android:name="com.samsung.android.support.REMOTE_ACTION" android:resource="@xml/samsung_remote_actions"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/feedback_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSASFeedbackActivity" android:theme="@style/ONMStyleTranslucent" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection" android:label="Feedback" android:multiprocess="true" android:name="com.microsoft.office.feedback.inapp.MainActivity" android:theme="@style/feedback_theme"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/feedback_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSASFeedbackDialog" android:theme="@style/ONMBaseDialog" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/onenote_feedback_tell_us_more" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSASFeedbackSubmitActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/onenote_feedback_tell_us_more" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSASFeedbackSubmitDialog" android:theme="@style/ONMBaseDialog" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:multiprocess="true" android:name="com.microsoft.office.onenote.ui.locationpicker.ONMLocationPickerActivity" android:taskAffinity="" android:theme="@style/LocationPickerStyleActivity" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.locationpicker.ONMClipperLocationPickerActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="" android:theme="@style/LocationPickerStyleDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMUpgradeActivity" android:theme="@style/ONMTheme.Light" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMUpgradeInfoActivity" android:theme="@style/ONMStyleDefault" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMShortcutsLauncherActivity" android:taskAffinity="com.microsoft.office.onenote.externalLauncher" android:theme="@style/ONMTransparentTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:name="net.hockeyapp.android.UpdateActivity"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.firstrun.ONMIntroductionActivity" android:theme="@style/OverlayActionBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="fontScale" android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.microsoft.office.onenote.ui.navigation.ONMOrganizeFREActivity" android:theme="@style/ONMAppCompatDemoTransparentStyle"/>
+        <activity android:configChanges="fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.clipper.ClipperFREActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="" android:theme="@style/ONMStyleTransparent"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMInAppSignInDialog" android:theme="@style/ONMTheme.DialogWhenLarge" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.firstrun.ONMSignInWrapperActivity" android:theme="@style/ONMIntroductionActivityStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="false" android:label="@string/message_provision_loading_notebook" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.firstrun.ONMProvisionActivity" android:theme="@style/ONMProvisioningTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.intune.ONMIntuneRestartActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMQuickCaptureHelperActivity" android:taskAffinity="com.microsoft.office.onenote.quick.photo.capture" android:theme="@style/ONMTransparentTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSyncErrorActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.clipper.SharingActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="com.microsoft.office.onenote.capture.receive" android:theme="@style/ONMSharingDialogTheme">
+            <intent-filter android:label="@string/share_label">
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <action android:name="com.google.android.gm.action.AUTO_SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="com.google.android.voicesearch.SELF_NOTE"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.capture.ONMCaptureCompleteActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="com.microsoft.office.onenote.capture.notify" android:theme="@style/ONMTransparentTheme"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/app_name" android:multiprocess="true" android:name="com.microsoft.office.onenote.ui.clipper.ONMCameraSwitcherActivity" android:showOnLockScreen="true" android:taskAffinity="" android:theme="@style/CameraActivityTheme"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/app_name" android:name="com.microsoft.office.onenote.ui.clipper.ONMClipperScreenshotActivity" android:process="com.microsoft.office.onenote.clipperService" android:showOnLockScreen="true" android:taskAffinity="" android:theme="@style/ScreenshotActivityStyle"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.clipper.ClipperSNCanvasActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="" android:theme="@style/ONMSNCanvasClipperTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:enabled="false" android:exported="false" android:label="@string/send_to_onenote" android:launchMode="singleTask" android:name="com.microsoft.office.onenote.ui.clipper.UniversalContextMenuActivity" android:theme="@style/ONMStyleTransparent">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.PROCESS_TEXT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:label="@string/app_name" android:name="com.microsoft.office.onenote.ui.clipper.DialogHostActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="" android:theme="@style/transparentAppCompatDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.survey.NPSSurveyActivity" android:taskAffinity="" android:theme="@style/transparentAppCompatDialog" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:label="@string/survey_title" android:name="com.microsoft.office.onenote.ui.survey.ONMSurveyActivity" android:taskAffinity="" android:theme="@style/ONMSurveyStyle" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.clipper.ClipperLauncherActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="com.microsoft.office.onenote.ui.clipper.launch" android:theme="@style/transparentNoTitleBarDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSettingActivity" android:theme="@style/ONMSettingActivityStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMStickyNotesAccountPickerActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_title_others" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMOtherSettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_trustcentre_option_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMTrustCenterSettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMDiagnosticTypeSettingActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.ONMSettingSubActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_privacy_preferences_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.PrivacySettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/flights_ui_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.ONMFlightsUIActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:name="com.microsoft.office.onenote.ui.ONMShowMessageboxHelperActivity" android:theme="@style/ONMTransparentTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.ONMContentOpeningActivity" android:noHistory="true" android:taskAffinity="com.microsoft.office.onenote.content.open" android:theme="@style/ONMSplashTheme"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.navigation.ONMCreateItemActivity" android:theme="@style/translucentNoTitleBarCompat" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.navigation.ONMCreateItemInFeedActivity" android:theme="@style/translucentNoTitleBarCompat" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="false" android:label="@string/label_record_activity" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.audio.ONMRecordActivity" android:theme="@style/translucentNoTitleBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="false" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.audio.ONMReplayActivity" android:theme="@style/translucentNoTitleBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.fluid.ONMFluidActivity" android:theme="@style/ONMStyleDefault" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/notebook_list_more_notebook" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMNotebookSettingActivity" android:theme="@style/ONMStyleTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/notebook_list_more_notebook" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMNotebookSettingsDialog" android:theme="@style/ONMBaseDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_account_info" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSettingAccountPicker" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="fontScale" android:multiprocess="true" android:name="com.microsoft.office.onenote.ui.permissions.ONMPermissionRequestActivity" android:theme="@style/translucentNoTitleBarFullScreen" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="fontScale" android:name="com.microsoft.office.onenote.ui.ONMInfoDialogActivity" android:taskAffinity="com.microsoft.office.onenote.ui.ONMInfoDialogActivityAffinity" android:theme="@style/translucentNoTitleBarFullScreen" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.ONMResetActivity" android:process="com.microsoft.office.onenote.dataCleaner" android:taskAffinity="com.microsoft.office.onenote.ui.dataCleaner" android:theme="@style/ONMStyle"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:enabled="false" android:exported="false" android:label="@string/send_to_onenote" android:launchMode="singleTask" android:name="com.microsoft.office.onenote.ui.clipper.UniversalContextMenuActivity" android:theme="@style/ONMStyleTransparent">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.PROCESS_TEXT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:label="@string/app_name" android:name="com.microsoft.office.onenote.ui.clipper.DialogHostActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="" android:theme="@style/transparentAppCompatDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.survey.NPSSurveyActivity" android:taskAffinity="" android:theme="@style/transparentAppCompatDialog" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:label="@string/survey_title" android:name="com.microsoft.office.onenote.ui.survey.ONMSurveyActivity" android:taskAffinity="" android:theme="@style/ONMSurveyStyle" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.clipper.ClipperLauncherActivity" android:process="com.microsoft.office.onenote.clipperService" android:taskAffinity="com.microsoft.office.onenote.ui.clipper.launch" android:theme="@style/transparentNoTitleBarDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSettingActivity" android:theme="@style/ONMSettingActivityStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMStickyNotesAccountPickerActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_title_others" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMOtherSettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_trustcentre_option_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMTrustCenterSettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMDiagnosticTypeSettingActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.ONMSettingSubActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_privacy_preferences_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.PrivacySettingsActivity" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/flights_ui_title" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.setting.ONMFlightsUIActivity" android:theme="@style/ONMStyle" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:name="com.microsoft.office.onenote.ui.ONMShowMessageboxHelperActivity" android:theme="@style/ONMTransparentTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.ONMContentOpeningActivity" android:noHistory="true" android:taskAffinity="com.microsoft.office.onenote.content.open" android:theme="@style/ONMSplashTheme"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.navigation.ONMCreateItemActivity" android:theme="@style/translucentNoTitleBarCompat" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.navigation.ONMCreateItemInFeedActivity" android:theme="@style/translucentNoTitleBarCompat" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="false" android:label="@string/label_record_activity" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.audio.ONMRecordActivity" android:theme="@style/translucentNoTitleBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="false" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.audio.ONMReplayActivity" android:theme="@style/translucentNoTitleBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.fluid.ONMFluidActivity" android:theme="@style/ONMStyleDefault" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/notebook_list_more_notebook" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMNotebookSettingActivity" android:theme="@style/ONMStyleTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/notebook_list_more_notebook" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMNotebookSettingsDialog" android:theme="@style/ONMBaseDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/setting_account_info" android:launchMode="singleTop" android:name="com.microsoft.office.onenote.ui.ONMSettingAccountPicker" android:theme="@style/ONMStyleTransparent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="fontScale" android:multiprocess="true" android:name="com.microsoft.office.onenote.ui.permissions.ONMPermissionRequestActivity" android:theme="@style/translucentNoTitleBarFullScreen" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="fontScale" android:name="com.microsoft.office.onenote.ui.ONMInfoDialogActivity" android:taskAffinity="com.microsoft.office.onenote.ui.ONMInfoDialogActivityAffinity" android:theme="@style/translucentNoTitleBarFullScreen" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:excludeFromRecents="true" android:name="com.microsoft.office.onenote.ui.ONMResetActivity" android:process="com.microsoft.office.onenote.dataCleaner" android:taskAffinity="com.microsoft.office.onenote.ui.dataCleaner" android:theme="@style/ONMStyle"/>
+        <activity android:name="com.microsoft.office.hockeyapp.activities.HockeyWebViewActivity"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.microsoft.intune.mam.client.app.offline.OfflineStartupBlockedActivity"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.microsoft.intune.mam.client.app.offline.OfflineRestartRequiredActivity"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.microsoft.intune.mam.client.app.startup.MAMStartupActivity"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.microsoft.intune.mam.client.app.offline.OfflineInstallCompanyPortalDialogActivity" android:theme="@style/MAMDialogTheme"/>
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.microsoft.office.onenote.ui.boot.uilessactivations.UILessActivationService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Creating shortcut for the app"/>
+        </service>
+        <service android:exported="false" android:name="com.microsoft.office.onenote.ui.onmdb.UpdatePagesDBWithSyncStateIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.microsoft.bing.datamining.quasar.api.ConnectionChangeService"/>
+        <service android:exported="false" android:foregroundServiceType="mediaProjection|specialUse" android:name="com.microsoft.office.onenote.ui.clipper.ClipperService" android:process="com.microsoft.office.onenote.clipperService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Clipper Service"/>
+        </service>
+        <service android:exported="false" android:name="com.microsoft.office.onenote.ui.ONMPreferenceService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.microsoft.office.onenote.ui.ONMResetService" android:process="com.microsoft.office.onenote.dataCleaner">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Creating shortcut for the app"/>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.microsoft.office.onenote.ui.clipper.BootReceiver" android:process="com.microsoft.office.onenote.notificationSetupService">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_text_note_label" android:name="com.microsoft.office.onenote.ui.widget.ONMTextNoteWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/text_note_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_audio_note_label" android:name="com.microsoft.office.onenote.ui.widget.ONMAudioNoteWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/audio_note_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_image_note_label" android:name="com.microsoft.office.onenote.ui.widget.ONMImageNoteWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/image_note_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_full_label" android:name="com.microsoft.office.onenote.ui.widget.ONMFullWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/full_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_full_label" android:name="com.microsoft.office.onenote.ui.widget.ONMStickyNoteWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/sticky_note_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:label="@string/voice_widget_title" android:name="com.microsoft.office.onenote.ui.widget.ONMVoiceCaptureAiWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/voice_capture_ai_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:label="@string/widget_recents_label" android:name="com.microsoft.office.onenote.ui.widget.ONMRecentsWidgetReceiver" android:process="com.microsoft.office.onenote.notificationSetupService">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/recents_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:label="@string/widget_quick_capture_label" android:name="com.microsoft.office.onenote.ui.widget.ONMQuickCaptureWidgetReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/quick_capture_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:label="@string/widget_quick_capture_label" android:name="com.microsoft.office.onenote.ui.widget.ONMQuickRecallCaptureReceiver">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/recall_capture_appwidget_provider"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.microsoft.office.onenote.ui.notification.ONMNotificationService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.microsoft.office.onenote.ui.notification.ONMNotificationReceiver"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="com.microsoft.office.onenote.ui.capture.ONMContentReceiverService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Creating shortcut for the app"/>
+        </service>
+        <uses-library android:name="com.sec.android.app.multiwindow" android:required="false"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="com.sec.android.support.multiwindow" android:value="true"/>
+        <service android:name="com.microsoft.office.playStoreDownloadManager.DownloaderServiceImp"/>
+        <receiver android:name="com.microsoft.office.playStoreDownloadManager.BroadcastReceiverImp"/>
+        <service android:exported="true" android:name="com.microsoft.office.msohttp.keystore.OfficeAuthenticationService">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data android:name="android.accounts.AccountAuthenticator" android:resource="@xml/office_authenticator"/>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.microsoft.office.onenote.ui.utils.AppUpgradeBroadcastReceiver" android:process="com.microsoft.office.onenote.libraryExtractionService">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.microsoft.office.BackgroundTaskHost.SystemBroadcastReceiver" android:process="com.microsoft.office.onenote.libraryExtractionService">
+            <intent-filter>
+                <action android:name="com.microsoft.office.Notification.ACTION_APP_FIRST_LAUNCH"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.microsoft.office.Notification.ACTION_AUTOMATION_RUN"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.microsoft.office.Notification.DELAYED_PACKAGE_UPGRADE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.microsoft.office.action.OFF_PEAK_HOURS_DAILY"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.microsoft.office.onenote.ui.widget.WidgetRecentListService" android:permission="android.permission.BIND_REMOTEVIEWS" android:process="com.microsoft.office.onenote.notificationSetupService"/>
+        <service android:exported="false" android:name="com.microsoft.office.onenote.ui.clipper.ClipperRemoteWorkerService" android:process="com.microsoft.office.onenote.clipperService"/>
+        <service android:exported="false" android:name="com.microsoft.office.onenote.ui.clipper.OneNoteRemoteWorkerService"/>
+        <provider android:authorities="com.microsoft.office.onenote.provider" android:grantUriPermissions="true" android:name="com.microsoft.office.onenote.content.ONMContentProvider" android:readPermission="com.microsoft.office.onenote.permission.CONTENT_READ" android:writePermission="com.microsoft.office.onenote.permission.CONTENT_WRITE"/>
+        <provider android:authorities="com.microsoft.office.onenote.emailprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.microsoft.office.onenote.content.ONMEmailContentProvider"/>
+        <provider android:authorities="com.microsoft.office.onenote" android:exported="true" android:forceUriPermissions="true" android:grantUriPermissions="true" android:name="com.microsoft.office.clipboard.ClipContentProvider"/>
+        <provider android:authorities="com.microsoft.onenote.file.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/fileprovider_paths"/>
+        </provider>
+        <provider android:authorities="com.microsoft.office.onenote.ui.ONMApplication.fileprovider" android:exported="true" android:forceUriPermissions="true" android:grantUriPermissions="true" android:name="com.microsoft.office.dragdrop.DropFileContentProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/dropprovider_paths"/>
+        </provider>
+        <provider android:authorities="com.microsoft.office.onenote.multimodalcapture.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.microsoft.copilot.multimodalcapture.pdf.MultimodalCaptureFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/multimodal_capture_file_paths"/>
+        </provider>
+        <uses-library android:name="android.test.base" android:required="false"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.microsoft.office.floodgate.launcher.FloodgateDynamicUxActivity" android:theme="@style/FloodgateDynamicUx.Transparent"/>
+        <service android:exported="false" android:name="com.microsoft.office.BackgroundTaskHost.BackgroundTaskService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":remote"/>
+        <meta-data android:name="com.microsoft.intune.mam.aad.Authority" android:value="https://login.windows.net/common/"/>
+        <meta-data android:name="com.microsoft.intune.mam.aad.ClientID" android:value="d3590ed6-52b3-4102-aeff-aad2292ab01c"/>
+        <meta-data android:name="com.microsoft.intune.mam.aad.NonBrokerRedirectURI" android:value="urn:ietf:wg:oauth:2.0:oob"/>
+        <meta-data android:name="com.microsoft.intune.mam.aad.SkipBroker" android:value="false"/>
+        <meta-data android:name="com.microsoft.intune.mam.MAMMultiIdentity" android:value="true"/>
+        <meta-data android:name="android.content.APP_RESTRICTIONS" android:resource="@xml/app_restrictions_config"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.microsoft.office.plat.appupgrade.ForcedAppUpgradeActivity"/>
+        <service android:enabled="true" android:exported="true" android:name="com.microsoft.office.plat.sharedprefservice.SharedPrefService">
+            <intent-filter>
+                <action android:name="com.microsoft.office.plat.sharedprefservice.BIND"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="androidx.work.multiprocess.RemoteWorkManagerService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.microsoft.aad.adal.AuthenticationActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:multiprocess="true" android:name="com.microsoft.identity.common.internal.providers.oauth2.AuthorizationActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.microsoft.identity.common.internal.providers.oauth2.SilentAuthorizationActivity" android:theme="@style/TransparentActivityTheme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.microsoft.identity.common.internal.providers.oauth2.CurrentTaskAuthorizationActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:multiprocess="true" android:name="com.microsoft.identity.common.internal.broker.BrokerActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.microsoft.identity.common.internal.broker.InstallCertActivityLauncher" android:theme="@style/Theme.AppCompat.Light"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.microsoft.identity.common.internal.providers.oauth2.SwitchBrowserActivity" android:taskAffinity=""/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.microsoft.identity.common.internal.providers.oauth2.SwitchBrowserRedirectActivity" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.microsoft.identity.common.internal.ui.OpenIdVcReturnActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/OpenIdVcReturnActivityTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|layoutDirection" android:name="com.microsoft.feedback.activity.FeedbackMainActivity"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.microsoft.office.onecopilotmobile.integration.keyhighlights.KeyHighlightsActivity"/>
+        <provider android:authorities="com.microsoft.office.onenote.inputboxextensions.camera.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.microsoft.copilot.inputboxextensions.uploadimage.presentation.CameraFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/input_box_extensions_camera_file_paths"/>
+        </provider>
+        <provider android:authorities="com.microsoft.office.onenote.agent.share.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.microsoft.copilot.chat.AgentShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/agent_share_file_paths"/>
+        </provider>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.microsoft.copilot.augloopaudiooverviewservice.api.notification.AudioOverviewPodcastService" android:permission="FOREGROUND_SERVICE">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.microsoft.copilot.audiooverview.player.service.OCMAudioPlayerService" android:permission="FOREGROUND_SERVICE">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.label.defaults.thin.ThinLabelRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.microsoft.office.onenote.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:exported="true" android:label="" android:name="com.microsoft.intune.mam.client.notification.MAMNotificationReceiverService"/>
+        <service android:exported="false" android:label="" android:name="com.microsoft.intune.mam.client.service.MAMBackgroundService"/>
+        <service android:exported="false" android:label="" android:name="com.microsoft.intune.mam.client.service.MAMBackgroundJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.microsoft.intune.mam.client.service.MAMBackgroundReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.microsoft.intune.mam.client.app.resolver.MAMResolverActivity" android:taskAffinity="" android:theme="@style/MAMDialogTheme"/>
+        <activity android:exported="false" android:name="com.microsoft.intune.mam.client.app.offline.OfflineNotifyWipeActivity"/>
+        <activity android:exported="false" android:label="ComplianceBlock" android:name="com.microsoft.intune.mam.client.app.startup.MAMComplianceBlockActivity"/>
+        <meta-data android:name="com.microsoft.intune.mam.MAMSDKVersion" android:value="12.5.0"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.microsoft.office.onenote.jlatexmathinitprovider" android:exported="false" android:name="ru.noties.jlatexmath.JLatexMathInitProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:multiprocess="true" android:name="com.microsoft.authentication.internal.OneAuthNavigationActivity" android:theme="@style/oneauth_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.microsoft.authentication.internal.SignInActivity" android:theme="@style/oneauth_theme"/>
+        <service android:enabled="true" android:exported="true" android:name="com.microsoft.tokenshare.TokenSharingService">
+            <intent-filter>
+                <action android:name="com.microsoft.tokenshare.TokenSharingService"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="token_share_sdk_version" android:value="2"/>
+        <meta-data android:name="token_share_build_version" android:value="1.6.12"/>
+        <meta-data android:name="token_share_parcelable_version" android:value="3"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:multiprocess="true" android:name="com.microsoft.office.lensactivitysdk.LensSplashActivity" android:screenOrientation="portrait" android:theme="@style/lenssdk_activity_theme"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="" android:multiprocess="true" android:name="com.microsoft.office.lensactivitycore.OfficeLensActivity" android:screenOrientation="nosensor" android:theme="@style/lenssdk_defaultTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:multiprocess="true" android:name="com.microsoft.office.lensactivitycore.ProcessActivity" android:screenOrientation="nosensor" android:theme="@style/lenssdk_defaultTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:label="" android:multiprocess="true" android:name="com.microsoft.office.lenssdkactions.ui.ActionViewActivity" android:screenOrientation="portrait" android:theme="@style/ActionsTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:multiprocess="true" android:name="com.microsoft.office.lensgallerysdk.immersivegallery.ImmersiveGalleryActivity" android:screenOrientation="nosensor" android:theme="@style/LensGallerySDKCommonTheme"/>
+        <activity android:multiprocess="true" android:name="com.microsoft.office.lens.lenscommon.ui.LensActivity" android:theme="@style/LensActivityTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <provider android:authorities="lenshvc.com.microsoft.office.onenote.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.microsoft.office.lens.imageinteractioncomponent.LensHVCCustomFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/lenshvc_file_provider_paths"/>
+        </provider>
+        <activity android:label="@string/ah" android:name="com.microsoft.moderninput.voiceactivity.voicesettings.LanguageSettingsActivity"/>
+        <activity android:label="@string/af" android:name="com.microsoft.moderninput.voiceactivity.voicesettings.SettingsActivity"/>
+        <activity android:name="com.microsoft.moderninput.voiceactivity.HelpPageActivity"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.microsoft.office.transcriptionapp.TranscriptionAudioRecordActivity" android:taskAffinity="com.microsoft.office.transcriptionapp" android:theme="@style/TranscriptionActivityDefaultTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.microsoft.office.transcriptionapp.TranscriptionAudioUploadActivity" android:taskAffinity="com.microsoft.office.transcriptionapp" android:theme="@style/TranscriptionActivityDefaultTheme"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.microsoft.office.transcriptionapp.PlayTranscriptionActivity" android:taskAffinity="com.microsoft.office.transcriptionapp" android:theme="@style/TranscriptionActivityDefaultTheme" android:windowSoftInputMode="adjustPan"/>
+        <service android:foregroundServiceType="microphone" android:name="com.microsoft.office.transcriptionapp.session.audioRecord.service.RecordAndTranscribeService"/>
+        <service android:foregroundServiceType="microphone" android:name="com.microsoft.office.transcriptionsdk.core.headless.HeadlessTranscriptionService"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.microsoft.office.transcriptionapp.session.audioUpload.service.UploadAndTranscribeService"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.microsoft.office.transcriptionapp.session.audioUpload.service.FastUploadAndTranscribeService"/>
+        <service android:foregroundServiceType="mediaPlayback" android:name="com.microsoft.office.transcriptionapp.session.audioPlay.service.PlayTranscriptionService"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:excludeFromRecents="true" android:label="@string/yubikit_otp_activity_title" android:name="com.yubico.yubikit.android.ui.OtpActivity" android:theme="@style/YubiKitPromptDialogTheme"/>
+        <activity android:excludeFromRecents="true" android:label="@string/yubikit_prompt_activity_title" android:name="com.yubico.yubikit.android.ui.YubiKeyPromptActivity" android:theme="@style/YubiKitPromptDialogTheme"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+</manifest>

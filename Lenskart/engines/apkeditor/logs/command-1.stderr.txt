@@ -1,0 +1,46 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Lenskart/input/Lenskar
+                     = t.apk                                                    
+                  -o = /var/tmp/reverselens_batch_scratch/Lenskart/engines/apked
+                     = itor/raw/apkeditor/decoded                               
+ ______________________________________________________________________________ 
+00.028 I: [DECOMPILE] Loading ...
+00.475 I: [DECOMPILE] Decompiling to xml ...
+01.122 I: [DECOMPILE] Initializing android framework ...
+01.123 I: [DECOMPILE] Loading android framework for version: 36
+01.284 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.366 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.390 I: [DECOMPILE] Validating resource names ...
+01.537 I: [DECOMPILE] All resource names are valid
+01.537 I: [DECOMPILE] Decode: archive-info.json
+01.548 I: [DECOMPILE] Decode: uncompressed-files.json
+01.613 I: [DECOMPILE] Decoding: AndroidManifest.xml
+02.004 I: [DECOMPILE] public.xml: com.lenskart.app -> package_1
+02.117 I: [DECOMPILE] Res files: resources
+07.140 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+07.141 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+07.176 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_da_keep.xml
+07.177 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_hyper_nfc_res.xml
+07.177 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_hyper_sdk_res.xml
+07.177 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_static_res.xml
+07.177 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+07.177 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_arcore.xml
+07.189 I: [DECOMPILE] Ignore non bin xml: res/raw/navigation_keep_all.xml
+07.194 I: [DECOMPILE] Ignore non bin xml: res/raw/places_keep.xml
+07.203 I: [DECOMPILE] Ignore non bin xml: res/raw/primer_threeds_resources.xml
+07.755 I: [DECOMPILE] Dex files: 8
+09.322 I: [DECOMPILE] Baksmali: v038<11479> classes.dex
+29.348 I: [DECOMPILE] Baksmali: v038<50> classes2.dex
+29.961 I: [DECOMPILE] Baksmali: v038<11954> classes3.dex
+47.087 I: [DECOMPILE] Baksmali: v038<7631> classes4.dex
+01:01.861 I: [DECOMPILE] Baksmali: v038<9189> classes5.dex
+01:21.004 I: [DECOMPILE] Baksmali: v038<4677> classes6.dex
+01:29.769 I: [DECOMPILE] Baksmali: v038<12637> classes7.dex
+01:49.143 I: [DECOMPILE] Baksmali: v038<7283> classes8.dex
+01:58.537 I: [DECOMPILE] Extracting root files ...
+01:58.892 I: [DECOMPILE] Dumping signatures ...
+01:58.895 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Lenskart/engines/apkeditor/raw/apkeditor/decoded

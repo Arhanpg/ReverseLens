@@ -1,0 +1,56 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "org.adinath.jainsamavasaranapoc.MobilePreviewActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 18031908
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 32328
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 8408
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 108956
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 49940
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 21288
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 5383088
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "org.adinath.jainsamavasaranapoc.mobile",
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "org.adinath.jainsamavasaranapoc.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [],
+  "version_code": "1",
+  "version_name": "1.0"
+}

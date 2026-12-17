@@ -1,0 +1,324 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 24844 (0%)
+INFO  - progress: 576 of 24844 (2%)
+INFO  - progress: 579 of 24844 (2%)
+INFO  - progress: 604 of 24844 (2%)
+INFO  - progress: 735 of 24844 (2%)
+INFO  - progress: 1012 of 24844 (4%)
+INFO  - progress: 1599 of 24844 (6%)
+INFO  - progress: 1792 of 24844 (7%)
+INFO  - progress: 2229 of 24844 (8%)
+INFO  - progress: 2559 of 24844 (10%)
+INFO  - progress: 2895 of 24844 (11%)
+INFO  - progress: 3418 of 24844 (13%)
+INFO  - progress: 3667 of 24844 (14%)
+INFO  - progress: 4136 of 24844 (16%)
+INFO  - progress: 4431 of 24844 (17%)
+INFO  - progress: 4673 of 24844 (18%)
+INFO  - progress: 4934 of 24844 (19%)
+INFO  - progress: 5070 of 24844 (20%)
+INFO  - progress: 5273 of 24844 (21%)
+INFO  - progress: 5608 of 24844 (22%)
+INFO  - progress: 6455 of 24844 (25%)
+INFO  - progress: 6521 of 24844 (26%)
+INFO  - progress: 6670 of 24844 (26%)
+INFO  - progress: 6827 of 24844 (27%)
+INFO  - progress: 6900 of 24844 (27%)
+INFO  - progress: 6949 of 24844 (27%)
+INFO  - progress: 7010 of 24844 (28%)
+INFO  - progress: 7127 of 24844 (28%)
+INFO  - progress: 7245 of 24844 (29%)
+INFO  - progress: 7291 of 24844 (29%)
+INFO  - progress: 7465 of 24844 (30%)
+INFO  - progress: 7694 of 24844 (30%)
+INFO  - progress: 7868 of 24844 (31%)
+INFO  - progress: 7942 of 24844 (31%)
+INFO  - progress: 8256 of 24844 (33%)
+INFO  - progress: 8476 of 24844 (34%)
+INFO  - progress: 8632 of 24844 (34%)
+INFO  - progress: 8741 of 24844 (35%)
+INFO  - progress: 8901 of 24844 (35%)
+INFO  - progress: 9054 of 24844 (36%)
+INFO  - progress: 9214 of 24844 (37%)
+INFO  - progress: 9833 of 24844 (39%)
+INFO  - progress: 10061 of 24844 (40%)
+INFO  - progress: 10231 of 24844 (41%)
+INFO  - progress: 10481 of 24844 (42%)
+INFO  - progress: 10526 of 24844 (42%)
+INFO  - progress: 10565 of 24844 (42%)
+INFO  - progress: 10590 of 24844 (42%)
+INFO  - progress: 10645 of 24844 (42%)
+INFO  - progress: 10885 of 24844 (43%)
+INFO  - progress: 11041 of 24844 (44%)
+INFO  - progress: 11118 of 24844 (44%)
+INFO  - progress: 11279 of 24844 (45%)
+INFO  - progress: 11369 of 24844 (45%)
+INFO  - progress: 11404 of 24844 (45%)
+INFO  - progress: 11415 of 24844 (45%)
+INFO  - progress: 11461 of 24844 (46%)
+INFO  - progress: 11571 of 24844 (46%)
+INFO  - progress: 11695 of 24844 (47%)
+INFO  - progress: 11921 of 24844 (47%)
+INFO  - progress: 12253 of 24844 (49%)
+INFO  - progress: 14198 of 24844 (57%)
+INFO  - progress: 15581 of 24844 (62%)
+INFO  - progress: 17241 of 24844 (69%)
+INFO  - progress: 18625 of 24844 (74%)
+INFO  - progress: 20569 of 24844 (82%)
+INFO  - progress: 21779 of 24844 (87%)
+INFO  - progress: 22806 of 24844 (91%)
+INFO  - progress: 23660 of 24844 (95%)
+INFO  - progress: 23842 of 24844 (95%)
+INFO  - progress: 23987 of 24844 (96%)
+INFO  - progress: 24144 of 24844 (97%)
+INFO  - progress: 24221 of 24844 (97%)
+INFO  - progress: 24412 of 24844 (98%)
+INFO  - progress: 24525 of 24844 (98%)
+INFO  - progress: 24596 of 24844 (99%)
+INFO  - progress: 24632 of 24844 (99%)
+INFO  - progress: 24710 of 24844 (99%)
+INFO  - progress: 24801 of 24844 (99%)
+INFO  - progress: 24819 of 24844 (99%)
+                                                             
+ERROR - finished with errors, count: 250
+[94m
+** Scanning against 'com.clearscan.app'
+[0m[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.2.1.1
+- 1.2.1.2
+- 127.0.0.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.2.1.1
+- 2.6.1.1
+- 5.1.1.1
+- 5.1.1.2
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-beta05
+- 1.11.0-alpha02
+- androidGradlePluginVersion=8.7.3
+- billing_client=8.0.0
+- common_client=18.11.0
+- image_client=1.0.0-beta1
+- version=1.0.0-beta1
+- version=16.0.0
+- version=16.0.1
+- version=16.1.0
+- version=16.3.0
+- version=17.0.0
+- version=17.3.0
+- version=18.0.0
+- version=18.11.0
+- version=18.2.0
+- version=18.4.0
+- version=18.5.0
+- version=19.0.0
+- version=19.0.1
+- version=19.1.0
+- version=20.1.2
+- version=23.5.0
+- version=3.0.0
+- version=3.1.8
+- version=8.0.0
+[92m
+[LinkFinder]
+[0m- /..
+- /...
+- /../
+- //pagead2.googlesyndication.com/pagead/gen_204
+- /10000000
+- /Rewarded
+- /aclk
+- /adMetadata
+- /adMuted
+- /afs/ads/i/webview.html
+- /android_asset/
+- /appEvent
+- /backButton
+- /bindPlayStoreOverlay
+- /canOpenApp
+- /canOpenIntents
+- /canOpenURLs
+- /clearLocalStorageKeys
+- /click
+- /clickRecorded
+- /close
+- /closePlayStoreOverlay
+- /collapsePlayStoreOverlay
+- /contentHeight
+- /customClose
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /delayPageClosed
+- /delayPageLoaded
+- /expandPlayStoreOverlay
+- /getLocationInfo
+- /getNativeAdViewSignals
+- /getNativeClickMeta
+- /h5ads
+- /hideOverlay
+- /hideValidatorOverlay
+- /httpTrack
+- /index.html
+- /inspectorNetworkExtras
+- /inspectorOutOfContextTest
+- /inspectorStorage
+- /instrument
+- /jsLoaded
+- /loadHtml
+- /loadNativeAdPolicyViolations
+- /log
+- /logScionEvent
+- /mraid
+- /mraidLoaded
+- /nativeAdCustomClick
+- /nativeImpression
+- /open
+- /pagead/adview
+- /precache
+- /presentPlayStoreOverlay
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /refresh
+- /requestReload
+- /resetPAID
+- /result
+- /reward
+- /sendMessageToSdk
+- /setInterstitialProperties
+- /setPAIDPersonalizationEnabled
+- /shareSheet
+- /showOverlay
+- /showValidatorOverlay
+- /touch
+- /trackActiveViewUnit
+- /unconfirmedClick
+- /untrackActiveViewUnit
+- /updateActiveView
+- /video
+- /videoClicked
+- /videoMeta
+- /writeToLocalStorage
+- AES/CBC/PKCS5Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- InzZioUCViOMoBpQHwvu/pIx3gXrXGOaM2JpzEjvxDIhnjzi/kaCZRYG9Kg1JwVe
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- NA/NA/NA
+- Pop/Funk
+- SHA256withRSA/PSS
+- SHA512withRSA/PSS
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- TJ62ujRRBjJb9/NqrT2Pn0c6KFZY0SF6EjGcQMXtIVccZGktu9G9qu0AxWBd9HPE
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- activity_choser_model_history.xml
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt__BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/ScrollIntoView
+- androidx/compose/foundation/relocation/ScrollIntoView__ScrollIntoViewRequesterKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- cASF9v3LVjFjcts3pzkxEpbZ/yZ0Z6rgUJw8wYZADCZYBHbsegUqurxqMOQQnwLa
+- ca-app-pub-3940256099942544/1033173712
+- ca-app-pub-3940256099942544/6300978111
+- clearcut_events.txt
+- debug_signals_id.txt
+- dexopt/baseline.prof
+- go/gmscore-restrictedinheritance
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.example.com
+- http://www.google.com
+- http://www.w3.org/2000/svg\
+- http://www.w3.org/ns/ttml#parameter
+- https://admob-gmats.uc.r.appspot.com/
+- https://csi.gstatic.com/csi
+- https://fundingchoicesmessages.google.com/a/consent
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/sdk-core-v40-loader.html
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://play.google.com/d
+- https://plus.google.com/
+- https://support.google.com/dfp_premium/answer/7160685#push
+- https://www.example.com
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- itZtoNFCmMg/dWjmiBIlGGLU2K9YPpOnkfWPvJRQsBTuwkRvFkAFf21f0YW4IJqS
+- ixYfTYsdoNOUTNdQh/wT/2cJJ79pJ44MoQEAe7G5x6Iqy1F1xj2tWQNOQTIxtV7u
+- labels.txt
+- manifest.json
+- market://details?id=com.google.android.gms.ads
+- mraid.js
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- sRvs7rrxgUqnt6rOYz625yim51I2BBWZtfI/VjF2kvlR7oyE9ojjxvT7968cQJmj
+- sdk_csi_data.txt
+- share_history.xml
+- gmsg://mobileads.google.com/contentHeight?
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/ClearScan_1/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

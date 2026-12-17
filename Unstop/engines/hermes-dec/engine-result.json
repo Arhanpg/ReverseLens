@@ -1,0 +1,87 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 11,
+  "completed_at": "2026-12-15T20:29:27Z",
+  "cpu_time_ms": 10338,
+  "duration_ms": 10952,
+  "engine_id": "hermes-dec",
+  "engine_version": "0.1.8",
+  "execution_id": "Unstop-hermes-dec-b95a8821",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "dc03e878d9f6de1f85dd6b72dcb2da199e7a0dedd03f53661b798d21b8c8cb4c",
+  "observation_count": 2,
+  "output_bytes": 38311265,
+  "output_file_count": 11,
+  "peak_rss_bytes": 63451136,
+  "raw_artifact_count": 11,
+  "raw_output_bytes": 38311265,
+  "retained_artifact_count": 10,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "b07273288d6ddc41bded27a181a4e629e5a51d9ac09d60afe299e7b327b026dc",
+      "size_bytes": 446
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "8763df1b7307c15401b34a63c8aa9fbea4bdae8fa275fd2357481f71493f202c",
+      "size_bytes": 154
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "0c8a6c32bf9e8095f52440699c9649ed69692a05bb79b56bd72c3a82fb884975",
+      "size_bytes": 116
+    },
+    {
+      "path": "logs/command-2.metrics.json",
+      "sha256": "8a53109fc92ab321c4af78edd6e023fd849a9f07676627cadb726eda8da127e8",
+      "size_bytes": 448
+    },
+    {
+      "path": "logs/command-2.stderr.txt",
+      "sha256": "ab20eb7cdb11e4174e42498f95e082c8a55a0616ff0fb9067b9f65879464924c",
+      "size_bytes": 41531
+    },
+    {
+      "path": "logs/command-2.stdout.txt",
+      "sha256": "61461edfb4e6cb95522d63155e3e35d86e853267ec55446c43e1bf14fb393eaa",
+      "size_bytes": 120
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "895dfdf57a02ef685c7ece886216a65537652799f273c6ad8051bb1089b6a6be",
+      "size_bytes": 1302
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "308c564cb8eff2669290a453f4f0fa1056c622ff8a5d505c97d1a8e5e6b55f36",
+      "size_bytes": 431
+    },
+    {
+      "path": "raw/hermes/bundle.hasm",
+      "sha256": "2c4667a3359ea118bdce1913ff8be0a292386d37773ceac482e7602386644875",
+      "size_bytes": 23221661
+    },
+    {
+      "path": "raw/hermes/bundle.pseudo.js",
+      "sha256": "bd2768f9c638e79be78b0388b2a8b58fd9d9da1f63aa5f619e49205e6dd2ab97",
+      "size_bytes": 13119729
+    }
+  ],
+  "retained_bytes": 36385938,
+  "run_id": "run-0c34d83b4564",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": [
+    "Hermes HBC bytecode version 98 detected."
+  ]
+}

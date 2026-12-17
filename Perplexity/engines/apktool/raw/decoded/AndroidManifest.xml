@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="ai.perplexity.app.android" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SHORT_SERVICE"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.network" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <queries>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:host="www.example.com" android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PICK"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT"/>
+            <data android:mimeType="image/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
+        </intent>
+        <package android:name="ai.perplexity.comet"/>
+        <intent>
+            <action android:name="android.intent.action.SET_ALARM"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DISMISS_ALARM"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SET_TIMER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SHOW_TIMERS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:host="*" android:scheme="mailto"/>
+        </intent>
+        <package android:name="com.spotify.music"/>
+        <package android:name="com.spotify.music.debug"/>
+        <package android:name="com.spotify.music.canary"/>
+        <package android:name="com.spotify.music.partners"/>
+        <intent>
+            <action android:name="com.spotify.sso.action.START_AUTH_FLOW"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="com.singular.preinstall.READ_PERMISSION_SINGULAR"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.instagram.android"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:minSdkVersion="37" android:name="android.permission.MANAGE_ASSISTANT_AUDIO"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.MANAGE_READ_SCREEN_CONTEXT_REQUEST"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.samsung.android.permission.SEC_EYECOMFORT_BROADCAST"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.EXECUTE_APP_FUNCTIONS_TRUSTED"/>
+    <uses-permission android:name="android.permission.EXECUTE_APP_FUNCTIONS"/>
+    <uses-permission android:name="android.permission.READ_GLOBAL_APP_SEARCH_DATA"/>
+    <uses-permission android:name="android.permission.READ_ASSISTANT_APP_SEARCH_DATA"/>
+    <uses-permission android:name="com.android.extensions.appfunctions"/>
+    <uses-feature android:name="com.samsung.feature.nowbar" android:required="false"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-feature android:glEsVersion="0x30000" android:required="true"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <permission android:name="ai.perplexity.app.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="ai.perplexity.app.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="ai.perplexity.app.android.PerplexityApp" android:networkSecurityConfig="@xml/network_security_config" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.Perplexity">
+        <activity android:configChanges="screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="ai.perplexity.app.android.ui.main.MainActivity" android:theme="@style/Theme.Perplexity" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true" android:order="1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.perplexity.ai"/>
+                <data android:pathPrefix="/api/auth/callback/email"/>
+                <data android:pathPattern="/assistant/banner"/>
+                <data android:pathPattern="/assistant/capabilities"/>
+                <data android:pathPattern="/assistant/permissions"/>
+                <data android:pathPattern="/automations"/>
+                <data android:pathPattern="/automations/"/>
+                <data android:pathPattern="/canonical-page"/>
+                <data android:pathPattern="/collections/.*"/>
+                <data android:pathPattern="/computer"/>
+                <data android:pathPattern="/computer/.*"/>
+                <data android:pathPattern="/connectors"/>
+                <data android:pathPattern="/discover/.*/.*"/>
+                <data android:pathPattern="/mobile-deeplink/login"/>
+                <data android:pathPattern="/mobile-deeplink/banner/upsell"/>
+                <data android:pathPattern="/multi/.*"/>
+                <data android:pathPattern="/page/.*"/>
+                <data android:pathPattern="/rest/connectors/.*/oauth_callback"/>
+                <data android:pathPattern="/rest/connections/oauth_callback"/>
+                <data android:pathPattern="/session/.*"/>
+                <data android:pathPattern="/settings/connectors"/>
+                <data android:pathPattern="/spaces/.*"/>
+                <data android:pathPattern="/spaces/.*/search/.*"/>
+                <data android:pathPattern="/spaces/.*/page/.*"/>
+                <data android:pathPattern="/projects/.*"/>
+                <data android:pathPattern="/projects/.*/search/.*"/>
+                <data android:pathPattern="/projects/.*/page/.*"/>
+                <data android:pathPattern="/teammate/.*"/>
+                <data android:pathPattern="/teammates/t/.*"/>
+                <data android:pathPattern="/tm/.*/.*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="teammate" android:path="/new" android:scheme="perplexity-app"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true" android:order="1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="perplexity.ai"/>
+                <data android:pathPrefix="/api/auth/callback/email"/>
+                <data android:pathPattern="/assistant/banner"/>
+                <data android:pathPattern="/assistant/capabilities"/>
+                <data android:pathPattern="/assistant/permissions"/>
+                <data android:pathPattern="/automations"/>
+                <data android:pathPattern="/automations/"/>
+                <data android:pathPattern="/canonical-page"/>
+                <data android:pathPattern="/collections/.*"/>
+                <data android:pathPattern="/computer"/>
+                <data android:pathPattern="/computer/.*"/>
+                <data android:pathPattern="/connectors"/>
+                <data android:pathPattern="/discover/.*/.*"/>
+                <data android:pathPattern="/mobile-deeplink/login"/>
+                <data android:pathPattern="/mobile-deeplink/banner/upsell"/>
+                <data android:pathPattern="/multi/.*"/>
+                <data android:pathPattern="/page/.*"/>
+                <data android:pathPattern="/rest/connectors/.*/oauth_callback"/>
+                <data android:pathPattern="/rest/connections/oauth_callback"/>
+                <data android:pathPattern="/session/.*"/>
+                <data android:pathPattern="/settings/connectors"/>
+                <data android:pathPattern="/spaces/.*"/>
+                <data android:pathPattern="/spaces/.*/search/.*"/>
+                <data android:pathPattern="/spaces/.*/page/.*"/>
+                <data android:pathPattern="/projects/.*"/>
+                <data android:pathPattern="/projects/.*/search/.*"/>
+                <data android:pathPattern="/projects/.*/page/.*"/>
+                <data android:pathPattern="/teammate/.*"/>
+                <data android:pathPattern="/teammates/t/.*"/>
+                <data android:pathPattern="/tm/.*/.*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="login"/>
+                <data android:pathPrefix="/callback"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="connectors"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="settings"/>
+                <data android:pathPrefix="/connectors"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="application"/>
+                <data android:pathPrefix="/gcal-login-callback"/>
+                <data android:pathPrefix="/start-voice-input"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="automations"/>
+                <data android:host="computer"/>
+                <data android:host="multi"/>
+                <data android:host="search"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="automations"/>
+                <data android:host="computer"/>
+                <data android:host="search"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="computer"/>
+                <data android:pathPattern="/tasks/.*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="com.samsung.android.intent.category.COVER_LAUNCHER_FOR_FLIP"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="ai.perplexity.app.android.action.TEXT_SEARCH"/>
+                <action android:name="ai.perplexity.app.android.action.VOICE_SEARCH"/>
+                <action android:name="android.intent.action.SEARCH"/>
+                <action android:name="android.intent.action.WEB_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:scheme="singular-perplexity"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <activity-alias android:enabled="true" android:exported="true" android:name="ai.perplexity.app.android.SamsungAiKeyAlias" android:targetActivity="ai.perplexity.app.android.ui.main.MainActivity">
+            <intent-filter>
+                <action android:name="com.samsung.android.intent.action.AI_ASSIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="ai.perplexity.app.android.ui.main.OpenAppLinkActivity" android:noHistory="true" android:theme="@style/Theme.Perplexity.NoDisplay">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.perplexity.ai"/>
+                <data android:host="perplexity.ai"/>
+                <data android:path="/open"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name_ask_perplexity" android:maxRecents="0" android:name="ai.perplexity.app.android.ui.common.TrampolineActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Perplexity.NoDisplay" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.PROCESS_TEXT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true" android:order="1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.perplexity.ai"/>
+                <data android:pathPattern="/search"/>
+                <data android:pathPattern="/search/.*"/>
+                <data android:pathPattern="/search/new"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true" android:order="1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="perplexity.ai"/>
+                <data android:pathPattern="/search"/>
+                <data android:pathPattern="/search/.*"/>
+                <data android:pathPattern="/search/new"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowEmbedded="true" android:configChanges="screenLayout|screenSize|smallestScreenSize" android:documentLaunchMode="always" android:excludeFromRecents="true" android:exported="false" android:name="ai.perplexity.app.android.ui.bubble.TeammateBubbleActivity" android:resizeableActivity="true" android:taskAffinity="" android:theme="@style/Theme.Perplexity.TeammateBubble" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="ai.perplexity.app.android.common.util.PhoenixActivityCopy" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="ai.perplexity.app.android.appstarttracker" android:exported="false" android:initOrder="101" android:name="ai.perplexity.app.android.tracking.AppStartTrackerProvider"/>
+        <provider android:authorities="ai.perplexity.app.android.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="ai.perplexity.app.android.common.util.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <provider android:authorities="ai.perplexity.app.android.provider" android:enabled="true" android:exported="true" android:name="ai.perplexity.hotword.impl.service.WakeWordContentProvider" android:permission="samsung.hotword.service.permission.ACCESS_HOTWORD_SERVICE">
+            <intent-filter>
+                <action android:name="samsung.hotword.provider"/>
+            </intent-filter>
+        </provider>
+        <service android:enabled="true" android:exported="true" android:foregroundServiceType="microphone" android:name="ai.perplexity.hotword.impl.service.WakeWordDetectionService" android:permission="android.permission.BIND_VOICE_INTERACTION">
+            <intent-filter>
+                <action android:name="samsung.hotword.service"/>
+            </intent-filter>
+            <meta-data android:name="samsung.hotword.service" android:resource="@xml/hotword_service"/>
+        </service>
+        <provider android:authorities="ai.perplexity.app.android.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.ui.widget.AppWidgetReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/app_widget_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.ui.widget.AppWidget2Receiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/app_widget2_info"/>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="ai.perplexity.app.android.ui.widget.AppWidgetLocaleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.util.notifications.TeammateMessageDismissedReceiver"/>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.util.notifications.ThreadReplyReceiver"/>
+        <service android:exported="false" android:name="ai.perplexity.app.android.util.PerplexityFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="ai.perplexity.app.android.thread.computer.assistant.impl.background.BackgroundActionsAllowActivity" android:taskAffinity="" android:theme="@style/Theme.Common.Transparent"/>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.thread.computer.assistant.impl.background.BackgroundActionsCancelReceiver"/>
+        <service android:exported="false" android:foregroundServiceType="shortService" android:name="ai.perplexity.app.android.thread.computer.assistant.impl.background.BackgroundActionsSessionService"/>
+        <service android:exported="false" android:name="com.mapbox.common.LifecycleService"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_notification"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/notification_icon_background"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="daily_discover"/>
+        <meta-data android:name="firebase_messaging_installation_id_enabled" android:value="false"/>
+        <meta-data android:name="com.motorola.allow_activities_on_small_external_display" android:value="true"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="ai.perplexity.app.android.assistant.impl.host.AssistantOverlayActivity" android:resizeableActivity="true" android:showForAllUsers="true" android:taskAffinity="" android:theme="@style/AssistantActivity" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density" android:exported="true" android:name="ai.perplexity.hotword.impl.enrollment.WakeWordEnrollmentActivity" android:theme="@style/AssistantSettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="ai.perplexity.hotword.impl.ui.AssistantWakeWordSettingsActivity" android:theme="@style/AssistantSettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="ai.perplexity.hotword.impl.ui.AssistantWakeWordPermissionActivity" android:theme="@style/Theme.Transparent">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="ai.perplexity.app.android.wearassistant.impl.WearPermissionContinuationActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.perplexity.ai" android:path="/wear/permission" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wear" android:path="/permission" android:scheme="perplexity-app"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="ai.perplexity.app.android.wearassistant.impl.WearAssistantProxyService">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED"/>
+                <action android:name="com.google.android.gms.wearable.CHANNEL_EVENT"/>
+                <data android:host="*" android:pathPrefix="/assistant/" android:scheme="wear"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="true" android:label="@string/perplexity" android:name="ai.perplexity.app.android.assistant.AssistantService" android:permission="android.permission.BIND_VOICE_INTERACTION">
+            <meta-data android:name="android.voice_interaction" android:resource="@xml/assistant_service"/>
+            <intent-filter>
+                <action android:name="android.service.voice.VoiceInteractionService"/>
+            </intent-filter>
+        </service>
+        <service android:name="ai.perplexity.app.android.assistant.AssistantSessionService"/>
+        <provider android:authorities="ai.perplexity.app.android.assistant.provider" android:enabled="true" android:exported="true" android:name="ai.perplexity.app.android.assistant.AssistantSamsungPreloadContentProvider"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="ai.perplexity.app.android.assistant.AssistantActivity" android:resizeableActivity="true" android:showForAllUsers="true" android:taskAffinity="" android:theme="@style/AssistantActivity" android:windowSoftInputMode="adjustPan">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.intent.action.VOICE_COMMAND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="perplexity-app"/>
+                <data android:host="assistant"/>
+                <data android:pathPrefix="/gcal-login-callback"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="ai.perplexity.app.android.assistant.attachments.AssistantAttachmentPickerActivity" android:taskAffinity="" android:theme="@style/Theme.Transparent"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.assistant.action.PermissionsActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Transparent"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.assistant.action.MandatoryPermissionsActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Transparent"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="ai.perplexity.app.android.assistant.AssistantAuthorizationActivity" android:taskAffinity="" android:theme="@style/AssistantAuthorizationActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="ai.perplexity.app.android.assistant.settings.AssistantLanguageSettingsActivity" android:theme="@style/AssistantSettingsActivity"/>
+        <activity android:exported="false" android:name="ai.perplexity.app.android.assistant.settings.AssistantLockScreenSettingsActivity" android:theme="@style/AssistantSettingsActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="ai.perplexity.app.android.assistant.partner.dt.IntroActivity" android:showForAllUsers="true" android:taskAffinity="" android:theme="@style/Theme.Transparent"/>
+        <activity android:documentLaunchMode="always" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstancePerTask" android:name="ai.perplexity.app.android.assistant.drag.AssistantDragTrampolineActivity" android:noHistory="true" android:resizeableActivity="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:exported="false" android:name="ai.perplexity.app.android.age_assurance.impl.gate.AgeGateActivity" android:theme="@style/Theme.Perplexity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.assistant.actions.impl.KeyguardDismissActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.AssistantActions.Transparent"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.assistant.actions.impl.ForegroundKeyguardDismissActivity" android:showWhenLocked="true" android:taskAffinity="" android:theme="@style/Theme.AssistantActions.Transparent" android:turnScreenOn="true"/>
+        <receiver android:exported="false" android:name="ai.perplexity.app.android.assistant.actions.impl.reminders.ReminderReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="ai.perplexity.app.android.assistant.actions.impl.reminders.ReminderBootCompletedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="ai.perplexity.app.android.force_update.impl.ForceUpdateActivity" android:theme="@style/Theme.Perplexity"/>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="ai.perplexity.app.android.voice2voice.call.impl.MultimodalCallHostActivity" android:resizeableActivity="true" android:supportsPictureInPicture="true" android:taskAffinity="ai.perplexity.app.android.teammateCall" android:theme="@style/Theme.TeammateCall"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="ai.perplexity.app.android.assistant.teammate.impl.host.AssistantTeammateActivity" android:resizeableActivity="true" android:taskAffinity="" android:theme="@style/Theme.AssistantTeammate" android:windowSoftInputMode="adjustResize"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="google_analytics_automatic_screen_reporting_enabled" android:value="false"/>
+        <meta-data android:name="google_analytics_default_allow_analytics_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_user_data" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_personalization_signals" android:value="false"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="ai.perplexity.app.android.share.destination.impl.ShareDestinationActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Common.Transparent">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.media.impl.SpotifyAuthActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.Media.Transparent"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.spotify.sdk.android.auth.LoginActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="perplexity" android:scheme="redirect"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="ai.perplexity.app.android.tts.api.TtsMediaSessionService">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="ai.perplexity.app.android.multimodaltts.impl.media.TtsSdkMediaSessionService">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="ai.perplexity.app.android.assistant.action.NotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:foregroundServiceType="microphone" android:name="ai.perplexity.app.android.multimodal.background.impl.service.MultimodalBackgroundService"/>
+        <meta-data android:name="com.samsung.android.support.ongoing_activity" android:value="true"/>
+        <meta-data android:name="hotword_sdk_version" android:value="1.1.0"/>
+        <meta-data android:name="hotword_sdk_type" android:value="release"/>
+        <meta-data android:name="hotword_sdk_build_date" android:value="2026-04-06 19:25:46"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:maxRecents="0" android:name="ai.perplexity.app.android.common.util.ShareChooserHostActivity" android:taskAffinity="" android:theme="@style/Theme.Common.Transparent"/>
+        <receiver android:exported="true" android:name="ai.perplexity.app.android.common.util.DownloadCompletedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="ai.perplexity.app.android.connectors.impl.ui.ConnectorAuthActivity" android:theme="@style/Theme.Connectors.Auth"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.revenuecat.purchases.amazon.purchasing.ProxyAmazonBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:name="com.revenuecat.purchases.SimulatedStoreErrorDialogActivity" android:theme="@android:style/Theme.Material.Dialog.Alert"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.3.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.mapbox.common.location.LocationUpdatesReceiver">
+            <intent-filter>
+                <action android:name="com.mapbox.common.location.LocationUpdatesReceiver.ACTION_PROCESS_LOCATION_UPDATES"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionTrampolineActivity" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:enabled="true" android:exported="false" android:launchMode="singleInstance" android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity" android:noHistory="true" android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline" android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.MyPackageReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="androidx.glance.appwidget.GlanceRemoteViewsService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="androidx.media3.session.BluetoothValidationActivity" android:noHistory="true" android:permission="android.permission.BLUETOOTH_PRIVILEGED" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:scheme="content"/>
+                <data android:host="media"/>
+                <data android:pathPrefix="/internal/audio/media/"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+        </activity>
+        <service android:name="androidx.core.widget.RemoteViewsCompatService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <uses-library android:name="com.android.extensions.appfunctions" android:required="false"/>
+        <provider android:authorities="ai.perplexity.app.android.resources.AndroidContextProvider" android:enabled="true" android:exported="false" android:name="org.jetbrains.compose.resources.AndroidContextProvider"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="ai.perplexity.app.android.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <activity android:exported="false" android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.Play.AgeSignals.Transparent"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="4"/>
+    </application>
+</manifest>

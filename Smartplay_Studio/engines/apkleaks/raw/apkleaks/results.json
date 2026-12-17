@@ -1,0 +1,112 @@
+{
+    "package": "com.harman.smartlink",
+    "results": [
+        {
+            "name": "Firebase",
+            "matches": [
+                "smartplay-studio-a18fa.firebaseio.com"
+            ]
+        },
+        {
+            "name": "Generic_Secret",
+            "matches": [
+                "SecretKeySpec(\"50874832454045cb9a70040a30e2d007\""
+            ]
+        },
+        {
+            "name": "Google_API_Key",
+            "matches": [
+                "AIzaSyB8dgMDFGOm09reR3Wmq0HuoL2eeX9-kyo"
+            ]
+        },
+        {
+            "name": "Google_Cloud_Platform_OAuth",
+            "matches": [
+                "148323987271-1ft40kbe0hqav45c0s154ifrabqd6kab.apps.googleusercontent.com"
+            ]
+        },
+        {
+            "name": "IP_Address",
+            "matches": [
+                "1.8.1.6"
+            ]
+        },
+        {
+            "name": "JSON_Web_Token",
+            "matches": [
+                "1.1.0-beta11",
+                "androidGradlePluginVersion=8.11.2",
+                "version=16.0.0",
+                "version=17.0.0",
+                "version=17.0.2",
+                "version=17.1.0",
+                "version=17.2.0",
+                "version=18.0.0",
+                "version=18.2.0",
+                "version=18.5.0",
+                "version=20.0.1",
+                "version=23.0.0"
+            ]
+        },
+        {
+            "name": "LinkFinder",
+            "matches": [
+                "\"/Logs\"",
+                "\"/Logs/HtsAuthLog.txt\"",
+                "\"/Logs/HtsBTLog.txt\"",
+                "\"/Logs/HtsLog.txt\"",
+                "\"/proc/\"",
+                "\"/proc/self/fd/\"",
+                "\"/raw/\"",
+                "\"/system/app/Superuser.apk\"",
+                "\"/system/xbin/su\"",
+                "\"/topics/\"",
+                "\"AES/CBC/PKCS5Padding\"",
+                "\"META-INF/services/\"",
+                "\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsys/GexTi9m0wSZZOKFKyokJ4WjC8iq403WygsuQk3p5CEZNlRcDdkXLPULaKusRZFGdWsdWAY2CADSZKWjk/JeWt/Sm2qCo/u41wN90WcH1/dWSZ3Zu2QBXGDqM36SE6C4I3UdsLaI3Z9sLd2Eoohw7rI66jwwo/L/NJ2vJ0TYvuaT0Q6D9rXg5TRucItrzbZ7DR6A0qEXKvXPT0FcVUUeXWLKHAICu5jrzSN9PIiMoRDv/x5mvYTEdTer8NNpSb4U2SAjxB3IoWO6RsjDmXCnHHrYYK91DISNHaQl4rA72cxhXC5YWx94os/QF3GjjV6IUR2sDfjJHBIHFXqXESwIDAQAB\"",
+                "\"application/json\"",
+                "\"application/octet-stream\"",
+                "\"application/x-www-form-urlencoded\"",
+                "\"config/app/\"",
+                "\"content://com.google.android.gms.phenotype/\"",
+                "\"content://com.google.android.gsf.gservices\"",
+                "\"content://com.google.android.gsf.gservices/prefix\"",
+                "\"firebaseSessions/sessionConfigsDataStore.data\"",
+                "\"firebaseSessions/sessionDataStore.data\"",
+                "\"flutter_assets/NOTICES.Z\"",
+                "\"fonts/openSans_semiBold.ttf\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/FAQ/studio\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/AddSecondaryUser\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/AddVehicle\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/Authentication\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/MyVehicles\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/RefreshToken\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/SaveSecondaryUser\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/VinNoValidation\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/resendOTP\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/api/validateOTP\"",
+                "\"http://natsa.southeastasia.cloudapp.azure.com/terms/studio_index\"",
+                "\"http://schemas.android.com/apk/res-auto\"",
+                "\"http://schemas.android.com/apk/res/android\"",
+                "\"http://schemas.android.com/tools\"",
+                "\"https://app-measurement.com/a\"",
+                "\"https://app-measurement.com/s/d\"",
+                "\"https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings\"",
+                "\"https://google.com/search?\"",
+                "\"https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps\"",
+                "\"https://play.google.com/store\"",
+                "\"https://play.google.com/store/apps/details?id=\"",
+                "\"https://plus.google.com/\"",
+                "\"https://www.google.com\"",
+                "\"https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s\"",
+                "\"https://www.googleapis.com/auth/games\"",
+                "\"https://www.googleapis.com/auth/games_lite\"",
+                "\"multipart/form-data\"",
+                "\"overrides.txt\"",
+                "\"privacy-sandbox/register-app-conversion\"",
+                "\"text/plain\"",
+                "\"video/avc\""
+            ]
+        }
+    ]
+}

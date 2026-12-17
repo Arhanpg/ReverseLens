@@ -1,0 +1,172 @@
+{
+  "activities": [
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity",
+    "androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity",
+    "androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity",
+    "com.android.billingclient.api.ProxyBillingActivity",
+    "com.android.billingclient.api.ProxyBillingActivityV2",
+    "com.clevertap.android.sdk.InAppNotificationActivity",
+    "com.clevertap.android.sdk.inbox.CTInboxActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.hotstar.MainActivity",
+    "com.hotstar.payment_lib_webview.main.HSWebPaymentActivity",
+    "com.paytmpayments.customuisdk.dataSource.utils.ResultActivity",
+    "com.paytmpayments.customuisdk.directpages.NativePlusPayActivity",
+    "com.paytmpayments.customuisdk.transaction.PayActivityNew",
+    "com.paytmpayments.customuisdk.webRedirection.PaytmPGActivity",
+    "com.razorpay.DeeplinkActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 10143892
+    },
+    {
+      "name": "classes10.dex",
+      "size_bytes": 5174920
+    },
+    {
+      "name": "classes11.dex",
+      "size_bytes": 7103296
+    },
+    {
+      "name": "classes12.dex",
+      "size_bytes": 6697816
+    },
+    {
+      "name": "classes13.dex",
+      "size_bytes": 4756572
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 490868
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 4788536
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 4838232
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 4807624
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 8070252
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 7764140
+    },
+    {
+      "name": "classes8.dex",
+      "size_bytes": 4918824
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 10854096
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "in.startv.hotstar",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_BASIC_PHONE_STATE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REORDER_TASKS",
+    "android.permission.RUN_USER_INITIATED_JOBS",
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.android.alarm.permission.SET_ALARM",
+    "com.android.vending.BILLING",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO",
+    "in.startv.hotstar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.core.content.FileProvider",
+    "androidx.startup.InitializationProvider",
+    "com.google.firebase.provider.FirebaseInitProvider",
+    "com.hotstar.perf_instrumentation.appstartup.StartTimeProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.clevertap.android.pushtemplates.PTPushNotificationReceiver",
+    "com.clevertap.android.pushtemplates.PushTemplateReceiver",
+    "com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver",
+    "com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.gms.cast.framework.media.MediaIntentReceiver",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "com.hotstar.feature.notification.carousel.manual.ManualCarouselReceiver",
+    "com.hotstar.feature.notification.timer.TimerCompleteActionReceiver",
+    "com.hotstar.feature.stickynotification.DismissActionReceiver",
+    "com.hotstar.widgets.downloads.DownloadIntentReceiver",
+    "com.razorpay.UpiChooserSelectionReceiver"
+  ],
+  "services": [
+    "androidx.media3.exoplayer.scheduler.PlatformScheduler$PlatformSchedulerService",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.clevertap.android.sdk.pushnotification.CTNotificationIntentService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.exoplayer2.scheduler.PlatformScheduler$PlatformSchedulerService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.android.gms.cast.framework.ReconnectionService",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.firebase.sessions.SessionLifecycleService",
+    "com.hotstar.android.downloads.ExoDownloadServiceCore",
+    "com.hotstar.android.downloads.uidt.ExoDownloadUidtJobService",
+    "com.hotstar.android.downloads.uidt.ExoRemoveDownloadUidtJobService",
+    "com.hotstar.android.media3.downloads.ExoDownloadServiceCore",
+    "com.hotstar.android.media3.downloads.uidt.Media3DownloadUidtJobService",
+    "com.hotstar.android.media3.downloads.uidt.Media3RemoveDownloadUidtJobService",
+    "com.hotstar.notification.HotstarFcmMessageListenerService"
+  ],
+  "version_code": "13332",
+  "version_name": "26.11.23.1"
+}

@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Aadhaar/input/Aadhaar.
+                     = apk                                                      
+                  -o = /var/tmp/reverselens_batch_scratch/Aadhaar/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.025 I: [DECOMPILE] Loading ...
+00.281 I: [DECOMPILE] Decompiling to xml ...
+01.049 I: [DECOMPILE] Initializing android framework ...
+01.049 I: [DECOMPILE] Loading android framework for version: 37
+01.175 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.242 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.259 I: [DECOMPILE] Validating resource names ...
+01.508 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 54, removed specs
+01.509 I: [DECOMPILE] Decode: archive-info.json
+01.515 I: [DECOMPILE] Decode: uncompressed-files.json
+01.550 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.711 I: [DECOMPILE] public.xml: in.gov.uidai.pehchaan -> package_1
+01.783 I: [DECOMPILE] Res files: resources
+04.859 I: [DECOMPILE] Dex files: 3
+04.859 I: [DECOMPILE] Loading full dex files ...
+08.081 I: [DECOMPILE] Baksmali: v039<10986> classes.dex
+27.947 I: [DECOMPILE] Baksmali: v039<5101> classes2.dex
+37.770 I: [DECOMPILE] Baksmali: v039<6356> classes3.dex
+48.733 I: [DECOMPILE] Extracting root files ...
+49.361 I: [DECOMPILE] Dumping signatures ...
+49.363 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Aadhaar/engines/apkeditor/raw/apkeditor/decoded

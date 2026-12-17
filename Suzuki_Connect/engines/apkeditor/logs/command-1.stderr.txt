@@ -1,0 +1,33 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/var/tmp/reverselens_batch_scratch/Suzuki_Connect/input/
+                     = Suzuki Connect.apk"                                      
+                  -o = /var/tmp/reverselens_batch_scratch/Suzuki_Connect/engines
+                     = /apkeditor/raw/apkeditor/decoded                         
+ ______________________________________________________________________________ 
+00.022 I: [DECOMPILE] Loading ...
+00.236 I: [DECOMPILE] Decompiling to xml ...
+00.601 I: [DECOMPILE] Initializing android framework ...
+00.601 I: [DECOMPILE] Loading android framework for version: 37
+00.696 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.732 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.746 I: [DECOMPILE] Validating resource names ...
+00.868 I: [DECOMPILE] All resource names are valid
+00.868 I: [DECOMPILE] Decode: archive-info.json
+00.877 I: [DECOMPILE] Decode: uncompressed-files.json
+00.899 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.994 I: [DECOMPILE] public.xml: com.msil.suzukiconnect_generation_2 -> package_1
+01.069 I: [DECOMPILE] Res files: resources
+03.646 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+03.646 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+03.828 I: [DECOMPILE] Dex files: 3
+03.828 I: [DECOMPILE] Loading full dex files ...
+06.059 I: [DECOMPILE] Baksmali: v037<9636> classes.dex
+23.697 I: [DECOMPILE] Baksmali: v037<142> classes2.dex
+23.999 I: [DECOMPILE] Baksmali: v037<5791> classes3.dex
+38.403 I: [DECOMPILE] Extracting root files ...
+38.537 I: [DECOMPILE] Dumping signatures ...
+38.538 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Suzuki_Connect/engines/apkeditor/raw/apkeditor/decoded

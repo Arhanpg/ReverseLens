@@ -1,0 +1,22 @@
+{
+  "abis": [
+    "arm64-v8a"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 4,
+  "evidence": [
+    "DEX files:4"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/libandroidx.graphics.path.so"
+  ],
+  "native_library_count": 1,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": []
+}

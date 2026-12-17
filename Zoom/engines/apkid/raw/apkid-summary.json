@@ -1,0 +1,279 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes10.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes11.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes12.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes13.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes14.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.BOARD check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes15.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes2.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes3.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes4.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.BRAND check",
+          "Build.DEVICE check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "ro.hardware check",
+          "ro.product.device check",
+          "ro.kernel.qemu check",
+          "emulator file check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes5.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes6.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes7.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes8.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "possible ro.secure check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk!classes9.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

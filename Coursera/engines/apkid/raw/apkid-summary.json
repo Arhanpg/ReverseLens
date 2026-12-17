@@ -1,0 +1,115 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes2.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes4.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes5.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Coursera/input/Coursera.apk!classes6.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

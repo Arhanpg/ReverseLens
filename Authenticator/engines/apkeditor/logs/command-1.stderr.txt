@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Authenticator/input/Au
+                     = thenticator.apk                                          
+                  -o = /var/tmp/reverselens_batch_scratch/Authenticator/engines/
+                     = apkeditor/raw/apkeditor/decoded                          
+ ______________________________________________________________________________ 
+00.027 I: [DECOMPILE] Loading ...
+00.265 I: [DECOMPILE] Decompiling to xml ...
+00.677 I: [DECOMPILE] Initializing android framework ...
+00.677 I: [DECOMPILE] Loading android framework for version: 37
+00.804 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.830 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.888 I: [DECOMPILE] Validating resource names ...
+00.982 I: [DECOMPILE] All resource names are valid
+00.983 I: [DECOMPILE] Decode: archive-info.json
+00.989 I: [DECOMPILE] Decode: uncompressed-files.json
+00.998 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.103 I: [DECOMPILE] public.xml: com.google.android.apps.authenticator2 -> package_1
+01.173 I: [DECOMPILE] Res files: resources
+03.429 I: [DECOMPILE] Dex files: 3
+03.430 I: [DECOMPILE] Loading full dex files ...
+05.149 I: [DECOMPILE] Baksmali: v035<79> classes.dex
+05.750 I: [DECOMPILE] Baksmali: v035<8877> classes2.dex
+16.807 I: [DECOMPILE] Baksmali: v035<282> classes3.dex
+17.302 I: [DECOMPILE] Extracting root files ...
+17.333 I: [DECOMPILE] Dumping signatures ...
+17.335 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Authenticator/engines/apkeditor/raw/apkeditor/decoded

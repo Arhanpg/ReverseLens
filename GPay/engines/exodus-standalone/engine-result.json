@@ -1,0 +1,21 @@
+{
+  "adapter_version": "0.2.0",
+  "completed_at": "2026-12-16T13:15:25Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "exodus-standalone",
+  "engine_version": "pre-provisioned",
+  "execution_id": "04088089-641e-4e4d-bab1-83538fc9549c",
+  "exit_code": 0,
+  "input_sha256": "d18a1ea4f81672e1417cab7b9d4efd2f17dfabb7b93fe675c9e624d125838df7",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-3c1ccfdf71a4",
+  "schema_version": "1.0.0",
+  "status": "skipped",
+  "warnings": [
+    "Optional Exodus Standalone checkout is not provisioned in tooling/exodus-standalone."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 17854,
+  "completed_at": "2026-12-17T07:46:31Z",
+  "cpu_time_ms": 101100,
+  "duration_ms": 39204,
+  "engine_id": "apkeditor",
+  "engine_version": "1.4.9",
+  "execution_id": "Suzuki_Connect-apkeditor-de01c7ae",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "53fad21d718fb0cf6f0dc5028239108941e8cebed346b5a80764846e7f921e53",
+  "observation_count": 57,
+  "output_bytes": 186713700,
+  "output_file_count": 17854,
+  "peak_rss_bytes": 1249275904,
+  "raw_artifact_count": 17854,
+  "raw_output_bytes": 186713700,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "559d881d384302ff8ab845e1ed6645038aa5540790b71fab7b4a36e2243fefb2",
+      "size_bytes": 453
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "77ef34f0d6e238f590e73f7c39bedba1f2c286a94e63fb290d8d4d06e253d009",
+      "size_bytes": 2124
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "b2779a8fd21efe663ab23f980646f9d88dafda43bfd6b0f2576b31a38b4911e3",
+      "size_bytes": 33933
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkeditor/decoded/AndroidManifest.xml",
+      "sha256": "002f62d75f6cbe639a16458262584c1c65753d0ff9c8e30602b82c45f81ccb24",
+      "size_bytes": 20865
+    }
+  ],
+  "retained_bytes": 57703,
+  "retention_notes": [
+    "Pruned raw APKEditor decoded XML resources after normalization."
+  ],
+  "run_id": "run-94454b4b58da",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

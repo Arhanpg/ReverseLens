@@ -1,0 +1,44 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/PW/input/PW.apk       
+                  -o = /var/tmp/reverselens_batch_scratch/PW/engines/apkeditor/r
+                     = aw/apkeditor/decoded                                     
+ ______________________________________________________________________________ 
+00.028 I: [DECOMPILE] Loading ...
+00.561 I: [DECOMPILE] Decompiling to xml ...
+01.108 I: [DECOMPILE] Initializing android framework ...
+01.109 I: [DECOMPILE] Loading android framework for version: 36
+01.220 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.283 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.368 I: [DECOMPILE] Validating resource names ...
+01.600 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 4, removed specs
+01.601 I: [DECOMPILE] Decode: archive-info.json
+01.611 I: [DECOMPILE] Decode: uncompressed-files.json
+01.659 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.869 I: [DECOMPILE] public.xml: xyz.penpencil.physicswala -> package_1
+01.963 I: [DECOMPILE] Res files: resources
+07.621 I: [DECOMPILE] Dex files: 18
+09.399 I: [DECOMPILE] Baksmali: v035<10386> classes.dex
+25.224 I: [DECOMPILE] Baksmali: v035<617> classes2.dex
+26.928 I: [DECOMPILE] Baksmali: v035<8842> classes3.dex
+39.855 I: [DECOMPILE] Baksmali: v035<5163> classes4.dex
+48.386 I: [DECOMPILE] Baksmali: v035<8341> classes5.dex
+01:02.670 I: [DECOMPILE] Baksmali: v035<6098> classes6.dex
+01:14.138 I: [DECOMPILE] Baksmali: v035<5532> classes7.dex
+01:22.181 I: [DECOMPILE] Baksmali: v035<9718> classes8.dex
+01:38.574 I: [DECOMPILE] Baksmali: v035<10346> classes9.dex
+01:51.699 I: [DECOMPILE] Baksmali: v035<11007> classes10.dex
+02:06.813 I: [DECOMPILE] Baksmali: v035<9070> classes11.dex
+02:19.795 I: [DECOMPILE] Baksmali: v035<13033> classes12.dex
+02:36.969 I: [DECOMPILE] Baksmali: v035<11079> classes13.dex
+02:54.491 I: [DECOMPILE] Baksmali: v035<9562> classes14.dex
+03:08.185 I: [DECOMPILE] Baksmali: v035<7738> classes15.dex
+03:18.527 I: [DECOMPILE] Baksmali: v035<10668> classes16.dex
+03:37.398 I: [DECOMPILE] Baksmali: v035<9830> classes17.dex
+03:54.344 I: [DECOMPILE] Baksmali: v035<8508> classes18.dex
+04:07.086 I: [DECOMPILE] Extracting root files ...
+04:10.284 I: [DECOMPILE] Dumping signatures ...
+04:10.286 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/PW/engines/apkeditor/raw/apkeditor/decoded

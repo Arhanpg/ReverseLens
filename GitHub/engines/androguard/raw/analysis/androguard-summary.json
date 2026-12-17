@@ -1,0 +1,133 @@
+{
+  "activities": [
+    "androidx.glance.appwidget.action.ActionTrampolineActivity",
+    "androidx.glance.appwidget.action.InvisibleActionTrampolineActivity",
+    "com.android.billingclient.api.ProxyBillingActivity",
+    "com.android.billingclient.api.ProxyBillingActivityV2",
+    "com.github.android.accounts.UserAccountsActivity",
+    "com.github.android.achievements.UserAchievementsActivity",
+    "com.github.android.activities.CreateIssueRepoSearchActivity",
+    "com.github.android.activities.DeepLinkActivity",
+    "com.github.android.activities.ShareImageActivity",
+    "com.github.android.activities.WebViewActivity",
+    "com.github.android.agesignals.debug.AgeSignalsDebugActivity",
+    "com.github.android.auth.ReLoginActivity",
+    "com.github.android.auth.SimplifiedLoginActivity",
+    "com.github.android.checks.ChecksActivity",
+    "com.github.android.createissue.CreateIssueComposeActivity",
+    "com.github.android.deploymentreview.DeploymentReviewActivity",
+    "com.github.android.fileeditor.FileEditorActivity",
+    "com.github.android.fileschanged.RefComparisonFilesChangedActivity",
+    "com.github.android.fileschanged.delete.DeleteFileActivity",
+    "com.github.android.main.GenericRouteHostActivity",
+    "com.github.android.main.MainActivity",
+    "com.github.android.settings.SettingsActivity",
+    "com.github.android.settings.SettingsNotificationSchedulesActivity",
+    "com.github.android.settings.SettingsNotificationsActivity",
+    "com.github.android.settings.applock.AppLockActivity",
+    "com.github.android.settings.applock.settings.AppLockSettingsActivity",
+    "com.github.android.settings.codeoptions.CodeOptionsActivity",
+    "com.github.android.settings.copilot.CopilotChatSettingsActivity",
+    "com.github.android.settings.copilot.debug.CopilotPermissionsOverrideActivity",
+    "com.github.android.settings.copilot.managesubscription.CopilotManageSubscriptionActivity",
+    "com.github.android.settings.copilot.paywall.CopilotLicensePaywallActivity",
+    "com.github.android.settings.developersetting.mockedresponse.MockedResponseSettingActivity",
+    "com.github.android.settings.featurepreview.SettingsFeaturePreviewActivity",
+    "com.github.android.settings.privacy.PrivacyAnalyticsActivity",
+    "com.github.android.starredreposandlists.createoreditlist.CreateNewListActivity",
+    "com.github.android.templates.IssueTemplatesActivity",
+    "com.github.android.twofactor.TwoFactorActivity",
+    "com.github.android.widget.agenttasks.AgentTasksWidgetSettingsActivity",
+    "com.github.android.widget.contribution.ContributionWidgetSettingsActivity",
+    "com.github.android.widget.pullrequests.PullRequestsWidgetSettingsActivity",
+    "com.github.android.widget.shortcuts.ShortcutWidgetSettingsActivity",
+    "com.github.developersettings.DeveloperSettingsActivity",
+    "com.github.testingsettings.TestingSettingsActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.agesignals.AgeSharingConsentWrapperActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "net.openid.appauth.AuthorizationManagementActivity",
+    "net.openid.appauth.RedirectUriReceiverActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 12625944
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 1236
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 10815844
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 10624756
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.github.android",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.POST_PROMOTED_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.WAKE_LOCK",
+    "com.android.vending.BILLING",
+    "com.github.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.github.android.agents.ahp.AHPAttachmentFileProvider",
+    "com.google.firebase.provider.FirebaseInitProvider"
+  ],
+  "receivers": [
+    "androidx.glance.appwidget.MyPackageReplacedReceiver",
+    "androidx.glance.appwidget.UnmanagedSessionReceiver",
+    "androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver",
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.github.android.pushnotifications.DisableLiveUpdatesReceiver",
+    "com.github.android.widget.contribution.ContributionGlanceWidgetReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+  ],
+  "services": [
+    "androidx.appcompat.app.AppLocalesMetadataHolderService",
+    "androidx.core.widget.RemoteViewsCompatService",
+    "androidx.glance.appwidget.GlanceRemoteViewsService",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.github.android.pushnotifications.PushNotificationsService",
+    "com.github.service.auth.AuthenticatorService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.firebase.sessions.SessionLifecycleService",
+    "es.voghdev.pdfviewpager.library.service.CopyAssetService"
+  ],
+  "version_code": "959",
+  "version_name": "1.288.0"
+}

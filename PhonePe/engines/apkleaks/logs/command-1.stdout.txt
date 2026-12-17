@@ -1,0 +1,1806 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 84477 (0%)
+INFO  - progress: 2152 of 84477 (2%)
+INFO  - progress: 3750 of 84477 (4%)
+INFO  - progress: 5188 of 84477 (6%)
+INFO  - progress: 6715 of 84477 (7%)
+INFO  - progress: 6715 of 84477 (7%)
+INFO  - progress: 6736 of 84477 (7%)
+INFO  - progress: 6769 of 84477 (8%)
+INFO  - progress: 6796 of 84477 (8%)
+INFO  - progress: 6891 of 84477 (8%)
+INFO  - progress: 6965 of 84477 (8%)
+INFO  - progress: 7073 of 84477 (8%)
+INFO  - progress: 7410 of 84477 (8%)
+INFO  - progress: 8101 of 84477 (9%)
+INFO  - progress: 9696 of 84477 (11%)
+INFO  - progress: 11211 of 84477 (13%)
+INFO  - progress: 12023 of 84477 (14%)
+INFO  - progress: 12809 of 84477 (15%)
+INFO  - progress: 13733 of 84477 (16%)
+INFO  - progress: 14199 of 84477 (16%)
+INFO  - progress: 14718 of 84477 (17%)
+INFO  - progress: 15230 of 84477 (18%)
+INFO  - progress: 15881 of 84477 (18%)
+INFO  - progress: 16231 of 84477 (19%)
+INFO  - progress: 16651 of 84477 (19%)
+INFO  - progress: 17059 of 84477 (20%)
+INFO  - progress: 17646 of 84477 (20%)
+INFO  - progress: 18213 of 84477 (21%)
+INFO  - progress: 18803 of 84477 (22%)
+INFO  - progress: 19220 of 84477 (22%)
+INFO  - progress: 19633 of 84477 (23%)
+INFO  - progress: 20361 of 84477 (24%)
+INFO  - progress: 20739 of 84477 (24%)
+INFO  - progress: 21242 of 84477 (25%)
+INFO  - progress: 21780 of 84477 (25%)
+INFO  - progress: 22107 of 84477 (26%)
+INFO  - progress: 22828 of 84477 (27%)
+INFO  - progress: 23235 of 84477 (27%)
+INFO  - progress: 23805 of 84477 (28%)
+INFO  - progress: 24265 of 84477 (28%)
+INFO  - progress: 24861 of 84477 (29%)
+INFO  - progress: 25167 of 84477 (29%)
+INFO  - progress: 25671 of 84477 (30%)
+INFO  - progress: 26078 of 84477 (30%)
+INFO  - progress: 26256 of 84477 (31%)
+INFO  - progress: 26404 of 84477 (31%)
+INFO  - progress: 26555 of 84477 (31%)
+INFO  - progress: 26716 of 84477 (31%)
+INFO  - progress: 26952 of 84477 (31%)
+INFO  - progress: 27215 of 84477 (32%)
+INFO  - progress: 27590 of 84477 (32%)
+INFO  - progress: 28054 of 84477 (33%)
+INFO  - progress: 28542 of 84477 (33%)
+INFO  - progress: 28905 of 84477 (34%)
+INFO  - progress: 29319 of 84477 (34%)
+INFO  - progress: 30122 of 84477 (35%)
+INFO  - progress: 30551 of 84477 (36%)
+INFO  - progress: 30850 of 84477 (36%)
+INFO  - progress: 31260 of 84477 (37%)
+INFO  - progress: 31613 of 84477 (37%)
+INFO  - progress: 32187 of 84477 (38%)
+INFO  - progress: 32689 of 84477 (38%)
+INFO  - progress: 32878 of 84477 (38%)
+INFO  - progress: 33232 of 84477 (39%)
+INFO  - progress: 33651 of 84477 (39%)
+INFO  - progress: 33951 of 84477 (40%)
+INFO  - progress: 34371 of 84477 (40%)
+INFO  - progress: 34719 of 84477 (41%)
+INFO  - progress: 35079 of 84477 (41%)
+INFO  - progress: 35369 of 84477 (41%)
+INFO  - progress: 35646 of 84477 (42%)
+INFO  - progress: 35933 of 84477 (42%)
+INFO  - progress: 36144 of 84477 (42%)
+INFO  - progress: 36544 of 84477 (43%)
+INFO  - progress: 36818 of 84477 (43%)
+INFO  - progress: 37000 of 84477 (43%)
+INFO  - progress: 37358 of 84477 (44%)
+INFO  - progress: 37637 of 84477 (44%)
+INFO  - progress: 38000 of 84477 (44%)
+INFO  - progress: 38496 of 84477 (45%)
+INFO  - progress: 38840 of 84477 (45%)
+INFO  - progress: 39090 of 84477 (46%)
+INFO  - progress: 39368 of 84477 (46%)
+INFO  - progress: 39729 of 84477 (47%)
+INFO  - progress: 40098 of 84477 (47%)
+INFO  - progress: 40823 of 84477 (48%)
+INFO  - progress: 41163 of 84477 (48%)
+INFO  - progress: 41612 of 84477 (49%)
+INFO  - progress: 42135 of 84477 (49%)
+INFO  - progress: 42425 of 84477 (50%)
+INFO  - progress: 42828 of 84477 (50%)
+INFO  - progress: 43316 of 84477 (51%)
+INFO  - progress: 43583 of 84477 (51%)
+INFO  - progress: 43912 of 84477 (51%)
+INFO  - progress: 44296 of 84477 (52%)
+INFO  - progress: 44570 of 84477 (52%)
+INFO  - progress: 44769 of 84477 (52%)
+INFO  - progress: 44988 of 84477 (53%)
+INFO  - progress: 45334 of 84477 (53%)
+INFO  - progress: 45555 of 84477 (53%)
+INFO  - progress: 45887 of 84477 (54%)
+INFO  - progress: 46091 of 84477 (54%)
+INFO  - progress: 46366 of 84477 (54%)
+INFO  - progress: 46436 of 84477 (54%)
+INFO  - progress: 46750 of 84477 (55%)
+INFO  - progress: 47031 of 84477 (55%)
+INFO  - progress: 47258 of 84477 (55%)
+INFO  - progress: 47415 of 84477 (56%)
+INFO  - progress: 47549 of 84477 (56%)
+INFO  - progress: 47683 of 84477 (56%)
+INFO  - progress: 47862 of 84477 (56%)
+INFO  - progress: 47942 of 84477 (56%)
+INFO  - progress: 48115 of 84477 (56%)
+INFO  - progress: 48280 of 84477 (57%)
+INFO  - progress: 48422 of 84477 (57%)
+INFO  - progress: 48612 of 84477 (57%)
+INFO  - progress: 48760 of 84477 (57%)
+INFO  - progress: 49010 of 84477 (58%)
+INFO  - progress: 49245 of 84477 (58%)
+INFO  - progress: 49521 of 84477 (58%)
+INFO  - progress: 49775 of 84477 (58%)
+INFO  - progress: 49780 of 84477 (58%)
+INFO  - progress: 50112 of 84477 (59%)
+INFO  - progress: 50309 of 84477 (59%)
+INFO  - progress: 50492 of 84477 (59%)
+INFO  - progress: 50672 of 84477 (59%)
+INFO  - progress: 50875 of 84477 (60%)
+INFO  - progress: 50878 of 84477 (60%)
+INFO  - progress: 51145 of 84477 (60%)
+INFO  - progress: 51343 of 84477 (60%)
+INFO  - progress: 51440 of 84477 (60%)
+INFO  - progress: 51521 of 84477 (60%)
+INFO  - progress: 51608 of 84477 (61%)
+INFO  - progress: 51681 of 84477 (61%)
+INFO  - progress: 51724 of 84477 (61%)
+INFO  - progress: 51766 of 84477 (61%)
+INFO  - progress: 51810 of 84477 (61%)
+[94m
+** Scanning against 'com.phonepe.app'
+[0m[92m
+[Authorization_Basic]
+[0m- basic =
+- basic IT
+- basic SafeString
+- basic constraint
+- basic constraints
+- basic constraints.
+- basic details
+- basic leaf
+- basic necessities
+[92m
+[Facebook_Secret_Key]
+[0m- fb513d", "1e4d3455d3b1bbe566bba66ce6e2b809
+- || fhVar.w().equals("00000000000000000000000000000000
+[92m
+[Firebase]
+[0m- phonepe-565a2.firebaseio.com
+[92m
+[Generic_API_Key]
+[0m- ApiKeyNullOrEmpty", "isMapSdkKeyNullOrEmpty", "isAtlasClientIdNullOrEmpty", "isAtlasClientSecretNullOrEmpty", "isUserVerified", "setIsUserVerified", "", "size", "setDeviceRamSize", "(D)V", "hostName", "setHostName", "isFeatureEnabled", "setIsFeatureEnabled", "migrationId", "setMigrationId", "updatedCount", "setExpectedUpdatedCount", "setActualUpdatedCount", "setTotalUpdatedCount", "isOneGo", "setInOneGoMigration", "failedAttemptCount", "setFailedAttemptCount", "batchCount", "setProcessedBatchCount", DSModelConstants.ERROR_CODE, "setTxnViewErrorCode", "setBackendErrorCode", "violationModule", "setViolationModule", "stackTrace", "setViolationStackTrace", "setFilterVersion", "firstAndLastUnitId", "setFirstAndLastUnitId", "isCpsEnable", "setCpsEnable", "isClass3BiometricSupported", "setIsClass3BiometricSupported", "class3BiometricUnsupportedCause", "setClass3BiometricUnsupportedCause", "class3BiometricUnsupportedCauseCode", "setClass3BiometricUnsupportedCauseCode"
+- ApiKeyNullOrEmpty", "isMapSdkKeyNullOrEmpty", "isAtlasClientIdNullOrEmpty", "isAtlasClientSecretNullOrEmpty", "registrationTime", "lastConfigurationUpdateTime", "syncSource", "isSyncForced", "isConfigurationChanged", "isFirstTimeRegistration", "syncAllocatedSlotId", "syncImmediateSlotId", "syncAllocatedSlotNumber", "syncAllocatedSlotState", "allottedMillisOFDayForAlarm", "alarmDeferred", "alarmDisabled", "alarmTriggerTime", "alarmDeferMillisRandom", "alarmDeferWindowHrs", "alarmLowDeliveryThresDays", "alarmInvokedWorkManager", "quickTerminateAlarmReceiver", "wmDeferred", "loadTime", "hostName", "maxRequestPerHost", "tlsVersion", "protocol", "setQueuedLatencies", "localSessionId", "host", "responseHandoverTime", "requestIdleTime", "smsLDTPreIngest", "smsLDTPostIngest", "ingestedBatchCount", "dbState", "perfMatrixName", "mystiqueScore", "scoreEvaluationTime", "fraScoreResult", "deltaRecordsCount", "deltaResponseCount", "contactSyncStep", "contactSyncTimeMs", "isFirstTimeSync", "contactsChanged", "nonContactsAsPhoneContacts", "phoneNumbersExpired", "phoneNumbersChanged", "phoneNumbersDeleted", "totalUploadReqCount", "failedUploadReqCount", "isResync", "requestId", "requestTime", "siteName", "assetSize", "slotId", "isOmid", "hasValidAds", "timeSinceRequest", "serverUrl", "finalUrl", "serverMacro", "finalMacro", "isValidTracker", "timeSinceLoadAds", "timeSincePageResumed", "creativesRequested", "creativesResolved", "isAppSuspended", "isRefire", "isWebpEnabled", "creativeFetchSize", "creativeFetchTime", "isImageLoadOptimisationEnabled", "adDataSource", "isLazyLoadEnabled", "isExpired", "promiseResolveTime", "promiseState", "omSessionId", "omidAds", "adsSdkVersion", "adsCrid", "isPageSuspended", "slotsRequested", "slotsResponded", "validSlotsCount", "clientSlot", "serverSlot", "isPreFetchEnabled", "isAutomaticFiringEnabled", "appBucket", "googlePlayServicesVersion", "deDuplicationEnabled", "creativeType", "creativeId", "dealId", "agencyId", "parentAdvertiserId", "dspId", "advertiserId", "adServePreFetchEnabled", "sourceAdvertiserId", "maxClientSlotRecorded", "isAuctionBreached", "deviceDensityDpi", "mediationName", "adapterName", "initTime", "adapterLatency", "adapterStatus", "adType", "adSubType", "targeting", "adUnitId", "loadStatus", "responseId", "responseLatency", "responseSourceId", "responseSourceName", "responseInstanceSourceId", "responseInstanceSourceName", "gamErrorCode", "gamErrorMessage", "gamErrorDomain", "impPaidValue", "impPaidCurrency", "impPaidPrecision", "queryTime", "queryValue", "useCaseId", "useCaseSessionLog", "useCaseError", "dataProviderType", "notificationId", "Id", "messageId", "requireSyncOnLaunch", "triggerSource", "isUserVerified", "source", "sourceId", "queueCount", "queueTime", "state", "timeTaken", "method", "type", "cfRay", "cfRayKey", "atlas_Id", "download_speed", "upload_speed", "mcc_mnc", "network_operator_name", "sim_operator_name", "country_iso", "client_ipv4", "client_ipv6", "request_ip", "ipType", "port", "proxy_type", "connection_timeout", "read_timeout", "write_timeout", "enable_OkHttpClient_reuse", "is_token_high_priority", "service_name", "networkStackOkhttpInterceptorTime", "checkSumInterceptorTime", "commonHeaderInterceptorTime", "forceLogOutInterceptorTime", "requestEncryptionInterceptorTime", "requestGzipInterceptorTime", "responseEncryptionInterceptorTime", "restInterceptorTime", "timeOutInterceptorTime", "tokenRefreshInterceptorTime", "isCpsEnable", "chimeraSyncId", "isClass3BiometricSupported", "class3BiometricUnsupportedCause", "class3BiometricUnsupportedCauseCode", "session_log", "recreation_reason", "fallback_level_1_used", "fallback_level_2_used", "fallback_level_3_used", "db_name", "db_profile", "query", "timeInMS", "operationType", "failureType", "dbTableName", "expiry_type", "placeholder_type", "widget_type", "traceName", "dashThrowable", "dashException", "memoryMetricNotScheduled", "cpuMetricNotScheduled", "networkMetricWithNullContext", "applicationProcessState", "urlDash", "dashErrorType", "clientStartTime", "traceDuration", "appProcessState", PaymentConstants.SDK_VERSION, "viewTopPercentage", "viewHeightPercentage", "viewBottomPercentage", "viewWidthPercentage", "viewXPercentage", "viewYPercentage", "screenXPercentage", "screenYPercentage", SharinganConstants.SESSION_ID, "invalidTraceReason", "invalidTraceValue", "hasEncounteredBG", "isFlowInterrupted", "isSessionColdStart", "phonePeUserState", "dashSource", "metricType", "parentFlowName", "featureParentName", "dashOsVersion", "farmId", "defaultPaymentDestination", "cachedPaymentDestination", "resolvedPaymentDestination", "destinationResolutionErrorCode", "destinationResolutionType", "destinationResolutionId", "isDestinationResolutionSuccess", "destinationResolutionTime", "destinationForceRefresh", "destinationReliable", "destinationResolutionFlow", "paymentIntentEntityType", "flow", "isViewsEnabled", "txnStatus", "txnIsRewardPresent", "isNewDetailsPage", "firstAndLastUnitId", "lockScreenAuthType", "topicIds", "connectionIds", "splitAlgorithmRunRate", "splitPath", "memberIds", "unSyncedLedgerCount", "toBeSyncedLedgerCount", "isTriggerByMsgTime", "syncStrategy", "syncDirection", "otpEnteredBeforeTimeout", "timeTakenForLaunch", "exceptionFileDownload", "exceptionFilePreview", "isNewUser", "isNewUserBucket", "isOptimusRoutingEnabled", "keyword", "isResultShown", "connectionId", "resolvedContact", "transactionIdType", "dateRangeSelection", "fromDate", "toDate", "statementUseCase", "composeStatementScreen", "ctaType", MessageSyncProcessor.SYNC_MODE, "syncConstraintKey", "syncConstraintSystem", "anchorsSize", "appInstructionKey", "appInstructions", "appInstructionSize", "appInstructionsMapSize", "newTxnFilter", "filterGroup", "numberOfTransaction", "filterVersion", "statementGenerationTime", "pageCount", "reasonOfFailure", "isIPNEnabled", "isCSBottomSheetEnabled", "serviceType", "goldTxnType", "txnViewErrorCode", "backendErrorCode", "isComposeScreen", "platformVersion", "publisherVersion", "siteVersion", "onCreateStartedTime", "onLoadCompletedTime", "onCreateAndOnLoadDiffTime", "isIpnEnabledForSession", "contactCount", "apiRequestCount", "isBoltFeatureEnabled", "isBoltConnected", "terminationSource", "terminationSourceV2", "txnState", "txnType", "txnId", "pollingInterval", "isSlowPolling", "isForceStop", "isBoltPollerEnabled", "pollerTimeoutConfig", "stateMachine", "boltEventReceivedTime", "boltEventDispatchTime", "txnUpdatedAt", "eventReceivedLatency", "eventDispatchLatency", "eventReceivedLatencyWithUpdatedAt", "boltEventTriggerSource", "localEventProcessingLatency", "isTxnSyncTriggeredByBolt", "isTxnSyncTriggeredByPoll", "isTxnSyncTriggeredByHawkeye", "txnPollStartTime", "txnPollEndTime", "boltTriggerTime", "pollTriggerTime", "hawkeyeTriggerTime", "totalRetryAttempts", "boltReceivedLatencyWithPollStart", "boltSubscribed", "lastBoltSubscriptionTime", "boltSubscriptionSource", "tstoreSyncTriggeredTime", "tstoreSyncTriggerNResponseDiff", "lastRegisteredTxnId", "updatedAtTimestamp", "txnTerminatedLatency", "clusterName", "failedSdkTokenAttempts", "sdkTokenErrorThreshold", "isLoginSDKRemoteFlagEnabled", "isUserLoggedIn", "isDownloadTimedOut", "fallbackToOldLogin", "isFeatureEnabled", "adsIconWidgetLoaded", "adsCarouselWidgetLoaded", "widgetEvent", "notificationChannelId", "notificationCustomChannelId", "notificationSoundId", "notificationSoundEnabled", "notificationSoundDownloaded", "notificationSoundExists", "notificationVibrationEnabled", "notificationChannelCreated", "notificationChannelDeleted", "notificationChannelAlreadyExists"
+[92m
+[Generic_Secret]
+[0m- SecretMmi", "defaultPageSizeStore", "storesBaseImageUrl", "", "storeSearchThrottle", "storesCloudFlareImageUrl", "shouldShowMerchantChatSmartReply", "collectionRedirectionType", "isM2CBlockEnabled", "isShoppingEnabled", "shoppingAppUniqueId", "showUnknownMerchantContactBlockSheet"
+- SecretNullOrEmpty", "isUserVerified", "setIsUserVerified", "", "size", "setDeviceRamSize", "(D)V", "hostName", "setHostName", "isFeatureEnabled", "setIsFeatureEnabled", "migrationId", "setMigrationId", "updatedCount", "setExpectedUpdatedCount", "setActualUpdatedCount", "setTotalUpdatedCount", "isOneGo", "setInOneGoMigration", "failedAttemptCount", "setFailedAttemptCount", "batchCount", "setProcessedBatchCount", DSModelConstants.ERROR_CODE, "setTxnViewErrorCode", "setBackendErrorCode", "violationModule", "setViolationModule", "stackTrace", "setViolationStackTrace", "setFilterVersion", "firstAndLastUnitId", "setFirstAndLastUnitId", "isCpsEnable", "setCpsEnable", "isClass3BiometricSupported", "setIsClass3BiometricSupported", "class3BiometricUnsupportedCause", "setClass3BiometricUnsupportedCause", "class3BiometricUnsupportedCauseCode", "setClass3BiometricUnsupportedCauseCode"
+- SecretNullOrEmpty", "registrationTime", "lastConfigurationUpdateTime", "syncSource", "isSyncForced", "isConfigurationChanged", "isFirstTimeRegistration", "syncAllocatedSlotId", "syncImmediateSlotId", "syncAllocatedSlotNumber", "syncAllocatedSlotState", "allottedMillisOFDayForAlarm", "alarmDeferred", "alarmDisabled", "alarmTriggerTime", "alarmDeferMillisRandom", "alarmDeferWindowHrs", "alarmLowDeliveryThresDays", "alarmInvokedWorkManager", "quickTerminateAlarmReceiver", "wmDeferred", "loadTime", "hostName", "maxRequestPerHost", "tlsVersion", "protocol", "setQueuedLatencies", "localSessionId", "host", "responseHandoverTime", "requestIdleTime", "smsLDTPreIngest", "smsLDTPostIngest", "ingestedBatchCount", "dbState", "perfMatrixName", "mystiqueScore", "scoreEvaluationTime", "fraScoreResult", "deltaRecordsCount", "deltaResponseCount", "contactSyncStep", "contactSyncTimeMs", "isFirstTimeSync", "contactsChanged", "nonContactsAsPhoneContacts", "phoneNumbersExpired", "phoneNumbersChanged", "phoneNumbersDeleted", "totalUploadReqCount", "failedUploadReqCount", "isResync", "requestId", "requestTime", "siteName", "assetSize", "slotId", "isOmid", "hasValidAds", "timeSinceRequest", "serverUrl", "finalUrl", "serverMacro", "finalMacro", "isValidTracker", "timeSinceLoadAds", "timeSincePageResumed", "creativesRequested", "creativesResolved", "isAppSuspended", "isRefire", "isWebpEnabled", "creativeFetchSize", "creativeFetchTime", "isImageLoadOptimisationEnabled", "adDataSource", "isLazyLoadEnabled", "isExpired", "promiseResolveTime", "promiseState", "omSessionId", "omidAds", "adsSdkVersion", "adsCrid", "isPageSuspended", "slotsRequested", "slotsResponded", "validSlotsCount", "clientSlot", "serverSlot", "isPreFetchEnabled", "isAutomaticFiringEnabled", "appBucket", "googlePlayServicesVersion", "deDuplicationEnabled", "creativeType", "creativeId", "dealId", "agencyId", "parentAdvertiserId", "dspId", "advertiserId", "adServePreFetchEnabled", "sourceAdvertiserId", "maxClientSlotRecorded", "isAuctionBreached", "deviceDensityDpi", "mediationName", "adapterName", "initTime", "adapterLatency", "adapterStatus", "adType", "adSubType", "targeting", "adUnitId", "loadStatus", "responseId", "responseLatency", "responseSourceId", "responseSourceName", "responseInstanceSourceId", "responseInstanceSourceName", "gamErrorCode", "gamErrorMessage", "gamErrorDomain", "impPaidValue", "impPaidCurrency", "impPaidPrecision", "queryTime", "queryValue", "useCaseId", "useCaseSessionLog", "useCaseError", "dataProviderType", "notificationId", "Id", "messageId", "requireSyncOnLaunch", "triggerSource", "isUserVerified", "source", "sourceId", "queueCount", "queueTime", "state", "timeTaken", "method", "type", "cfRay", "cfRayKey", "atlas_Id", "download_speed", "upload_speed", "mcc_mnc", "network_operator_name", "sim_operator_name", "country_iso", "client_ipv4", "client_ipv6", "request_ip", "ipType", "port", "proxy_type", "connection_timeout", "read_timeout", "write_timeout", "enable_OkHttpClient_reuse", "is_token_high_priority", "service_name", "networkStackOkhttpInterceptorTime", "checkSumInterceptorTime", "commonHeaderInterceptorTime", "forceLogOutInterceptorTime", "requestEncryptionInterceptorTime", "requestGzipInterceptorTime", "responseEncryptionInterceptorTime", "restInterceptorTime", "timeOutInterceptorTime", "tokenRefreshInterceptorTime", "isCpsEnable", "chimeraSyncId", "isClass3BiometricSupported", "class3BiometricUnsupportedCause", "class3BiometricUnsupportedCauseCode", "session_log", "recreation_reason", "fallback_level_1_used", "fallback_level_2_used", "fallback_level_3_used", "db_name", "db_profile", "query", "timeInMS", "operationType", "failureType", "dbTableName", "expiry_type", "placeholder_type", "widget_type", "traceName", "dashThrowable", "dashException", "memoryMetricNotScheduled", "cpuMetricNotScheduled", "networkMetricWithNullContext", "applicationProcessState", "urlDash", "dashErrorType", "clientStartTime", "traceDuration", "appProcessState", PaymentConstants.SDK_VERSION, "viewTopPercentage", "viewHeightPercentage", "viewBottomPercentage", "viewWidthPercentage", "viewXPercentage", "viewYPercentage", "screenXPercentage", "screenYPercentage", SharinganConstants.SESSION_ID, "invalidTraceReason", "invalidTraceValue", "hasEncounteredBG", "isFlowInterrupted", "isSessionColdStart", "phonePeUserState", "dashSource", "metricType", "parentFlowName", "featureParentName", "dashOsVersion", "farmId", "defaultPaymentDestination", "cachedPaymentDestination", "resolvedPaymentDestination", "destinationResolutionErrorCode", "destinationResolutionType", "destinationResolutionId", "isDestinationResolutionSuccess", "destinationResolutionTime", "destinationForceRefresh", "destinationReliable", "destinationResolutionFlow", "paymentIntentEntityType", "flow", "isViewsEnabled", "txnStatus", "txnIsRewardPresent", "isNewDetailsPage", "firstAndLastUnitId", "lockScreenAuthType", "topicIds", "connectionIds", "splitAlgorithmRunRate", "splitPath", "memberIds", "unSyncedLedgerCount", "toBeSyncedLedgerCount", "isTriggerByMsgTime", "syncStrategy", "syncDirection", "otpEnteredBeforeTimeout", "timeTakenForLaunch", "exceptionFileDownload", "exceptionFilePreview", "isNewUser", "isNewUserBucket", "isOptimusRoutingEnabled", "keyword", "isResultShown", "connectionId", "resolvedContact", "transactionIdType", "dateRangeSelection", "fromDate", "toDate", "statementUseCase", "composeStatementScreen", "ctaType", MessageSyncProcessor.SYNC_MODE, "syncConstraintKey", "syncConstraintSystem", "anchorsSize", "appInstructionKey", "appInstructions", "appInstructionSize", "appInstructionsMapSize", "newTxnFilter", "filterGroup", "numberOfTransaction", "filterVersion", "statementGenerationTime", "pageCount", "reasonOfFailure", "isIPNEnabled", "isCSBottomSheetEnabled", "serviceType", "goldTxnType", "txnViewErrorCode", "backendErrorCode", "isComposeScreen", "platformVersion", "publisherVersion", "siteVersion", "onCreateStartedTime", "onLoadCompletedTime", "onCreateAndOnLoadDiffTime", "isIpnEnabledForSession", "contactCount", "apiRequestCount", "isBoltFeatureEnabled", "isBoltConnected", "terminationSource", "terminationSourceV2", "txnState", "txnType", "txnId", "pollingInterval", "isSlowPolling", "isForceStop", "isBoltPollerEnabled", "pollerTimeoutConfig", "stateMachine", "boltEventReceivedTime", "boltEventDispatchTime", "txnUpdatedAt", "eventReceivedLatency", "eventDispatchLatency", "eventReceivedLatencyWithUpdatedAt", "boltEventTriggerSource", "localEventProcessingLatency", "isTxnSyncTriggeredByBolt", "isTxnSyncTriggeredByPoll", "isTxnSyncTriggeredByHawkeye", "txnPollStartTime", "txnPollEndTime", "boltTriggerTime", "pollTriggerTime", "hawkeyeTriggerTime", "totalRetryAttempts", "boltReceivedLatencyWithPollStart", "boltSubscribed", "lastBoltSubscriptionTime", "boltSubscriptionSource", "tstoreSyncTriggeredTime", "tstoreSyncTriggerNResponseDiff", "lastRegisteredTxnId", "updatedAtTimestamp", "txnTerminatedLatency", "clusterName", "failedSdkTokenAttempts", "sdkTokenErrorThreshold", "isLoginSDKRemoteFlagEnabled", "isUserLoggedIn", "isDownloadTimedOut", "fallbackToOldLogin", "isFeatureEnabled", "adsIconWidgetLoaded", "adsCarouselWidgetLoaded", "widgetEvent", "notificationChannelId", "notificationCustomChannelId", "notificationSoundId", "notificationSoundEnabled", "notificationSoundDownloaded", "notificationSoundExists", "notificationVibrationEnabled", "notificationChannelCreated", "notificationChannelDeleted", "notificationChannelAlreadyExists"
+[92m
+[Google_API_Key]
+[0m- AIzaSyC5MwIju1USpJiH1sPmFnoCtRBCkBaK4xw
+- AIzaSyD0AKzsKE3Ofuev8e7zQ83Zwjma_ArfTp0
+[92m
+[IP_Address]
+[0m- 0.100.1.1
+- 0.100.1.2
+- 0.4.0.1
+- 1.1.3.1
+- 1.1.3.2
+- 1.1.3.3
+- 1.1.3.4
+- 1.1.3.5
+- 1.1.3.6
+- 1.1.3.7
+- 1.1.3.8
+- 1.1.3.9
+- 1.2.156.1
+- 1.2.2.1
+- 1.2.2.2
+- 1.2.2.3
+- 1.2.2.4
+- 1.2.2.5
+- 1.2.2.6
+- 1.2.250.1
+- 1.3.1.1
+- 1.3.132.0
+- 1.3.132.1
+- 1.3.133.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.36.8
+- 1.3.6.1
+- 1.9.4.1
+- 10.0.1.1
+- 10.0.2.2
+- 10.0.3.2
+- 11.61.1.1
+- 19.1.2.1
+- 2.5.1.1
+- 2.5.1.5
+- 2.5.29.1
+- 2.5.29.2
+- 2.5.29.3
+- 2.5.29.4
+- 2.5.29.5
+- 2.5.29.6
+- 2.5.29.9
+- 2.5.4.1
+- 2.5.4.2
+- 2.5.4.3
+- 2.5.4.4
+- 2.5.4.5
+- 2.5.4.6
+- 2.5.4.7
+- 2.5.4.8
+- 2.5.4.9
+- 2.5.8.1
+- 26.11.13.0
+- 3.1.2.1
+- 33.7.66.1
+- 33.7.66.3
+- 4.2.1.1
+- 4.7.1.1
+- 40.1.101.3
+- 49.1.1.2
+- 49.1.1.4
+- 49.1.1.5
+- 49.1.7.1
+- 49.1.7.2
+- 49.1.7.3
+- 49.1.7.4
+- 49.1.7.5
+- 49.1.7.6
+- 49.1.9.1
+- 5.2.60.1
+- 5.3.10.1
+- 62.1.10.1
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-alpha06
+- 1.1.0-beta11
+- 1.4.0-alpha05
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.2.1
+- c.cdn77.org
+- common_client=18.11.0
+- eastus2.azurestaticapps.net
+- googleid_client=1.1.0
+- hsdp_client=2.0.1
+- image_client=1.0.0-beta1
+- integrity_client=1.3.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.0.0-beta1
+- version=1.1.0
+- version=1.3.0
+- version=1.5.0
+- version=16.0.0
+- version=16.0.0-alpha02
+- version=16.0.1
+- version=16.2.0
+- version=16.3.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.1
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.3.0
+- version=18.0.1
+- version=18.0.10
+- version=18.0.2
+- version=18.11.0
+- version=18.2.0
+- version=18.3.1
+- version=18.5.0
+- version=18.9.0
+- version=2.0.1
+- version=2.0.3
+- version=2.1.0
+- version=20.0.1
+- version=21.0.0
+- version=21.1.1
+- version=22.4.0
+- version=23.1.1
+- version=3.34.0
+- version=4.0.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ././@LongLink
+- /.*
+- /...
+- /.well-known/est/
+- /10000
+- /1790186399790.dex
+- /1790186399790.jar
+- /1790186399790.tmmp
+- /1790186399790.tmp
+- /2147483646/2147483647/
+- /?tenantName=value_tenantName&intent=value_intent&token=value_token&theme=value_theme
+- /BillDetails
+- /BillDetails\\\
+- /CBC
+- /CBC/NoPadding
+- /CFB
+- /Contact\\\
+- /GCM
+- /GCTR
+- /HMAC
+- /Home\\\
+- /IND.png
+- /KCTR
+- /KGCM
+- /Locker/Illustrations
+- /META-INF/maven/org.xerial/sqlite-jdbc/VERSION
+- /META-INF/maven/org.xerial/sqlite-jdbc/pom.properties
+- /MyBillsHome\\\
+- /OFB
+- /OpenPGPCFB
+- /PendingTransactionsList
+- /SIC
+- /ServiceProviders\\\
+- /acceptInvitation API failed with error: 
+- /android_asset/
+- /apis/adserve/dpor25/{publisherId}/{siteId}
+- /apis/aslan/search/v1/pay-action
+- /apis/digigold/savingsView/v1/product
+- /apis/files/upload
+- /apis/mercedes/v1/clicks
+- /apis/nexus/redemption/v1
+- /apis/nexus/redemption/v1/
+- /apis/offerengine/v1/offer/discovery
+- /apis/offerengine/v1/signals/mark
+- /apis/users/v1/otp
+- /apis/users/v1/vpa
+- /apis/users/v1/{userId}/vpa
+- /apis/users/v1/{userId}/vpa/primary
+- /apis/users/v2/{userId}/vpa/suggestions
+- /app-icons-ia-1/
+- /app-icons-ia-1/country-flags/v2/
+- /app-icons-ia-1/empty_screen/
+- /app-icons-ia-1/rcbp/
+- /app-icons-ia-1/switch/categories/
+- /app-icons-ia-1/wealth-management/gold/assets/
+- /app-icons-ia-1/wealth-management/mutual-funds/assets/
+- /app/
+- /applink
+- /banks/
+- /batch
+- /bin/sh
+- /cacerts
+- /clearLocalStorageKeys
+- /collect
+- /csrattrs
+- /ct-android
+- /dark
+- /dark/
+- /data
+- /data/local/tmp/exopackage/
+- /data/youwave_id
+- /debugger-proxy?role=client
+- /deeplink\\\
+- /dev/socket/genyd
+- /dev/socket/qemud
+- /digimetals/
+- /earn
+- /empty-screen/
+- /epilogue/v1/
+- /epilogue/v1/TRACKING
+- /files/my_images/
+- /fullcmc
+- /generate-link
+- /height=
+- /index.bundle
+- /index.html
+- /info
+- /inspector/device?name=
+- /libsqlitejdbc.jnilib
+- /light
+- /light/
+- /maps
+- /native/
+- /notification/
+- /notifications/reminders/900/480/
+- /offers/
+- /open-debugger?device=
+- /payment-method/
+- /phonepeconsumer/v3
+- /phonepeconsumer/v3/light
+- /photo/%d/%d/download/76a09a86cb02482b8c2f685a0acce503/stream\\\
+- /proc/
+- /proc/net/tcp
+- /proc/self/exe
+- /proc/self/fd
+- /proc/self/mounts
+- /proc/self/status
+- /proc/tty/drivers
+- /providers-ia-1/samples/
+- /public
+- /r?
+- /rPjp
+- /raw/
+- /revolver/v1/request/ack/{requestId}
+- /revolver/v1/request/status/{requestId}
+- /revolver/v1/responses
+- /revolver/v2/response/{requestId}
+- /serverkeygen
+- /simpleenroll
+- /simplereenroll
+- /su
+- /system/app/Superuser.apk
+- /system/lib/libc_malloc_debug_qemu.so
+- /system/lib64:/vendor/lib64
+- /system/xbin/which
+- /tf
+- /topics/
+- /transaction_id
+- /v1-boot_loader.zip
+- /v1-index_bundle.jsa
+- /v1/{resource=**}:getAcl
+- /v1/{tenantId}/emi/plan/fetch
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /writeToLocalStorage
+- 03/09/2026
+- 07/08/2026
+- 1GB/Day
+- 1GB/day
+- 20/12/2024
+- 2GB/Day
+- 2GB/day
+- 3GB/Day
+- 3GB/day
+- AES-128/CBC
+- AES-128/CFB
+- AES-128/ECB
+- AES-128/OFB
+- AES-192/CBC
+- AES-192/CFB
+- AES-192/ECB
+- AES-192/OFB
+- AES-256/CBC
+- AES-256/CFB
+- AES-256/ECB
+- AES-256/OFB
+- AES/CBC/NoPadding
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CCM/NoPadding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- ARIA/CBC/NoPadding
+- ARIA/GCM/NoPadding
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- AndroidManifest.xml
+- Asia/Kolkata
+- Atlantic/South_Georgia
+- Australia/Darwin
+- Base/Color/Green/800
+- Base/Color/Neutral/White
+- Blowfish/CBC
+- Blowfish/CFB
+- Blowfish/ECB
+- Blowfish/OFB
+- Broadband/Landline
+- CAMELLIA-128/CBC
+- CAMELLIA-192/CBC
+- CAMELLIA-256/CBC
+- CAST5/CBC
+- CAST5/CBC/PKCS5Padding
+- Camellia/CBC/NoPadding
+- Camellia/CBC/PKCS5Padding
+- Camellia/GCM/NoPadding
+- Chat/Receive
+- Chat/Sent
+- DES/CBC/PKCS5Padding
+- DESEDE-3KEY/CBC
+- DESEDE/CBC/PKCS5Padding
+- DESede/CBC/NoPadding
+- DWCPizoyE02Vb26y8hI/DFx53Cf2cuwL/YZBFxkK
+- ELGAMAL/PKCS1
+- GA/LogCatTransport
+- IDEA/CBC
+- LIC/Insurance
+- M/d/yy
+- MM/yyyy
+- NA/SubstituteLogger
+- Pop/Funk
+- RC2/CBC
+- RC2/CBC/PKCS5Padding
+- RSA/ECB/OAEPWithSHA-1AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/OAEPwithSHA-256andMGF1Padding
+- RSA/ECB/PKCS1Padding
+- RSA/NONE/PKCS1Padding
+- RupayCCDist/NPS
+- SEED/CBC
+- SEED/CBC/NoPadding
+- SEED/CBC/PKCS5Padding
+- SHA-512/224
+- SHA-512/256
+- SHA512withRSA/PSS
+- SM-A715F/DSM
+- Savings/Common
+- Savings/DG/DSIP/Illustrations
+- Savings/DG/My-SIPs/Illustrations
+- Savings/DS/DSIP/Illustrations
+- Savings/DS/My-SIPs/Illustrations
+- Savings/ULIP
+- Savings/providers
+- Serpent-128/CBC
+- Serpent-128/CFB
+- Serpent-128/ECB
+- Serpent-128/OFB
+- Serpent-192/CBC
+- Serpent-192/CFB
+- Serpent-192/ECB
+- Serpent-192/OFB
+- Serpent-256/CBC
+- Serpent-256/CFB
+- Serpent-256/ECB
+- Serpent-256/OFB
+- TO_BANK/UPI_ID/SELF
+- Unspecified/Unknown
+- XMSSMT_SHA2_20/2_256
+- XMSSMT_SHA2_20/2_512
+- XMSSMT_SHA2_20/4_256
+- XMSSMT_SHA2_20/4_512
+- XMSSMT_SHA2_40/2_256
+- XMSSMT_SHA2_40/2_512
+- XMSSMT_SHA2_40/4_256
+- XMSSMT_SHA2_40/4_512
+- XMSSMT_SHA2_40/8_256
+- XMSSMT_SHA2_40/8_512
+- XMSSMT_SHA2_60/12_256
+- XMSSMT_SHA2_60/12_512
+- XMSSMT_SHA2_60/3_256
+- XMSSMT_SHA2_60/3_512
+- XMSSMT_SHA2_60/6_256
+- XMSSMT_SHA2_60/6_512
+- XMSSMT_SHAKE_20/2_256
+- XMSSMT_SHAKE_20/2_512
+- XMSSMT_SHAKE_20/4_256
+- XMSSMT_SHAKE_20/4_512
+- XMSSMT_SHAKE_40/2_256
+- XMSSMT_SHAKE_40/2_512
+- XMSSMT_SHAKE_40/4_256
+- XMSSMT_SHAKE_40/4_512
+- XMSSMT_SHAKE_40/8_256
+- XMSSMT_SHAKE_40/8_512
+- XMSSMT_SHAKE_60/12_256
+- XMSSMT_SHAKE_60/12_512
+- XMSSMT_SHAKE_60/3_256
+- XMSSMT_SHAKE_60/3_512
+- XMSSMT_SHAKE_60/6_256
+- XMSSMT_SHAKE_60/6_512
+- accountListingConfig.json
+- ads_mobile_sdk/nj3
+- apis/abacus/app/v1/nge/expense/audits
+- apis/ablaze/v2/evaluations
+- apis/adtributor/register/user-mapping
+- apis/aletheia/v1/dfp/generate/app_init
+- apis/aletheia/v1/dfp/pl
+- apis/appSecurity/v1/licensing
+- apis/aslan/transactions/insights/v2/query
+- apis/atlas
+- apis/atlas/v2/geolocation/reverseGeocode
+- apis/banisher/v5/ban
+- apis/banisher/v5/unban
+- apis/banisher/v6/ban
+- apis/banisher/v6/unban
+- apis/bolt-gateway/v2/token/PHONEPE
+- apis/card-orchestrator/v1/txn/auth/stage
+- apis/checkout-nexus
+- apis/checkoutp2p
+- apis/chimera/pz/v1/whitelisted/ChimeraFF/evaluate/bulk
+- apis/credit-score/api/v1/report-summary/audio
+- apis/credit-score/api/v1/report-summary/audio/acknowledge
+- apis/credit-score/api/v1/score-booster/actions
+- apis/credit-score/api/v1/score-booster/score-activity
+- apis/earn-feeder/v1/feed/tasks
+- apis/envoy/v1/member/summary
+- apis/gersemi/v1/app/store-consumer-consent
+- apis/iris/v1/optimus/auth/token/cx/customer
+- apis/keystore
+- apis/machina/v1/route/select
+- apis/memento/app/reminder/p2p/v1/delete
+- apis/mercedes/v2/exchange
+- apis/mercedes/v2/gift
+- apis/mutualfund/v1/hurdle/invoke
+- apis/neo/v3/intent/resolve
+- apis/nexus-reminders/preferences/sync/v3
+- apis/nexus/pennyDrop/init
+- apis/nexus/processing-fee
+- apis/nexus/v1/account
+- apis/nexus/v1/pre-checkin
+- apis/njord/v2/ledger/consumer/history
+- apis/offerengine/v1/disbursements/syncDisburse
+- apis/offerengine/v1/offer/applicability
+- apis/offerengine/v1/offer/discovery
+- apis/offerengine/v1/offer/multiContext/discovery
+- apis/offerengine/v1/offer/search
+- apis/offerengine/v1/reward/sync/save
+- apis/offerengine/v2/recommend
+- apis/omada/v1/groups/attachments/upload/init
+- apis/payments/v1/app/data/sync
+- apis/payments/v1/device/tokenization/
+- apis/payments/v1/device/tokenization/visa/inapp-lite/bind/device
+- apis/payments/v1/device/tokenization/visa/inapp-lite/enroll/device
+- apis/payments/v1/device/tokenization/visa/inapp-lite/stepup/auth
+- apis/payments/v1/device/tokenization/visa/inapp-lite/stepup/submit
+- apis/payments/v1/device/tokenization/visa/inapp-lite/tokenization/init
+- apis/payments/v1/intent/app/resolve
+- apis/pg/v1/app/login/phonepe
+- apis/piedpiper/ble/resolve/v1
+- apis/piedpiper/ble/v1
+- apis/referral/v1/invitations/accept
+- apis/sentinel/app/hurdles/v1/instance/invalidate/bulk
+- apis/sentinel/app/hurdles/v1/instance/multiotp/request
+- apis/sentinel/app/hurdles/workflow/v1/init
+- apis/store-service/v1/discovery/curation/list
+- apis/store-service/v1/discovery/store/list
+- apis/store-service/v1/discovery/store/search
+- apis/store-service/v3/mystores/list
+- apis/tstore/v2/indices/changesUnit/batch
+- apis/tstore/v2/units/changes
+- apis/tstore/v4/units/default/changes
+- apis/unified-ingestion/v1/bulk/ingest
+- apis/userprofile/financial/v1/clear/entity
+- apis/users/accounts/auth/oauth/v1/login
+- apis/users/auth/oauth/v1/silent/authorize
+- apis/users/auth/oauth/v2/authorize
+- apis/users/dynamicauth/v1/migrate
+- apis/users/dynamicauth/v1/rotate
+- apis/users/org/auth/oauth/v1/login
+- apis/users/org/auth/oauth/v1/logout
+- apis/users/org/auth/v1/migrate
+- apis/users/org/auth/v1/migrate/ack
+- apis/users/passkey/v1/register
+- apis/users/passkey/v1/revoke
+- apis/users/passkey/v1/user
+- apis/users/sso/auth/oauth/v1/clear
+- apis/users/v1/signature
+- apis/users/v1/signin/init
+- apis/users/v1/smsregistration/status
+- apis/users/v1/sso/meta
+- apis/users/v1/tokenrefresh
+- apis/users/v1/user/reinstate
+- apis/visana/
+- apis/visana/v3/insurance/section/HEALTH_INSURANCE/resolve/operation
+- apis/zeus/v2/pin/summary
+- app-icons-ia-1/payment-method/RupayCCDist
+- app-icons-ia-1/payment-method/assets
+- app-icons-ia-1/payment-method/profileV2
+- app-icons-ia-1/rcbp
+- app-icons-ia-1/rcbp/
+- app-icons-ia-1/referral
+- app-icons-ia-1/utility
+- app-icons-ia-1/wealth-management/gold/asset
+- app-icons-ia-1/wealth-management/gold/assets
+- app-icons-ia-1/wealth-management/icons
+- app-icons-ia-1/wealth-management/mutual-funds
+- app-icons-ia-1/wealth-management/mutual-funds/assets
+- app-icons-ia-1/wealth-management/mutual-funds/in-focus
+- app-icons-ia-1/wealth-management/mutual-funds/providers
+- app-icons-ia-1/wealth-management/mutual-funds/widget
+- arm64-v8a/libphonepe-cryptography-support-lib.so
+- asset_metadata.json
+- auth/account-selection-bs
+- auth/account-selection-fs
+- auth/phone-number-auth
+- base.html
+- cardSettingCTAConfig.json
+- categories/filled-icons
+- com/phonepe/account/internal/persistence/db/a
+- com/phonepe/app/autopay/ui/fragment/ipo/MandateConfirmationFragment
+- com/phonepe/app/inapp/model/a
+- com/phonepe/app/inapp/model/b
+- com/phonepe/app/payment/models/a
+- com/phonepe/app/payment/models/configs/a
+- com/phonepe/app/prepayment/instrument/wallet/fragment/helper/a
+- com/phonepe/app/prepayment/instrument/wallet/viewmodel/i
+- com/phonepe/app/prepayment/instrument/wallet/viewmodel/k
+- com/phonepe/app/ui/activity/a
+- com/phonepe/appandroid/athena/datasource/database/a
+- com/phonepe/appandroid/athena/injection/component/a
+- com/phonepe/appandroid/bullhorn/injection/component/a
+- com/phonepe/appandroid/dtmain/impl/utils/a
+- com/phonepe/basemodule/dagger/component/a
+- com/phonepe/basephonepemodule/paymentInstruments/a
+- com/phonepe/basephonepemodule/view/b
+- com/phonepe/bullhorn/datasource/database/a
+- com/phonepe/centraldataprovider/database/a
+- com/phonepe/consent/data/local/a
+- com/phonepe/dataprovider/api/models/a
+- com/phonepe/dynamis/helper/a
+- com/phonepe/mystique/vault/a
+- com/phonepe/networkclient/zlegacy/model/contact/Paymentreminder/a
+- com/phonepe/nexus/account/transfer/common/model/a
+- com/phonepe/nexus/account/transfer/navigator/a
+- com/phonepe/nexus/base/datasource/network/request/a
+- com/phonepe/nexus/base/navigator/a
+- com/phonepe/nexus/billpay/common/util/f
+- com/phonepe/nexus/giftcard/utility/a
+- com/phonepe/nexus/mybills/model/a
+- com/phonepe/nexus/mybills/model/b
+- com/phonepe/nexus/mybills/utility/a
+- com/phonepe/nexus/recharge/utility/d
+- com/phonepe/perf/models/trace/a
+- com/phonepe/search/data/sync/a
+- com/phonepe/sherlock/storeDatabase/database/a
+- com/phonepe/vault/core/suggestion/model/a
+- config.json
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.samsung.android.mapsagent.providers.apptracking/info
+- core/mirror
+- cpc/assets
+- dd/MM/yyyy
+- default_tpapInfo.json
+- default_tpapKeyMap.json
+- device_attributes.json
+- digimetals/DP/Upsell/Illustrations
+- digimetals/DP/upsell/Illustrations
+- digimetals/providers
+- files/splitcompat/
+- flutter_assets/NOTICES.Z
+- google/sdk_gphone
+- http://iris.phonepe.com/myhelp?category=MY_VPA&tag=UPI_ID_VPA
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://juspay.in
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://phon.pe
+- http://phone.pe
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.android.com/
+- http://www.google-analytics.com
+- http://www.slf4j.org/codes.html#no_static_mdc_binder
+- http://www.slf4j.org/codes.html#null_MDCA
+- https://%sassets.juspay.in/hyper/bundles/app/in.juspay.hyperos/%s/v1-boot_loader.zip
+- https://ads-testing.phonepe.com/apis/adserve/dpor25/{publisherId}/{siteId}
+- https://ads.phonepe.com/apis/adserve/dpor25/{publisherId}/{siteId}
+- https://aomedia.org/emsg/ID3
+- https://api-ns1.juspay.in
+- https://api.juspay.in
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://apps.apple.com/redeem?code=%@
+- https://assets.juspay.in
+- https://assets.juspay.in/a.html
+- https://assets.juspay.in/hyper/bundles/acs/in.juspay.godel/1.2.136/v1-acs.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.godel/1.3.6/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/tracker/2.1.5/v1-tracker.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.godel/1.2.41/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/phonepe/android/release/manifest.json
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/phonepe/android/release/sdk_config.json
+- https://assets.juspay.in/hyper/bundles/release/in.juspay.godel/android/1.0rc2/common/1.0.1/v1-boot_loader.zip
+- https://assets.juspay.in/juspay/payments/2.0/release/v1-config.zip
+- https://assets.juspay.in/juspay/payments/in.juspay.ec/release/2.0rc1/v1-index_bundle.zip
+- https://assets.juspay.in/juspay/payments/in.juspay.ec/release/v1-config.zip
+- https://cardscp2.phonepe.com
+- https://chat-testing.phonepe.com/myhelp?action=&tag=GETTING_STARTED_TNC&category=MF
+- https://chat-testing.phonepe.com/myhelp?action=&tag=PHONEPE_SUGGESTED_FUNDS&category=MF
+- https://cms.phonepe.com/en/myhelp/gold/gold-sip/
+- https://cms.phonepe.com/en/myhelp/gold/phonepe-terms-conditions/?edit&language=en
+- https://cms.phonepe.com/en/myhelp/investments/gold-silver/silver/terms-and-conditions/
+- https://cms.phonepe.com/en/myhelp/mutual-funds/how-do-we-suggest-funds-phonepe/
+- https://cms.phonepe.com/en/myhelp/recharge-billpay-gift-cards-education-fees/utility-bill-payments/edge/
+- https://cms.phonepe.com/en/myhelp/upi-lite/other-frequently-asked-questions/what-will-happen-my-upi-lite-balance-if-i-change-my-device/
+- https://csi.gstatic.com/csi
+- https://customer-nnleeee3xf0zubse.cloudflarestream.com/9be3c3656c2b44d899bce8f0f7acd19d/manifest/video.m3u8
+- https://debug.logs.juspay.net/godel/analytics
+- https://developer.apple.com/streaming/emsg-id3
+- https://docs.phonepe.com/cdn-cgi/image
+- https://docs.phonepe.com/cdn-cgi/image/
+- https://docs.phonepe.com/cdn-cgi/image/width=
+- https://docs.phonepe.com/public/
+- https://docs.phonepe.com/public/external/CCD/axis-neo-tnc-ltf
+- https://docs.phonepe.com/public/external/webstatic/webapps/upi-international-singapore/index.html
+- https://docstore.phonepe.com/images
+- https://documents.phonepe.com
+- https://earn-web.phonepe.com/?tenantName=earnOnboarding&intent=online&token=
+- https://example.com/path
+- https://googleads.g.doubleclick.net
+- https://help.phonepe.com/?category=home&tag=home
+- https://help.phonepe.com/?category=nps&tag=pdp
+- https://help.phonepe.com/cG9zdDo0ODczMA==
+- https://help.phonepe.com/cG9zdDo1MTAwNzk=
+- https://help.phonepe.com/cG9zdDo1MTg3NA==
+- https://help.phonepe.com/cG9zdDo1Nzg4Ng==
+- https://help.phonepe.com/cG9zdDo2OTQxNjE=
+- https://help.phonepe.com/cG9zdDo3OTgxOTU=
+- https://help.phonepe.com/cG9zdDo4MzI4NTc=
+- https://help.phonepe.com/cG9zdDo4NjEyMTk=
+- https://help.phonepe.com/cG9zdDo4OTI2?source=search
+- https://help.phonepe.com/cG9zdDoxMTMzNjQz
+- https://help.phonepe.com/cG9zdDoxMzM2MjE=
+- https://help.phonepe.com/cG9zdDoxNjMwMDA2
+- https://help.phonepe.com/cG9zdDoxOTU4ODY2
+- https://help.phonepe.com/cG9zdDoyMjc4NDI2
+- https://help.phonepe.com/cG9zdDoyODUxODQ=
+- https://i.ibb.co/56xdH6K/Default.png
+- https://img.phonepe.com/images
+- https://img.phonepe.com/images/phonepeconsumer/v3/dark
+- https://imgstatic-testing.phonepe.com/images/offers/2022/04/18/OF2204181829083365363700/_16x9/432/242/en.png?format=webp
+- https://imgstatic.phonepe.com/images
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/105/105/MUTUAL_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/384/384/GOOGLERCNP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/384/384/RUPAYCCUPI.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/country-flags/128/88/India.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/gift-card-category/providers/384/384/ITUNES01.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/p2p/1440/384/first_transaction_2.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/p2p/150/150/PHONEPE.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/p2p/kill-switch/680/384/
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/p2p/upi-lite/513/513/upi-lite-p2p-share.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/120/120/RUPAY_CC.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/Device-token/960/481/Phone-lock.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/delegate-payment/160/160/entry_point.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/delegate-payment/248/160/upi_circle.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/international/2004/1926/nre_nro_mailer.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/profileV2/1120/632/add_bank.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/profileV2/384/384/autopay.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/profileV2/384/384/international.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/profileV2/384/384/upi_settings.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/1440/544/Rent_to_Wallet_Placeholder_2.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/192/192/upi_logo.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/384/384/wallet.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/384/384/withdraw.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/96/96/upi_logo.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/96/96/wallet.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/payment-method/wallet-interop/96/96/withdraw.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/profile/assets/384/384/profile_complete.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/quick-links/105/105/DIGIGOLD_WMNGT_24K_BAR.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/rcbp/%d/%d/add_bank_account.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/rcbp/%d/%d/list_view.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/rcbp/384/384/ncmc-outline.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/referral/900/900/banner_graphic_empty.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/share/gold/513/513/SHARE_GOLD.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/share/silver/513/513/SHARE_SILVER.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/cultfit/360/336/02.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/epicon/360/336/1.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/fab_bag/360/336/01.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/gaana/360/336/1.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/jiosaavn/360/336/01.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/mxplayer/360/336/01.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/o_genie/360/336/1.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/snackible/360/336/01.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/sonyliv/360/360/1.jpg\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/subscription/assets/worldlearneasy/360/336/02.png\\\\\\\
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/switch/1440/1226/widget_bk_04.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/switch/1440/614/widget_bk_03.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/system-icons/344/344/outline_verified.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/system-icons/384/384/Receive_Money.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/transfers/384/384/ic_to_contact.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/utility/105/105/SEE_ALL.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/e-kyc/180/180/wallet_upgrade_success.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/e-kyc/406/406/wallet_upgrade.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/406/406/wallet_upgrade.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/AADHAAR.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/PAN.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/address.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/continue_services.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/increase_limit.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/personal_details.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/verify_video.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wallets/kyc-wallet/full_kyc_v2/96/96/withdraw_money.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/384/384/downtrend.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/384/384/flexibility.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/384/384/locker.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/384/384/start_low.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/384/384/uptrend.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/gold/assets/840/476/Coming_soon.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/insurance/105/105/DOM_TRAVEL_INS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/AGGRESSIVE_HYBRID.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/DYNAMIC_AA.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/FOF.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/INDEX_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/LARGE_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/LIQUID_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/MID_SMALL_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/MULTI_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/%d/%d/MUTUAL_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/105/105/FOF.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/BEST_SIP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/BETTER_FD.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/DYNAMIC_AA.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/HIGH_RETURN_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/INDEX_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/LARGE_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/LIQUID_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/MID_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/MID_SMALL_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/MULTI_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/SECTORAL_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/START_100.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/TOP_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/384/384/TURBO.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/lf_growth.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_best_fund.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_coin.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_grow.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_higher_return_carousel.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_savings_jar.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_start_sip_1.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1000/800/mf_turbo.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/1440/824/generic_bank_benefit.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/512/512/investment_share.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/mutual-funds/assets/992/992/mutual_fund_benefit.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_ADITYA_BIRLA_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_AGRESSIVEH.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_ARBITRAGE.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_BANKING_PSU.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_CORPORATE_BOND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_DEBT.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_DIVERSIFIED.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_DIVIDEND_YIELD.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_DYNAMIC.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_EQUITY_SAVINGS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_FLEXI_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_FOCUSSED.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_FOF.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_GENERIC.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_GOLD_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_HDFC_MUTUAL_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_ICICI_PRU_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_INDEX.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_INTERNATIONAL.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_KOTAK_MUTUAL_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_LARGECAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_LARGE_CAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_LIQUID.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_LOW_COST_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_LOW_DURTION.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_MIDCAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_MONEY_MARKET.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_MULTICAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_MULTI_ASSET_ALLOCATION.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_SBI_MUTUAL_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_SECTORAL.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_SHORT_DURATION.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_SMALLCAP.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_TATA_MUTUAL_FUND.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_TAXSAVE.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_TOP_CAP_FUNDS.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_ULTRA_SHORT_DURATION.png
+- https://imgstatic.phonepe.com/images/app-icons-ia-1/wealth-management/p2p/992/992/SHARE_VALUE_CONTRA.png
+- https://imgstatic.phonepe.com/images/app-icons/subscription/assets/zee5/360/336/dial100.png\\\\\\\
+- https://imgstatic.phonepe.com/images/compliance-assets//1946/938/ic_bbps_consent.png
+- https://imgstatic.phonepe.com/images/compliance-assets/1946/938/ic_bbps_consent.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/500/500/credit-age.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/500/500/credit-enquiry.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/500/500/credit-mix.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/500/500/credit-utilization.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/500/500/timely-payments.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/640/640/Delayed.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/640/640/Disputed.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/640/640/no_record.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/640/640/not_reported.png
+- https://imgstatic.phonepe.com/images/lending-consumer/assets/640/640/on_time.png
+- https://imgstatic.phonepe.com/images/offers/
+- https://imgstatic.phonepe.com/images/offers/2020/11/10/donation/1440/456/akshayapatra.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2020/11/10/donation/1440/456/helpage.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2020/11/10/donation/1440/456/nanhikali.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2020/12/01/OF2011261055164150350290/ss/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2020/12/28/shubham/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/01/08/save-the-children/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/01/11/makar-sankranti/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/01/28/narayanseva/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/01/28/savethechildren/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/08/CAUSE7/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/08/CAUSE8/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/11/CUDDLES/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/11/SANKRA/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/19/CAUSE9/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/02/26/womensday/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/03/19/CAUSE12/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/04/08/motherhood/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/04/27/CAUSE15/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/05/06/CAUSE16/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/05/21/CAUSE17/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/07/01/CAUSE18/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/08/10/CAUSE26/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/08/11/CAUSE25/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/09/02/CAUSE27/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/09/20/CAUSE29/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/09/30/CAUSE30/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/09/30/CAUSE31/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/10/12/CAUSE32/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/10/28/CAUSE33/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/10/28/CAUSE35/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/10/28/CAUSE36/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/12/06/CAUSE37/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/12/16/CAUSE38/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2021/12/31/IMPACT1/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/01/12/CAUSE42/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/03/04/CAUSE45/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/03/04/NANHIKALI/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/03/16/CAUSE46/1440/456/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/04/11/PLANTTREE/1440/528/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/05/04/PYAASBUJHAO/1441/528/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/offers/2022/05/13/LIGHTOFLIFE/1440/528/en.png\\\\\\\
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DG/DSIP/Illustrations/1120/632/BS_Friction_Hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DG/DSIP/Illustrations/1120/632/BS_Friction_Pause_Anytime.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DG/DSIP/Illustrations/1120/632/BS_Friction_Save_Daily.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DG/DSIP/Illustrations/1120/632/BS_Withdraw_Anytime.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DS/DSIP/Illustrations/1120/632/BS_Friction_Control.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DS/DSIP/Illustrations/1120/632/BS_Friction_Grow.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DS/DSIP/Illustrations/1120/632/BS_Friction_Hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/DS/DSIP/Illustrations/1120/632/BS_Friction_Savedaily.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/Savings/providers/7536/1904/caratlane.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/category-icons-2025/192/192/fixed_deposit-entrypoint.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/digimetals/DP/MSIP/Illustrations/1440/1056/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/digimetals/DS/MSIP/Illustrations/1440/1056/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/digimetals/GBS/Illustrations/{width}/{height}/new_goal.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/digimetals/GBS/Illustrations/{width}/{height}/paused_goal.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/lending-consumer/Gold/385/355/right_side_beam_ftu.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/lending-consumer/Gold/426/355/left_side_beam_ftu.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/lending-consumer/blogs/1081/601/how_to_improve_creditscore.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-au.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-dcb.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-shivalik.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-sib.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-slice.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-suryoday.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-unity.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/bank-utkarsh.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/nbfc-bajaj.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/FDMP/384/154/nbfc-shriram.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payment-method/biometric-payments/720/488/l1_fingerprint.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/payments/icons/160/160/recievingapp_icon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/profile/assets/3200/2560/passkey_Edu.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/rcbp/363/100/jar-digigold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/redirectable-errors/1440/575/
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/transfers/1080/375/AI_entry_point_dark.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/travel/icons/48/48/bus.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/travel/icons/48/48/flight.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/travel/icons/48/48/train.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/wallets/384/384/add_money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/wallets/384/384/withdraw_money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/wallets/800/641/wallet_closed.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/wallets/cvp/749/144/cashback.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/dark/wealth-management/mutual-funds/assets/480/440/start_sip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/1440/600/ic_infographic_secure_account.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/384/384/GC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/384/384/KYC_savings.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/560/640/dailysavings_upsell.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/560/640/monthlysavings_upsell.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DG/DSIP/Illustrations/{width}/{height}/Friction.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DG/Savings-L1/48/48/portfolio-tab-coin.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DP/144/144/Category_Purple_Platinum.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DP/DSIP/Illustrations/400/500/Friction.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DP/Savings-L1/48/48/portfolio-tab-coin.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DS/384/384/Category_Purple_Silver.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DS/DSIP/Illustrations/384/480/DS_Upsell.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DS/DSIP/Illustrations/{width}/{height}/Friction.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/DS/Savings-L1/48/48/portfolio-tab-coin.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/providers/365/80/safegold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/Savings/providers/384/96/MMTC-PAMP-Logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-autopay.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-bankaccount.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-cards.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-giftcard.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-international.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-rupaycc.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-upi-id.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-upicircle.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-upilite.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/%s/500/500/payment-wallet.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/l/240/240/lending-gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/m/192/192/lending-gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/m/192/192/lending-mutualfunds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/m/192/192/lending-personal.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/m/500/500/insurance-bike.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/commute-fastagrecharge.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/commute-metro.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/commute-ncmcrecharge.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/commute-prepaidcabs.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-accident.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-bike.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-car.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-health.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-life.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-pension.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-shop.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/insurance-ulip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/mutualfunds-top-performing-funds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/savings-lumpsumgold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/transit-fastag.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/travel-bus.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/travel-flight.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/travel-stayshotel.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/500/travel-train.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/s/500/501/insurance-travel.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/brand-voucher.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/flexi-cap.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/gold-fund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/index-fund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/large-cap.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/large-mid-cap.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/manage-payments.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/mf-tax-saver.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/mid-cap.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/my-bills.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/my-policies.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/my-portfolio.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/qr.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/small-cap.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/swiggy.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/search/384/384/value.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/xl/500/500/mutualfunds-bestsipfund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/bento/xs/500/500/transit-metro.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/100/100/refer-earn.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/120/120/upi-lite.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/164/164/check-balance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/164/164/receive-money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/164/164/to-bank-account.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/164/164/to-mobile-number.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/best-sip-funds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/bike-insurance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/bike-loan.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/bus.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/car-insurance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/credit-score.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/digital-gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/digital-silver.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/flight.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/gold-daily-savings.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/gold-loan.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/gold-monthly-sip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/health-insurance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/high-growth.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/hotel.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/life-insurance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/mutual-funds-loan.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/new-funds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/silver-daily-savings.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/start-sip-10.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/168/168/train.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/190/190/electricity-bill.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/190/190/fastag.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/190/190/loan-repayment.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/190/190/mobile-recharge.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/192/192/daily_deposit-entrypoint.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/bank-account.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/cashback.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/credit-debit-card.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/offers.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/popular.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/saved.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/upi-lite.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/384/384/wallet.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/472/472/credit-line.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/472/472/rupay-cc.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/500/500/choti-sip-250.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/500/500/digital-platinum.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/500/500/platinum-monthly-sip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/768/768/Save-for-Goals.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/768/768/platinum-daily-savings.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/768/768/silver-monthly-sip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons-2025/new-size/384/384/credit-score-latest.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/120/120/payments-upi-lite-2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/120/120/payments-wallet-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/APT.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/BB.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/CC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/CLUB.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/CTV.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/DTH.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/EDU.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/ELEC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/EVR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/FC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/GS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/IR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/LOAN.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/LPG.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/MR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/NCMC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/NGO.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/NPS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/PP.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/PREPAID_METER.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/RENTAL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/TAX.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/VISA2FLY.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/WORSHIP.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/WR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/eChallan.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/travel-airport-cabs.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/150/150/travel-travel-insurance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/EDU_P2A.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/FT.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/LOAN.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/LOCAL_TAXBUDDY.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/MR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/160/160/RENT.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/165/165//mf-gold-fund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/165/165/mf-nfo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/165/165/mf-silver-funds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/192/192/payments-upi-lite-2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/193/192/payments-wallet-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/256/256/jio-new-sim.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/DIGIGOLD_WMNGT.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/commute-roadside-assistance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-autopay.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-axis.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-bank-account.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-credit-debit-cards.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-credit-line-on-upi-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-giftcard.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-international.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-my-upi-id.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-rupay-cc-upi-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-rupay-cc-upi-2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-upi-circle.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-upi-lite-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/384/384/payments-wallet.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/385/385/insurance-check-policy-expiry.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/385/385/insurance-pay-premium-for-any-policy.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/385/385/mf-top-companies.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/category-icons/experimental/384/384/fastag-2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/commut/Brand-partners/384/384/swiggy.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DG/DSIP/Illustrations/1080/792/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DG/DSIP/Illustrations/{width}/{height}/DSIPL1_BG-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DG/MSIP/Illustrations/1440/1056/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DG/Savings-L1/Illustrations/2624/1040/gold-bgsmall.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DP/DSIP/Illustrations/1080/1527/DSIPL1_BG-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DP/DSIP/Illustrations/1080/792/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DP/Savings-L1/Illustrations/2624/1040/platinum-bgsmall.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DP/Upsell/Illustrations/512/640/upgrade_amount.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DS/DSIP/Illustrations/1080/792/Hero_Image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DS/DSIP/Illustrations/{width}/{height}/DSIPL1_BG.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/DS/Savings-L1/Illustrations/2624/1040/silver-bgsmall.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/GBS/Illustrations/1440/1056/FTUE_Hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/digimetals/GBS/Illustrations/1440/1696/Goal_Details.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/empty-screen/nexus/800/640/something-went-wrong.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gift-card-brands-ia-1/384/384/1183.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gift-card-brands-ia-1/384/384/amazon_shopping.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gift-card-brands-ia-1/384/384/flipkart.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gift-card-brands-ia-1/384/384/myntra.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gold-offer/576/320/Digi_how_thumbnail.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/gold-offer/576/320/Digi_why_thumbnail.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/04/28/320/320/4w.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/120/gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/bus.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/claim-support.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/lending-1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/mutual-funds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2025/12/12/200/160/rcbp.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2026/01/07/200/160/crc-3153.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/homepage/merchandising/2026/nba-icons/96/96/gold.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/Gold/1440/768/ftu_illustration.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/Introduction_to_LAMF.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/Mythbusters1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/Repayment_Shortfall_LAMF.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/Top_up_loan_thumbnail.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/good_credit_score_benefits.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/myths_vs_facts.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/purchase_finance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/taking_loan_first_time.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/types_loans.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/understanding_personal_loans.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/blogs/576/320/what_is_credit_score.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/consumer/1440/712/CL-BD-Header.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/consumer/433/433/affordable-emi.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/consumer/433/433/no-proof.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/consumer/433/433/secure.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/consumer/800/640/CL-BD-Error.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/120/120/impact.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/540/770/Bg_paywall.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/720/197/Paywall_hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/720/288/Payment_in_progress.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/77/16/Left_arrow.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/80/80/catch_erro.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/96/96/daily_refresh.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/96/96/video_expaliner.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/creditscore/984/48/arrow.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/BAJAJ.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/DSP-mutualfunds.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/HERO-fincorp.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/IDFC.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/IIFL.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/Mahindra.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/Piramal.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/adityabirla-capital.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/bikebazaar.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/cars24.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/creditsaison.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/lnt.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/muthoot-fincorp.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/muthoot.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/logos/horizontal/300/120/tatacapital.jpg
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/120/120/check_credit_score.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/120/120/preference-sms.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/120/120/preferences-personal_details.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/321/320/mf_inmf.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/400/400/alert-complete-kyc.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/lending-consumer/spot/909/909/loan_repayments.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/list-cover/1440/560/pan_asian_cover.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/check-balance.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/commute.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/loans.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/mutualfund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/payments.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/savings.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/maximus/default/1440/1056/travel.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/offers/200/200/offer-motif.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/onboarding/1248/512/bank_not_found.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/CCCardArt/1120/632/cards_zerostate.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/Credit-Destination/200/200/RuPay-Tag.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/Credit-Destination/256/256/Add_Card-selected.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/Credit-Destination/320/320/zero-card-added.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/Credit-Destination/896/920/all_cards_carousel.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/1440/1248/deposits-l1-hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/320/320/bento-drd.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/320/320/bento-fd.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/48/48/star.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/576/324/knowledge__hub-fd-rd.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/FDMP/576/324/knowledge__hub-withdraw-money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RuPay-on-UPI/1440/1056/RuPay_fallback.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/384/384/Icon-payments-HDFC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/384/384/Icon-payments-SBI-4.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/384/384/Icon-payments-Upswing.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/1440/692/NPS_hero.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/150/250/left_leaves.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/150/250/right_leaves.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/Axis_logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/Benefit_1.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/Benefit_2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/Benefit_3.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/HDFC_logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/160/160/SBI_logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/182/182/ICICI_logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/RupayCCDist/NPS/32/32/Star.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/bank-account/800/640/Account_not_linked.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/bank-account/800/640/No_cards_added.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/bank-account/800/640/add_bank.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/biometric-payments/224/224/bento_icon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payment-method/biometric-payments/384/384/fingerprint_categoryicon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payments/didyouknow/256/256/autopay_mutualfunds.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payments/didyouknow/256/256/credit_card_limit.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payments/didyouknow/256/256/hospital_upi.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payments/didyouknow/256/256/upi_lite_topup.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/payments/didyouknow/256/256/wallet_interoperable.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/post-payment/icons/288/348/upi_mapper_default.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/192/192/qr.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/assets/1400/1120/failed_to_load_QR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/assets/1400/960/add-bank.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/assets/4480/4480/QR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/96/document-notification-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/96/filter-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/96/font-download-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/96/notifications-enable-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/97/account-user-block-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/97/device-information-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/97/exit-app-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/97/password-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/profile/icons/96/97/thumb-sys.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rcbp/MR/320/256/Discontinued-page-icon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rcbp/MR/72/72/Discontinued-widget-icon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rcbp/assets/396/477/sms_consent.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/576/576/fee_waiver.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/576/576/instant_cashback.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/576/576/instant_discount.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/categories2025/384/384/beauty_v2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/categories2025/384/384/education_v2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/categories2025/384/384/fashion_v2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/rewards/categories2025/384/384/health_v2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/system-icons/96/96/night_mode.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/transfers/1080/375/AI_entry_point_light.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/utility/168/168/SUBSCRIPTION.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/1080/750/lp_hero_bg.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/136/137/upgrade_icon.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/360/384/hero_bg_image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/384/384/transfer.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/600/480/lp_hero_image.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/128/128/card.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/128/128/upi.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/128/128/withdraw.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/320/320/phone_qr.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/320/320/phonepe_spends.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/320/320/top_brands.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/520/520/phone_qr.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/56/56/sparkle.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/656/280/cashback_card_bg.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/720/572/hero_bg.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/cvp/896/720/wallet_cashback.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/education-carousel/257/256/add_money_via_cc.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/education-carousel/257/256/cashback_via_wallet.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/education-carousel/257/256/transfer_money_to_bank.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/education-carousel/257/256/use_wallet_to_pay.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/kyc-wallet/e-kyc/160/160/upi_payments.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/kyc-wallet/e-kyc/160/160/wallet_limit.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/kyc-wallet/e-kyc/160/160/withdraw_money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/landing-page/120/120/card_topup.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/landing-page/120/120/upi_payments.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wallets/landing-page/120/120/withdraw_money.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/224/224/NEW_BIKE_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/224/224/NEW_CAR_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/336/336/LOAN_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/384/384/BIKE_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/384/384/CAR_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/384/384/PERSONAL_ACCIDENT_INS.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/672/672/HOME_INS_ILL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/672/672/INS_DENGUE_MALARIA_ILL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/672/672/INS_SHOP_ILL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/assets/Consent-Widget/400/400/sms-insurance-3dot0.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/assets/Trust-Marker/5760/1632/footer-Trust-marker.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/assets/Trust-Marker/812/814/testimonial_pratik_kumar.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/assets/masthead/1800/1640/lowest-price-masthead-v2.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ABHI-HEALTH.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ACKO.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-AFLI.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-AVIVA.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-AXIS-MAX.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-BAGIC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-CARE.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-FGL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-HDFC-ERGO.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-HDFC-LIFE.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ICICI-LOMBARD.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-IFFKO-TOKIO.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-IPRU.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-KOTAK-LIFE.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-LGI.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-MAGMA.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-NIA.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-NIC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-NIVA-BUPA.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ORIENTAL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-PNB.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-RSI.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-SBIG.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-SBIL.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-STAR.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-TAGIC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-TALIC.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-UNITED.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ZKGI.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1200/480/INS-ZUNO.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/1600/640/INS-INDUS-IND.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/384/384/INS-BANDHAN-LIFE.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/insurance/providers/horizontal/384/384/INS-DIGIT.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/1312/160/research_powered_by_SM.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/1248/64/shortlisted-using-crisp.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/1264/72/st-crisp-top-picks.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/167/34/crisp-logo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/224/224/sm_wealth_etfs.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/224/224/sm_wealth_ipo.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/448/448/sm_wealth_stocks.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/480/440/start_sip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/480/480/my-sips-empty-state.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/500/500/dailysip_bento.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/alerts/120/120/kyc-progress-40.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/alerts/120/120/kyc-progress-90.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/alerts/120/120/kyc-progress-99.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/assets/alerts/120/120/kyc-progress-failed.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/knowledge-hub/576/320/howtostartsip.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/knowledge-hub/576/320/secrettogrowwealth.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/knowledge-hub/576/320/selectrightfund.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/knowledge-hub/576/320/sipandcalculator.png
+- https://imgstatic.phonepe.com/images/phonepeconsumer/v3/light/wealth-management/mutual-funds/pb/96/96/gauge-highgrowth-complete.png
+- https://iris.phonepe.com/myhelp
+- https://iris.phonepe.com/myhelp?action\\\\u003d\\\\u0026tag\\\\u003d\\\\u0026category\\\\u003dhome\\\
+- https://iris.phonepe.com/myhelp?category=MF&tag=SUGGEST_FUNDS
+- https://kyc-stage-internal.phonepe.com/value_feature_name
+- https://kyc.phonepe.com
+- https://logs.juspay.in/godel/analytics
+- https://mercury.phonepe.com/callback/pg
+- https://mercury.phonepe.com/transact/pay
+- https://olamoney.com
+- https://optimus-bot.phonepe.com/customer
+- https://pagead2.googlesyndication.com/mads/asp
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://peekaboo.phonepe.com/images/v1
+- https://peekaboo.phonepe.com/images/v2
+- https://phon.pe
+- https://phon.pe/ADITYA_BIRLA_SUN_LIFE_MUTUAL_FUND
+- https://phon.pe/Dynamic_Asset_tellYourFriends_211116
+- https://phon.pe/HDFC_MUTUAL_FUND
+- https://phon.pe/ICICI_PRU_MUTUAL_FUND
+- https://phon.pe/KOTAK_MUTUAL_FUND
+- https://phon.pe/LOW_COST_FUNDS
+- https://phon.pe/MHX_ULIP
+- https://phon.pe/MHX_ULIPLA
+- https://phon.pe/SBI_MUTUAL_FUND
+- https://phon.pe/TATA_MUTUAL_FUND
+- https://phon.pe/TOP_COMPANIES
+- https://phon.pe/VB1621510874715_1623650325611
+- https://phon.pe/VB1622551697913_1623650247336
+- https://phon.pe/digiGold
+- https://phon.pe/investmentsTab
+- https://phon.pe/lfVideo
+- https://phon.pe/lf_20200130
+- https://phon.pe/mfah_20200826
+- https://phon.pe/mfdebt_20200826
+- https://phon.pe/mfietf_20200826
+- https://phon.pe/mflc_20200826
+- https://phon.pe/mfmc_20200826
+- https://phon.pe/mfmsc_20200826
+- https://phon.pe/sfVideo
+- https://phon.pe/sf_tellYourFriends_211116
+- https://phon.pe/shareArbitrage
+- https://phon.pe/shareBankingPsu
+- https://phon.pe/shareBestSIPFunds
+- https://phon.pe/shareConsistentPerformers
+- https://phon.pe/shareContra220517
+- https://phon.pe/shareCorporateBond
+- https://phon.pe/shareDividendYield220517
+- https://phon.pe/shareEquitySavings
+- https://phon.pe/shareFDLikeReturns
+- https://phon.pe/shareFlexiCap220517
+- https://phon.pe/shareFocused_20210603
+- https://phon.pe/shareGettingStarted_20210604
+- https://phon.pe/shareGoldFunds
+- https://phon.pe/shareHighReturnFunds
+- https://phon.pe/shareIntlFund_20210603
+- https://phon.pe/shareLargeMidCap220517
+- https://phon.pe/shareLowDuration220517
+- https://phon.pe/shareMoneyMarket220517
+- https://phon.pe/shareMultiCapNew220517
+- https://phon.pe/sharePopularGrowthFunds
+- https://phon.pe/shareSectorial_20210603
+- https://phon.pe/shareShrotDuration
+- https://phon.pe/shareSmallCap_20210603
+- https://phon.pe/shareStartAsip_20210604
+- https://phon.pe/shareStartWith100
+- https://phon.pe/shareTopGlobalfunds
+- https://phon.pe/shareTrendingThemes
+- https://phon.pe/shareTurboGrowth
+- https://phon.pe/shareUltraShortDuration
+- https://phon.pe/silver_icon
+- https://phon.pe/tsfVideo
+- https://phon.pe/tsf_tellYourFriends_211116
+- https://phone.pe
+- https://phonepe.com/app/en/about.html
+- https://phonepe.com/app/en/open_source_attributions.html
+- https://phonepe.com/app/en/policy.html
+- https://play.google.com/d
+- https://play.google.com/redeem?code=%s
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://play.google.com/store/apps/details?id=com.phonepe.app
+- https://play.google.com/store/apps/details?id=com.pincode.shop
+- https://ppe.onelink.me
+- https://public.releases.juspay.in
+- https://sandbox.assets.juspay.in
+- https://sandbox.juspay.in
+- https://services-phonepe.verestro.com
+- https://ssl.google-analytics.com
+- https://stg.phon.pe
+- https://stg.phone.pe
+- https://support.phonepe.com/statement.
+- https://terms-and-conditions.phonepe.com/general/appstore-code-terms-and-conditions
+- https://terms-and-conditions.phonepe.com/general/consent-for-kyc-processing
+- https://terms-and-conditions.phonepe.com/general/credit-information-terms-and-conditions
+- https://terms-and-conditions.phonepe.com/general/investment_mutual-funds_general-tnc
+- https://terms-and-conditions.phonepe.com/general/national-pension-system
+- https://terms-and-conditions.phonepe.com/general/terms-and-conditions-for-loan-services
+- https://terms-and-conditions.phonepe.com/general/terms-and-conditions-tax-payments
+- https://webapp.uat-upswing.one
+- https://webapp.upswing.one
+- https://website.phonepe.com/app/category/home-rent/tnc/tnc.html
+- https://website.phonepe.com/app/offers/2020/august/28/multi-psp/en.html
+- https://website.phonepe.com/app/offers/2021/april/22/norton/en.html\\\\\\\
+- https://website.phonepe.com/app/offers/2021/april/22/tinder/en.html\\\\\\\
+- https://website.phonepe.com/app/offers/2021/may/03/zomato-pro/en.html\\\\\\\
+- https://website.phonepe.com/app/offers/2022/january/17/bbstar/en.html\\\\\\\
+- https://website.phonepe.com/app/privacy-policy/en.html
+- https://website.phonepe.com/en/terms.html
+- https://www.caratlane.com/?utm_source=phonepe_app&utm_medium=cldg_clrd&utm_campaign=cldg_distributor_redirection+&utm_id=cldg_rd_1
+- https://www.google.com
+- https://www.google.com/dfp/sendDebugData
+- https://www.googletagmanager.com
+- https://www.indusappstore.com/en/privacy-policy/
+- https://www.indusappstore.com/user-rental-payments-tnc/
+- https://www.indusappstore.com/user-tuition-fees-tnc/
+- https://www.phonepe.com/
+- https://www.phonepe.com/apollo/emailers/2021/december/08/rent/en.html
+- https://www.phonepe.com/apollo/emailers/2021/june/07/hungama/en.html\\\\\\\
+- https://www.phonepe.com/apollo/emailers/2021/september/22/silver-onboarding/en.html
+- https://www.phonepe.com/apollo/emailers/2021/september/23/gold-silverA/en.html
+- https://www.phonepe.com/apollo/emailers/2022/april/13/mf-risk-reward/en.html
+- https://www.phonepe.com/apollo/emailers/2023/april/26/apple-google-codes/en.html
+- https://www.phonepe.com/apollo/emailers/2023/july/05/popup-2/en.html\
+- https://www.phonepe.com/apollo/emailers/2023/july/20/autopay-dynamic/en.html
+- https://www.phonepe.com/apollo/emailers/2023/october/17/auto-pay-subscription-dynamic/en.html
+- https://www.phonepe.com/apollo/emailers/2023/october/19/first-draft-rupay/en.html
+- https://www.phonepe.com/apollo/emailers/2024/august/02/international-upi/en.html
+- https://www.phonepe.com/apollo/emailers/2024/october/22/Foreign-inward-remittance/en.html
+- https://www.phonepe.com/apollo/html/ncmc-recharge.html
+- https://www.phonepe.com/apollo/json/light/lending-consumer/almost-there.json
+- https://www.phonepe.com/apollo/json/light/lending-consumer/fetching-best-loan.json
+- https://www.phonepe.com/apollo/json/light/lending-consumer/no-income.json
+- https://www.phonepe.com/apollo/json/light/lending-consumer/paperless-process.json
+- https://www.phonepe.com/apollo/json/light/lending-consumer/taking-longer-than-usual.json
+- https://www.phonepe.com/apollo/json/light/lending-consumer/trusted-by-the-millions.json
+- https://www.phonepe.com/apollo/json/upi-lite-lottie-190625.json
+- https://www.phonepe.com/apollo/lottie/light/fetching-your-bank-190826.json
+- https://www.phonepe.com/apollo/lottie/light/gold_jar_animation.json
+- https://www.phonepe.com/apollo/lottie/light/silver_jar_animation.json
+- https://www.phonepe.com/apollo/lottie/phonepeconsumer/v3/dark/lending-consumer/creditscore/loading_lottie_daily_refresh.lottie
+- https://www.phonepe.com/apollo/lottie/phonepeconsumer/v3/light/lending-consumer/creditscore/error_lottie_daily_refresh.lottie
+- https://www.phonepe.com/apollo/lp/2024/august/05/upi-international-6746/en.html
+- https://www.phonepe.com/apollo/lp/2025/may/15/CaratlaneIntroduction-4779/en.html
+- https://www.phonepe.com/apollo/video/Wallet_Onboarding.mp4
+- https://www.phonepe.com/app/offers/september/01/saved-cards/app-en.html
+- https://www.phonepe.com/applink
+- https://www.phonepe.com/earn
+- https://www.phonepe.com/emailers/2018/november/21/scratch_card/whatsapp_thumbnail.png
+- https://www.phonepe.com/emailers/2019/december/03/mf/mf480p.mp4
+- https://www.phonepe.com/en/terms.html
+- https://www.phonepe.com/privacy-policy
+- https://www.phonepe.com/privacy-policy/
+- https://www.phonepe.com/privacy-policy/app/
+- https://www.phonepe.com/terms-conditions/upi
+- https://www.phonepe.com/terms-conditions/upi#upi-circle
+- https://www.phonepe.com/terms-conditions/wallet
+- https://www.phonepe.com/terms-conditions/wallet#wallet
+- https://www.phonepe.com/webstatic/webapps/upi-international-bhutan/index.html
+- https://www.phonepe.com/webstatic/webapps/upi-international-srilanka/index.html
+- https://www.phonepe.com/webstatic/webapps/upi-international/index.html
+- https://www.slf4j.org/codes.html
+- https://www.slf4j.org/codes.html#ignoredBindings
+- https://www.slf4j.org/codes.html#loggerNameMismatch
+- https://www.slf4j.org/codes.html#multiple_bindings
+- https://www.slf4j.org/codes.html#noProviders
+- https://www.slf4j.org/codes.html#replay
+- https://www.slf4j.org/codes.html#substituteLogger
+- https://www.slf4j.org/codes.html#unsuccessfulInit
+- https://www.slf4j.org/codes.html#version_mismatch
+- https://zm7fs.app.goo.gl
+- hurdle/otp-screen
+- hurdle/passkey-authorise-screen
+- hurdle/passkey-register-screen
+- hurdle/pin-screen
+- hurdle/sms-screen
+- hurdle/sso-screen
+- id/form_item_input
+- index.js
+- internationalHome.json
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/util/
+- java/util/concurrent/atomic/
+- java/util/function/
+- kotlin.js
+- lamf/los/GENERIC_ERROR_SCREEN
+- launch/scc
+- lending-consumer/assets
+- log_list.json
+- login/full-screen-loader
+- loglist.json
+- mainScreen/alerts
+- mainScreen/history
+- mainScreen/home
+- mainScreen/search
+- manifest.json
+- market://details?id=com.google.android.gms.ads
+- metadata.txt
+- newUserAccountListingConfig.json
+- newUserPrimarySelectionConfig.json
+- nexusDTAuthConfig.json
+- nexus_edge_category_config.json
+- nexus_footer_widget_ui_config.json
+- nexus_maximus_widget_ui_config.json
+- nexus_offers_widget_ui_config.json
+- npci_otp_rules.json
+- nps/account_selection?showSelectAnotherBank=
+- nps/bank_list
+- nps/contribution?contributionData=
+- nps/existing_pran
+- nps/landing
+- nps/loading
+- nps/management
+- nps/management?managementData=
+- nps/not_eligible/
+- nps/otp/
+- nps/payment_pending
+- one/upswing/sdk/z2
+- partnerPreferenceConfig.json
+- payment-method/RupayCCDist
+- payment-method/RupayCCDist/FD-UtkarshBank
+- payment-method/UPI-ATM
+- payment-method/biometric-payments
+- primarySelectionConfig.json
+- privacy-sandbox/register-app-conversion
+- privacy_detail.json
+- privacy_settings.json
+- push.json
+- ref/Reference
+- sdk_config.json
+- sha256/9Bwm9kIBsrAcvjMPTDjBzKtSD8OnnsGZPwlTJDMKteA
+- stream/Stream
+- temp/push.json
+- txn_statement_styling_config.json
+- upiOnboardingDefaultButtonConfig.json
+- walletCVPPage.json
+- walletEToFullkycBenefitTemplate.json
+- walletEkycBenefitTemplate.json
+- walletMinToFullkycBenefitInteropTemplate.json
+- walletMinToFullkycBenefitTemplate.json
+- wealth-management/insurance/assets
+- wealth-management/insurance/providers
+- wealth-management/mutual-funds/assets
+- webview/generic
+- wss://bolt-cp1.phonepe.com
+- ww/yyyy
+- yyyy/MM/dd
+- /.well-known/omid/omloader-v1.html#
+- https://appassets.androidplatform.net/res/font/inter_bold.ttf
+- https://appassets.androidplatform.net/res/font/inter_italic.ttf
+- https://appassets.androidplatform.net/res/font/inter_light.ttf
+- https://appassets.androidplatform.net/res/font/inter_medium.ttf
+- https://appassets.androidplatform.net/res/font/inter_regular.ttf
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/PhonePe/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

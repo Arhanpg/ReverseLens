@@ -1,0 +1,478 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 15485 (0%)
+INFO  - progress: 1397 of 15485 (9%)
+INFO  - progress: 1539 of 15485 (9%)
+INFO  - progress: 1554 of 15485 (10%)
+INFO  - progress: 1590 of 15485 (10%)
+INFO  - progress: 1687 of 15485 (10%)
+INFO  - progress: 1723 of 15485 (11%)
+INFO  - progress: 1764 of 15485 (11%)
+INFO  - progress: 2450 of 15485 (15%)
+INFO  - progress: 2776 of 15485 (17%)
+INFO  - progress: 3132 of 15485 (20%)
+INFO  - progress: 3392 of 15485 (21%)
+INFO  - progress: 3582 of 15485 (23%)
+INFO  - progress: 3662 of 15485 (23%)
+INFO  - progress: 3663 of 15485 (23%)
+INFO  - progress: 3663 of 15485 (23%)
+INFO  - progress: 3663 of 15485 (23%)
+INFO  - progress: 3674 of 15485 (23%)
+INFO  - progress: 4135 of 15485 (26%)
+INFO  - progress: 4296 of 15485 (27%)
+INFO  - progress: 4577 of 15485 (29%)
+INFO  - progress: 5201 of 15485 (33%)
+INFO  - progress: 5621 of 15485 (36%)
+INFO  - progress: 5800 of 15485 (37%)
+INFO  - progress: 6011 of 15485 (38%)
+INFO  - progress: 6162 of 15485 (39%)
+INFO  - progress: 6357 of 15485 (41%)
+INFO  - progress: 6621 of 15485 (42%)
+INFO  - progress: 6820 of 15485 (44%)
+INFO  - progress: 7032 of 15485 (45%)
+INFO  - progress: 7197 of 15485 (46%)
+INFO  - progress: 7700 of 15485 (49%)
+INFO  - progress: 7904 of 15485 (51%)
+INFO  - progress: 8072 of 15485 (52%)
+INFO  - progress: 8321 of 15485 (53%)
+INFO  - progress: 8552 of 15485 (55%)
+INFO  - progress: 8787 of 15485 (56%)
+INFO  - progress: 8920 of 15485 (57%)
+INFO  - progress: 9213 of 15485 (59%)
+INFO  - progress: 9363 of 15485 (60%)
+INFO  - progress: 9606 of 15485 (62%)
+INFO  - progress: 9875 of 15485 (63%)
+INFO  - progress: 10157 of 15485 (65%)
+INFO  - progress: 10477 of 15485 (67%)
+INFO  - progress: 10863 of 15485 (70%)
+INFO  - progress: 11103 of 15485 (71%)
+INFO  - progress: 11185 of 15485 (72%)
+INFO  - progress: 11358 of 15485 (73%)
+INFO  - progress: 11602 of 15485 (74%)
+INFO  - progress: 11781 of 15485 (76%)
+INFO  - progress: 11905 of 15485 (76%)
+INFO  - progress: 12100 of 15485 (78%)
+INFO  - progress: 12256 of 15485 (79%)
+INFO  - progress: 12300 of 15485 (79%)
+INFO  - progress: 12325 of 15485 (79%)
+INFO  - progress: 12382 of 15485 (79%)
+INFO  - progress: 12461 of 15485 (80%)
+INFO  - progress: 12611 of 15485 (81%)
+INFO  - progress: 12729 of 15485 (82%)
+INFO  - progress: 12819 of 15485 (82%)
+INFO  - progress: 12954 of 15485 (83%)
+INFO  - progress: 13144 of 15485 (84%)
+INFO  - progress: 13310 of 15485 (85%)
+INFO  - progress: 13416 of 15485 (86%)
+INFO  - progress: 13505 of 15485 (87%)
+INFO  - progress: 13536 of 15485 (87%)
+INFO  - progress: 13573 of 15485 (87%)
+INFO  - progress: 13762 of 15485 (88%)
+INFO  - progress: 14001 of 15485 (90%)
+INFO  - progress: 14183 of 15485 (91%)
+INFO  - progress: 14311 of 15485 (92%)
+INFO  - progress: 14553 of 15485 (93%)
+INFO  - progress: 14660 of 15485 (94%)
+INFO  - progress: 14712 of 15485 (95%)
+INFO  - progress: 14774 of 15485 (95%)
+INFO  - progress: 14824 of 15485 (95%)
+INFO  - progress: 14854 of 15485 (95%)
+INFO  - progress: 14858 of 15485 (95%)
+INFO  - progress: 14868 of 15485 (96%)
+INFO  - progress: 14907 of 15485 (96%)
+INFO  - progress: 14940 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 14962 of 15485 (96%)
+INFO  - progress: 15036 of 15485 (97%)
+INFO  - progress: 15165 of 15485 (97%)
+INFO  - progress: 15254 of 15485 (98%)
+INFO  - progress: 15330 of 15485 (98%)
+INFO  - progress: 15474 of 15485 (99%)
+INFO  - progress: 15481 of 15485 (99%)
+INFO  - progress: 15484 of 15485 (99%)
+INFO  - progress: 15484 of 15485 (99%)
+INFO  - progress: 15484 of 15485 (99%)
+INFO  - progress: 15484 of 15485 (99%)
+                                                             
+ERROR - finished with errors, count: 169
+[94m
+** Scanning against 'com.landeed'
+[0m[92m
+[Authorization_Basic]
+[0m- basic events
+[92m
+[Facebook_Secret_Key]
+[0m- FBF_HASH = "2438bce1ddb7bd026d5ff89f598b3b5e
+- FBI_HASH = "a4b7452e2ed8f5f191058ca7bbfd26b0
+- FBL_HASH = "df6b721c8b4d3b6eb44c861d4415007e
+- FBR2_HASH = "cc2751449a350f668590264ed7669269
+- FBR_HASH = "8a3c4b262d721acd49a4bf97d5213199
+[92m
+[Google_API_Key]
+[0m- AIzaSyCUW-f94me9bTSu07_ToDTOGLPP-jnVYZI
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 19776886692-cochtusmoj18hbjse425f81afu3pjkfc.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 1.1.1.1
+- 10.0.1.1
+- 10.0.2.2
+- 10.0.3.2
+- 127.0.0.1
+- 5.1.1.1
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-alpha03
+- 1.1.0-alpha03
+- 1.1.0-beta11
+- androidGradlePluginVersion=8.8.2
+- common_client=18.10.0
+- places_client=3.0.0
+- review_client=2.0.1
+- version=16.0.0
+- version=16.0.0-beta1
+- version=16.2.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=18.0.1
+- version=18.0.10
+- version=18.1.3
+- version=18.10.0
+- version=18.2.0
+- version=18.5.0
+- version=2.0.1
+- version=2.0.3
+- version=2.1.0
+- version=20.0.1
+- version=21.0.1
+- version=21.3.0
+- version=22.5.0
+- version=3.0.0
+[92m
+[LinkFinder]
+[0m- ./0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+- /..
+- /...
+- /../
+- /.mapbox/map_data
+- /.well-known/oauth/openid/keys/
+- /10000000
+- /?.*
+- /Any
+- /Documents
+- /ExponentAsset-
+- /ReactNativeBlobUtilTmp_
+- /Unit
+- /_expo/debugger
+- /ad
+- /app/
+- /butler/v1/settings
+- /cancel?
+- /capi/
+- /cloudbridge_settings
+- /custom_audience_third_party_id
+- /data/local/tmp/exopackage/
+- /data/local/tmp/exopackage/%s//secondary-dex
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /dev.expo.modules.core.logging.
+- /dialog/
+- /display_photo
+- /envelope/
+- /index.html
+- /jvm/functions/Function
+- /jvm/internal/
+- /koin.properties
+- /lib
+- /map_data.db
+- /mbgl-offline.db
+- /me/
+- /netcore
+- /open-stack-frame
+- /photo
+- /privacy_sandbox/mobile/register/trigger
+- /privacy_sandbox/pa/logic
+- /proc/
+- /proc/self/exe
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/stat
+- /proc/version
+- /raw/
+- /razorpay
+- /razorpay/
+- /shared_prefs/
+- /status?
+- /storage/
+- /sys/devices/system/cpu
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/bin/getprop
+- /system/lib64:/vendor/lib64
+- /system/xbin/su
+- /system/xbin/which
+- /topics/
+- /update_score
+- /usr/xpg4/bin/df
+- /v1/checkout
+- /v1/checkout/build/
+- /v1/checkout/public
+- /v1/gateway/wallet_amazonpay/callback/ajax
+- /v1/payments/
+- /v1/payments/create/ajax
+- /videos
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- InstanceID/Store
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- OS/400
+- ReactNativeDevBundle.js
+- _v1.json
+- activity_choser_model_history.xml
+- app.json
+- app/model_asset
+- app/v1/inbox
+- app/v1/pushamp
+- app/v1/pushamp?
+- app/v1/track_appact
+- app/v1/track_appact?
+- assets/native_deps.txt
+- autocomplete/json
+- background/foreground
+- breadcrumbs.json
+- cl.json
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- common/AccessToken/allowInitializationFalse
+- common/AccessToken/allowInitializationTrue
+- common/location/googlePlay18to20
+- common/location/googlePlay21
+- common/location/googleProviderFailed
+- common/location/googleProviderStarted
+- config/app/
+- content/unknown
+- content://com.facebook.app.FacebookContentProvider
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.orca.provider.MessengerPlatformProvider/versions
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- contexts.json
+- cpufreq/cpuinfo_max_freq
+- details/json
+- device.json
+- device/login
+- device/login_status
+- dexopt/baseline.prof
+- dist.json
+- environment.json
+- error/NonExistentClass
+- expo-dev-launcher-installation-id.txt
+- extras.json
+- findplacefromuserlocation/json
+- fingerprint.json
+- flutter_assets/NOTICES.Z
+- geometry/location
+- geometry/viewport
+- getClusterExpansionZoom/getGeoJsonClusterExpansionZoom
+- getClusterLeaves/getGeoJsonClusterLeaves
+- getClusterLeaves/queryFeatureExtensions
+- go/gmscore-restrictedinheritance
+- google/sdk_gphone
+- http://a9cf41690d57d494eb90d082c9b6f142-1891750846.ap-south-1.elb.amazonaws.com/api/manifest
+- http://filesystem.local
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://play.google.com/store/apps/details?id=com.facebook.orca
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.android.com/
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://.facebook.com
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://api.mapbox.com/sdk-sessions/v1
+- https://api.razorpay.com
+- https://api.razorpay.com/v1/checkout/public
+- https://api.razorpay.com/v1/checkout/public?
+- https://api.razorpay.com/v1/checkout/public?platform=android&version=1.7.1&library=checkoutjs
+- https://api.razorpay.com/v1/checkout/public?platform=android&version=1.7.1&library=checkoutjs&build=
+- https://api.razorpay.com/v1/magic/order?
+- https://api.razorpay.com/v1/payments/
+- https://api.razorpay.com/v2/preferences?key_id=
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://approvals-api.getsimpl.com/my-ip
+- https://apps.mapbox.com/feedback
+- https://apps.mapbox.com/feedback/
+- https://butler.razorpay.com/v1/settings
+- https://cdn.razorpay.com/static
+- https://cdn.razorpay.com/static/magic/
+- https://cdn.razorpay.com/static/otpelf/
+- https://cdn.razorpay.com/static/otpelf2/
+- https://checkout.razorpay.com/app/shopify/v1/payment/
+- https://checkout.razorpay.com/v1/prefetch.json
+- https://cpn.netcoresmartech.com/
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://fb.gg/me/community/
+- https://fb.gg/me/friendfinder/
+- https://fb.gg/me/media_asset/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://fpn.netcoresmartech.com/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://lumberjack-metrics.razorpay.com/v1/frontend-metrics
+- https://lumberjack.razorpay.com/v1/track
+- https://maps.googleapis.com/
+- https://mvnrepository.com/artifact/com.razorpay/checkout/
+- https://outline.truecaller.com/v1/
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pinterest.com/pin/create/button/?url={url}&media=$media&description={message}
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=com.discord
+- https://play.google.com/store/apps/details?id=com.instagram.android
+- https://plus.google.com/
+- https://plus.google.com/share?url={url}
+- https://razorpay.com/docs/payments/payment-gateway/android-integration/standard
+- https://razorpay.com/docs/payments/payment-gateway/android-integration/standard/#list-of-razorpay-android-standard-sdk-versions-last
+- https://sdk-otp-verification-noneu.truecaller.com/v2/otp/client/installation/
+- https://sdk-otp-verification-noneu.truecaller.com/v3/otp/installation/
+- https://twitter.com/intent/tweet?text={message}&url={url}
+- https://wa.me/
+- https://www.example.com
+- https://www.facebook.com/sharer/sharer.php?u={url}
+- https://www.google.com
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.mapbox.com/about/maps/
+- https://www.mapbox.com/feedback/
+- https://www.mapbox.com/legal/privacy#product-privacy-policy/
+- https://www.mapbox.com/map-feedback/
+- https://www.mapbox.com/telemetry/
+- index.html
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/function/
+- labels.txt
+- level.json
+- magic.js
+- manifest.json
+- mapbox/common/tracker/android/
+- maps/api/place/
+- market://details?id=com.android.mms
+- market://details?id=com.facebook.katana
+- market://details?id=com.facebook.orca
+- market://details?id=com.google.android.apps.plus
+- market://details?id=com.linkedin.android
+- market://details?id=com.pinterest
+- market://details?id=com.snapchat.android
+- market://details?id=com.viber.voip
+- market://details?id=com.whatsapp
+- market://details?id=com.whatsapp.w4b
+- market://details?id=org.telegram.messenger
+- me/custom_update
+- me/friends
+- me/permissions
+- me/photos
+- me/schedule_gaming_app_to_user_update
+- me/staging_resources
+- me/tournaments
+- me/videos
+- metadata.txt
+- model/gltf-binary
+- modules.json
+- netcore_guid.txt
+- oauth/access_token
+- oauth/authorize
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- org/apache/commons/codec/language/dmrules.txt
+- os.json
+- otpelf.js
+- overrides.txt
+- payments/create/checkout/json
+- places/AutocompleteOptions
+- places/selected_place
+- places/status
+- previous_session.json
+- privacy-sandbox/register-app-conversion
+- proguard-uuid.json
+- ref/Reference
+- reflect/KFunction
+- release.json
+- replay-error-sample-rate.json
+- replay.json
+- request.json
+- res/raw/
+- sdcard/netcoreLog.txt
+- sdk-version.json
+- sentry-external-modules.txt
+- sentry/react
+- session.json
+- share_history.xml
+- smt_guid_preferences.xml
+- smt_preferences_guid.xml
+- static/otpelf2/otpelf.js
+- static/otpelf2/version.json
+- stream/Stream
+- style/dsl
+- tags.json
+- thread-dump.txt
+- trace.json
+- transaction.json
+- ui.action
+- user.json
+- v1/track
+- v2/get_user_attributes
+- v2/get_user_attributes?
+- v3/test_device/add
+- v3/test_device/add?
+- version.json
+- view-hierarchy.json
+- viewport/state/follow-puck
+- viewport/state/overview
+- viewport/state/transition
+- cart/add.js
+- cart/clear.js
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Landeed/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

@@ -1,0 +1,675 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 29462 (0%)
+INFO  - progress: 691 of 29462 (2%)
+INFO  - progress: 697 of 29462 (2%)
+INFO  - progress: 756 of 29462 (2%)
+INFO  - progress: 883 of 29462 (2%)
+INFO  - progress: 1044 of 29462 (3%)
+INFO  - progress: 1676 of 29462 (5%)
+INFO  - progress: 1843 of 29462 (6%)
+INFO  - progress: 2038 of 29462 (6%)
+INFO  - progress: 2470 of 29462 (8%)
+INFO  - progress: 2823 of 29462 (9%)
+INFO  - progress: 3202 of 29462 (10%)
+INFO  - progress: 3504 of 29462 (11%)
+INFO  - progress: 3654 of 29462 (12%)
+INFO  - progress: 3940 of 29462 (13%)
+INFO  - progress: 4522 of 29462 (15%)
+INFO  - progress: 5072 of 29462 (17%)
+INFO  - progress: 5356 of 29462 (18%)
+INFO  - progress: 5664 of 29462 (19%)
+INFO  - progress: 5824 of 29462 (19%)
+INFO  - progress: 6059 of 29462 (20%)
+INFO  - progress: 6152 of 29462 (20%)
+INFO  - progress: 6271 of 29462 (21%)
+INFO  - progress: 6386 of 29462 (21%)
+INFO  - progress: 6476 of 29462 (21%)
+INFO  - progress: 6528 of 29462 (22%)
+INFO  - progress: 6609 of 29462 (22%)
+INFO  - progress: 6847 of 29462 (23%)
+INFO  - progress: 7715 of 29462 (26%)
+INFO  - progress: 7998 of 29462 (27%)
+INFO  - progress: 8220 of 29462 (27%)
+INFO  - progress: 8540 of 29462 (28%)
+INFO  - progress: 8868 of 29462 (30%)
+INFO  - progress: 9000 of 29462 (30%)
+INFO  - progress: 9292 of 29462 (31%)
+INFO  - progress: 9522 of 29462 (32%)
+INFO  - progress: 9658 of 29462 (32%)
+INFO  - progress: 9923 of 29462 (33%)
+INFO  - progress: 10161 of 29462 (34%)
+INFO  - progress: 10313 of 29462 (35%)
+INFO  - progress: 10709 of 29462 (36%)
+INFO  - progress: 10965 of 29462 (37%)
+INFO  - progress: 11127 of 29462 (37%)
+INFO  - progress: 11425 of 29462 (38%)
+INFO  - progress: 11646 of 29462 (39%)
+INFO  - progress: 11720 of 29462 (39%)
+INFO  - progress: 11992 of 29462 (40%)
+INFO  - progress: 12255 of 29462 (41%)
+INFO  - progress: 12379 of 29462 (42%)
+INFO  - progress: 12744 of 29462 (43%)
+INFO  - progress: 12831 of 29462 (43%)
+INFO  - progress: 12909 of 29462 (43%)
+INFO  - progress: 12911 of 29462 (43%)
+INFO  - progress: 12911 of 29462 (43%)
+INFO  - progress: 12911 of 29462 (43%)
+INFO  - progress: 12911 of 29462 (43%)
+INFO  - progress: 13217 of 29462 (44%)
+INFO  - progress: 13411 of 29462 (45%)
+INFO  - progress: 13697 of 29462 (46%)
+INFO  - progress: 14054 of 29462 (47%)
+INFO  - progress: 14184 of 29462 (48%)
+INFO  - progress: 14613 of 29462 (49%)
+INFO  - progress: 14723 of 29462 (49%)
+INFO  - progress: 14790 of 29462 (50%)
+INFO  - progress: 14947 of 29462 (50%)
+INFO  - progress: 15018 of 29462 (50%)
+INFO  - progress: 15123 of 29462 (51%)
+INFO  - progress: 15249 of 29462 (51%)
+INFO  - progress: 15275 of 29462 (51%)
+INFO  - progress: 15509 of 29462 (52%)
+INFO  - progress: 15820 of 29462 (53%)
+INFO  - progress: 16903 of 29462 (57%)
+INFO  - progress: 18849 of 29462 (63%)
+INFO  - progress: 20104 of 29462 (68%)
+INFO  - progress: 21884 of 29462 (74%)
+INFO  - progress: 23290 of 29462 (79%)
+INFO  - progress: 24874 of 29462 (84%)
+INFO  - progress: 26110 of 29462 (88%)
+INFO  - progress: 26535 of 29462 (90%)
+INFO  - progress: 27132 of 29462 (92%)
+INFO  - progress: 27633 of 29462 (93%)
+INFO  - progress: 27831 of 29462 (94%)
+INFO  - progress: 28024 of 29462 (95%)
+INFO  - progress: 28153 of 29462 (95%)
+INFO  - progress: 28285 of 29462 (96%)
+INFO  - progress: 28481 of 29462 (96%)
+INFO  - progress: 28650 of 29462 (97%)
+INFO  - progress: 28749 of 29462 (97%)
+INFO  - progress: 28897 of 29462 (98%)
+INFO  - progress: 29024 of 29462 (98%)
+INFO  - progress: 29121 of 29462 (98%)
+INFO  - progress: 29192 of 29462 (99%)
+INFO  - progress: 29286 of 29462 (99%)
+INFO  - progress: 29336 of 29462 (99%)
+INFO  - progress: 29393 of 29462 (99%)
+INFO  - progress: 29430 of 29462 (99%)
+INFO  - progress: 29445 of 29462 (99%)
+INFO  - progress: 29461 of 29462 (99%)
+                                                             
+ERROR - finished with errors, count: 421
+[94m
+** Scanning against 'com.aistudio.clearscan.pxrztv'
+[0m[92m
+[Authorization_Basic]
+[0m- basic =
+- basic constraint
+- basic constraints
+- basic constraints.
+[92m
+[Generic_API_Key]
+[0m- apiKey", "firebaseApp", "Lcom/google/firebase/FirebaseApp;", "useLimitedUseAppCheckTokens", "", "requestOptions", "Lcom/google/firebase/ai/type/RequestOptions;", "appCheckTokenProvider", "Lcom/google/firebase/appcheck/interop/InteropAppCheckTokenProvider;", "internalAuthProvider", "Lcom/google/firebase/auth/internal/InternalAuthProvider;", "(Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/FirebaseApp;ZLcom/google/firebase/ai/type/RequestOptions;Lcom/google/firebase/appcheck/interop/InteropAppCheckTokenProvider;Lcom/google/firebase/auth/internal/InternalAuthProvider;)V", "generateImages", "Lcom/google/firebase/ai/type/ImagenGenerationResponse;", "Lcom/google/firebase/ai/type/ImagenInlineImage;", "templateId", "inputs", "", "(Ljava/lang/String;Ljava/util/Map;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "constructTemplateGenerateImageRequest"
+- apiKey", "firebaseApp", "Lcom/google/firebase/FirebaseApp;", "useLimitedUseAppCheckTokens", "", "requestOptions", "Lcom/google/firebase/ai/type/RequestOptions;", "appCheckTokenProvider", "Lcom/google/firebase/appcheck/interop/InteropAppCheckTokenProvider;", "internalAuthProvider", "Lcom/google/firebase/auth/internal/InternalAuthProvider;", "(Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/FirebaseApp;ZLcom/google/firebase/ai/type/RequestOptions;Ljava/util/List;Lcom/google/firebase/ai/type/TemplateToolConfig;Lcom/google/firebase/appcheck/interop/InteropAppCheckTokenProvider;Lcom/google/firebase/auth/internal/InternalAuthProvider;)V", "generateContent", "Lcom/google/firebase/ai/type/GenerateContentResponse;", "templateId", "inputs", "", "(Ljava/lang/String;Ljava/util/Map;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "generateContentWithHistory", "history", "Lcom/google/firebase/ai/type/Content;", "generateContentWithHistory$com_google_firebase_ai_logic_firebase_ai", "(Ljava/lang/String;Ljava/util/Map;Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "generateContentStream", "Lkotlinx/coroutines/flow/Flow;", "generateContentWithHistoryStream"
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 0.100.1.1
+- 0.100.1.2
+- 0.4.0.1
+- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.1.3.1
+- 1.1.3.2
+- 1.1.3.3
+- 1.1.3.4
+- 1.1.3.5
+- 1.1.3.6
+- 1.1.3.7
+- 1.1.3.8
+- 1.1.3.9
+- 1.2.1.1
+- 1.2.1.2
+- 1.2.156.1
+- 1.2.2.1
+- 1.2.2.2
+- 1.2.2.3
+- 1.2.2.4
+- 1.2.2.5
+- 1.2.2.6
+- 1.2.250.1
+- 1.3.1.1
+- 1.3.132.0
+- 1.3.132.1
+- 1.3.133.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.36.8
+- 1.3.6.1
+- 1.9.4.1
+- 11.61.1.1
+- 127.0.0.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.2.1.1
+- 2.5.1.1
+- 2.5.1.5
+- 2.5.29.1
+- 2.5.29.2
+- 2.5.29.3
+- 2.5.29.4
+- 2.5.29.5
+- 2.5.29.6
+- 2.5.29.9
+- 2.5.4.1
+- 2.5.4.2
+- 2.5.4.3
+- 2.5.4.4
+- 2.5.4.5
+- 2.5.4.6
+- 2.5.4.7
+- 2.5.4.8
+- 2.5.4.9
+- 2.5.8.1
+- 2.6.1.1
+- 27.80.4.1
+- 3.1.2.1
+- 33.7.66.1
+- 33.7.66.3
+- 4.2.1.1
+- 4.7.1.1
+- 40.1.101.3
+- 49.1.1.2
+- 49.1.1.4
+- 49.1.1.5
+- 49.1.12.1
+- 49.1.7.1
+- 49.1.7.2
+- 49.1.7.3
+- 49.1.7.4
+- 49.1.7.5
+- 49.1.7.6
+- 49.1.9.1
+- 5.1.1.1
+- 5.1.1.2
+- 62.1.10.1
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-beta05
+- 1.1.0-alpha03
+- 1.11.0-alpha02
+- androidGradlePluginVersion=9.1.1
+- billing_client=7.0.0
+- common_client=18.10.0
+- image_client=1.0.0-beta1
+- integrity_client=1.4.0
+- recaptcha_client=18.7.1
+- version=1.0.0-beta1
+- version=1.4.0
+- version=16.0.0
+- version=16.0.0-beta1
+- version=16.0.1
+- version=16.1.0
+- version=16.2.0
+- version=17.0.0
+- version=17.3.0
+- version=18.0.0
+- version=18.10.0
+- version=18.4.0
+- version=18.7.1
+- version=18.9.0
+- version=19.0.0
+- version=2.0.4
+- version=20.1.2
+- version=23.3.0
+- version=3.0.0
+- version=3.1.8
+- version=7.0.0
+[92m
+[LinkFinder]
+[0m- /- 
+- /..
+- /...
+- /../
+- /.fonts
+- /.well-known/est
+- /.well-known/est/
+- //pagead2.googlesyndication.com/pagead/gen_204
+- /10000000
+- /Any
+- /CBC
+- /CCM
+- /CFB
+- /CIDInit /ProcSet findresource begin
+- /CIDSystemInfo
+- /CMapName /Adobe-Identity-UCS def
+- /CMapType 2 def\n
+- /Capability=
+- /DA is a required entry. Please set a default appearance first.
+- /DR is a required entry
+- /EAX
+- /Encrypt/OE entry is missing
+- /Encrypt/UE entry is missing
+- /First entry missing in object stream
+- /FontFile3 for Type1 font not supported
+- /GCM
+- /GCTR
+- /HMAC
+- /Helv 0 Tf 0 g 
+- /KCCM
+- /KCTR
+- /KGCM
+- /Library/Fonts/
+- /N entry missing in object stream
+- /OCB
+- /OFB
+- /OpenPGPCFB
+- /PGPCFB
+- /PGPCFBwithIV
+- /Prev loop at offset 
+- /Private token not found
+- /RFC3211Wrap
+- /RSA
+- /Recipients entry is missing in encryption dictionary
+- /Rewarded
+- /Role=
+- /Root and /Info share the same dictionary
+- /SIC
+- /Supplement 0
+- /Unit
+- /VE entry ignored in Optional Content Membership Dictionary
+- /W array is missing in Xref stream
+- /W2ZEuHT/JiI5/Zhh6jV6ATrrvF8IBtmITl+4IJczntAr46Ow/LitCqqOR0RyWN9
+- /WMode /
+- /XRefStm offset 
+- /aclk
+- /adMetadata
+- /adMuted
+- /afs/ads/i/webview.html
+- /ailogic\n        and clicking \
+- /android_asset/
+- /appEvent
+- /backButton
+- /bindPlayStoreOverlay
+- /cacerts
+- /canOpenApp
+- /canOpenIntents
+- /canOpenURLs
+- /clearLocalStorageKeys
+- /click
+- /clickRecorded
+- /close
+- /closePlayStoreOverlay
+- /cmdline
+- /collapsePlayStoreOverlay
+- /com/tom_roush/fontbox/resources/cmap/
+- /com/tom_roush/fontbox/resources/unicode/Scripts.txt
+- /com/tom_roush/pdfbox/resources/glyphlist/additional.txt
+- /com/tom_roush/pdfbox/resources/text/BidiMirroring.txt
+- /com/tom_roush/pdfbox/resources/ttf/LiberationSans-Regular.ttf
+- /com/tom_roush/pdfbox/resources/version.properties
+- /contentHeight
+- /csrattrs
+- /customClose
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /delayPageClosed
+- /delayPageLoaded
+- /expandPlayStoreOverlay
+- /fullcmc
+- /getLocationInfo
+- /getNativeAdViewSignals
+- /getNativeClickMeta
+- /h5ads
+- /hideOverlay
+- /hideValidatorOverlay
+- /httpTrack
+- /index.html
+- /inspectorNetworkExtras
+- /inspectorOutOfContextTest
+- /inspectorStorage
+- /instrument
+- /jsLoaded
+- /jvm/functions/Function
+- /jvm/internal/
+- /loadHtml
+- /loadNativeAdPolicyViolations
+- /locations/
+- /log
+- /logScionEvent
+- /mlg
+- /models/
+- /mraid
+- /mraidLoaded
+- /mri
+- /mrr
+- /nativeAdCustomClick
+- /nativeImpression
+- /open
+- /pagead/adview
+- /precache
+- /presentPlayStoreOverlay
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /refresh
+- /requestReload
+- /resetPAID
+- /result
+- /reward
+- /sendMessageToSdk
+- /serverkeygen
+- /setInterstitialProperties
+- /setPAIDPersonalizationEnabled
+- /shareSheet
+- /showOverlay
+- /showValidatorOverlay
+- /simpleenroll
+- /simplereenroll
+- /sylfaen 0 Tf 0 g
+- /system/fonts
+- /system/fonts/DroidSans-Bold.ttf
+- /system/fonts/DroidSans.ttf
+- /system/fonts/DroidSansMono.ttf
+- /templates/
+- /touch
+- /trackActiveViewUnit
+- /unconfirmedClick
+- /untrackActiveViewUnit
+- /updateActiveView
+- /video
+- /videoClicked
+- /videoMeta
+- /writeToLocalStorage
+- 1LUIVO6lhWmBJfHw9DMAIriIU/Yodc7yYpCjENKu6ENqSuhgH3MJrJCpj/jKq6Pa
+- 2/TrxXzdli4Us4FPDPyGZmc5MrxtH8QgmFF/OAjS44SLVVLbzYRftaNDX3sVzVmu
+- 6JHAw9/xzu8LcH4q9f7Udi9sTntehS9dfukXhX8DEHhp54WYBhd6ZhWkqnOAMGmY
+- AES-128/CBC
+- AES-128/CFB
+- AES-128/ECB
+- AES-128/OFB
+- AES-192/CBC
+- AES-192/CFB
+- AES-192/ECB
+- AES-192/OFB
+- AES-256/CBC
+- AES-256/CFB
+- AES-256/ECB
+- AES-256/OFB
+- AES/CBC/NoPadding
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CCM/NoPadding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Blowfish/CBC
+- Blowfish/CFB
+- Blowfish/ECB
+- Blowfish/OFB
+- CAMELLIA-128/CBC
+- CAMELLIA-192/CBC
+- CAMELLIA-256/CBC
+- CAST5/CBC
+- CAST5/CBC/PKCS5Padding
+- Camellia/CBC/PKCS5Padding
+- DES/CBC/PKCS5Padding
+- DESEDE-3KEY/CBC
+- DESEDE/CBC/PKCS5Padding
+- DESEDEMAC/CFB8
+- DESMAC/CFB8
+- ELGAMAL/PKCS1
+- GC4CZUnPsyUcm5NrWw7C8gSktjb/gtBCDrSKBLlqImuOnQy7zHyo6XlIzkH3EMVH
+- HMACSHA512/224
+- HMACSHA512/256
+- IDEA/CBC
+- IDEAMAC/CFB8
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- NA/NA/NA
+- NA/SubstituteLogger
+- OS/400
+- OnActivation/Action/URI
+- Pop/Funk
+- RC2/CBC
+- RC2/CBC/PKCS5Padding
+- RC2MAC/CFB8
+- RC5MAC/CFB8
+- RIPEMD160withRSA/ISO9796-2
+- RSA/ECB/NOPADDING
+- RSA/ECB/NoPadding
+- RSA/ECB/PKCS1Padding
+- RSA/ISO9796-1
+- RSA/NONE/PKCS1Padding
+- RSA/OAEP
+- RSA/PKCS1
+- Rx5KxmHu63h8QT7T4cYR2mu7F4LQnYkocG/Azb9HP8ZHyjUHnRxxCuB99BIp3kbl
+- SEED/CBC
+- SEED/CBC/PKCS5Padding
+- SHA-512/224
+- SHA-512/256
+- SHA256withRSA/PSS
+- SHA512/224
+- SHA512/256
+- SHA512withRSA/PSS
+- SKIPJACKMAC/CFB8
+- SKSJAjN3UKeguXyEasCGg04d/yJuUN8XZYgactMp4rfMtHcIJcD0mydl5RKvI49M
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- Serpent-128/CBC
+- Serpent-128/CFB
+- Serpent-128/ECB
+- Serpent-128/OFB
+- Serpent-192/CBC
+- Serpent-192/CFB
+- Serpent-192/ECB
+- Serpent-192/OFB
+- Serpent-256/CBC
+- Serpent-256/CFB
+- Serpent-256/ECB
+- Serpent-256/OFB
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- WITHRSA/ISO9796-2
+- WITHRSA/PSS
+- WithRSA/ISO9796-2
+- WithRSA/PSS
+- XMSSMT_SHA2_20/2_256
+- XMSSMT_SHA2_20/2_512
+- XMSSMT_SHA2_20/4_256
+- XMSSMT_SHA2_20/4_512
+- XMSSMT_SHA2_40/2_256
+- XMSSMT_SHA2_40/2_512
+- XMSSMT_SHA2_40/4_256
+- XMSSMT_SHA2_40/4_512
+- XMSSMT_SHA2_40/8_256
+- XMSSMT_SHA2_40/8_512
+- XMSSMT_SHA2_60/12_256
+- XMSSMT_SHA2_60/12_512
+- XMSSMT_SHA2_60/3_256
+- XMSSMT_SHA2_60/3_512
+- XMSSMT_SHA2_60/6_256
+- XMSSMT_SHA2_60/6_512
+- XMSSMT_SHAKE_20/2_256
+- XMSSMT_SHAKE_20/2_512
+- XMSSMT_SHAKE_20/4_256
+- XMSSMT_SHAKE_20/4_512
+- XMSSMT_SHAKE_40/2_256
+- XMSSMT_SHAKE_40/2_512
+- XMSSMT_SHAKE_40/4_256
+- XMSSMT_SHAKE_40/4_512
+- XMSSMT_SHAKE_40/8_256
+- XMSSMT_SHAKE_40/8_512
+- XMSSMT_SHAKE_60/12_256
+- XMSSMT_SHAKE_60/12_512
+- XMSSMT_SHAKE_60/3_256
+- XMSSMT_SHAKE_60/3_512
+- XMSSMT_SHAKE_60/6_256
+- XMSSMT_SHAKE_60/6_512
+- activity_choser_model_history.xml
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt__BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/ScrollIntoView
+- androidx/compose/foundation/relocation/ScrollIntoView__ScrollIntoViewRequesterKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- androidx/room/RoomDatabaseKt
+- androidx/room/RoomDatabaseKt__RoomDatabaseKt
+- androidx/room/util/DBUtil
+- androidx/room/util/DBUtil__DBUtilKt
+- androidx/room/util/RelationUtil
+- androidx/room/util/RelationUtil__RelationUtilKt
+- androidx/room/util/SQLiteStatementUtil
+- androidx/room/util/SQLiteStatementUtil__StatementUtilKt
+- ca-app-pub-7720015297972394/1857419838
+- ca-app-pub-7720015297972394/5701296079
+- ca-app-pub-7720015297972394/8662501331
+- clearcut_events.txt
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/tom_roush/fontbox/resources/cmap/
+- com/tom_roush/pdfbox/resources/afm/
+- com/tom_roush/pdfbox/resources/glyphlist/
+- com/tom_roush/pdfbox/resources/glyphlist/additional.txt
+- com/tom_roush/pdfbox/resources/text/BidiMirroring.txt
+- com/tom_roush/pdfbox/resources/ttf/LiberationSans-Regular.ttf
+- content://com.google.android.gsf.gservices
+- d7YRusR2mxxBt1bBYjK2gXVvJl/MfqFw2IiZZVeFOFqksQBErGXLOKgf56kYtWpK
+- debug_signals_id.txt
+- dexopt/baseline.prof
+- error/NonExistentClass
+- gAg/p/cQzJRjYz9LhE8cRk72DVV1Cpozf/TbzvACqLcTgM3sRjMEb3DCmwYhMmhP
+- gYgEHbtWs2qrOou4Pi9x8/evNQKl7xufkAwk8FBwpKpll2nmAbj5wvKo77J2SETY
+- glyphlist.txt
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://apache.org/xml/features/nonvalidating/load-external-dtd
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://ns.adobe.com/xfdf/\
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.example.com
+- http://www.google.com
+- http://www.slf4j.org/codes.html#no_static_mdc_binder
+- http://www.slf4j.org/codes.html#null_MDCA
+- http://www.w3.org/2000/svg\
+- http://www.w3.org/ns/ttml#parameter
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- https://admob-gmats.uc.r.appspot.com/
+- https://csi.gstatic.com/csi
+- https://firebaseappcheck.googleapis.com/v1/projects/%s/apps/%s:exchangeDebugToken?key=%s
+- https://firebaseappcheck.googleapis.com/v1/projects/%s/apps/%s:exchangePlayIntegrityToken?key=%s
+- https://firebaseappcheck.googleapis.com/v1/projects/%s/apps/%s:exchangeRecaptchaEnterpriseToken?key=%s
+- https://firebaseappcheck.googleapis.com/v1/projects/%s/apps/%s:generatePlayIntegrityChallenge?key=%s
+- https://firebasevertexai.googleapis.com
+- https://fundingchoicesmessages.google.com/a/consent
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/sdk-core-v40-loader.html
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://issuetracker.google.com/issues/new?component=413107&template=1096568
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://play.google.com/d
+- https://support.google.com/dfp_premium/answer/7160685#push
+- https://www.example.com
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.recaptcha.net/recaptcha/api3
+- https://www.slf4j.org/codes.html
+- https://www.slf4j.org/codes.html#ignoredBindings
+- https://www.slf4j.org/codes.html#loggerNameMismatch
+- https://www.slf4j.org/codes.html#multiple_bindings
+- https://www.slf4j.org/codes.html#noProviders
+- https://www.slf4j.org/codes.html#replay
+- https://www.slf4j.org/codes.html#substituteLogger
+- https://www.slf4j.org/codes.html#unsuccessfulInit
+- https://www.slf4j.org/codes.html#version_mismatch
+- inklist/gesture
+- io/ktor/util/CryptoKt
+- io/ktor/util/CryptoKt__CryptoJvmKt
+- io/ktor/websocket/UtilsKt
+- io/ktor/websocket/UtilsKt__UtilsJvmKt
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/function/
+- labels.txt
+- manifest.json
+- market://details?id=com.google.android.gms.ads
+- mraid.js
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- ref/Reference
+- reflect/KFunction
+- sdk_csi_data.txt
+- share_history.xml
+- stream/Stream
+- tnRfJM39LV6MDlXml8e8fAfi5JhKcsRyFSmagsP97rbE/0XgA5fRVLlLbAYUcu57
+- withRSA/ISO9796-2
+- withRSA/PSS
+- wss://firebasevertexai.googleapis.com/ws/google.firebase.vertexai.v1beta.GenerativeService/BidiGenerateContent?key=
+- wss://firebasevertexai.googleapis.com/ws/google.firebase.vertexai.v1beta.LlmBidiService/BidiGenerateContent/locations/
+- zapfdingbats.txt
+- com/tom_roush/pdfbox/resources/ttf/LiberationSans-Regular.ttf
+- gmsg://mobileads.google.com/contentHeight?
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/ClearScan/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

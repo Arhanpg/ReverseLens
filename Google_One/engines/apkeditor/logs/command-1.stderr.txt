@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/var/tmp/reverselens_batch_scratch/Google_One/input/Goog
+                     = le One.apk"                                              
+                  -o = /var/tmp/reverselens_batch_scratch/Google_One/engines/apk
+                     = editor/raw/apkeditor/decoded                             
+ ______________________________________________________________________________ 
+00.023 I: [DECOMPILE] Loading ...
+00.279 I: [DECOMPILE] Decompiling to xml ...
+00.723 I: [DECOMPILE] Initializing android framework ...
+00.724 I: [DECOMPILE] Loading android framework for version: 37
+00.828 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.860 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.924 I: [DECOMPILE] Validating resource names ...
+01.053 I: [DECOMPILE] All resource names are valid
+01.054 I: [DECOMPILE] Decode: archive-info.json
+01.060 I: [DECOMPILE] Decode: uncompressed-files.json
+01.119 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.239 I: [DECOMPILE] public.xml: com.google.android.apps.subscriptions.red -> package_1
+01.316 I: [DECOMPILE] Res files: resources
+03.942 I: [DECOMPILE] Dex files: 4
+04.767 I: [DECOMPILE] Baksmali: v035<2564> classes.dex
+10.220 I: [DECOMPILE] Baksmali: v035<9571> classes2.dex
+23.841 I: [DECOMPILE] Baksmali: v035<7491> classes3.dex
+31.796 I: [DECOMPILE] Baksmali: v035<526> classes4.dex
+32.439 I: [DECOMPILE] Extracting root files ...
+32.790 I: [DECOMPILE] Dumping signatures ...
+32.791 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Google_One/engines/apkeditor/raw/apkeditor/decoded

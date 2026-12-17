@@ -1,0 +1,73 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 40727,
+  "completed_at": "2026-12-17T09:21:35Z",
+  "cpu_time_ms": 110562,
+  "duration_ms": 10124,
+  "engine_id": "apktool",
+  "engine_version": "3.0.3",
+  "execution_id": "Landeed-apktool-fc2e1607",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "ea10b7135cbebe8005bb5e8eb35caf0815bb07767b05b95f81a837fab03a01c4",
+  "observation_count": 20000,
+  "output_bytes": 376308394,
+  "output_file_count": 40727,
+  "peak_rss_bytes": 1014296576,
+  "raw_artifact_count": 40727,
+  "raw_output_bytes": 376308394,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "bf08c6f208689ad135109652175b3686cc75069a162f4a6d23949a9b36818102",
+      "size_bytes": 455
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "450dad32b3722d19d6051b94120e3c084e23ba9096110f0928bee6f77d31e29c",
+      "size_bytes": 12880
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "be5b0400b177cec30a19ee3bb2cd26d1402ba0ffc5c708158e5255469c214482",
+      "size_bytes": 559
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "d856cb2835f0c527900b4048f07fd97a00ef84011c973d1d098445860260c92b",
+      "size_bytes": 11106826
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "2f68657379be8d7001e290ef2b3c02d573faed07dd09bd5adb2c0753d48d21f2",
+      "size_bytes": 431
+    },
+    {
+      "path": "raw/decoded/AndroidManifest.xml",
+      "sha256": "b73685d65edb73074460cf87308e89cc5a89414b61473151202070d565988a53",
+      "size_bytes": 40853
+    },
+    {
+      "path": "raw/decoded/apktool.yml",
+      "sha256": "4ce466d2e49e0151bce71cd1d16ab56fc8f267527c065e898915c7eaf1229625",
+      "size_bytes": 4130
+    }
+  ],
+  "retained_bytes": 11166134,
+  "retention_notes": [
+    "Pruned raw Smali and decoded res/ assets after normalization."
+  ],
+  "run_id": "run-a52732382356",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

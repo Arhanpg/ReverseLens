@@ -1,0 +1,30 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/GPay/input/GPay.apk       
+                  -o = /tmp/reverselens_batch_scratch/GPay/engines/apkeditor/raw
+                     = /apkeditor/decoded                                       
+ ______________________________________________________________________________ 
+00.022 I: [DECOMPILE] Loading ...
+00.280 I: [DECOMPILE] Decompiling to xml ...
+00.683 I: [DECOMPILE] Initializing android framework ...
+00.684 I: [DECOMPILE] Loading android framework for version: 37
+00.775 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.808 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.871 I: [DECOMPILE] Validating resource names ...
+01.035 I: [DECOMPILE] All resource names are valid
+01.037 I: [DECOMPILE] Decode: archive-info.json
+01.043 I: [DECOMPILE] Decode: uncompressed-files.json
+01.066 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.202 I: [DECOMPILE] public.xml: com.google.android.apps.nbu.paisa.user -> package_1
+01.281 I: [DECOMPILE] Res files: resources
+03.689 I: [DECOMPILE] Dex files: 4
+04.582 I: [DECOMPILE] Baksmali: v035<4126> classes.dex
+11.052 I: [DECOMPILE] Baksmali: v035<10897> classes2.dex
+23.157 I: [DECOMPILE] Baksmali: v035<1102> classes3.dex
+24.013 I: [DECOMPILE] Baksmali: v035<477> classes4.dex
+24.508 I: [DECOMPILE] Extracting root files ...
+25.010 I: [DECOMPILE] Dumping signatures ...
+25.011 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/GPay/engines/apkeditor/raw/apkeditor/decoded

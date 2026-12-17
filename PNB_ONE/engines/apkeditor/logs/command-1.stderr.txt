@@ -1,0 +1,38 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/PNB_ONE/input/PNB        
+                     = ONE.apk"                                                 
+                  -o = /tmp/reverselens_batch_scratch/PNB_ONE/engines/apkeditor/
+                     = raw/apkeditor/decoded                                    
+ ______________________________________________________________________________ 
+00.039 I: [DECOMPILE] Loading ...
+00.416 I: [DECOMPILE] Decompiling to xml ...
+00.963 I: [DECOMPILE] Initializing android framework ...
+00.964 I: [DECOMPILE] Loading android framework for version: 36
+01.115 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.164 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.185 I: [DECOMPILE] Validating resource names ...
+01.325 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 2, removed specs
+01.326 I: [DECOMPILE] Decode: archive-info.json
+01.333 I: [DECOMPILE] Decode: uncompressed-files.json
+01.402 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.534 I: [DECOMPILE] public.xml: com.Version1 -> package_1
+01.614 I: [DECOMPILE] Res files: resources
+05.126 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+05.126 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+05.750 I: [DECOMPILE] Dex files: 9
+07.606 I: [DECOMPILE] Baksmali: v039<6807> classes.dex
+20.985 I: [DECOMPILE] Baksmali: v039<8467> classes2.dex
+30.605 I: [DECOMPILE] Baksmali: v039<16805> classes3.dex
+54.329 I: [DECOMPILE] Baksmali: v039<7929> classes4.dex
+01:03.411 I: [DECOMPILE] Baksmali: v039<9467> classes5.dex
+01:14.387 I: [DECOMPILE] Baksmali: v039<9040> classes6.dex
+01:24.755 I: [DECOMPILE] Baksmali: v039<10367> classes7.dex
+01:37.683 I: [DECOMPILE] Baksmali: v039<9924> classes8.dex
+01:49.167 I: [DECOMPILE] Baksmali: v039<7817> classes9.dex
+01:57.277 I: [DECOMPILE] Extracting root files ...
+01:58.244 I: [DECOMPILE] Dumping signatures ...
+01:58.245 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/PNB_ONE/engines/apkeditor/raw/apkeditor/decoded

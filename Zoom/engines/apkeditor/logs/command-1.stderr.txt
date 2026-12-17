@@ -1,0 +1,44 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Zoom/input/Zoom.apk       
+                  -o = /tmp/reverselens_batch_scratch/Zoom/engines/apkeditor/raw
+                     = /apkeditor/decoded                                       
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.502 I: [DECOMPILE] Decompiling to xml ...
+02.076 I: [DECOMPILE] Initializing android framework ...
+02.077 I: [DECOMPILE] Loading android framework for version: 36
+02.145 I: [DECOMPILE] Initialized framework: android-36 (16)
+02.338 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+02.368 I: [DECOMPILE] Validating resource names ...
+02.767 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 3, removed specs
+02.768 I: [DECOMPILE] Decode: archive-info.json
+02.774 I: [DECOMPILE] Decode: uncompressed-files.json
+02.809 I: [DECOMPILE] Decoding: AndroidManifest.xml
+03.094 I: [DECOMPILE] public.xml: us.zoom.videomeetings -> package_1
+03.223 I: [DECOMPILE] Res files: resources
+07.903 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+07.968 I: [DECOMPILE] Ignore non bin xml: res/raw/zm_localization.xml
+07.979 I: [DECOMPILE] Ignore non bin xml: res/raw/zm_ringtone.xml
+09.233 I: [DECOMPILE] Dex files: 15
+10.445 I: [DECOMPILE] Baksmali: v039<4606> classes.dex
+20.062 I: [DECOMPILE] Baksmali: v039<9264> classes2.dex
+30.423 I: [DECOMPILE] Baksmali: v039<8945> classes3.dex
+42.413 I: [DECOMPILE] Baksmali: v039<8945> classes4.dex
+51.758 I: [DECOMPILE] Baksmali: v039<8879> classes5.dex
+01:02.945 I: [DECOMPILE] Baksmali: v039<8200> classes6.dex
+01:13.778 I: [DECOMPILE] Baksmali: v039<1713> classes7.dex
+01:17.199 I: [DECOMPILE] Baksmali: v039<4055> classes8.dex
+01:24.056 I: [DECOMPILE] Baksmali: v039<5717> classes9.dex
+01:33.158 I: [DECOMPILE] Baksmali: v039<9834> classes10.dex
+01:46.799 I: [DECOMPILE] Baksmali: v039<9294> classes11.dex
+01:57.275 I: [DECOMPILE] Baksmali: v039<10432> classes12.dex
+02:08.620 I: [DECOMPILE] Baksmali: v039<7835> classes13.dex
+02:17.854 I: [DECOMPILE] Baksmali: v039<6087> classes14.dex
+02:25.181 I: [DECOMPILE] Baksmali: v039<3803> classes15.dex
+02:30.353 I: [DECOMPILE] Extracting root files ...
+02:31.537 I: [DECOMPILE] Dumping signatures ...
+02:31.538 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Zoom/engines/apkeditor/raw/apkeditor/decoded

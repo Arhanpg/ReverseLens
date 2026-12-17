@@ -1,0 +1,32 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Perplexity/input/Perplexit
+                     = y.apk                                                    
+                  -o = /tmp/reverselens_batch_scratch/Perplexity/engines/apkedit
+                     = or/raw/apkeditor/decoded                                 
+ ______________________________________________________________________________ 
+00.024 I: [DECOMPILE] Loading ...
+00.381 I: [DECOMPILE] Decompiling to xml ...
+01.953 I: [DECOMPILE] Initializing android framework ...
+01.954 I: [DECOMPILE] Loading android framework for version: 37
+02.048 I: [DECOMPILE] Initialized framework: android-36 (16)
+02.289 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+02.305 I: [DECOMPILE] Validating resource names ...
+02.413 I: [DECOMPILE] All resource names are valid
+02.413 I: [DECOMPILE] Decode: archive-info.json
+02.419 I: [DECOMPILE] Decode: uncompressed-files.json
+02.434 I: [DECOMPILE] Decoding: AndroidManifest.xml
+02.623 I: [DECOMPILE] public.xml: ai.perplexity.app.android -> package_1
+02.708 I: [DECOMPILE] Res files: resources
+05.804 I: [DECOMPILE] Dex files: 5
+07.213 I: [DECOMPILE] Baksmali: v038<9991> classes.dex
+21.910 I: [DECOMPILE] Baksmali: v038<13668> classes2.dex
+39.854 I: [DECOMPILE] Baksmali: v038<12444> classes3.dex
+56.250 I: [DECOMPILE] Baksmali: v038<9603> classes4.dex
+01:07.255 I: [DECOMPILE] Baksmali: v038<1769> classes5.dex
+01:08.527 I: [DECOMPILE] Extracting root files ...
+01:09.504 I: [DECOMPILE] Dumping signatures ...
+01:09.505 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Perplexity/engines/apkeditor/raw/apkeditor/decoded

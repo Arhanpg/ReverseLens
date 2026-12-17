@@ -1,0 +1,65 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T11:21:08Z",
+  "cpu_time_ms": 1323,
+  "duration_ms": 1917,
+  "engine_id": "androguard",
+  "engine_version": "4.1.4",
+  "execution_id": "ChatGPT-androguard-d6046d82",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "38ecf315a33bf666d2aca16bbe1fef77958523907ac11a1aca8391041f707cd0",
+  "observation_count": 229,
+  "output_bytes": 1852045,
+  "output_file_count": 6,
+  "peak_rss_bytes": 174039040,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 1852045,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "5743a8ee782c4bbe27635f8efc7e46ef160f6d761d717d6426ab6bdf04cdb015",
+      "size_bytes": 448
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "a1753f0932f2f83cabc42494295c7b47e07a62e21a9a0faffce3364b70fb315b",
+      "size_bytes": 1682514
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4ce82dba2cfc0eaf667a90b587b3f1cf9598057cbf588c1926c7a083a8186947",
+      "size_bytes": 133686
+    },
+    {
+      "path": "raw/analysis/androguard-summary.json",
+      "sha256": "88554494de12682a29b2e27f3f19161389dbe608e48c21c967e07533ce0358ee",
+      "size_bytes": 14227
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f7289dede0205696ec176c8757eaadab1e03847ec1b6169ca71a593c3483a786",
+      "size_bytes": 330
+    }
+  ],
+  "retained_bytes": 1831205,
+  "run_id": "run-6a236e2c6183",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

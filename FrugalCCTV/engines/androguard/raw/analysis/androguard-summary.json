@@ -1,0 +1,77 @@
+{
+  "activities": [
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "com.arhan.frugalcctv.MainActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes2.dex",
+      "size_bytes": 151932
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 40921840
+    },
+    {
+      "name": "classes8.dex",
+      "size_bytes": 14090428
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 16964
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 30992
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 45868
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 73912
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 191580
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 7744036
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.arhan.frugalcctv",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_WIFI_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_CAMERA",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "com.arhan.frugalcctv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.google.mlkit.common.internal.MlKitInitProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+  ],
+  "services": [
+    "com.arhan.frugalcctv.service.CameraService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+  ],
+  "version_code": "5",
+  "version_name": "1.4.0"
+}

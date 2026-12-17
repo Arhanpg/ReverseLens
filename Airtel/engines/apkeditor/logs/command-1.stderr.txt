@@ -1,0 +1,40 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Airtel/input/Airtel.apk   
+                  -o = /tmp/reverselens_batch_scratch/Airtel/engines/apkeditor/r
+                     = aw/apkeditor/decoded                                     
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.333 I: [DECOMPILE] Decompiling to xml ...
+00.953 I: [DECOMPILE] Initializing android framework ...
+00.953 I: [DECOMPILE] Loading android framework for version: 36
+01.069 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.108 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.125 I: [DECOMPILE] Validating resource names ...
+01.267 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1, removed specs
+01.268 I: [DECOMPILE] Decode: archive-info.json
+01.275 I: [DECOMPILE] Decode: uncompressed-files.json
+01.301 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.448 I: [DECOMPILE] public.xml: com.myairtelapp -> package_1
+01.557 I: [DECOMPILE] Res files: resources
+05.089 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+05.089 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+05.093 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_da_keep.xml
+05.093 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_hypersdk_keep.xml
+05.093 I: [DECOMPILE] Ignore non bin xml: res/raw/juspay_static_res.xml
+05.093 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+05.136 I: [DECOMPILE] Ignore non bin xml: res/raw/places_keep.xml
+05.424 I: [DECOMPILE] Dex files: 7
+06.974 I: [DECOMPILE] Baksmali: v037<8055> classes.dex
+18.754 I: [DECOMPILE] Baksmali: v037<49> classes2.dex
+19.410 I: [DECOMPILE] Baksmali: v037<8235> classes3.dex
+30.395 I: [DECOMPILE] Baksmali: v037<10248> classes4.dex
+44.252 I: [DECOMPILE] Baksmali: v037<9214> classes5.dex
+56.240 I: [DECOMPILE] Baksmali: v037<9035> classes6.dex
+01:08.837 I: [DECOMPILE] Baksmali: v037<5872> classes7.dex
+01:16.678 I: [DECOMPILE] Extracting root files ...
+01:17.152 I: [DECOMPILE] Dumping signatures ...
+01:17.153 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Airtel/engines/apkeditor/raw/apkeditor/decoded

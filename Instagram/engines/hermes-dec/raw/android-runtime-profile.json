@@ -1,0 +1,37 @@
+{
+  "abis": [
+    "arm64-v8a"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 31,
+  "evidence": [
+    "DEX files:31"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/libandroidx.graphics.path.so",
+    "lib/arm64-v8a/libarcore_sdk_c.so",
+    "lib/arm64-v8a/libarcore_sdk_jni.so",
+    "lib/arm64-v8a/libbasel_vulkan_probe_launcher.so",
+    "lib/arm64-v8a/libbreakpad.so",
+    "lib/arm64-v8a/libbreakpad_cpp_helper.so",
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libdatastore_shared_counter.so",
+    "lib/arm64-v8a/libdextricks-early.so",
+    "lib/arm64-v8a/libfbunwindstack.so",
+    "lib/arm64-v8a/libgraphics-core.so",
+    "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "lib/arm64-v8a/libsuperattic.so",
+    "lib/arm64-v8a/libsuperpack-jni.so",
+    "lib/arm64-v8a/libsurface_util_jni.so",
+    "lib/arm64-v8a/libunwindstack_binary.so"
+  ],
+  "native_library_count": 16,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": []
+}
