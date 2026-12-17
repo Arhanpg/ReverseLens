@@ -64,7 +64,7 @@ def test_blutter_uses_official_directory_based_python_cli(tmp_path, monkeypatch)
     profile = __import__("reverselens_worker.android_runtime", fromlist=["classify_android_apk"]).classify_android_apk(apk)
     commands = specialist_commands("blutter", apk, tmp_path / "raw", profile)
     assert commands == [[
-        __import__("sys").executable, str(script),
+        str(Path(__import__("sys").executable).resolve()), str(script),
         str(tmp_path / "raw/native-libs/arm64-v8a"),
         str(tmp_path / "raw/blutter"),
     ]]

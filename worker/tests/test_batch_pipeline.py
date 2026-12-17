@@ -47,6 +47,9 @@ def test_full_raw_output_is_retained_in_tar_archive(tmp_path):
     assert archive_path.is_file()
     assert result["raw_retention"] == "archive"
     assert result["raw_archive"] == "raw-output.tar.gz"
+    assert result["raw_artifact_index"] == "raw-output-index.json"
+    index = json.loads((final / "raw-output-index.json").read_text())
+    assert index["files"][0]["path"] == "raw/decoded/file"
     assert (final / "normalized-observations.json").is_file()
     with tarfile.open(archive_path, "r:gz") as archive:
         names = archive.getnames()

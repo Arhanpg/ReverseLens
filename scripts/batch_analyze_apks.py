@@ -97,11 +97,19 @@ def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine
     retained_bytes = sum(item["size_bytes"] for item in inventory)
     result_path = scratch_engine_dir / "engine-result.json"
     original = json.loads(result_path.read_text(encoding="utf-8")) if result_path.is_file() else dict(result or {})
+    raw_index = {
+        "schema_version": "1.0.0",
+        "engine_id": engine_id,
+        "files": original.get("artifacts", []),
+        "note": "Per-file SHA-256 and size inventory recorded before raw output compression.",
+    }
+    write_json(final_engine_dir / "raw-output-index.json", raw_index, compact=True)
     pruned = {key: value for key, value in original.items() if key != "artifacts"}
     pruned["raw_output_bytes"] = original.get("output_bytes", 0)
     pruned["raw_artifact_count"] = original.get("artifact_count", 0)
     pruned["raw_retention"] = raw_retention
     pruned["raw_archive"] = "raw-output.tar.gz" if raw_retention == "archive" else None
+    pruned["raw_artifact_index"] = "raw-output-index.json"
     pruned["retained_bytes"] = retained_bytes
     pruned["retained_artifact_count"] = len(inventory)
     pruned["retained_artifacts"] = inventory
