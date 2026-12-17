@@ -9,7 +9,20 @@ from urllib.parse import urlsplit, urlunsplit
 from pathlib import Path
 
 ANDROID_NS = "{http://schemas.android.com/apk/res/android}"
-MAX_OBSERVATIONS = 20000
+MAX_OBSERVATIONS = 100000
+
+
+class _ObservationRows(list):
+    """List of observations with explicit knowledge of output truncation."""
+
+    def __init__(self):
+        super().__init__()
+        self.truncated = False
+
+
+def _mark_truncated(rows: list[dict]) -> None:
+    if isinstance(rows, _ObservationRows):
+        rows.truncated = True
 
 
 def _digest(path: Path) -> str:
@@ -43,8 +56,10 @@ def _observation(engine: str, capability: str, item_type: str, title: str, value
 
 
 def _add(rows: list[dict], *args, **kwargs) -> None:
-    if len(rows) < MAX_OBSERVATIONS:
-        rows.append(_observation(*args, **kwargs))
+    if len(rows) >= MAX_OBSERVATIONS:
+        _mark_truncated(rows)
+        return
+    rows.append(_observation(*args, **kwargs))
 
 
 def _manifest_observations(engine: str, path: Path, root: Path, rows: list[dict],
@@ -104,6 +119,7 @@ def _apktool(root: Path, rows: list[dict]) -> None:
     pattern_method = re.compile(r"^\.method\s+.*?\s+([A-Za-z0-9_$<>-]+)\(([^)]*)\)", re.MULTILINE)
     for path in base.rglob("*.smali"):
         if len(rows) >= MAX_OBSERVATIONS:
+            _mark_truncated(rows)
             break
         try:
             content = path.read_text(encoding="utf-8", errors="replace")
@@ -124,6 +140,7 @@ def _jadx(root: Path, rows: list[dict]) -> None:
     method_pattern = re.compile(r"^\s*(?:public|protected|private)\s+(?:static\s+|final\s+|abstract\s+|synchronized\s+)*(?:[A-Za-z_$][\w$<>., ?\[\]]*)\s+([A-Za-z_$][\w$]*)\s*\(", re.MULTILINE)
     for path in base.rglob("*.java"):
         if len(rows) >= MAX_OBSERVATIONS:
+            _mark_truncated(rows)
             break
         try:
             content = path.read_text(encoding="utf-8", errors="replace")
@@ -162,6 +179,7 @@ def _source_strings(root: Path, rows: list[dict]) -> None:
     secret_pattern = re.compile(r"(password|passwd|secret|api[_-]?key|access[_-]?token|refresh[_-]?token|cookie)", re.IGNORECASE)
     for path in base.rglob("*.java"):
         if len(rows) >= MAX_OBSERVATIONS:
+            _mark_truncated(rows)
             break
         try:
             if path.stat().st_size > 5 * 1024 * 1024:
@@ -189,30 +207,86 @@ def _source_strings(root: Path, rows: list[dict]) -> None:
 
 
 def _apkid(root: Path, rows: list[dict]) -> None:
-    candidates = list((root / "raw/matches").rglob("*.json"))
+    """Normalize APKiD's files[].matches category arrays from retained or live raw output."""
+    summary = root / "raw/apkid-summary.json"
+    matches_root = root / "raw/matches"
+    candidates: list[Path] = []
+    if summary.is_file():
+        candidates.append(summary)
+    if matches_root.is_dir():
+        # APKiD versions have emitted JSON at paths without a .json suffix. Ignore
+        # non-JSON APK/temp files after a bounded parse attempt.
+        candidates.extend(path for path in matches_root.rglob("*") if path.is_file())
+
+    capability_by_category = {
+        "compiler": "compiler_detection",
+        "packer": "packer_detection",
+        "protector": "protector_detection",
+        "anti_debug": "anti_analysis_detection",
+        "anti_vm": "anti_analysis_detection",
+        "anti_emulator": "anti_analysis_detection",
+        "obfuscator": "obfuscation_detection",
+        "yara_issue": "tool_diagnostic",
+    }
+    seen: set[tuple[str, str, str]] = set()
+    seen_paths: set[str] = set()
+
     for path in candidates:
+        relative = path.relative_to(root).as_posix()
+        if relative in seen_paths:
+            continue
+        seen_paths.add(relative)
         try:
-            data = json.loads(path.read_text(encoding="utf-8"))
+            if path.stat().st_size > 30 * 1024 * 1024:
+                continue
+            data = json.loads(path.read_text(encoding="utf-8", errors="replace"))
         except (OSError, json.JSONDecodeError):
             continue
-        def walk(node):
-            if isinstance(node, dict):
-                for key, value in node.items():
-                    normalized = key.lower()
-                    capability = next((c for word, c in (("compiler", "compiler_detection"),
-                        ("packer", "packer_detection"), ("protector", "protector_detection")) if word in normalized), None)
-                    if capability and isinstance(value, (str, int, float)):
-                        _add(rows, "apkid", capability, "fingerprint", key.replace("_", " ").title(),
-                             str(value), path, root, "medium")
-                    else:
-                        walk(value)
-            elif isinstance(node, list):
-                for item in node:
-                    walk(item)
-        walk(data)
-    if not candidates:
-        # APKiD may emit a JSON file at the direct output path on future releases; keep raw output as evidence only.
-        return
+
+        if isinstance(data, dict) and isinstance(data.get("files"), list):
+            file_records = data["files"]
+        elif isinstance(data, list):
+            file_records = data
+        elif isinstance(data, dict) and isinstance(data.get("matches"), dict):
+            file_records = [data]
+        else:
+            continue
+
+        for file_record in file_records:
+            if not isinstance(file_record, dict):
+                continue
+            matches = file_record.get("matches")
+            if not isinstance(matches, dict):
+                continue
+            raw_filename = str(file_record.get("filename") or file_record.get("file") or "unknown")
+            source_file = Path(raw_filename.replace("\\", "/")).name or "unknown"
+
+            for raw_category, raw_signatures in matches.items():
+                category = re.sub(r"[^a-z0-9]+", "_", str(raw_category).lower()).strip("_")
+                signatures = raw_signatures if isinstance(raw_signatures, list) else [raw_signatures]
+                for signature in signatures:
+                    if signature is None or isinstance(signature, (dict, list)):
+                        continue
+                    value = str(signature).strip()
+                    if not value:
+                        continue
+                    key = (source_file, category, value)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+
+                    capability = capability_by_category.get(category, "apkid_detection")
+                    confidence = "low" if category == "yara_issue" or value.lower().startswith("unknown") else "medium"
+                    _add(
+                        rows, "apkid", capability, "fingerprint",
+                        f"APKiD {category.replace('_', ' ').title()} match",
+                        f"{category}: {value}", path, root, confidence,
+                        {
+                            "detection_category": category,
+                            "source_file": source_file,
+                            "validation_status": "tool_signature_match",
+                        },
+                    )
 
 
 def _bundletool(root: Path, rows: list[dict]) -> None:
@@ -293,7 +367,10 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
             data = _load_json(path)
             if not isinstance(data, dict) or not isinstance(data.get("functions"), list):
                 continue
-            for item in data.get("functions", [])[:MAX_OBSERVATIONS]:
+            function_items = data.get("functions", [])
+            if isinstance(function_items, list) and len(function_items) > MAX_OBSERVATIONS:
+                _mark_truncated(rows)
+            for item in function_items[:MAX_OBSERVATIONS] if isinstance(function_items, list) else []:
                 if not isinstance(item, dict) or not item.get("entry"):
                     continue
                 name, entry = str(item.get("name") or "FUN_"), str(item["entry"])
@@ -335,6 +412,8 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
             data.get("results", data.get("findings", [])) if isinstance(data, dict) else []
         )
         if isinstance(candidates, list):
+            if len(candidates) > MAX_OBSERVATIONS:
+                _mark_truncated(rows)
             for item in candidates[:MAX_OBSERVATIONS]:
                 value = _redact(item if isinstance(item, str) else json.dumps(item, sort_keys=True))
                 _add(rows, engine, "uri_extraction", "apk_candidate",
@@ -352,6 +431,8 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
         path = root / "raw/exodus/report.json"
         data = _load_json(path)
         trackers = data.get("trackers", []) if isinstance(data, dict) else []
+        if isinstance(trackers, list) and len(trackers) > MAX_OBSERVATIONS:
+            _mark_truncated(rows)
         for tracker in trackers[:MAX_OBSERVATIONS] if isinstance(trackers, list) else []:
             if isinstance(tracker, dict) and tracker.get("name"):
                 _add(rows, engine, "tracker_signature_matching", "tracker",
@@ -376,8 +457,8 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
                  path, root, "medium",
                  {"validation_status": "tool_report_requires_analyst_review"})
 
-def normalize_engine(engine_id: str, output_root: Path) -> list[dict]:
-    rows: list[dict] = []
+def normalize_engine_with_metadata(engine_id: str, output_root: Path) -> tuple[list[dict], dict]:
+    rows = _ObservationRows()
     if engine_id == "androguard":
         _androguard(output_root, rows)
     elif engine_id == "apktool":
@@ -392,4 +473,19 @@ def normalize_engine(engine_id: str, output_root: Path) -> list[dict]:
     elif engine_id in {"apkeditor", "hermes-dec", "blutter", "ghidra",
                        "apkleaks", "exodus-standalone", "mobsf"}:
         _specialist(engine_id, output_root, rows)
-    return rows
+
+    metadata = {
+        "limit": MAX_OBSERVATIONS,
+        "emitted": len(rows),
+        "truncated": rows.truncated,
+        "omitted_count": None if rows.truncated else 0,
+        "omitted_count_exact": not rows.truncated,
+        "truncation_reason": "max_observations_reached" if rows.truncated else None,
+    }
+    return list(rows), metadata
+
+
+def normalize_engine(engine_id: str, output_root: Path) -> list[dict]:
+    """Backward-compatible observations-only interface."""
+    observations, _ = normalize_engine_with_metadata(engine_id, output_root)
+    return observations

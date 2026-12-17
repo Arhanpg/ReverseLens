@@ -37,6 +37,7 @@ def main() -> int:
     try:
         metrics_path = Path(args[args.index("--metrics") + 1])
         timeout = int(args[args.index("--timeout") + 1])
+        cpu_seconds = int(args[args.index("--cpu-seconds") + 1]) if "--cpu-seconds" in args else timeout
         command = args[args.index("--") + 1:]
     except (ValueError, IndexError):
         print("resource_wrapper: invalid arguments", file=sys.stderr)
@@ -48,7 +49,10 @@ def main() -> int:
         print("resource_wrapper: POSIX resource limits are required", file=sys.stderr)
         return 2
     if not 1 <= timeout <= 3600:
-        print("resource_wrapper: timeout must be between 1 and 3600 seconds", file=sys.stderr)
+        print("resource_wrapper: wall timeout must be between 1 and 3600 seconds", file=sys.stderr)
+        return 2
+    if not 1 <= cpu_seconds <= 3600:
+        print("resource_wrapper: CPU limit must be between 1 and 3600 seconds", file=sys.stderr)
         return 2
 
     max_output = int(os.getenv("REVERSE_LENS_MAX_CAPTURE_BYTES", str(DEFAULT_CAPTURE_BYTES)))
@@ -70,7 +74,7 @@ def main() -> int:
             stdout=stdout_file,
             stderr=stderr_file,
             start_new_session=True,
-            preexec_fn=lambda: _set_child_limits(timeout, max_file_bytes, max_open_files, max_processes),
+            preexec_fn=lambda: _set_child_limits(cpu_seconds, max_file_bytes, max_open_files, max_processes),
         )
         try:
             process.wait(timeout=timeout)
@@ -92,6 +96,23 @@ def main() -> int:
         stderr, stderr_truncated = _read_bounded(stderr_file, max_output)
 
     usage = resource.getrusage(resource.RUSAGE_CHILDREN)
+    child_exit_code = 124 if timed_out else (process.returncode or 0)
+    termination_signal = -process.returncode if process.returncode is not None and process.returncode < 0 else None
+    if timed_out:
+        termination_reason = "wall_timeout"
+    elif termination_signal == getattr(signal, "SIGXCPU", 24):
+        termination_reason = "cpu_limit_exceeded"
+    elif termination_signal is not None:
+        termination_reason = "signal_terminated"
+    elif child_exit_code != 0:
+        termination_reason = "nonzero_exit"
+    else:
+        termination_reason = "completed"
+    try:
+        termination_signal_name = signal.Signals(termination_signal).name if termination_signal else None
+    except ValueError:
+        termination_signal_name = f"SIG{termination_signal}" if termination_signal else None
+
     metrics = {
         "cpu_time_ms": max(0, int((usage.ru_utime + usage.ru_stime) * 1000)),
         "peak_rss_bytes": max(0, int(usage.ru_maxrss * 1024)),
@@ -103,9 +124,13 @@ def main() -> int:
         "stderr_truncated": stderr_truncated,
         "stdout_bytes_captured": len(stdout.encode("utf-8")),
         "stderr_bytes_captured": len(stderr.encode("utf-8")),
-        "exit_code": 124 if timed_out else (process.returncode or 0),
+        "exit_code": child_exit_code,
+        "termination_reason": termination_reason,
+        "termination_signal": termination_signal,
+        "termination_signal_name": termination_signal_name,
         "limits": {
-            "cpu_seconds": timeout,
+            "cpu_seconds": cpu_seconds,
+            "wall_timeout_seconds": timeout,
             "file_bytes": max_file_bytes,
             "open_files": max_open_files,
             "processes": max_processes,
