@@ -79,6 +79,12 @@ All observations remain in the overall evidence inventory even when their capabi
 
 This is an evidence-oriented baseline normalizer, not a full semantic parser. It does not claim line-level source reconstruction, complete method coverage, call-graph equivalence or server-side source recovery.
 
+## Normalization completeness and resource controls
+
+- Each engine normalizer emits at most 100,000 observations per execution. The engine result includes a normalization object with the configured limit, emitted count and an explicit truncated flag. When truncation occurs, the omitted count is reported as unknown rather than being misrepresented as zero. Batch CSV reports include a per-engine truncation column.
+- JADX defaults to two processing threads to reduce memory pressure on constrained worker hosts. Its default CPU budget is 1,800 CPU seconds and wall-clock timeout is 2,400 seconds. These can be tuned with REVERSE_LENS_JADX_THREADS, REVERSE_LENS_JADX_CPU_SECONDS and REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS.
+- A nonzero decompiler exit is recorded as partial when usable source output or normalized observations were retained. The result preserves both the wrapper exit code and the underlying child-process termination cause, including SIGXCPU CPU-limit termination.
+
 ## License and safety
 
 Only benchmark targets the user owns or is explicitly authorized to assess. Keep proprietary source, APKs, user data and secrets out of public fixtures. Dataset license and redistribution state are recorded as metadata but are not legal advice. APKiD retains its upstream dual-license terms; review those before distributing a worker image.

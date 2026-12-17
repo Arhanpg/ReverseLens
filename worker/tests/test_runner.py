@@ -91,3 +91,53 @@ def test_resource_wrapper_kills_descendants_when_parent_exits(tmp_path):
     assert result.returncode == 0
     time.sleep(1.5)
     assert not marker.exists()
+
+
+
+def test_resource_wrapper_preserves_signal_termination_reason(tmp_path):
+    import json
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    wrapper = Path(__file__).parents[1] / "reverselens_worker" / "resource_wrapper.py"
+    metrics = tmp_path / "signal-metrics.json"
+    result = subprocess.run(
+        [sys.executable, str(wrapper), "--metrics", str(metrics), "--timeout", "5",
+         "--cpu-seconds", "4", "--", sys.executable, "-c",
+         "import os, signal; os.kill(os.getpid(), signal.SIGXCPU)"],
+        text=True, capture_output=True, check=False,
+    )
+    recorded = json.loads(metrics.read_text())
+    assert result.returncode == 232
+    assert recorded["exit_code"] == -24
+    assert recorded["termination_reason"] == "cpu_limit_exceeded"
+    assert recorded["termination_signal"] == 24
+    assert recorded["termination_signal_name"] == "SIGXCPU"
+    assert recorded["limits"]["cpu_seconds"] == 4
+    assert recorded["limits"]["wall_timeout_seconds"] == 5
+
+
+def test_jadx_signal_is_classified_as_resource_limited_partial_output():
+    import signal
+    from reverselens_worker.engine_runner import _status_from_termination, _termination_details
+
+    details = _termination_details(232, {
+        "exit_code": -signal.SIGXCPU,
+        "cpu_time_ms": 900000,
+        "limits": {"cpu_seconds": 900, "wall_timeout_seconds": 1200},
+    })
+    assert details["kind"] == "cpu_limit_exceeded"
+    assert details["signal_name"] == "SIGXCPU"
+    assert details["cpu_limit_seconds"] == 900
+    assert _status_from_termination(details, has_output=True) == "partial"
+    assert _status_from_termination(details, has_output=False) == "failed"
+
+
+def test_wall_timeout_remains_distinct_when_no_partial_output():
+    from reverselens_worker.engine_runner import _status_from_termination, _termination_details
+
+    details = _termination_details(124, {"timed_out": True, "exit_code": 124})
+    assert details["kind"] == "wall_timeout"
+    assert _status_from_termination(details, has_output=False) == "timed_out"
+    assert _status_from_termination(details, has_output=True) == "partial"

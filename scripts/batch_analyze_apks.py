@@ -91,17 +91,28 @@ def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine
         copy_if_file(raw_src / "analysis" / "androguard-summary.json",
                      raw_dst / "analysis" / "androguard-summary.json")
     elif engine_id == "apkid":
+        # APKiD writes its JSON report to a path that can inherit the input APK
+        # filename. Retain only the structured report, never the scratch input
+        # artifact copied into raw/matches by the tool.
         matches_src = raw_src / "matches"
         if matches_src.is_dir():
-            shutil.copytree(matches_src, raw_dst / "matches", dirs_exist_ok=True)
-            for candidate in matches_src.rglob("*"):
-                if candidate.is_file():
-                    try:
-                        parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
-                        write_json(raw_dst / "apkid-summary.json", parsed)
-                        break
-                    except (OSError, json.JSONDecodeError):
-                        pass
+            for candidate in sorted(matches_src.rglob("*")):
+                if not candidate.is_file() or candidate.stat().st_size > 30 * 1024 * 1024:
+                    continue
+                try:
+                    parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+                if isinstance(parsed, dict) and isinstance(parsed.get("files"), list):
+                    for file_record in parsed["files"]:
+                        if isinstance(file_record, dict):
+                            raw_name = str(file_record.get("filename") or "")
+                            file_record["filename"] = Path(raw_name.replace("\\\\", "/")).name
+                    write_json(raw_dst / "apkid-summary.json", parsed)
+                    break
+        retained_raw_notes.append(
+            "Pruned APKiD raw/matches scratch file after retaining the structured JSON detection summary."
+        )
     elif engine_id == "apkleaks":
         src = raw_src / "apkleaks" / "results.json"
         if src.is_file() and not copy_if_file(src, raw_dst / "apkleaks" / "results.json", max_bytes=MAX_RETAINED_HERMES_BYTES):
@@ -222,8 +233,18 @@ def analyze_single_apk(
     if manifest_path.is_file() and not force:
         try:
             existing = json.loads(manifest_path.read_text(encoding="utf-8"))
-            if existing.get("completed") is True:
-                print(f"[SKIP] {apk_path.name} -> {apk_slug} already completed.")
+            existing_engines = existing.get("engines", {})
+            current_results = (
+                existing.get("completed") is True
+                and existing.get("adapter_version") == ADAPTER_VERSION
+                and all(
+                    existing_engines.get(engine_id, {}).get("adapter_version") == ADAPTER_VERSION
+                    and existing_engines.get(engine_id, {}).get("status") in {"succeeded", "incompatible"}
+                    for engine_id in engines
+                )
+            )
+            if current_results:
+                print(f"[SKIP] {apk_path.name} -> {apk_slug} already completed with adapter {ADAPTER_VERSION}.")
                 if delete_apk and apk_path.is_file():
                     apk_path.unlink()
                     print(f"[DEL]  Deleted already-completed APK: {apk_path.name}")
@@ -262,13 +283,19 @@ def analyze_single_apk(
                 existing_res = json.loads(existing_res_path.read_text(encoding="utf-8"))
                 if (
                     existing_res.get("input_sha256") == apk_sha256
+                    and existing_res.get("adapter_version") == ADAPTER_VERSION
+                    and existing_res.get("engine_version") == TOOL_VERSIONS.get(engine_id, "unknown")
                     and existing_res.get("status") in {"succeeded", "incompatible"}
                 ):
                     engine_summaries[engine_id] = {
                         "status": existing_res.get("status"),
+                        "adapter_version": existing_res.get("adapter_version"),
+                        "engine_version": existing_res.get("engine_version"),
                         "exit_code": existing_res.get("exit_code"),
                         "duration_ms": existing_res.get("duration_ms", 0),
                         "observation_count": existing_res.get("observation_count", 0),
+                        "normalization": existing_res.get("normalization", {}),
+                        "termination": existing_res.get("termination"),
                         "raw_output_bytes": existing_res.get("raw_output_bytes", 0),
                         "raw_artifact_count": existing_res.get("raw_artifact_count", 0),
                         "retained_bytes": existing_res.get("retained_bytes", 0),
@@ -324,9 +351,13 @@ def analyze_single_apk(
 
         engine_summaries[engine_id] = {
             "status": pruned.get("status"),
+            "adapter_version": pruned.get("adapter_version"),
+            "engine_version": pruned.get("engine_version"),
             "exit_code": pruned.get("exit_code"),
             "duration_ms": pruned.get("duration_ms", elapsed_ms),
             "observation_count": pruned.get("observation_count", 0),
+            "normalization": pruned.get("normalization", {}),
+            "termination": pruned.get("termination"),
             "raw_output_bytes": pruned.get("raw_output_bytes", 0),
             "raw_artifact_count": pruned.get("raw_artifact_count", 0),
             "retained_bytes": pruned.get("retained_bytes", 0),
@@ -348,6 +379,7 @@ def analyze_single_apk(
     total_retained = sum(v.get("retained_bytes", 0) for v in engine_summaries.values())
     manifest = {
         "schema_version": "1.0.0",
+        "adapter_version": ADAPTER_VERSION,
         "completed": True,
         "run_id": run_id,
         "apk_name": apk_path.name,
@@ -401,6 +433,7 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
             "total_retained_bytes", "total_duration_ms",
             *[f"{eid}_status" for eid in engine_cols],
             *[f"{eid}_obs" for eid in INTEGRATED_ENGINES],
+            *[f"{eid}_truncated" for eid in INTEGRATED_ENGINES],
         ])
         for m in manifests:
             rp = m.get("runtime_profile", {})
@@ -416,6 +449,7 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
                 m.get("total_duration_ms", 0),
                 *[eng.get(eid, {}).get("status", "missing") for eid in engine_cols],
                 *[eng.get(eid, {}).get("observation_count", 0) for eid in INTEGRATED_ENGINES],
+                *[eng.get(eid, {}).get("normalization", {}).get("truncated", False) for eid in INTEGRATED_ENGINES],
             ])
 
     lines = [

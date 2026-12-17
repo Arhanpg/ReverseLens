@@ -67,3 +67,80 @@ def test_bundletool_normalizer_emits_split_inventory_and_manifest(tmp_path):
     keys = {row["canonical_key"] for row in rows}
     assert "permission:android.permission.internet" in keys
     assert "apk_split:base-master.apk" in keys
+
+
+
+def test_apkid_normalizer_reads_files_matches_arrays(tmp_path):
+    summary = tmp_path / "raw/apkid-summary.json"
+    summary.parent.mkdir(parents=True)
+    summary.write_text(json.dumps({
+        "apkid_version": "3.2.0",
+        "files": [{
+            "filename": "/tmp/input/demo.apk!classes.dex",
+            "matches": {
+                "packer": ["DexGuard"],
+                "compiler": ["r8"],
+                "anti_vm": ["Build.FINGERPRINT check", "Build.MODEL check"],
+                "anti_debug": ["Debug.isDebuggerConnected() check"],
+                "protector": ["Play Integrity API"],
+                "obfuscator": ["unreadable method names"],
+                "yara_issue": ["yara issue - dex file recognized"],
+            },
+        }],
+    }))
+    rows = normalize_engine("apkid", tmp_path)
+    values = {row["observed_value"] for row in rows}
+    categories = {row["attributes"]["detection_category"] for row in rows}
+
+    assert "packer: DexGuard" in values
+    assert "compiler: r8" in values
+    assert "anti_vm: Build.FINGERPRINT check" in values
+    assert "anti_debug: Debug.isDebuggerConnected() check" in values
+    assert "protector: Play Integrity API" in values
+    assert "obfuscator: unreadable method names" in values
+    assert "yara_issue: yara issue - dex file recognized" in values
+    assert categories == {"packer", "compiler", "anti_vm", "anti_debug", "protector", "obfuscator", "yara_issue"}
+    assert all(row["evidence_path"] == "raw/apkid-summary.json" for row in rows)
+    assert all(len(row["evidence_sha256"]) == 64 for row in rows)
+
+
+def test_apkid_normalizer_reads_live_matches_without_json_suffix(tmp_path):
+    import reverselens_worker.normalizer as normalizer
+
+    raw_match = tmp_path / "raw/matches/tmp/input/demo.apk"
+    raw_match.parent.mkdir(parents=True)
+    raw_match.write_text(json.dumps({
+        "apkid_version": "3.2.0",
+        "files": [{
+            "filename": "/tmp/input/demo.apk!classes.dex",
+            "matches": {"compiler": ["r8"], "packer": ["DexGuard"]},
+        }],
+    }))
+    rows = normalizer.normalize_engine("apkid", tmp_path)
+    assert {row["observed_value"] for row in rows} == {"compiler: r8", "packer: DexGuard"}
+    assert all(row["evidence_path"] == "raw/matches/tmp/input/demo.apk" for row in rows)
+
+
+def test_normalizer_reports_truncation_and_preserves_legacy_interface(tmp_path, monkeypatch):
+    import reverselens_worker.normalizer as normalizer
+
+    summary = tmp_path / "raw/apkid-summary.json"
+    summary.parent.mkdir(parents=True)
+    summary.write_text(json.dumps({
+        "files": [{
+            "filename": "demo.apk!classes.dex",
+            "matches": {"compiler": ["r8", "d8"], "packer": ["DexGuard"]},
+        }]
+    }))
+    monkeypatch.setattr(normalizer, "MAX_OBSERVATIONS", 2)
+
+    rows, metadata = normalizer.normalize_engine_with_metadata("apkid", tmp_path)
+    assert len(rows) == 2
+    assert metadata["limit"] == 2
+    assert metadata["emitted"] == 2
+    assert metadata["truncated"] is True
+    assert metadata["omitted_count"] is None
+    assert metadata["omitted_count_exact"] is False
+
+    legacy_rows = normalizer.normalize_engine("apkid", tmp_path)
+    assert isinstance(legacy_rows, list)

@@ -10,20 +10,24 @@ import time
 from pathlib import Path
 
 from .security import extract_apks_safely, inventory_files, safe_workspace_path, sha256_file
-from .normalizer import normalize_engine
+from .normalizer import normalize_engine_with_metadata
 from .android_runtime import classify_android_apk, compatibility
 from .specialist_adapters import specialist_commands
 
-ADAPTER_VERSION = "0.2.0"
+ADAPTER_VERSION = "0.3.0"
 TOOL_VERSIONS = {"jadx": "1.5.7", "apktool": "3.0.3", "androguard": "4.1.4", "apkid": "3.2.0", "bundletool": "1.18.3", "apkeditor": "1.4.9", "apkleaks": "2.6.3", "hermes-dec": "0.1.8", "ghidra": "12.2", "blutter": "pre-provisioned", "mobsf": "self-hosted", "exodus-standalone": "pre-provisioned"}
 
 
 def run_command(command: list[str], timeout: int, metrics_path: Path,
-                extra_env: dict[str, str] | None = None) -> tuple[int, str, str, int, dict]:
+                extra_env: dict[str, str] | None = None,
+                cpu_seconds: int | None = None) -> tuple[int, str, str, int, dict]:
     started = time.monotonic()
     wrapper_path = Path(__file__).with_name("resource_wrapper.py")
     wrapper = [sys.executable, str(wrapper_path),
-               "--metrics", str(metrics_path), "--timeout", str(timeout), "--", *command]
+               "--metrics", str(metrics_path), "--timeout", str(timeout)]
+    if cpu_seconds is not None:
+        wrapper.extend(["--cpu-seconds", str(cpu_seconds)])
+    wrapper.extend(["--", *command])
     process = subprocess.Popen(wrapper, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                text=True, errors="replace", start_new_session=True,
                                env={"PATH": os.environ.get("PATH", "/opt/venv/bin:/usr/local/bin:/usr/bin:/bin"),
@@ -47,6 +51,73 @@ def run_command(command: list[str], timeout: int, metrics_path: Path,
     except (OSError, json.JSONDecodeError):
         metrics = {}
     return code, stdout or "", stderr or "", elapsed, metrics
+
+
+def _validated_env_int(name: str, default: int, minimum: int, maximum: int) -> int:
+    raw = os.environ.get(name)
+    try:
+        value = int(raw) if raw is not None else default
+    except ValueError as exc:
+        raise ValueError(f"{name} must be an integer") from exc
+    if not minimum <= value <= maximum:
+        raise ValueError(f"{name} must be between {minimum} and {maximum}")
+    return value
+
+
+def _termination_details(wrapper_exit_code: int, metrics: dict) -> dict:
+    """Preserve the child termination cause hidden by the wrapper's 8-bit exit status."""
+    child_exit_code = metrics.get("exit_code")
+    timed_out = bool(metrics.get("timed_out")) or wrapper_exit_code == 124 or child_exit_code == 124
+    termination_signal = -child_exit_code if isinstance(child_exit_code, int) and child_exit_code < 0 else metrics.get("termination_signal")
+    if timed_out:
+        kind = "wall_timeout"
+    elif termination_signal == getattr(signal, "SIGXCPU", 24) or metrics.get("termination_reason") == "cpu_limit_exceeded":
+        kind = "cpu_limit_exceeded"
+    elif termination_signal is not None:
+        kind = "signal_terminated"
+    else:
+        kind = "tool_error"
+
+    try:
+        signal_name = signal.Signals(termination_signal).name if termination_signal else None
+    except ValueError:
+        signal_name = f"SIG{termination_signal}" if termination_signal else None
+
+    limits = metrics.get("limits") if isinstance(metrics.get("limits"), dict) else {}
+    return {
+        "kind": kind,
+        "wrapper_exit_code": wrapper_exit_code,
+        "process_exit_code": child_exit_code,
+        "signal_number": termination_signal,
+        "signal_name": signal_name or metrics.get("termination_signal_name"),
+        "cpu_limit_seconds": limits.get("cpu_seconds"),
+        "wall_timeout_seconds": limits.get("wall_timeout_seconds"),
+        "cpu_time_ms": metrics.get("cpu_time_ms"),
+    }
+
+
+def _has_meaningful_output(engine_id: str, raw_dir: Path, observations: list[dict]) -> bool:
+    if observations:
+        return True
+    if engine_id == "jadx":
+        source_dir = raw_dir / "decompiled"
+        return source_dir.is_dir() and any(
+            path.is_file() and path.stat().st_size > 0
+            for path in source_dir.rglob("*.java")
+        )
+    return any(
+        path.is_file() and path.stat().st_size > 0
+        and path.name != "android-runtime-profile.json"
+        for path in raw_dir.rglob("*")
+    )
+
+
+def _status_from_termination(termination: dict, has_output: bool) -> str:
+    if has_output:
+        return "partial"
+    if termination.get("kind") == "wall_timeout":
+        return "timed_out"
+    return "failed"
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -106,6 +177,8 @@ def execute(job: dict, workspace_root: Path) -> dict:
     tool_version = TOOL_VERSIONS.get(engine_id, "unknown")
     effective_input = input_path
     commands: list[list[str]] = []
+    termination_details = None
+    execution_configuration: dict = {}
 
     try:
         if fmt == "apks" and engine_id == "bundletool":
@@ -145,7 +218,11 @@ def execute(job: dict, workspace_root: Path) -> dict:
                 else:
                     commands = specialist_commands(engine_id, effective_input, raw_dir, profile)
             elif engine_id == "jadx":
-                commands = [["jadx", "-d", str(raw_dir / "decompiled"), str(effective_input)]]
+                jadx_threads = _validated_env_int("REVERSE_LENS_JADX_THREADS", 2, 1, 16)
+                commands = [[
+                    "jadx", "--threads-count", str(jadx_threads),
+                    "-d", str(raw_dir / "decompiled"), str(effective_input)
+                ]]
             elif engine_id == "apktool":
                 commands = [["apktool", "d", "-f", "-o", str(raw_dir / "decoded"), str(effective_input)]]
             elif engine_id == "androguard":
@@ -171,8 +248,26 @@ def execute(job: dict, workspace_root: Path) -> dict:
                     for key in ("MOBSF_URL", "MOBSF_API_KEY", "MOBSF_ALLOWED_HOSTS")
                     if key in os.environ
                 }
+            if engine_id == "jadx":
+                jadx_threads = _validated_env_int("REVERSE_LENS_JADX_THREADS", 2, 1, 16)
+                jadx_cpu_seconds = _validated_env_int("REVERSE_LENS_JADX_CPU_SECONDS", 1800, 1, 3600)
+                jadx_wall_seconds = _validated_env_int("REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS", 2400, 1, 3600)
+                if jadx_cpu_seconds > jadx_wall_seconds:
+                    raise ValueError("REVERSE_LENS_JADX_CPU_SECONDS cannot exceed REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS")
+                execution_configuration = {
+                    "threads_count": jadx_threads,
+                    "cpu_limit_seconds": jadx_cpu_seconds,
+                    "wall_timeout_seconds": jadx_wall_seconds,
+                }
+                command_timeout = jadx_wall_seconds
+                command_cpu_limit = jadx_cpu_seconds
+            else:
+                command_timeout = 900
+                command_cpu_limit = 900
+
             code, stdout, stderr, elapsed, command_metrics = run_command(
-                command, 900, metrics_path, extra_env=command_env
+                command, command_timeout, metrics_path,
+                extra_env=command_env, cpu_seconds=command_cpu_limit
             )
             duration_ms += elapsed
             cpu_time_ms += int(command_metrics.get("cpu_time_ms", 0) or 0)
@@ -183,14 +278,29 @@ def execute(job: dict, workspace_root: Path) -> dict:
                 (raw_dir / "manifest.xml").write_text(stdout, encoding="utf-8")
             if code != 0:
                 exit_code = code
-                status = "timed_out" if code == 124 else ("partial" if index > 1 and any(raw_dir.iterdir()) else "failed")
-                warnings.append(f"Command {index} exited with code {code}")
+                termination_details = _termination_details(code, command_metrics)
+                status = "timed_out" if termination_details["kind"] == "wall_timeout" else "failed"
+                warnings.append(
+                    f"Command {index} exited with code {code} "
+                    f"({termination_details['kind']})"
+                )
                 break
     except Exception as exc:
         status, exit_code = "failed", 1
         warnings.append(f"{type(exc).__name__}: {exc}")
 
-    observations = normalize_engine(engine_id, output_dir)
+    observations, normalization_metadata = normalize_engine_with_metadata(engine_id, output_dir)
+    if normalization_metadata.get("truncated"):
+        warnings.append(
+            "Normalization reached its observation limit; output is explicitly marked truncated."
+        )
+    if termination_details is not None:
+        has_partial_output = _has_meaningful_output(engine_id, raw_dir, observations)
+        status = _status_from_termination(termination_details, has_partial_output)
+        if status == "partial":
+            warnings.append(
+                f"Command terminated before clean completion; retained {len(observations)} normalized observations and partial raw evidence."
+            )
     for observation in observations:
         observation["schema_version"] = "1.0.0"
         observation["execution_id"] = str(job.get("executionId"))
@@ -221,6 +331,9 @@ def execute(job: dict, workspace_root: Path) -> dict:
         "host_profile": machine_profile,
         "output_bytes": output_bytes, "output_file_count": artifact_count,
         "artifact_count": artifact_count, "observation_count": len(observations),
+        "normalization": normalization_metadata,
+        "termination": termination_details,
+        "configuration": execution_configuration,
         "warnings": warnings, "artifacts": artifacts, "completed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     }
     write_json(output_dir / "engine-result.json", result)

@@ -48,8 +48,7 @@ Run the smoke script from the browser-worker network namespace. The API delibera
 ```bash
 docker compose --profile web-capture up -d --build api web-capture-worker egress-proxy web-corpus-fixture
 docker compose exec -T web-capture-worker python -c "import urllib.request; urllib.request.urlopen('http://api:8080/actuator/health', timeout=2)"
-docker compose cp scripts/phase9_e2e_smoke.py web-capture-worker:/tmp/phase9_e2e_smoke.py
-docker compose exec -T web-capture-worker python /tmp/phase9_e2e_smoke.py --api http://api:8080/api/v1 --timeout 60
+docker compose exec -T web-capture-worker python - --api http://api:8080/api/v1 --timeout 60 < scripts/phase9_e2e_smoke.py
 docker compose --profile web-capture down --volumes --remove-orphans
 ```
 
