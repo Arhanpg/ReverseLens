@@ -1,0 +1,1231 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 26157 (0%)
+INFO  - progress: 1604 of 26157 (6%)
+INFO  - progress: 3193 of 26157 (12%)
+INFO  - progress: 4274 of 26157 (16%)
+INFO  - progress: 4284 of 26157 (16%)
+INFO  - progress: 4315 of 26157 (16%)
+INFO  - progress: 4362 of 26157 (16%)
+INFO  - progress: 4405 of 26157 (16%)
+INFO  - progress: 4630 of 26157 (17%)
+INFO  - progress: 5126 of 26157 (19%)
+INFO  - progress: 5441 of 26157 (20%)
+INFO  - progress: 5625 of 26157 (21%)
+INFO  - progress: 5737 of 26157 (21%)
+INFO  - progress: 5991 of 26157 (22%)
+INFO  - progress: 6400 of 26157 (24%)
+INFO  - progress: 6659 of 26157 (25%)
+INFO  - progress: 6970 of 26157 (26%)
+INFO  - progress: 7120 of 26157 (27%)
+INFO  - progress: 7293 of 26157 (27%)
+INFO  - progress: 7540 of 26157 (28%)
+INFO  - progress: 7748 of 26157 (29%)
+INFO  - progress: 7937 of 26157 (30%)
+INFO  - progress: 8238 of 26157 (31%)
+INFO  - progress: 8581 of 26157 (32%)
+INFO  - progress: 8963 of 26157 (34%)
+INFO  - progress: 9269 of 26157 (35%)
+INFO  - progress: 9437 of 26157 (36%)
+INFO  - progress: 9709 of 26157 (37%)
+INFO  - progress: 9982 of 26157 (38%)
+INFO  - progress: 10301 of 26157 (39%)
+INFO  - progress: 10408 of 26157 (39%)
+INFO  - progress: 10537 of 26157 (40%)
+INFO  - progress: 10906 of 26157 (41%)
+INFO  - progress: 11057 of 26157 (42%)
+INFO  - progress: 11269 of 26157 (43%)
+INFO  - progress: 11470 of 26157 (43%)
+INFO  - progress: 11741 of 26157 (44%)
+INFO  - progress: 11923 of 26157 (45%)
+INFO  - progress: 12189 of 26157 (46%)
+INFO  - progress: 12404 of 26157 (47%)
+INFO  - progress: 12684 of 26157 (48%)
+INFO  - progress: 12802 of 26157 (48%)
+INFO  - progress: 13005 of 26157 (49%)
+INFO  - progress: 13144 of 26157 (50%)
+INFO  - progress: 13288 of 26157 (50%)
+INFO  - progress: 13682 of 26157 (52%)
+INFO  - progress: 13935 of 26157 (53%)
+INFO  - progress: 14180 of 26157 (54%)
+INFO  - progress: 14368 of 26157 (54%)
+INFO  - progress: 14497 of 26157 (55%)
+INFO  - progress: 14675 of 26157 (56%)
+INFO  - progress: 14935 of 26157 (57%)
+INFO  - progress: 15181 of 26157 (58%)
+INFO  - progress: 15330 of 26157 (58%)
+INFO  - progress: 15653 of 26157 (59%)
+INFO  - progress: 15944 of 26157 (60%)
+INFO  - progress: 16062 of 26157 (61%)
+INFO  - progress: 16409 of 26157 (62%)
+INFO  - progress: 16708 of 26157 (63%)
+INFO  - progress: 16879 of 26157 (64%)
+INFO  - progress: 16988 of 26157 (64%)
+INFO  - progress: 17283 of 26157 (66%)
+INFO  - progress: 17580 of 26157 (67%)
+INFO  - progress: 17719 of 26157 (67%)
+INFO  - progress: 17890 of 26157 (68%)
+INFO  - progress: 18185 of 26157 (69%)
+INFO  - progress: 18395 of 26157 (70%)
+INFO  - progress: 18556 of 26157 (70%)
+INFO  - progress: 18722 of 26157 (71%)
+INFO  - progress: 18931 of 26157 (72%)
+INFO  - progress: 19090 of 26157 (72%)
+INFO  - progress: 19343 of 26157 (73%)
+INFO  - progress: 19492 of 26157 (74%)
+INFO  - progress: 19658 of 26157 (75%)
+INFO  - progress: 20010 of 26157 (76%)
+INFO  - progress: 20201 of 26157 (77%)
+INFO  - progress: 20335 of 26157 (77%)
+INFO  - progress: 20458 of 26157 (78%)
+INFO  - progress: 20595 of 26157 (78%)
+INFO  - progress: 20688 of 26157 (79%)
+INFO  - progress: 20697 of 26157 (79%)
+INFO  - progress: 20699 of 26157 (79%)
+INFO  - progress: 20745 of 26157 (79%)
+INFO  - progress: 20749 of 26157 (79%)
+INFO  - progress: 20769 of 26157 (79%)
+INFO  - progress: 21044 of 26157 (80%)
+INFO  - progress: 21224 of 26157 (81%)
+INFO  - progress: 21544 of 26157 (82%)
+INFO  - progress: 21754 of 26157 (83%)
+INFO  - progress: 21937 of 26157 (83%)
+INFO  - progress: 22250 of 26157 (85%)
+INFO  - progress: 22433 of 26157 (85%)
+INFO  - progress: 22523 of 26157 (86%)
+INFO  - progress: 22795 of 26157 (87%)
+INFO  - progress: 22950 of 26157 (87%)
+INFO  - progress: 23055 of 26157 (88%)
+INFO  - progress: 23213 of 26157 (88%)
+INFO  - progress: 23287 of 26157 (89%)
+INFO  - progress: 23520 of 26157 (89%)
+INFO  - progress: 23656 of 26157 (90%)
+INFO  - progress: 23833 of 26157 (91%)
+INFO  - progress: 23963 of 26157 (91%)
+INFO  - progress: 24033 of 26157 (91%)
+INFO  - progress: 24148 of 26157 (92%)
+INFO  - progress: 24195 of 26157 (92%)
+INFO  - progress: 24215 of 26157 (92%)
+INFO  - progress: 24221 of 26157 (92%)
+INFO  - progress: 24237 of 26157 (92%)
+INFO  - progress: 24237 of 26157 (92%)
+INFO  - progress: 24237 of 26157 (92%)
+INFO  - progress: 24315 of 26157 (92%)
+INFO  - progress: 24371 of 26157 (93%)
+INFO  - progress: 24432 of 26157 (93%)
+INFO  - progress: 24470 of 26157 (93%)
+INFO  - progress: 24491 of 26157 (93%)
+INFO  - progress: 24502 of 26157 (93%)
+INFO  - progress: 24502 of 26157 (93%)
+INFO  - progress: 24610 of 26157 (94%)
+INFO  - progress: 24678 of 26157 (94%)
+INFO  - progress: 24777 of 26157 (94%)
+INFO  - progress: 24833 of 26157 (94%)
+INFO  - progress: 24884 of 26157 (95%)
+INFO  - progress: 24940 of 26157 (95%)
+INFO  - progress: 25003 of 26157 (95%)
+INFO  - progress: 25027 of 26157 (95%)
+INFO  - progress: 25043 of 26157 (95%)
+INFO  - progress: 25072 of 26157 (95%)
+INFO  - progress: 25113 of 26157 (96%)
+INFO  - progress: 25162 of 26157 (96%)
+INFO  - progress: 25204 of 26157 (96%)
+INFO  - progress: 25265 of 26157 (96%)
+INFO  - progress: 25283 of 26157 (96%)
+INFO  - progress: 25290 of 26157 (96%)
+INFO  - progress: 25298 of 26157 (96%)
+INFO  - progress: 25330 of 26157 (96%)
+INFO  - progress: 25399 of 26157 (97%)
+INFO  - progress: 25459 of 26157 (97%)
+INFO  - progress: 25541 of 26157 (97%)
+INFO  - progress: 25568 of 26157 (97%)
+INFO  - progress: 25627 of 26157 (97%)
+INFO  - progress: 25659 of 26157 (98%)
+INFO  - progress: 25674 of 26157 (98%)
+INFO  - progress: 25695 of 26157 (98%)
+INFO  - progress: 25766 of 26157 (98%)
+INFO  - progress: 25796 of 26157 (98%)
+INFO  - progress: 25824 of 26157 (98%)
+INFO  - progress: 25851 of 26157 (98%)
+INFO  - progress: 25851 of 26157 (98%)
+INFO  - progress: 25851 of 26157 (98%)
+INFO  - progress: 25914 of 26157 (99%)
+INFO  - progress: 25962 of 26157 (99%)
+INFO  - progress: 25983 of 26157 (99%)
+INFO  - progress: 26015 of 26157 (99%)
+INFO  - progress: 26017 of 26157 (99%)
+INFO  - progress: 26017 of 26157 (99%)
+INFO  - progress: 26048 of 26157 (99%)
+INFO  - progress: 26124 of 26157 (99%)
+INFO  - progress: 26148 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26150 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26151 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26155 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+INFO  - progress: 26156 of 26157 (99%)
+                                                             
+ERROR - finished with errors, count: 600
+[94m
+** Scanning against 'naukriApp.appModules.login'
+[0m[92m
+[Firebase]
+[0m- api-project-495978633425.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyCS6yAtkm23kNaAs2BaD2GfzAzad8j3MAc
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 495978633425-6voodjjtmjinp2oipihebej129006if3.apps.googleusercontent.com
+- 495978633425-tvscej95bp780ok4qb58r90gsfeua30d.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 76.193.152.3
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-beta05
+- androidGradlePluginVersion=8.13.2
+- googleid_client=1.1.0
+- review_client=2.0.1
+- version=1.1.0
+- version=16.0.0
+- version=16.0.1
+- version=16.2.0
+- version=17.0.0
+- version=17.0.3
+- version=17.1.0
+- version=17.2.0
+- version=18.0.0
+- version=18.0.1
+- version=18.0.4
+- version=18.2.0
+- version=18.5.0
+- version=2.0.1
+- version=2.0.3
+- version=2.1.0
+- version=20.0.0
+- version=20.0.1
+- version=20.1.0
+- version=20.7.0
+- version=21.3.0
+- version=22.1.2
+[92m
+[LinkFinder]
+[0m- ../mvhd
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-.*-jobs
+- /.*-.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-.*-overview-.*
+- /.*-.*-.*-event-.*
+- /.*-.*-.*-jobs
+- /.*-.*-.*-jobs-careers-.*
+- /.*-.*-.*-jobs-in-.*
+- /.*-.*-.*-overview-.*
+- /.*-.*-jobs
+- /.*-.*-jobs-careers-.*
+- /.*-.*-jobs-in-.*
+- /.*-.*-overview-.*
+- /.*-jobs
+- /.*-jobs-careers-.*
+- /.*-jobs-in-.*
+- /.*-overview-.*
+- /...
+- /500
+- /?.*
+- /AL/ApplyHistoryView
+- /AL/ResdexRMJMail/alid/.*/redirectParam/applyProcessRMJ
+- /AL/ResdexRMJMail/alid/.*/redirectParam/detailsView
+- /AL/ResdexRMJMail/alid/.*/redirectParam/jobDetail
+- /AL/ResdexRMJMail/alid/.*/redirectParam/replyView
+- /AL/ResdexRMJMail/alid/.*/redirectParam/walkinApply
+- /AL/updateProfile
+- /Android/data/com.naukri.fragments/files/
+- /Any
+- /AppsFlyer_6.13.0 
+- /BAg2
+- /BlockCompany/blockOneCompany
+- /RenderNode
+- /Unit
+- /aboutus
+- /activities
+- /ai-audio-interview
+- /ai-interview-questions
+- /ai-interview-questions/question-bank
+- /ai-mock-interview
+- /ai-mock-interview/feedback
+- /ai-mock-interview/test
+- /aido
+- /aido/
+- /alert/feedback
+- /alert/manage
+- /alert/merged
+- /alert/modify
+- /allcompanies
+- /android_asset
+- /android_asset/
+- /androidevent?app_id=
+- /androidevent?buildnumber=6.13.0&app_id=
+- /app/sdui/.*
+- /app_indexing
+- /app_indexing_session
+- /apply/detailpage
+- /apply/historypage
+- /apply/saveApply
+- /askNaukriBot
+- /assessmentResults
+- /aurus
+- /aurus/.*
+- /aurus/early-jobs/.*
+- /aurus/inbox/invites/mail
+- /auth-for-chat
+- /auto-add-cart
+- /batch
+- /blog/how-to-get-a-job-through-naukri-.*
+- /brandingCardClusters
+- /brandingListing
+- /brandingWidgets
+- /campaigns/.*
+- /campaigns/jobseeker/ai-bootcamp
+- /campaigns/jobseeker/ai-bootcamp.*
+- /campaigns/jobseeker/bootcamp.*
+- /campaigns/jobseeker/next-naukri-navigator
+- /campaigns/jobseeker/offering
+- /campus
+- /campus/ambassador-program
+- /campus/ambassador-program/.*
+- /campus/apply
+- /campus/apply/.*
+- /campus/career-guidance
+- /campus/career-guidance/.*
+- /campus/chatbot
+- /campus/chatbot/.*
+- /campus/contests
+- /campus/contests/.*
+- /campus/dashboard-operations
+- /campus/find-work
+- /campus/interview-experiences
+- /campus/interview-experiences/.*
+- /campus/interview-questions-and-answers
+- /campus/interview-questions-and-answers/.*
+- /campus/myprofile/.*
+- /campus/ncat-aptitude-test
+- /campus/ncat-aptitude-test/.*
+- /campus/online-contest-not-supported
+- /campus/opportunities
+- /campus/participate
+- /campus/pathfinder
+- /campus/pathfinder/.*
+- /campus/prepare
+- /campus/resume-editor
+- /campus/resume-editor/.*
+- /campus/resume-maker
+- /campus/resume-maker/.*
+- /campus/scholarship-for-engineering-students
+- /campus/scholarship-for-engineering-students/.*
+- /campus/search
+- /campus/speech-assessment
+- /campus/speech-assessment/.*
+- /campus/tpo-assessment/.*
+- /campus/webinars
+- /campus/webinars/.*
+- /cardClusters
+- /central-login-services/v0/auto-login/.*
+- /changeEmail
+- /cloudgateway-mynaukri/jobseeker-engagement-services/v0/appnotificationsservice/users/self/notifications
+- /cloudgateway-mynaukri/jobseeker-engagement-services/v0/pushdownservice/users/self/extended-profile?properties=profileSegment
+- /cloudgateway-mynaukri/jobseeker-self-assessment-services/v1/users/self
+- /cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/check-user-details
+- /cloudgateway-mynaukri/notification-center-services/v0/naukrinotificationcentre/user/self/count
+- /cloudgateway-mynaukri/notification-center-services/v0/naukrinotificationcentre/user/self/feed
+- /cloudgateway-mynaukri/notification-center-services/v0/naukrinotificationcentre/user/self/read
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/inbox/users/self/mails
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/inbox/users/self/markInterested
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/generate-otp
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/resume-parser/initiate
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/resume-parser/parsed-details?flow=registration&sections=educations,workNature,workExperience,keySkills
+- /cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/verify-mobile
+- /cloudgateway-mynaukri/resman-aggregator-services/v1/inbox/users/self/mail
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-communication-privacy-svc-tmpl_v0
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-manage-communication-sdui-svc-tmpl_v0
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-minis-milestone-sheet-svc-tmpl_v0
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-minis-saved-page-svc-tmpl_v1
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-minis-similar-creators-bottomsheet-svc-tmpl_v0
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-minis-unified-page-svc-tmpl_v1
+- /cloudgateway-nc-js/nc-services/v0/template/ni-app-user-dashboard-svc-tmpl_v0
+- /cloudgateway-nc-js/nc-services/v0/template/ni-minis-articles-page-svc-tmpl_v3
+- /cloudgateway-ncjobseeker/fn-assessment-services/v0/assessment/attempt/invite/fnat/users/self
+- /cloudgateway-ncjobseeker/fn-jobseeker-profile-services/v0/users/self/profile-eligibility?flowId=fnat
+- /code360
+- /collect
+- /companies-hiring-.*
+- /contact-recruiters-hr
+- /data/local/tmp/pre_install.appsflyer
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /dept-insights
+- /dept-insights/.*
+- /dialog/
+- /dl.*
+- /durl/.*
+- /engineers-day-2023
+- /engineers-week-.*-.*
+- /engineers-week-2023
+- /etc/pre_install.appsflyer
+- /expert-power-profile
+- /free-job-alerts
+- /fresher-jobs
+- /homepage/dashboard
+- /howAssessmentHelps
+- /image.png
+- /index.html
+- /industry-insights
+- /installations
+- /installations/
+- /interview-preparation-tips
+- /item/5
+- /jd/.*
+- /job-alerts-on-mobile-mail
+- /job-apply-agent*
+- /job-listings-.*
+- /job-search-agent*
+- /jobs-in-.*
+- /jobs-in-india
+- /jobsearch-booster
+- /jvm/functions/Function
+- /jvm/internal/
+- /lite-register
+- /mail/.*/recruiter/.*
+- /me/
+- /message
+- /mid-level-experienced-professionals-resume-writing
+- /mid-level-experienced-professionals-visual-resume-writing
+- /minis
+- /minis/article-.*
+- /minis/campaign-.*
+- /minis/creator-dashboard
+- /minis/creator-dashboard/.*
+- /minis/creator-video
+- /minis/profile-pid-.*
+- /minis/quiz
+- /minis/quiz/.*
+- /minis/slide-.*
+- /minis/video-.*
+- /mnj/Inbox/viewRecruiterMails/client/.*
+- /mnj/Profile/mobileView
+- /mnj/Profile/photoView
+- /mnj/basicDetails
+- /mnj/basicDetails?ffp
+- /mnj/communicationPrivacy
+- /mnj/dashboard
+- /mnj/educationDetails
+- /mnj/employmentDetails
+- /mnj/fullProfile
+- /mnj/keySkills/edit
+- /mnj/login
+- /mnj/notifications
+- /mnj/otherDetails
+- /mnj/personalDetails
+- /mnj/profilePerformance
+- /mnj/rating-feedback
+- /mnj/savedjobs
+- /mnj/settings
+- /mnjuser/certificateDetails
+- /mnjuser/homepage
+- /mnjuser/inbox
+- /mnjuser/job-search-status
+- /mnjuser/pendingAction
+- /mnjuser/performance
+- /mnjuser/profile
+- /mnjuser/recommended-earjobs
+- /mnjuser/recommended-sarjobs
+- /mnjuser/recommendedjobs
+- /mnjuser/resumeUpload
+- /mnjuser/settings/account
+- /mnjuser/settings/blockcompany
+- /mnjuser/updatePhoto
+- /mock-interview-questions
+- /mock-interview-questions/feedback
+- /mock-interview-questions/previous-attempts
+- /mock-interview-questions/test
+- /moof/traf/subs
+- /myapply/historypage
+- /myapply/jobInterest
+- /mynaukri/mn_newminnernew.php
+- /naukri-cache
+- /naukri-engineers-.*-.*
+- /naukri-engineers-week
+- /naukri-pro-talent
+- /naukri-pro-talent.*
+- /naukri360
+- /naukri360-pro
+- /naukri360pro/popularSkills
+- /naukri_chat_files/
+- /nlogin/login
+- /offerings/naukri360-pro
+- /offerings/resume-writing
+- /outlier-sheet
+- /play/nativeVideo
+- /play/video
+- /play/youtubeVideo
+- /player/youtubeVideo
+- /post/v3/search?noOfResults=20&{{requestUrl}}&pageNo=--pageNumber--
+- /priority-job-application
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /products/ai-portfolio
+- /products/ai-portfolio/.*
+- /profile-verification
+- /promojob/listing
+- /prompt ▍
+- /r?
+- /r?id=
+- /raw/
+- /rcb-the-coolest-job
+- /recommendedjobs
+- /registration
+- /registration/createAccount*
+- /resume-builder
+- /resume-critique
+- /resume-display
+- /resume-editor
+- /resume-maker
+- /resume-quality-score
+- /resume-score-checker
+- /resume-writing-service
+- /salary-insights
+- /sdui-page
+- /sdui-page/
+- /sdui-page/initial
+- /sdui-page/{pageInstanceId}
+- /searchform
+- /segmented-sdui/
+- /similar-jobs-.*
+- /skill360/.*
+- /startAssessmentTest
+- /step-up-job-opportunities-.*
+- /step-up-list-of-companies-hiring-.*
+- /subscription
+- /subscription-product
+- /suggested_events
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /topics/
+- /toptier
+- /toptier/.*
+- /toptier/early-jobs/.*
+- /transaction_id
+- /trends?utm_source=perf-android-sdk&utm_medium=android-ide
+- /troubleshooting/trace/DURATION_TRACE/
+- /troubleshooting/trace/SCREEN_TRACE/
+- /updateJobPreferences
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /value-pack
+- /verifyGoogleOnAndroid
+- /verifyOtpOnAndroid
+- /videos
+- /viewAssessmentTest
+- /visual-resume-maker
+- /walkthrough-screen
+- /whatsNew
+- /women-at-work.*
+- /working-at-
+- /working-at-.*-.*
+- /year
+- 206/500
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- Asia/Kolkata
+- Atlantic/South_Georgia
+- Australia/Darwin
+- GA/LogCatTransport
+- M/d/yy
+- META-INF/MANIFEST.MF
+- MM/dd/yyyy
+- Pop/Funk
+- RSA/ECB/OAEPPadding
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- ai_animation.json
+- apply_streak_reco_jobs.json
+- bell_anim.json
+- catalog/authors/null/courses
+- central-login-services/v0/otp-login
+- central-login-services/v0/resend-mfa-otp
+- central-login-services/v1/login
+- clarity.js
+- cloudgateway-apply/whtma-services/v0/users/self/apply-match-score
+- cloudgateway-mynaukri/jobseeker-engagement-services/v0/pushdownservice/users/self/pushdown
+- cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/interview-experiences?
+- cloudgateway-mynaukri/push-notification-enrollment-services/v0/device
+- cloudgateway-mynaukri/push-notification-enrollment-services/v0/device/settings
+- cloudgateway-mynaukri/push-notification-enrollment-services/v0/logout
+- cloudgateway-mynaukri/recruiter-js-call-services/v0/call-intent/send-notification
+- cloudgateway-naukri360/jobseeker-order-management-services/v0/users/self/audio-mock-interview/start
+- cloudgateway-naukri360/jobseeker-order-management-services/v0/users/self/audio-mock-interview/update-status
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- config/app/
+- content/unknown
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.instantapps.provider.api/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://naukriApp.appModules.login.provider/applyStatus#user
+- content://naukriApp.appModules.login.provider/applyStatusRp#user
+- content://naukriApp.appModules.login.provider/basicDetailCountry
+- content://naukriApp.appModules.login.provider/basicDetailExpMonth
+- content://naukriApp.appModules.login.provider/basicDetailExpYear
+- content://naukriApp.appModules.login.provider/courseType
+- content://naukriApp.appModules.login.provider/dash_apply_card#user
+- content://naukriApp.appModules.login.provider/dash_job_card#user
+- content://naukriApp.appModules.login.provider/dash_push_down#user
+- content://naukriApp.appModules.login.provider/dashboard#user
+- content://naukriApp.appModules.login.provider/dashboard_conv_count_table#user
+- content://naukriApp.appModules.login.provider/ddEntityVersionMapping
+- content://naukriApp.appModules.login.provider/ddModeDateMapping
+- content://naukriApp.appModules.login.provider/experienceMonthITSkill
+- content://naukriApp.appModules.login.provider/experienceYearITSkill
+- content://naukriApp.appModules.login.provider/feedbackStatusRp#user
+- content://naukriApp.appModules.login.provider/ffAds#user
+- content://naukriApp.appModules.login.provider/highestEducation
+- content://naukriApp.appModules.login.provider/highestEducationProfile
+- content://naukriApp.appModules.login.provider/highestEducationPushDown
+- content://naukriApp.appModules.login.provider/highestEducationQup
+- content://naukriApp.appModules.login.provider/ibcache#user
+- content://naukriApp.appModules.login.provider/jdFarea
+- content://naukriApp.appModules.login.provider/jdTracking#user
+- content://naukriApp.appModules.login.provider/job_ids_for_deeplinking#user
+- content://naukriApp.appModules.login.provider/jobsearchstatus
+- content://naukriApp.appModules.login.provider/keyValue#user
+- content://naukriApp.appModules.login.provider/locationSuggester
+- content://naukriApp.appModules.login.provider/mnjAddnInfo
+- content://naukriApp.appModules.login.provider/mnjCareerBreakEntity
+- content://naukriApp.appModules.login.provider/mnjCategory
+- content://naukriApp.appModules.login.provider/mnjCategoryDropdown
+- content://naukriApp.appModules.login.provider/mnjCourse
+- content://naukriApp.appModules.login.provider/mnjCourseSpecialization
+- content://naukriApp.appModules.login.provider/mnjCurrentLocation
+- content://naukriApp.appModules.login.provider/mnjDepartment
+- content://naukriApp.appModules.login.provider/mnjDeptSynonyms
+- content://naukriApp.appModules.login.provider/mnjDisability
+- content://naukriApp.appModules.login.provider/mnjGradingDropdown
+- content://naukriApp.appModules.login.provider/mnjITSkillLastUsed
+- content://naukriApp.appModules.login.provider/mnjIndustryDropdown
+- content://naukriApp.appModules.login.provider/mnjIndustrySynonymsDropdown
+- content://naukriApp.appModules.login.provider/mnjLanguage
+- content://naukriApp.appModules.login.provider/mnjLanguageProficiencyDropdown
+- content://naukriApp.appModules.login.provider/mnjMaritalStatusDropdown
+- content://naukriApp.appModules.login.provider/mnjNoticePeriod
+- content://naukriApp.appModules.login.provider/mnjPGCourse
+- content://naukriApp.appModules.login.provider/mnjPGInstitute
+- content://naukriApp.appModules.login.provider/mnjPGSpecDropdown
+- content://naukriApp.appModules.login.provider/mnjPPGCourse
+- content://naukriApp.appModules.login.provider/mnjPPGSpecDropdown
+- content://naukriApp.appModules.login.provider/mnjPreferredLocationsDropdown
+- content://naukriApp.appModules.login.provider/mnjPreferredLocationsEntityDD
+- content://naukriApp.appModules.login.provider/mnjProjectDesignation
+- content://naukriApp.appModules.login.provider/mnjRole
+- content://naukriApp.appModules.login.provider/mnjRoleCategorySynonyms
+- content://naukriApp.appModules.login.provider/mnjRoleSynonyms
+- content://naukriApp.appModules.login.provider/mnjSchoolBoard
+- content://naukriApp.appModules.login.provider/mnjSchoolMedium
+- content://naukriApp.appModules.login.provider/mnjSchoolTotalMarks
+- content://naukriApp.appModules.login.provider/mnjSexualOrientEntity
+- content://naukriApp.appModules.login.provider/mnjState
+- content://naukriApp.appModules.login.provider/mnjTeamSize
+- content://naukriApp.appModules.login.provider/mnjTopLocation
+- content://naukriApp.appModules.login.provider/mnjUGCourse
+- content://naukriApp.appModules.login.provider/mnjUGInstitute
+- content://naukriApp.appModules.login.provider/mnjUGSpecDropdown
+- content://naukriApp.appModules.login.provider/mnjVisaStatusUSDropdown
+- content://naukriApp.appModules.login.provider/mnjWorkOtherCountriesDropdown
+- content://naukriApp.appModules.login.provider/mnjYearOfCompletion
+- content://naukriApp.appModules.login.provider/notification_priority#user
+- content://naukriApp.appModules.login.provider/offline_applied_jobs#user
+- content://naukriApp.appModules.login.provider/offlinejobdesc#user
+- content://naukriApp.appModules.login.provider/pull_caching#user
+- content://naukriApp.appModules.login.provider/salaryLac
+- content://naukriApp.appModules.login.provider/salaryThousand
+- content://naukriApp.appModules.login.provider/searchFareaDropDown
+- content://naukriApp.appModules.login.provider/searchIndustryType
+- content://naukriApp.appModules.login.provider/searchLocation
+- content://naukriApp.appModules.login.provider/searchRoleDropDown
+- content://naukriApp.appModules.login.provider/stacktrace#user
+- content://naukriApp.appModules.login.provider/tableJoinApplyStatusRp#user
+- content://naukriApp.appModules.login.provider/tableJoinRecruiterActionRp#user
+- content://naukriApp.appModules.login.provider/taskQueue#user
+- content://naukriApp.appModules.login.provider/topCompaniesTable#user
+- content://naukriApp.appModules.login.provider/unregPGCourse
+- content://naukriApp.appModules.login.provider/unregPGInstitute
+- content://naukriApp.appModules.login.provider/unregPGSpec
+- content://naukriApp.appModules.login.provider/unregUGInstitute
+- content://naukriApp.appModules.login.provider/vcard#user
+- content://naukriApp.appModules.login.provider/viewed_jobs#user
+- content://naukriApp.appModules.login.provider/whtcv_recruiter_action#user
+- device/login
+- device/login_status
+- device/share
+- dexopt/baseline.prof
+- edts/elst
+- error/NonExistentClass
+- files/fire_grey.json
+- flex_confetti.json
+- flutter_assets/NOTICES.Z
+- go/gmscore-restrictedinheritance
+- http://jobsearch.naukri.com/international-jobs
+- http://jobsearch.naukri.com/psu-government-jobs
+- http://jobsearch.naukri.com/top-skill-jobs
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/aapt
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://www.example.com
+- http://www.google-analytics.com
+- http://www.naukri.com/msg.html
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://www.w3.org/ns/ttml#parameter
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://.facebook.com
+- https://accounts.google.com
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://aomedia.org/emsg/ID3
+- https://api.whatsapp.com/send?phone=919818665511
+- https://api.whatsapp.com/send?phone=919818665511&text=
+- https://api.whatsapp.com/send?text={{shareUrl}}
+- https://app-measurement.com/a
+- https://app-measurement.com/s
+- https://app-measurement.com/s/d
+- https://clarity.microsoft.com/
+- https://clarity.microsoft.com/player/
+- https://console.firebase.google.com/project/
+- https://contentcdn.naukri.com/bulk/raw/test/minis-reels-video/d7d4c3a8-1e60-42d1-87be-6d6512f83a28.png
+- https://contentcdn.naukri.com/stream/prod/fallbackimages/undefined.png
+- https://contentcdn.naukri.com/stream/prod/minis-reels-video/9720b706-092f-4bef-96c8-f26b4314d5fb/hls.m3u8
+- https://default.url
+- https://developer.apple.com/streaming/emsg-id3
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://filevalidation.naukri.com/file
+- https://filevalidation.naukri.com/file/media
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/
+- https://google.com/search?
+- https://img.naukimg.com/logo_images/groups/v1/%s.gif
+- https://img.naukimg.com/logo_images/institute/v1/mobile/%s.gif
+- https://img.naukimg.com/logo_images/v3/mobile/%s.gif
+- https://img.naukimg.com/logo_images/v3/mobile/bcg.gif
+- https://img.youtube.com/vi/
+- https://img.youtube.com/vi/%s/mqdefault.jpg
+- https://login.live.com
+- https://login.yahoo.com
+- https://media.naukri.com/media/entsegment/
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS1UERJaJ8%252FwnQnacw%252BgFt%252Bk5VMqh2sotACAQ04eQnec2yskQ%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS1UUZJaJ8%252FwnknacU9h115kZVMsRe5%252FlbtrOm7R0CCnT3%252FeA%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS4VUVJaJ8%252Bwnooa8U5gl96l5VMNNbjd0Yu9l2ixfWHrDIFWA%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UEVJaJ8%252Bwn0lbs8zilt7mZVMmdp9V9WzJuVubgHLbmeVmA%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UEVJaJ8%252Bwn0lbs8zilt7mZVMmdp9V9WzJuVubgHLbmeVmA%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UEdJaJ8%252Bwn0lbsk4gVJyl5VM%252FpYb2mUf8z77BHeJeeCZqg%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UEdJaJ8%252Bwn0lbsk4gVJyl5VM%252FpYb2mUf8z77BHeJeeCZqg%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UU1JaJ8%252Bwn0kZsQzgF1ykJVMBfD5ilm91EKFJCQS3BYR9g%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UUFJaJ8%252Bwn0kZss9ilp6mJVMO1JlTcmYhtbTJxK6gQn68Q%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5UUNJaJ8%252Bwn0kZsQ8gl56mZVM5aEN4UW23lafFylf%252B9iFIg%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5V01JaJ8%252Bwnwhas8yhFN7lZVMgUogoVoHdSLT4y8QNuHORA%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5V01JaJ8%252Bwnwhas8yhFN7lZVMgUogoVoHdSLT4y8QNuHORA%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5V0NJaJ8%252Bwnwha8k9hFJ8lJVMsH6Ue63IvQpBcIcZRbWT%252FA%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5V0VJaJ8%252Fy3onbcU%252Bh15%252BlJVMWfCXQbWetNuc39pnqFFaUQ%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5VkFJaJ8%252BwnwhZ8k8gVh%252BmZVMyL4glabxPu4aH1jny6z0Gw%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5VkVJaJ8%252Bwnwhask6gVJ4l5VMZ7zC9IdSCLt6jL1WT3gWNg%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5VkVJaJ8%252Bwnwhask6gVJ4l5VMZ7zC9IdSCLt6jL1WT3gWNg%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5VkdJaJ8%252Bwnwhask4hVp%252FlpVMDRYsP3Av6JR8UZToFA%252BRoQ%253D%253D
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5VkdJaJ8%252Bwnwhask4hVp%252FlpVMDRYsP3Av6JR8UZToFA%252BRoQ%253D%253D\
+- https://media.naukri.com/photo/widget/l244%253AI%252BAcGkHOqXd8efS5XE1JaJ8%252Bwnooa8QzhF94k5VM9Sbf%252FZdtgNneHvRzFoiFVQ%253D%253D
+- https://my.naukri.com/AL/ResdexRMJMail/alid/
+- https://naukri.com/faq/job-seeker?navBarVisibility=false
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=naukriApp.appModules.login
+- https://plus.google.com/
+- https://resume.naukri.com/subscription?fftid=ham_app_and&navBarVisibility=false
+- https://ssl.google-analytics.com
+- https://staging3.nma.infoedge.com/post/v2/search/recom-jobs
+- https://static.naukimg.com/s/0/0/i/android/brandedConsultant/%s.png
+- https://static.naukimg.com/s/0/0/i/android/campus/ct/
+- https://static.naukimg.com/s/0/0/i/android/perks/
+- https://static.naukimg.com/s/0/0/i/apps/android/jobAgent/ic_job_agent.lottie
+- https://static.naukimg.com/s/0/0/i/apps/android/recoClusterIcons/%s.png
+- https://static.naukimg.com/s/0/0/i/boy.png
+- https://static.naukimg.com/s/0/0/i/diversity/%s.png
+- https://static.naukimg.com/s/0/0/i/diversity/{{diversityTagId}}.png
+- https://static.naukimg.com/s/0/0/i/diversity/{{specialTag}}.png
+- https://static.naukimg.com/s/0/0/i/naukri_video_old.mp4
+- https://static.naukimg.com/s/0/0/i/ni-reg-icons/cross.svg
+- https://taxonomy-suggest.naukri.com/suggest/getmetadata
+- https://twitter.com
+- https://wa.me/91
+- https://www.ambitionbox.com/authenticate/naukri-user
+- https://www.ambitionbox.com/contribute/company-review?utm_source=naukri_android&utm_medium=bellyad&utm_campaign=recommendedjobs&navBarVisibility=false
+- https://www.clarity.ms/
+- https://www.clarity.ms/eus2/
+- https://www.codingninjas.com/codestudio/policies/privacy
+- https://www.codingninjas.com/codestudio/policies/tnc
+- https://www.facebook.com
+- https://www.google.com
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.googletagmanager.com
+- https://www.linkedin.com
+- https://www.naukri.com
+- https://www.naukri.com/
+- https://www.naukri.com/.well-known/assetlinks.json\
+- https://www.naukri.com/aboutus?navBarVisibility=false
+- https://www.naukri.com/ai-audio-interview
+- https://www.naukri.com/ai-audio-interview/feedback?sessionId=
+- https://www.naukri.com/aurus/job-listings-
+- https://www.naukri.com/aurus/naukri-bot
+- https://www.naukri.com/auto-add-cart?pId=381&screenTitle=%20
+- https://www.naukri.com/auto-add-cart?pId=430
+- https://www.naukri.com/blog/?utm_campaign=hamburger_lgn&utm_source=naukri&utm_medium=androidapp&navBarVisibility=false
+- https://www.naukri.com/blog/how-naukri-works/?utm_campaign=hamburger_lgn&utm_source=naukri&utm_medium=androidapp&navBarVisibility=false
+- https://www.naukri.com/campus
+- https://www.naukri.com/campus/interview-experiences/%s
+- https://www.naukri.com/campus/interview-experiences/search?recommendedFlow=%s
+- https://www.naukri.com/campus/mnj/dashboard
+- https://www.naukri.com/campus/ncat-aptitude-test?action=start-test
+- https://www.naukri.com/campus/search
+- https://www.naukri.com/central-login-services/v0/applogin
+- https://www.naukri.com/central-login-services/v0/applogin?redirectTo=
+- https://www.naukri.com/central-login-services/v0/social-registration
+- https://www.naukri.com/cloudgateway-nc-js/nc-services/v0/template/ni-jd-media-images-svc-tmpl_v0
+- https://www.naukri.com/faq/job-seeker-apply?navBarVisibility=false
+- https://www.naukri.com/finish
+- https://www.naukri.com/fresher-jobs?src=resman
+- https://www.naukri.com/job-apply-agent?hideNav=true&navBarVisibility=false&setUserState=exit
+- https://www.naukri.com/job-apply-agent?hideNav=true&utm_source=naukri_android&utm_term=JA_Dash&pitchProLayer=true&utm_content=DashtoolTipV1&navBarVisibility=false&setUserState=exit&pageName=dashboard
+- https://www.naukri.com/job-apply-agent?hideNav=true&utm_source=naukri_android&utm_term=JA_Hamb&utm_content=IconV1&navBarVisibility=false&setUserState=exit
+- https://www.naukri.com/job-search-agent?hideNav=true&navBarVisibility=false
+- https://www.naukri.com/job-search-agent?hideNav=true&navBarVisibility=false&pagename=exitAndroid
+- https://www.naukri.com/minis
+- https://www.naukri.com/minis/profile-pid-%s
+- https://www.naukri.com/minis?contentIds=01da3b73-51c1-42c8-9f11-224b21b7e6ab&topType=reels
+- https://www.naukri.com/mnj/Profile/photoView?screenTitle=Photo%20upload
+- https://www.naukri.com/mnj/dashboard?utm_source=re_loggedout_activation&utm_medium=notification&utm_campaign=2hr_v1
+- https://www.naukri.com/mnj/dashboard?utm_source=re_loggedout_activation&utm_medium=notification&utm_campaign=30min_default
+- https://www.naukri.com/mnj/dashboard?utm_source=re_loggedout_activation&utm_medium=notification&utm_campaign=30min_v1
+- https://www.naukri.com/mnj/dashboard?utm_source=re_loggedout_activation&utm_medium=notification&utm_campaign=4hr_v1
+- https://www.naukri.com/mnj/fullProfile
+- https://www.naukri.com/mnj/login?redirectTo=https://resume.naukri.com
+- https://www.naukri.com/mnj/rating-feedback?navBarVisibility=false
+- https://www.naukri.com/mnjuser/inbox
+- https://www.naukri.com/mnjuser/performance
+- https://www.naukri.com/mnjuser/profile?profileId=
+- https://www.naukri.com/naukri360
+- https://www.naukri.com/naukri360-pro?screenTitle=%20&hideNav=true&utmTerm=N360Pro_Profile&utmContent=N360Pro_PrePay_V2&expVariant=N360_PROFILE
+- https://www.naukri.com/naukri360-pro?screenTitle=%20&hideNav=true&utmTerm=Pro_Profile&utmContent=Pro_DNC_FF&expVariant=FFDNC
+- https://www.naukri.com/naukri360-pro?screenTitle=%20&hideNav=true&utmTerm=Pro_Profile&utmContent=Pro_WriteWithAI&expVariant=N360_PROFILE
+- https://www.naukri.com/naukri360-pro?utmTerm=Hamburger_N360_JS&utmContent=Hamburger_N360_JS_Redirect
+- https://www.naukri.com/naukri360-pro?utmTerm=dnc_n360&utmContent=dnc_n360_consent
+- https://www.naukri.com/naukri360-pro?utm_term=N360Pro_hamburger&utm_content=hambLink&navBarVisibility=false
+- https://www.naukri.com/play/video?video_url=
+- https://www.naukri.com/privacypolicy?navBarVisibility=false
+- https://www.naukri.com/profile-verification
+- https://www.naukri.com/staticpages/guidelines?navBarVisibility=false
+- https://www.naukri.com/subscription?navBarVisibility=false&hideNav=true&screenTitle=%20
+- https://www.naukri.com/subscription?screenTitle=%20&view_type=stages&sType=N360PRO&redirectsType=N360PRO&utm_term=N360Pro_hamburger&utm_content=hamblink&utmSource=android&navBarVisibility=false
+- https://www.naukri.com/subscription?screenTitle=%20&view_type=stages&serviceName=Power%20Profile&sType=PP&redirectsType=PP
+- https://www.naukri.com/subscription?screenTitle=%20&view_type=stages&serviceName=Power%20Profile&sType=PP&redirectsType=PP&utmTerm=PP_Profile&utmContent=PP_PostPay_V1\
+- https://www.naukri.com/termsconditions?navBarVisibility=false
+- https://www.naukri.com/test-results
+- https://www.naukri.com/toptier/edit/email?hideNav=true
+- https://www.naukri.com/toptier/edit/phone?hideNav=true
+- https://www.naukri.com/toptier/edit/preferences?hideNav=true
+- https://www.naukri.com/toptier/inbox/invites/mail?messageId=%s&vcardId=%s&hideNav=true
+- https://www.naukri.com/toptier/inbox/invites?hideNav=true&headerSpace=48
+- https://www.naukri.com/toptier/jobs?hideNav=true&clusterId=aurus&src=nonApplyPersona&utmContent=nonApplyPersona
+- https://www.naukri.com/toptier/profile?hideNav=true
+- https://www.naukri.com/{{companyPageUrl}}?src=JDlogo
+- https://www.naukri.com/{{companyPageUrl}}?src=JDtitle
+- https://www.naukri.com/{{staticCompanyName}}
+- https://www.naukri.com{{jdUrl}}?showLB=1
+- https://www.nma.mobi
+- https://www.nma.mobi/
+- https://www.nma.mobi/apigateway/servicegateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/
+- https://www.nma.mobi/apply/quickapplyapi/v1/regapply
+- https://www.nma.mobi/central-login-services/v0/credentials
+- https://www.nma.mobi/central-login-services/v0/otp-login
+- https://www.nma.mobi/central-login-services/v0/port-login
+- https://www.nma.mobi/central-login-services/v0/resend-mfa-otp
+- https://www.nma.mobi/central-login-services/v1/login
+- https://www.nma.mobi/central-login/external-oauth/v0/jobseeker/authentication-and-generate-ott
+- https://www.nma.mobi/central-login/external-oauth/v0/jobseeker/authentication-and-generate-temp-token
+- https://www.nma.mobi/central-login/external-oauth/v0/jobseeker/consent
+- https://www.nma.mobi/central-login/external-oauth/v0/jobseeker/save-consent
+- https://www.nma.mobi/central-login/external-oauth/v0/user-vendor-scope/all/{vendorCode}
+- https://www.nma.mobi/central-login/external-oauth/v0/vendor/{vendorCode}/public-info
+- https://www.nma.mobi/cloudgateway-apply/central-login-services/v0/otp
+- https://www.nma.mobi/cloudgateway-apply/central-login-services/v1/otp
+- https://www.nma.mobi/cloudgateway-apply/central-login-services/v1/otp-login
+- https://www.nma.mobi/cloudgateway-apply/central-login-services/v1/registration
+- https://www.nma.mobi/cloudgateway-apply/central-login-services/v1/verify-user
+- https://www.nma.mobi/cloudgateway-apply/profile-performance/v0/jobseeker/self/search-impressions
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/apply/aurus/v1/user/self/apply-count
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/apply/v2/users/self/rmjapply/{msgId}
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/apply/v2/users/self/walkin
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/apply/v3/users/self/rmjwalkin
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/apply/v3/users/self/webjobapply
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/applyapi/v1/applies-by-type
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/applyapi/v2/save-webjob-feedback
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/applyapi/v3/history-description
+- https://www.nma.mobi/cloudgateway-apply/whtma-services/v0/whtma/feedback/status
+- https://www.nma.mobi/cloudgateway-aurus/aurus-jobseeker-profile-wrapper/v0/jobseeker/users/self/getConcierge
+- https://www.nma.mobi/cloudgateway-aurus/aurus-jobseeker-profile-wrapper/v0/jobseeker/users/self/scheduleCallback
+- https://www.nma.mobi/cloudgateway-ccs/central-ads-management-services/v1/ad/branding/campaign-group/{campaignId}/campaigns/view-all
+- https://www.nma.mobi/cloudgateway-ccs/central-ads-management-services/v1/ad/branding/viewAll
+- https://www.nma.mobi/cloudgateway-ccs/url-shortener-services/v0/track/click-track
+- https://www.nma.mobi/cloudgateway-ccs/url-shortener-services/v0/track/get-track
+- https://www.nma.mobi/cloudgateway-central-services/central-entity-services/v0/entity/city/{cityId}/locality?responseFields=id,label
+- https://www.nma.mobi/cloudgateway-chatbot/chatbot-services/botapi/v5/respond
+- https://www.nma.mobi/cloudgateway-mnr/company-services/v0/groups/industry/details
+- https://www.nma.mobi/cloudgateway-mynaukri/abframework-services/v0/clients/experiments/%s/
+- https://www.nma.mobi/cloudgateway-mynaukri/abframework-services/v0/clients/experiments/%s/variant
+- https://www.nma.mobi/cloudgateway-mynaukri/central-poll-services/v0/poll/self/data?userInteractionDataRequired=true&analyticsDataRequired=true
+- https://www.nma.mobi/cloudgateway-mynaukri/central-poll-services/v0/poll/self/dynamic/interact?userInteractionDataRequired=true&analyticsDataRequired=true
+- https://www.nma.mobi/cloudgateway-mynaukri/central-poll-services/v0/poll/self/interact?userInteractionDataRequired=true&analyticsDataRequired=true
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-agent-aggregator-services/v0/users/self/agent-notif-switch
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-engagement-services/v0/pushdownservice/users/self/extended-profile
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-follow-services/v0/companygroups-follow-status?query=
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-follow-services/v0/companygroups/
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-follow-services/v0/companygroups/{groupid}/followers/self
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-follow-services/v0/users/self/companygroups-follow-status?query=
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-self-assessment-services/v0/users/self/profile/%s/tests/%s
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-self-assessment-services/v0/users/self/profile/%s/tests/%s/startTest
+- https://www.nma.mobi/cloudgateway-mynaukri/jobseeker-self-assessment-services/v0/users/self/profile/%s/tests/%s/syncResults
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/public/content/comments
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/public/content/comments/suggestions
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/public/profile-info?profileId=%s
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/public/unified/feed?flow=minis_unified
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/content/comments
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/content/comments/%s
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/content/interact
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/feed
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/feed?flow=%s&filter=%s
+- https://www.nma.mobi/cloudgateway-mynaukri/naukri-content-management-services/v0/users/self/subscribe
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/account
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/accounts/{emailId}
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/emailTouchPoint
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/minis-content/users/self/presigned-url?vendor=MINIS&content_type=REELS&media_type=VIDEO
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/minis-content/users/self/publish?vendor=MINIS&content_type=REELS&media_type=VIDEO
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/pcsFeedback
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/segmented-sdui/pages/%1$s?platform=android&template=%2$s&appVersion=%3$s
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/segmented-sdui/v2/pages/%1$s?platform=android&template=%2$s&appVersion=%3$s
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/uniqueId
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/activityLevel
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/cemPendingActions
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/fetchSalaryLabels?organizationId=
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/fetchSalaryLabels?organizationName=
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/fullprofiles
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/generate-otp
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/%s/%s/%s
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/{profileId}/advResume
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/{profileId}/deleteResume
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/{profileId}/photo
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/profiles/{profileId}/resume
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/resume-parser/parsed-details
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/saveEmail
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/tncAcceptance
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/verify-mobile
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v0/users/self/verifyEmail
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v1/users/self
+- https://www.nma.mobi/cloudgateway-mynaukri/resman-aggregator-services/v2/users/self?expand_level=4&pc=1
+- https://www.nma.mobi/cloudgateway-mynaukri/settings-services/v0/syncSettings
+- https://www.nma.mobi/cloudgateway-mynaukri/settings-services/v0/user/self/blockedCompanies
+- https://www.nma.mobi/cloudgateway-mynaukri/settings-services/v0/users/self/deactivateAccount
+- https://www.nma.mobi/cloudgateway-mynaukri/settings-services/v1/user/self/formattedsettings
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/context/self/genai-power-profile/v1/generateSectionFromAI
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/context/self/genai-power-profile/v1/incrementStreamingCounter
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/context/self/power-profile/getDrafts
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/context/self/power-profile/save-draft
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/context/self/review
+- https://www.nma.mobi/cloudgateway-naukri360/jobseeker-order-management-services/v0/users/self/services/v1/details?service=powerprofile
+- https://www.nma.mobi/cloudgateway-naukri360/micro-learning-services/v0/api/v1/
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/%s
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-app-aurus-quick-link-svc-tmpl_v1
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-app-data-sharing-whitelisting-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-app-mock-interview-svc-tmpl_
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-app-remote-config-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-entity-kow-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-inboxusermails-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-jobseeker-activity-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-outlier-info-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-pending-actions-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-post-purchase-360-page-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-power-early-s2j-listing-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-nc-js/nc-services/v0/template/ni-trending-keyskills-svc-tmpl_v0
+- https://www.nma.mobi/cloudgateway-ncjobseeker/fn-career-journey-services/v0/api/v2/journeys/roles/{roleId}/users/self/fitment/send-invite
+- https://www.nma.mobi/cloudgateway-ncjobseeker/fn-jobseeker-profile-services/v0/users/self/profile-eligibility
+- https://www.nma.mobi/cloudgateway-rm/rm-application-detail-services/v0/call-mask/v0/companies/{companyId}/jobs/{jobId}/jobseekers/self/bridge
+- https://www.nma.mobi/cloudgateway-workflow/workflow-services/apply-workflow/v1/apply
+- https://www.nma.mobi/commonSuggester/dsCommonSuggester
+- https://www.nma.mobi/jobs/companyapi/v1/search
+- https://www.nma.mobi/jobs/companyapi/v1/search?
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/%s
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/course?courseType=%s
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/courses/spec?courseType=%s&courseid=%s
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/entity_depart/role_categ/role
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/entity_sector/entity_industry/entity_sub_industry
+- https://www.nma.mobi/jobseeker/central-entity-services/v0/version
+- https://www.nma.mobi/jobseeker/dropdown-services/v0/mobile/%s
+- https://www.nma.mobi/jobseeker/dropdown-services/v0/version
+- https://www.nma.mobi/jobseeker/v1/user
+- https://www.nma.mobi/mnj/v1/sendQuery
+- https://www.nma.mobi/nLogger/errLogger.php
+- https://www.nma.mobi/post/alert/v1/user/cjas?alertType=sa
+- https://www.nma.mobi/post/alert/v2/user/
+- https://www.nma.mobi/post/alert/v2/user/smjlt
+- https://www.nma.mobi/post/recommend/v1/user/aurus/combined
+- https://www.nma.mobi/post/v1/ads/batch
+- https://www.nma.mobi/post/v1/job/report
+- https://www.nma.mobi/post/v1/search/pseudojobs
+- https://www.nma.mobi/post/v2/search/simjobs/{{jobId}}?simJobResponseType=single&segmentedExperience=v1
+- https://www.nma.mobi/post/v4/job/%s
+- https://www.nma.mobi/settings/v1/user/whatsAppOptinSettings
+- https://www.nma.mobi/suggest/taxonomyCommonSuggester
+- https://www.nma.mobi/suggest/taxonomyCommonSuggester?astext=%s&category=institute&astype=institute&limit=30&resultField=id,name&filter={\
+- https://www.nma.mobi/suggest/taxonomyCommonSuggester?limit=10&astext=%s&category=certification&astype=vendor-body&resultField=id,name,parentTwoType
+- https://www.nma.mobi/suggest/taxonomyCommonSuggester?limit=15&resultField=id,name,parentTwoId,parentTwoName,parentTwoType,parentThreeName&category=certification&astype=certificate&astext=%s
+- https://www.paypal.com
+- https://www.youtube.com
+- https://www.youtube.com/embed/
+- https://www.youtube.com/iframe_api
+- https://www.youtube.com/yts/jsbin/player/
+- https://youtu.be/
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/function/
+- jd_sdui_sample.json
+- jobs/companyapi/v1/company-group-data/getDetails
+- manifest.json
+- market://details?id=com.dropbox.android
+- me/likes/
+- me/permissions
+- me/staging_resources
+- minis_like_lottie.json
+- mnj/login/logout
+- mnj/settings
+- mock_interview_btmsheet_sdui.json
+- naukriLog.txt
+- notifications/read-all
+- oauth/access_token
+- oauth/authorize
+- overrides.txt
+- plane_animation_branding.json
+- plane_loading_anim.json
+- plane_loading_anim_dark.json
+- post/recommend/v6/user/dashboard
+- post/v1/jobs
+- post/v2/search/bundled-jobs
+- post/v2/search/recom-jobs
+- post/v3/search
+- post/v3/srchcount
+- post/v3/user/savedJobs/detail
+- privacy-sandbox/register-app-conversion
+- ref/Reference
+- reflect/KFunction
+- registration/createAccount
+- resman_page_shimmer.json
+- s2j_dashSheet_lottie.json
+- settings/account
+- settings/account/changepassword
+- settings/account/emailchange
+- settings/blockedcompanies
+- settings/communication
+- settings/communication/deactivate
+- settings/communication/delete
+- settings/communication/manage
+- settings/displayPreferences
+- settings/profilevisibility
+- settings/webview
+- srp_sdui.json
+- stream/Stream
+- strip/illustration.ai
+- swipe_up_educa.json
+- tick_anim.json
+- trak/mdia/minf/stbl/stsz
+- users/self/agent/session/
+- users/self/lessons/
+- users/self/progress/follow-along
+- users/self/progress/lessons/
+- users/self/progress/prompt-copy
+- view_gallery_sdui.json
+- wrap_wrap.action
+- wss://dhwani.naukri.com/dhwani-realtime-services/websocket/v2/connect
+- yyyy/MM/dd
+- https://www.naukri.com
+- https://www.nma.mobi/cloudgateway-naukri360/micro-learning-services/v0/api/v1/
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Naukri/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

@@ -1,0 +1,67 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T15:14:12Z",
+  "cpu_time_ms": 1198641,
+  "duration_ms": 452583,
+  "engine_id": "apkleaks",
+  "engine_version": "2.6.3",
+  "execution_id": "Sheets-apkleaks-5298ff28",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "7c988eaa33dd4ed9668799459ba310290dd1a634d139482f3b545f0f3586c6c3",
+  "observation_count": 8,
+  "output_bytes": 323357,
+  "output_file_count": 6,
+  "peak_rss_bytes": 6549524480,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 323357,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "753682494182ff05ff0799f8bbbd3f90da89f341362ad58ec43b393526936c3d",
+      "size_bytes": 461
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "1222e425fd46ed1294c820cea9211339e923a0c07bb4bea5e06067d707ae5d26",
+      "size_bytes": 358
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "3b5b88d9022a6b56233cf5710927ea5bcbd449c8548524a209502a337f8e9f19",
+      "size_bytes": 121066
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "a579ee4097c878b51d4a4e3b54bf3738bd479e6ddc16843473d740b9616bd0e8",
+      "size_bytes": 26585
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "42b7276a68f717d42d5a67f08fb5d6e41a206ff5cca1013815010bddc01d3477",
+      "size_bytes": 417
+    },
+    {
+      "path": "raw/apkleaks/results.json",
+      "sha256": "279e6e5bb80de0af7e888195699e3568f7fe7a550a57d9997ad7bd4e302a5f39",
+      "size_bytes": 173677
+    }
+  ],
+  "retained_bytes": 322564,
+  "run_id": "run-71fe135f5ed9",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

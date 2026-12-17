@@ -1,0 +1,175 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 2295 (0%)
+INFO  - progress: 284 of 2295 (12%)
+INFO  - progress: 483 of 2295 (21%)
+INFO  - progress: 610 of 2295 (26%)
+INFO  - progress: 668 of 2295 (29%)
+INFO  - progress: 782 of 2295 (34%)
+INFO  - progress: 883 of 2295 (38%)
+INFO  - progress: 974 of 2295 (42%)
+INFO  - progress: 1082 of 2295 (47%)
+INFO  - progress: 1163 of 2295 (50%)
+INFO  - progress: 1247 of 2295 (54%)
+INFO  - progress: 1305 of 2295 (56%)
+INFO  - progress: 1434 of 2295 (62%)
+INFO  - progress: 1560 of 2295 (67%)
+INFO  - progress: 1646 of 2295 (71%)
+INFO  - progress: 1716 of 2295 (74%)
+INFO  - progress: 1799 of 2295 (78%)
+INFO  - progress: 1877 of 2295 (81%)
+INFO  - progress: 1959 of 2295 (85%)
+INFO  - progress: 2024 of 2295 (88%)
+INFO  - progress: 2048 of 2295 (89%)
+INFO  - progress: 2057 of 2295 (89%)
+INFO  - progress: 2057 of 2295 (89%)
+INFO  - progress: 2057 of 2295 (89%)
+INFO  - progress: 2057 of 2295 (89%)
+INFO  - progress: 2057 of 2295 (89%)
+INFO  - progress: 2075 of 2295 (90%)
+INFO  - progress: 2087 of 2295 (90%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2120 of 2295 (92%)
+INFO  - progress: 2212 of 2295 (96%)
+INFO  - progress: 2291 of 2295 (99%)
+                                                             
+ERROR - finished with errors, count: 27
+[94m
+** Scanning against 'com.multygraphics.jainebooks'
+[0m[92m
+[Firebase]
+[0m- jain-ebooks.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyC_hnXEhlKREk2QGEPLtqcSbXoj_RW1z00
+[92m
+[IP_Address]
+[0m- 29.16.53.2
+- 9.11.56.6
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- androidGradlePluginVersion=9.0.1
+- review_client=2.0.2
+- version=16.0.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.4.0
+- version=18.0.0
+- version=18.4.0
+- version=18.9.0
+- version=19.0.0
+- version=2.0.2
+- version=2.0.4
+- version=23.2.0
+[92m
+[LinkFinder]
+[0m- /..
+- /android_asset/
+- /authors
+- /authors/
+- /books
+- /books/
+- /cmdline
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /file_picker/
+- /installations
+- /installations/
+- /languages
+- /languages/
+- /leaderboard
+- /proc/
+- /raw/
+- /religions
+- /religions/
+- /scaled_
+- /series
+- /series/
+- /storage/
+- /subjects
+- /subjects/
+- /topics/
+- /traditions
+- /traditions/
+- /types
+- /types/
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- NA/NA/NA
+- Pop/Funk
+- RSA/ECB/OAEPPadding
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- com/google/android/libraries/phenotype/client/Phlogger
+- config/app/
+- content://com.google.android.gms.phenotype/
+- dexopt/baseline.prof
+- flutter/accessibility
+- flutter/backgesture
+- flutter/deferredcomponent
+- flutter/isolate
+- flutter/keyboard
+- flutter/keydata
+- flutter/keyevent
+- flutter/lifecycle
+- flutter/localization
+- flutter/mousecursor
+- flutter/navigation
+- flutter/platform
+- flutter/platform_views
+- flutter/platform_views_2
+- flutter/processtext
+- flutter/restoration
+- flutter/scribe
+- flutter/sensitivecontent
+- flutter/settings
+- flutter/spellcheck
+- flutter/system
+- flutter/textinput
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://dashif.org/thumbnail_tile
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://www.w3.org/2000/svg
+- http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd
+- http://www.w3.org/ns/ttml#parameter
+- https://aomedia.org/emsg/ID3
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://developer.apple.com/streaming/emsg-id3
+- https://firebaseinstallations.googleapis.com/v1/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- mipmap/ic_launcher
+- overrides.txt
+- privacy-sandbox/register-app-conversion
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Jain_eBooks/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

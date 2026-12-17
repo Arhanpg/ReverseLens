@@ -1,0 +1,952 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 44014 (0%)
+INFO  - progress: 1322 of 44014 (3%)
+INFO  - progress: 1323 of 44014 (3%)
+INFO  - progress: 1348 of 44014 (3%)
+INFO  - progress: 1378 of 44014 (3%)
+INFO  - progress: 1449 of 44014 (3%)
+INFO  - progress: 1550 of 44014 (3%)
+INFO  - progress: 1628 of 44014 (3%)
+INFO  - progress: 1716 of 44014 (3%)
+INFO  - progress: 1789 of 44014 (4%)
+INFO  - progress: 2957 of 44014 (6%)
+INFO  - progress: 3837 of 44014 (8%)
+INFO  - progress: 5430 of 44014 (12%)
+INFO  - progress: 6680 of 44014 (15%)
+INFO  - progress: 7207 of 44014 (16%)
+INFO  - progress: 7919 of 44014 (17%)
+INFO  - progress: 8965 of 44014 (20%)
+INFO  - progress: 9419 of 44014 (21%)
+INFO  - progress: 10165 of 44014 (23%)
+INFO  - progress: 10980 of 44014 (24%)
+INFO  - progress: 11293 of 44014 (25%)
+INFO  - progress: 11770 of 44014 (26%)
+INFO  - progress: 12313 of 44014 (27%)
+INFO  - progress: 12779 of 44014 (29%)
+INFO  - progress: 13243 of 44014 (30%)
+INFO  - progress: 13747 of 44014 (31%)
+INFO  - progress: 14104 of 44014 (32%)
+INFO  - progress: 14311 of 44014 (32%)
+INFO  - progress: 14808 of 44014 (33%)
+INFO  - progress: 14978 of 44014 (34%)
+INFO  - progress: 15434 of 44014 (35%)
+INFO  - progress: 15670 of 44014 (35%)
+INFO  - progress: 15887 of 44014 (36%)
+INFO  - progress: 16371 of 44014 (37%)
+INFO  - progress: 16716 of 44014 (37%)
+INFO  - progress: 17177 of 44014 (39%)
+INFO  - progress: 17425 of 44014 (39%)
+INFO  - progress: 17692 of 44014 (40%)
+INFO  - progress: 17963 of 44014 (40%)
+INFO  - progress: 18301 of 44014 (41%)
+INFO  - progress: 18558 of 44014 (42%)
+INFO  - progress: 18687 of 44014 (42%)
+INFO  - progress: 18890 of 44014 (42%)
+INFO  - progress: 19319 of 44014 (43%)
+INFO  - progress: 19568 of 44014 (44%)
+INFO  - progress: 19712 of 44014 (44%)
+INFO  - progress: 19909 of 44014 (45%)
+INFO  - progress: 20100 of 44014 (45%)
+INFO  - progress: 20238 of 44014 (45%)
+INFO  - progress: 20359 of 44014 (46%)
+INFO  - progress: 20470 of 44014 (46%)
+INFO  - progress: 20965 of 44014 (47%)
+INFO  - progress: 21138 of 44014 (48%)
+INFO  - progress: 21335 of 44014 (48%)
+INFO  - progress: 21454 of 44014 (48%)
+INFO  - progress: 21571 of 44014 (49%)
+INFO  - progress: 21927 of 44014 (49%)
+INFO  - progress: 22140 of 44014 (50%)
+INFO  - progress: 22281 of 44014 (50%)
+INFO  - progress: 22388 of 44014 (50%)
+INFO  - progress: 22422 of 44014 (50%)
+INFO  - progress: 22521 of 44014 (51%)
+INFO  - progress: 22694 of 44014 (51%)
+INFO  - progress: 22774 of 44014 (51%)
+INFO  - progress: 22988 of 44014 (52%)
+INFO  - progress: 23140 of 44014 (52%)
+INFO  - progress: 23263 of 44014 (52%)
+INFO  - progress: 23405 of 44014 (53%)
+INFO  - progress: 23640 of 44014 (53%)
+INFO  - progress: 23706 of 44014 (53%)
+INFO  - progress: 23857 of 44014 (54%)
+INFO  - progress: 23899 of 44014 (54%)
+INFO  - progress: 24029 of 44014 (54%)
+INFO  - progress: 24250 of 44014 (55%)
+INFO  - progress: 24338 of 44014 (55%)
+INFO  - progress: 24376 of 44014 (55%)
+INFO  - progress: 24531 of 44014 (55%)
+INFO  - progress: 24627 of 44014 (55%)
+INFO  - progress: 24697 of 44014 (56%)
+INFO  - progress: 24789 of 44014 (56%)
+INFO  - progress: 24863 of 44014 (56%)
+INFO  - progress: 24955 of 44014 (56%)
+INFO  - progress: 25085 of 44014 (56%)
+INFO  - progress: 25138 of 44014 (57%)
+INFO  - progress: 25189 of 44014 (57%)
+INFO  - progress: 25272 of 44014 (57%)
+INFO  - progress: 25324 of 44014 (57%)
+INFO  - progress: 25375 of 44014 (57%)
+INFO  - progress: 25413 of 44014 (57%)
+INFO  - progress: 25494 of 44014 (57%)
+INFO  - progress: 25570 of 44014 (58%)
+INFO  - progress: 25582 of 44014 (58%)
+INFO  - progress: 25657 of 44014 (58%)
+INFO  - progress: 25687 of 44014 (58%)
+INFO  - progress: 25695 of 44014 (58%)
+INFO  - progress: 25739 of 44014 (58%)
+INFO  - progress: 25810 of 44014 (58%)
+INFO  - progress: 25850 of 44014 (58%)
+INFO  - progress: 25885 of 44014 (58%)
+INFO  - progress: 25911 of 44014 (58%)
+INFO  - progress: 25948 of 44014 (58%)
+INFO  - progress: 26013 of 44014 (59%)
+INFO  - progress: 26087 of 44014 (59%)
+INFO  - progress: 26122 of 44014 (59%)
+INFO  - progress: 26179 of 44014 (59%)
+INFO  - progress: 26184 of 44014 (59%)
+INFO  - progress: 26198 of 44014 (59%)
+INFO  - progress: 26212 of 44014 (59%)
+INFO  - progress: 26251 of 44014 (59%)
+INFO  - progress: 26288 of 44014 (59%)
+INFO  - progress: 26340 of 44014 (59%)
+INFO  - progress: 26433 of 44014 (60%)
+INFO  - progress: 26480 of 44014 (60%)
+INFO  - progress: 26516 of 44014 (60%)
+INFO  - progress: 26682 of 44014 (60%)
+INFO  - progress: 26702 of 44014 (60%)
+INFO  - progress: 26715 of 44014 (60%)
+INFO  - progress: 26727 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26765 of 44014 (60%)
+INFO  - progress: 26864 of 44014 (61%)
+INFO  - progress: 27129 of 44014 (61%)
+INFO  - progress: 27238 of 44014 (61%)
+INFO  - progress: 27402 of 44014 (62%)
+INFO  - progress: 27553 of 44014 (62%)
+INFO  - progress: 27636 of 44014 (62%)
+INFO  - progress: 27777 of 44014 (63%)
+INFO  - progress: 27928 of 44014 (63%)
+INFO  - progress: 28081 of 44014 (63%)
+INFO  - progress: 28201 of 44014 (64%)
+INFO  - progress: 28270 of 44014 (64%)
+INFO  - progress: 28377 of 44014 (64%)
+INFO  - progress: 28430 of 44014 (64%)
+INFO  - progress: 28511 of 44014 (64%)
+INFO  - progress: 28614 of 44014 (65%)
+INFO  - progress: 28714 of 44014 (65%)
+INFO  - progress: 28874 of 44014 (65%)
+INFO  - progress: 29036 of 44014 (65%)
+INFO  - progress: 29152 of 44014 (66%)
+INFO  - progress: 29285 of 44014 (66%)
+INFO  - progress: 29388 of 44014 (66%)
+INFO  - progress: 29478 of 44014 (66%)
+INFO  - progress: 29577 of 44014 (67%)
+INFO  - progress: 29679 of 44014 (67%)
+INFO  - progress: 29788 of 44014 (67%)
+INFO  - progress: 29929 of 44014 (67%)
+INFO  - progress: 30099 of 44014 (68%)
+INFO  - progress: 30258 of 44014 (68%)
+INFO  - progress: 30363 of 44014 (68%)
+INFO  - progress: 30574 of 44014 (69%)
+INFO  - progress: 30719 of 44014 (69%)
+INFO  - progress: 30904 of 44014 (70%)
+INFO  - progress: 31067 of 44014 (70%)
+INFO  - progress: 31245 of 44014 (70%)
+INFO  - progress: 31382 of 44014 (71%)
+INFO  - progress: 31457 of 44014 (71%)
+INFO  - progress: 31563 of 44014 (71%)
+INFO  - progress: 31664 of 44014 (71%)
+INFO  - progress: 31791 of 44014 (72%)
+INFO  - progress: 31914 of 44014 (72%)
+INFO  - progress: 32027 of 44014 (72%)
+INFO  - progress: 32163 of 44014 (73%)
+INFO  - progress: 32235 of 44014 (73%)
+INFO  - progress: 32369 of 44014 (73%)
+INFO  - progress: 32468 of 44014 (73%)
+INFO  - progress: 32590 of 44014 (74%)
+INFO  - progress: 32679 of 44014 (74%)
+INFO  - progress: 32802 of 44014 (74%)
+INFO  - progress: 32876 of 44014 (74%)
+INFO  - progress: 32940 of 44014 (74%)
+INFO  - progress: 32989 of 44014 (74%)
+INFO  - progress: 33075 of 44014 (75%)
+INFO  - progress: 33196 of 44014 (75%)
+INFO  - progress: 33271 of 44014 (75%)
+INFO  - progress: 33373 of 44014 (75%)
+INFO  - progress: 33388 of 44014 (75%)
+INFO  - progress: 33399 of 44014 (75%)
+INFO  - progress: 33429 of 44014 (75%)
+INFO  - progress: 33462 of 44014 (76%)
+INFO  - progress: 33508 of 44014 (76%)
+INFO  - progress: 33556 of 44014 (76%)
+INFO  - progress: 33620 of 44014 (76%)
+INFO  - progress: 33680 of 44014 (76%)
+INFO  - progress: 33741 of 44014 (76%)
+INFO  - progress: 33796 of 44014 (76%)
+INFO  - progress: 33903 of 44014 (77%)
+INFO  - progress: 33950 of 44014 (77%)
+INFO  - progress: 34042 of 44014 (77%)
+INFO  - progress: 34118 of 44014 (77%)
+INFO  - progress: 34164 of 44014 (77%)
+INFO  - progress: 34250 of 44014 (77%)
+INFO  - progress: 34318 of 44014 (77%)
+INFO  - progress: 34325 of 44014 (77%)
+INFO  - progress: 34433 of 44014 (78%)
+INFO  - progress: 34497 of 44014 (78%)
+INFO  - progress: 34541 of 44014 (78%)
+INFO  - progress: 34592 of 44014 (78%)
+INFO  - progress: 34659 of 44014 (78%)
+INFO  - progress: 34738 of 44014 (78%)
+INFO  - progress: 34804 of 44014 (79%)
+INFO  - progress: 34871 of 44014 (79%)
+INFO  - progress: 34941 of 44014 (79%)
+INFO  - progress: 35002 of 44014 (79%)
+INFO  - progress: 35076 of 44014 (79%)
+INFO  - progress: 35202 of 44014 (79%)
+INFO  - progress: 35254 of 44014 (80%)
+INFO  - progress: 35338 of 44014 (80%)
+INFO  - progress: 35413 of 44014 (80%)
+INFO  - progress: 35498 of 44014 (80%)
+INFO  - progress: 35559 of 44014 (80%)
+INFO  - progress: 35631 of 44014 (80%)
+INFO  - progress: 35694 of 44014 (81%)
+INFO  - progress: 35713 of 44014 (81%)
+INFO  - progress: 35744 of 44014 (81%)
+INFO  - progress: 35767 of 44014 (81%)
+INFO  - progress: 35775 of 44014 (81%)
+INFO  - progress: 35796 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+INFO  - progress: 35818 of 44014 (81%)
+[94m
+** Scanning against 'com.anthropic.claude'
+[0m[92m
+[Authorization_Basic]
+[0m- basic script
+- basic serif
+[92m
+[Facebook_Secret_Key]
+[0m- fbaad33394b793", "dd21386384b35e3eeae83eb59332dacf
+[92m
+[Google_API_Key]
+[0m- AIzaSyBHforeFMPxWZg51b3HRS3-nHUIfUfNSso
+- AIzaSyCXwR57UpRfok8poBStnqrHKxnzFG8cx-Y
+- AIzaSyDUHK0y-xkW5lwNiHodVVZ9Wl5YC7_TxkY
+- AIzaSyDgmW4ZMvNblSXqMOgsbY8uRrTnfR3E7pY
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 1062961139910-c6ilkqjccdhl48kenjcgif7f213hsa74.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 1.16.49.3
+- 1.25.22.4
+- 1.45.22.0
+- 1.69.3.1
+- 10.0.2.2
+- 127.0.0.1
+- 168.63.129.1
+- 17.15.1.2
+- 17.16.5.2
+- 17.16.5.5
+- 17.17.2.1
+- 17.3.1.1
+- 17.3.1.3
+- 17.3.2.2
+- 17.3.2.7
+- 17.3.3.3
+- 17.5.2.6
+- 18.3.1.1
+- 18.5.1.5
+- 19.76.44.2
+- 2.13.13.1
+- 2.25.52.4
+- 2.43.12.3
+- 2.67.45.5
+- 20.1.2.3
+- 20.4.3.4
+- 21.2.2.4
+- 22.1.2.9
+- 22.13.56.2
+- 22.9.2.1
+- 224.0.0.2
+- 3.49.22.6
+- 33.15.38.3
+- 33.57.67.6
+- 37.3.45.7
+- 38.6.16.0
+- 4.32.26.5
+- 4.62.28.7
+- 5.15.112.2
+- 5.17.64.4
+- 5.48.78.7
+- 52.34.6.6
+- 53.12.91.5
+- 6.2.2.3
+- 8.22.2.3
+- 87.31.7.7
+- 9.2.3.3
+[92m
+[JSON_Web_Token]
+[0m- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.4.1
+- billing_client=9.1.0
+- c.cdn77.org
+- common_client=18.5.0
+- eastus2.azurestaticapps.net
+- googleid_client=1.2.1
+- integrity_client=1.6.0
+- io.sentry.ProguardUuids=a867bcec-3015-3d96-aa49-d9ddcf52193d
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- places_client=6.1.0
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=0.0.6
+- version=1.2.1
+- version=1.6.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.1.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.4.0
+- version=18.0.0
+- version=18.0.10
+- version=18.1.1
+- version=18.10.1
+- version=18.11.0
+- version=18.3.0
+- version=18.4.1
+- version=18.5.0
+- version=19.0.0
+- version=19.2.0
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=21.0.0
+- version=21.1.1
+- version=21.4.0
+- version=6.1.0
+- version=9.1.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- /...
+- /0x
+- /?#
+- /?\\.[gG][iI][tT]\\z
+- /android_asset/
+- /api/
+- /api/directory/servers
+- /api/frame/
+- /api/mcp/auth_callback
+- /api/yoti/age-verification/start
+- /archives/
+- /artifact
+- /artifact/
+- /artifacts
+- /artifacts/
+- /artifacts/my
+- /auth/logout
+- /autofix-pr
+- /base.
+- /card/
+- /chat
+- /chat/{chatId}/{rest...}
+- /chat_conversations_v2
+- /chats
+- /claude/watch/sign_in
+- /claudeai-rpc
+- /claudeai-rpc/
+- /claudeai-rpc/anthropic.claudeai_chats.api.v1alpha.RecentsService/{method}
+- /clear
+- /cmdline
+- /code
+- /code/
+- /code/[^/]+
+- /code/[^/]+/
+- /code/artifact/
+- /code/cse_
+- /code/frame/
+- /code/new
+- /code/new/
+- /code/preview/
+- /code/project/
+- /code/project/thread/{key}
+- /code/project/{projectId}/{rest...}
+- /code/project/{rest...}
+- /code/routines
+- /code/routines/
+- /code/scheduled
+- /code/scheduled/
+- /code/search
+- /code/search/
+- /code/session_
+- /code/{sessionId}
+- /connect/github/callback
+- /contents
+- /cowork
+- /cowork/cse_
+- /cowork/session_
+- /customize/connectors
+- /customize/memory/apps
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /del
+- /dev/null
+- /directory
+- /directory/
+- /directory/{word}/{rest...}
+- /download-file
+- /end
+- /files
+- /files/
+- /files:open
+- /from_first_try_
+- /home/user
+- /home/user/
+- /idv-complete/android
+- /index.html
+- /internal/audio/media/
+- /invitation/
+- /invites
+- /kept-on-this-phone/
+- /last_
+- /link/workflow/next
+- /link/workflow/poll
+- /link/workflow/start
+- /magic-link/android
+- /media
+- /messages/password-manager
+- /mnt/user-data
+- /mobile
+- /mobile-app-stores
+- /mobile/
+- /mobile/rippling-garden/
+- /mobile/zazzy-canyon
+- /mobile/zazzy-canyon/
+- /new
+- /npm/
+- /oat/
+- /ol
+- /org/commonmark/internal/util/entities.txt
+- /personal-finance
+- /proc
+- /proc/
+- /proc/meminfo
+- /proc/self
+- /proc/self/cmdline
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/maps
+- /proc/self/pagemap
+- /proc/self/stat
+- /proc/self/statm
+- /proc/self/task
+- /proc/self/task/
+- /proc/sys/kernel/random/boot_id
+- /proc/version
+- /project/
+- /project/{projectId}
+- /project/{projectId}/chat/{chatId}/{rest...}
+- /project/{projectId}/knowledge/{rest...}
+- /public/artifacts
+- /public/artifacts/
+- /pulse
+- /raw/
+- /reload-account
+- /restricted
+- /sbin/su
+- /scheduled-task/
+- /send-to-project
+- /settings/capabilities
+- /settings/connectors
+- /settings/usage
+- /settings/{screen...}
+- /share
+- /share/
+- /share/{snapshotId}/{rest...}
+- /sso-callback
+- /sso-callback/android
+- /subscriptions/
+- /sys/devices/system/cpu
+- /system
+- /system/
+- /system/app/Superuser.apk
+- /system/bin/cmd
+- /system/fonts/NotoSerif-Italic.ttf
+- /system/fonts/NotoSerif-Regular.ttf
+- /system/xbin/which
+- /table
+- /tbody
+- /thead
+- /tmp/
+- /topics/
+- /tr
+- /ul
+- /ultrareview
+- /unrecognized
+- /upgrade
+- /v1/code/[A-Za-z0-9_-]+/onepassword/callback
+- /v1/code/rpc
+- /v1/filestore/fs/createFile
+- /v1/privacy-consents
+- /v1/privacy-consents/check
+- /v1/privacy-consents/status
+- /v1/privacy-consents:batch
+- /v2/voice/audio_capture/delete_all
+- /{slugOrId}
+- /{undeclared}
+- /{unfinished}
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- America/Los_Angeles
+- America/New_York
+- Asia/Tokyo
+- ConversationService/PerformAction
+- Etc/GMT-
+- Europe/London
+- NA/NA/NA
+- Pop/Funk
+- RecentsService/ChangeCodeSessions
+- RecentsService/ListRecentGroups
+- SalomonBrys/ANR-WatchDog
+- account/accept_legal_docs
+- account/profile_handle
+- account/settings
+- anthropics/anthropic
+- api/auth/session_reattest/device_key
+- api/ws/speech_to_text/voice_stream
+- api/ws/text_to_speech/text_stream
+- app-last-update-time.json
+- app_prefs.xml
+- app_prefs_widget_settings.xml
+- app_stats.xml
+- auth/account_phone
+- auth/account_phone/proof/send
+- auth/account_phone/proof/verify
+- auth/logout
+- auth/mfa
+- auth/session_reattest/device_key
+- auth/session_reattest/webauthn/challenge
+- auth/step_up/webauthn/credentials
+- auth/step_up/webauthn/credentials/challenge
+- biome.json
+- breadcrumbs.json
+- breaths/min
+- cache.json
+- capabilities/memory-files
+- claude/fork
+- claude://claude.ai/settings/usage
+- com/datadog/application-launch/view
+- com/datadog/background/view
+- com/google/android/libraries/mapsplatform/common/api/configs/AuxLibConfigs
+- connectors/directory
+- content://androidx.car.app.connection
+- contexts.json
+- cpufreq/cpuinfo_max_freq
+- debug_secret_prefs_enc.xml
+- device_bound_session/register
+- dexopt/baseline.prof
+- dist.json
+- environment.json
+- event_logging/v2/batch
+- excerpt_from_previous_claude_message.txt
+- extras.json
+- fetched/file
+- fetched/media
+- file.html
+- fingerprint.json
+- flag/bug
+- flag/facts
+- flag/file
+- flag/harmful
+- flag/incomplete
+- flag/instructions
+- flag/memory
+- flag/other
+- flag/refusal
+- frame/artifacts
+- frame/folders
+- frame/folders/moves
+- frame/gallery
+- frame/report/reasons
+- http://crbug.com/483041824 Replaced by onResult.
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://pdfproxy.local/viewer.html
+- http://schemas.android.com/apk/res/android
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://319c8a3f9b835a5d37221a81401d500e@o1158394.ingest.us.sentry.io/4507346684477440
+- https://[a-z0-9.-]+\\.claude\\.com(/.*)?
+- https://api-staging.anthropic.com
+- https://api.claude.ai
+- https://api.met.no/doc/License
+- https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=ocean_beach_widget&begin_date=
+- https://assets.claude.ai/claude-ai/wb/{file}
+- https://calendar.google.com/calendar/event?eid=
+- https://calendar.google.com/calendar/event?eid=ZXZ0M18yMDI2MTIxNFQxODAwMDBaIGFsZXhAZXhhbXBsZS5jb20
+- https://calendar.google.com/calendar/event?eid=abc1
+- https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js
+- https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js\
+- https://claude-ai.staging.ant.dev
+- https://claude.ai
+- https://claude.ai/cdn-cgi/trace
+- https://claude.ai/connect/github/callback
+- https://claude.ai/email/usage-auto-reload?for_org=
+- https://claude.ai/login?via=open_on_web
+- https://claude.com/form/anthropic-content-reporting
+- https://claude.findahelpline.com/i/claude
+- https://clients3.google.com/generate_204
+- https://code.claude.com/docs/en/cloud-environments
+- https://code.claude.com/docs/en/permission-modes
+- https://code.claude.com/docs/en/security
+- https://config.invalid/?
+- https://default.url
+- https://device.payfone.com:4443/whatismyipaddress
+- https://docs.sentry.io/platforms/android/troubleshooting/mixed-versions
+- https://example.com
+- https://example.slack.com/archives/C07LAUNCH1/p1797262860000020
+- https://fcmregistrations.googleapis.com/v1/projects/
+- https://github.com/
+- https://github.com/ada
+- https://github.com/apps/claude/installations/new
+- https://github\\.com/([A-Za-z0-9_-]+/[A-Za-z0-9_.-]*[A-Za-z0-9_-])
+- https://linear.app/example/issue/WEB-231/offline-mode-for-drafts
+- https://mail.google.com/mail/u/0/#inbox
+- https://maps\\.google\\.com/\\?cid=[0-9]+(&[A-Za-z0-9_]+=[A-Za-z0-9_-]*)*
+- https://officeproxy.local/file
+- https://officeproxy.local/word/page.js
+- https://open-meteo.com/en/docs/air-quality-api
+- https://open-meteo.com/en/licence
+- https://pdfproxy.local/data/
+- https://pdfproxy.local/document.pdf
+- https://pdfproxy.local/lib/
+- https://pdfproxy.local/password/
+- https://play.google.com/store
+- https://play.google.com/store/account/subscriptions?package=com.anthropic.claude
+- https://policies.google.com/privacy
+- https://privacy.claude.com/articles/12109829
+- https://production.plaid.com
+- https://sandbox.plaid.com
+- https://support.claude.com
+- https://support.claude.com/articles/
+- https://support.google.com/accounts/answer/6208650
+- https://support.google.com/contributionpolicy/answer/7422880
+- https://support.google.com/maps/answer/3092445
+- https://support.google.com/maps/contact/14718793
+- https://unparsed.invalid/
+- https://www.anthropic.com/ai-fluency
+- https://www.anthropic.com/legal/
+- https://www.anthropic.com/legal/consumer-terms
+- https://www.anthropic.com/legal/privacy
+- https://www.anthropic.com/supported-countries
+- https://www.coingecko.com/en/api
+- https://www.dwd.de/copyright
+- https://www.google.com/help/terms_maps/
+- https://www.google.com/maps/dir/?api=1
+- https://www.google.com/maps/search/?api=1
+- https://www.ndbc.noaa.gov/data/5day2/
+- issued/artifact-download
+- issued/document-asset
+- issued/session-picture
+- kcal/day
+- level.json
+- mL/kg/min
+- made-widget-owner.json
+- meters/sec
+- no_backup/reads_code_ahead
+- no_backup/system_pages
+- notifications/cancelled
+- notifications/message
+- notifications/progress
+- notifications/tools/list_changed
+- organizations/discoverable
+- pdf.js
+- pdfviewer/pdfjs/
+- pdfviewer/viewer.html
+- plaid-sdk/images
+- plaid-sdk/images/
+- previous_session.json
+- proguard-uuid.json
+- prompts/list
+- public/artifacts
+- public/artifacts/latest
+- refs/heads/
+- release.json
+- replay-error-sample-rate.json
+- replay.json
+- request.json
+- resources/list
+- resources/read
+- resources/templates/list
+- rum-mobile-events.json
+- sampling/createMessage
+- sc/false_positive
+- sdk-version.json
+- send/tap
+- sentry-external-modules.txt
+- session.json
+- shared_prefs/webview_profiles.xml
+- siblingTestFile.txt
+- steps/min
+- tBAhVAvwDBzyBB1CE7/BA0CEFF0nEA7kzBPvHAgFA/nvBDvmFHl8rYvH
+- tags.json
+- tools/call
+- trace.json
+- transaction.json
+- ui/download-file
+- ui/initialize
+- ui/message
+- ui/notifications/host-context-changed
+- ui/notifications/initialized
+- ui/notifications/request-teardown
+- ui/notifications/sandbox-proxy-ready
+- ui/notifications/sandbox-resource-ready
+- ui/notifications/size-changed
+- ui/notifications/tool-input
+- ui/notifications/tool-input-delta
+- ui/notifications/tool-input-partial
+- ui/notifications/tool-result
+- ui/open-link
+- ui/request-display-mode
+- ui/resource-teardown
+- ui/update-model-context
+- uploads/hearth/
+- user.json
+- v1/code/chrome-use
+- v1/code/hosted-memory/status
+- v1/code/notifications
+- v1/code/notifications/mark_seen
+- v1/code/notifications/summary
+- v1/code/password-manager
+- v1/code/password-manager/disconnect
+- v1/code/sessions
+- v1/code/sessions/watch
+- v1/code/triggers
+- v1/code/webhook-triggers
+- view-hierarchy.json
+- viewer.html
+- voice-sdk/socket
+- widget.json
+- ws/speech_to_text/voice_stream
+- ws/text_to_speech/text_stream?
+- ./book.css
+- ./book.js
+- ./bound.js
+- ./charts.js
+- ./colours.js
+- ./document.js
+- ./drawings.js
+- ./formulas.js
+- ./grid.js
+- ./inflate.js
+- ./known.js
+- ./looks.js
+- ./math.js
+- ./numbering.js
+- ./numbers.js
+- ./package.js
+- ./paragraphs.js
+- ./rules.js
+- ./runs.js
+- ./sheet.js
+- ./styles.js
+- ./symbols.js
+- ./tables.js
+- ./word.css
+- ./words.js
+- ./xml.js
+- ./zip.js
+- /hG
+- docProps/app.xml
+- docProps/core.xml
+- drawing/2007/8/2/chart
+- drawing/2010/main
+- drawing/2012/chart
+- drawing/2016/SVG/main
+- drawing/2017/decorative
+- drawingml/2006/chart
+- drawingml/2006/chartDrawing
+- drawingml/2006/diagram
+- drawingml/2006/lockedCanvas
+- drawingml/2006/main
+- drawingml/2006/picture
+- drawingml/2006/spreadsheetDrawing
+- drawingml/2006/wordprocessingDrawing
+- excel/2006/main
+- http://purl.oclc.org/ooxml/
+- http://schemas.microsoft.com/office/
+- http://schemas.openxmlformats.org/
+- http://www.w3.org/2000/svg
+- http://www.w3.org/XML/1998/namespace
+- https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js
+- https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/cmaps/
+- https://www.anthropic.com/legal/aup\
+- m/d/yy
+- markup-compatibility/2006
+- officeDocument/2006/customXml
+- officeDocument/2006/math
+- officeDocument/2006/relationships
+- package/2006/relationships
+- spreadsheetml/2006/main
+- spreadsheetml/2009/9/main
+- word/2010/wordml
+- word/2010/wordprocessingCanvas
+- word/2010/wordprocessingDrawing
+- word/2010/wordprocessingGroup
+- word/2010/wordprocessingShape
+- word/2012/wordml
+- word/2015/wordml/symex
+- word/document.xml
+- wordprocessingml/2006/main
+- xl/workbook.xml
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Claude/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

@@ -1,0 +1,75 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 55890,
+  "completed_at": "2026-12-17T08:26:30Z",
+  "cpu_time_ms": 137528,
+  "duration_ms": 11883,
+  "engine_id": "apktool",
+  "engine_version": "3.0.3",
+  "execution_id": "Docs-apktool-4958e287",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "d15090b49483ec5a055a1fef359958acccdf781da3ec32e736e57f879f93f77c",
+  "observation_count": 20000,
+  "output_bytes": 572495798,
+  "output_file_count": 55890,
+  "peak_rss_bytes": 950689792,
+  "raw_artifact_count": 55890,
+  "raw_output_bytes": 572495798,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "ee27ba2af8ef8395b85a8a3cfb1e4fc8f41099773aa9aff93d366b3206ca9662",
+      "size_bytes": 455
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "5d148bf6a469876ab58023a0128e61c025f994a232dc85623b1b62e2e96c823e",
+      "size_bytes": 41470
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "084d0abb43b674131618d63b97132da067231083aabfde117a221630f1e1a558",
+      "size_bytes": 556
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "5e3806bd84ce9019b37ac6e018723f2bcccec42f4ca729125c505f454bb36e6a",
+      "size_bytes": 8840825
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "42b7276a68f717d42d5a67f08fb5d6e41a206ff5cca1013815010bddc01d3477",
+      "size_bytes": 417
+    },
+    {
+      "path": "raw/decoded/AndroidManifest.xml",
+      "sha256": "619951344471e7b1d188d99145b399237827878284f2f92c92a120e6c1cc8477",
+      "size_bytes": 86325
+    },
+    {
+      "path": "raw/decoded/apktool.yml",
+      "sha256": "bde8e0e34efcc8d806c1d24ce977937a18d088c45adb7eba4c39508aa8771e9a",
+      "size_bytes": 21100
+    }
+  ],
+  "retained_bytes": 8991148,
+  "retention_notes": [
+    "Pruned raw Smali and decoded res/ assets after normalization."
+  ],
+  "run_id": "run-caf2e0659019",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

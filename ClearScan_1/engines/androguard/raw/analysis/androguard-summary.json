@@ -1,0 +1,106 @@
+{
+  "activities": [
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "com.android.billingclient.api.ProxyBillingActivity",
+    "com.android.billingclient.api.ProxyBillingActivityV2",
+    "com.clearscan.app.MainActivity",
+    "com.google.android.gms.ads.AdActivity",
+    "com.google.android.gms.ads.NotificationHandlerActivity",
+    "com.google.android.gms.ads.OutOfContextTestingActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.mlkit.vision.documentscanner.internal.GmsDocumentScanningDelegateActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes6.dex",
+      "size_bytes": 11268
+    },
+    {
+      "name": "classes8.dex",
+      "size_bytes": 14580
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 116480
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 31056
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 169220
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 71524
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 379416
+    },
+    {
+      "name": "classes10.dex",
+      "size_bytes": 8284296
+    },
+    {
+      "name": "classes11.dex",
+      "size_bytes": 7685896
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 14288680
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 42176316
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.clearscan.app",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.WAKE_LOCK",
+    "com.android.vending.BILLING",
+    "com.clearscan.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.gms.permission.AD_ID"
+  ],
+  "providers": [
+    "androidx.core.content.FileProvider",
+    "androidx.startup.InitializationProvider",
+    "com.google.android.gms.ads.MobileAdsInitProvider",
+    "com.google.mlkit.common.internal.MlKitInitProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+  ],
+  "services": [
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.ads.AdService",
+    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+  ],
+  "version_code": "1",
+  "version_name": "1.0.0"
+}

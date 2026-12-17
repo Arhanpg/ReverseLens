@@ -1,0 +1,1145 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 19130 (0%)
+INFO  - progress: 1591 of 19130 (8%)
+INFO  - progress: 2831 of 19130 (14%)
+INFO  - progress: 2831 of 19130 (14%)
+INFO  - progress: 2835 of 19130 (14%)
+INFO  - progress: 2868 of 19130 (14%)
+INFO  - progress: 2892 of 19130 (15%)
+INFO  - progress: 2910 of 19130 (15%)
+INFO  - progress: 2957 of 19130 (15%)
+INFO  - progress: 3005 of 19130 (15%)
+INFO  - progress: 3065 of 19130 (16%)
+INFO  - progress: 3585 of 19130 (18%)
+INFO  - progress: 3994 of 19130 (20%)
+INFO  - progress: 4065 of 19130 (21%)
+INFO  - progress: 4086 of 19130 (21%)
+INFO  - progress: 4324 of 19130 (22%)
+INFO  - progress: 4365 of 19130 (22%)
+INFO  - progress: 4611 of 19130 (24%)
+INFO  - progress: 4680 of 19130 (24%)
+INFO  - progress: 4750 of 19130 (24%)
+INFO  - progress: 4874 of 19130 (25%)
+INFO  - progress: 5056 of 19130 (26%)
+INFO  - progress: 5167 of 19130 (27%)
+INFO  - progress: 5270 of 19130 (27%)
+INFO  - progress: 5289 of 19130 (27%)
+INFO  - progress: 5368 of 19130 (28%)
+INFO  - progress: 5591 of 19130 (29%)
+INFO  - progress: 5653 of 19130 (29%)
+INFO  - progress: 5805 of 19130 (30%)
+INFO  - progress: 6034 of 19130 (31%)
+INFO  - progress: 6211 of 19130 (32%)
+INFO  - progress: 6318 of 19130 (33%)
+INFO  - progress: 6460 of 19130 (33%)
+INFO  - progress: 6554 of 19130 (34%)
+INFO  - progress: 6676 of 19130 (34%)
+INFO  - progress: 6951 of 19130 (36%)
+INFO  - progress: 7201 of 19130 (37%)
+INFO  - progress: 7534 of 19130 (39%)
+INFO  - progress: 7811 of 19130 (40%)
+INFO  - progress: 7956 of 19130 (41%)
+INFO  - progress: 8101 of 19130 (42%)
+INFO  - progress: 8216 of 19130 (42%)
+INFO  - progress: 8299 of 19130 (43%)
+INFO  - progress: 8407 of 19130 (43%)
+INFO  - progress: 8463 of 19130 (44%)
+INFO  - progress: 8726 of 19130 (45%)
+INFO  - progress: 8908 of 19130 (46%)
+INFO  - progress: 9138 of 19130 (47%)
+INFO  - progress: 9577 of 19130 (50%)
+INFO  - progress: 9715 of 19130 (50%)
+INFO  - progress: 9889 of 19130 (51%)
+INFO  - progress: 10032 of 19130 (52%)
+INFO  - progress: 10108 of 19130 (52%)
+INFO  - progress: 10443 of 19130 (54%)
+INFO  - progress: 10803 of 19130 (56%)
+INFO  - progress: 10897 of 19130 (56%)
+INFO  - progress: 11140 of 19130 (58%)
+INFO  - progress: 11279 of 19130 (58%)
+INFO  - progress: 11326 of 19130 (59%)
+INFO  - progress: 11429 of 19130 (59%)
+INFO  - progress: 11657 of 19130 (60%)
+INFO  - progress: 11746 of 19130 (61%)
+INFO  - progress: 11864 of 19130 (62%)
+INFO  - progress: 11992 of 19130 (62%)
+INFO  - progress: 12103 of 19130 (63%)
+INFO  - progress: 12265 of 19130 (64%)
+INFO  - progress: 12400 of 19130 (64%)
+INFO  - progress: 12414 of 19130 (64%)
+INFO  - progress: 12507 of 19130 (65%)
+INFO  - progress: 12548 of 19130 (65%)
+INFO  - progress: 12674 of 19130 (66%)
+INFO  - progress: 12855 of 19130 (67%)
+INFO  - progress: 13147 of 19130 (68%)
+INFO  - progress: 13269 of 19130 (69%)
+INFO  - progress: 13389 of 19130 (69%)
+INFO  - progress: 13530 of 19130 (70%)
+INFO  - progress: 13620 of 19130 (71%)
+INFO  - progress: 13717 of 19130 (71%)
+INFO  - progress: 13770 of 19130 (71%)
+INFO  - progress: 13817 of 19130 (72%)
+INFO  - progress: 14015 of 19130 (73%)
+INFO  - progress: 14016 of 19130 (73%)
+INFO  - progress: 14054 of 19130 (73%)
+INFO  - progress: 14251 of 19130 (74%)
+INFO  - progress: 14342 of 19130 (74%)
+INFO  - progress: 14348 of 19130 (75%)
+INFO  - progress: 14357 of 19130 (75%)
+INFO  - progress: 14361 of 19130 (75%)
+INFO  - progress: 14442 of 19130 (75%)
+INFO  - progress: 14455 of 19130 (75%)
+INFO  - progress: 14539 of 19130 (76%)
+INFO  - progress: 14673 of 19130 (76%)
+INFO  - progress: 14783 of 19130 (77%)
+INFO  - progress: 14844 of 19130 (77%)
+INFO  - progress: 14947 of 19130 (78%)
+INFO  - progress: 15179 of 19130 (79%)
+INFO  - progress: 15388 of 19130 (80%)
+INFO  - progress: 15502 of 19130 (81%)
+INFO  - progress: 15795 of 19130 (82%)
+INFO  - progress: 16004 of 19130 (83%)
+INFO  - progress: 16290 of 19130 (85%)
+INFO  - progress: 16566 of 19130 (86%)
+INFO  - progress: 16799 of 19130 (87%)
+INFO  - progress: 16957 of 19130 (88%)
+INFO  - progress: 17119 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17183 of 19130 (89%)
+INFO  - progress: 17348 of 19130 (90%)
+INFO  - progress: 17597 of 19130 (91%)
+INFO  - progress: 17825 of 19130 (93%)
+INFO  - progress: 17991 of 19130 (94%)
+INFO  - progress: 18136 of 19130 (94%)
+INFO  - progress: 18308 of 19130 (95%)
+INFO  - progress: 18505 of 19130 (96%)
+INFO  - progress: 18703 of 19130 (97%)
+INFO  - progress: 18954 of 19130 (99%)
+INFO  - progress: 19062 of 19130 (99%)
+INFO  - progress: 19108 of 19130 (99%)
+INFO  - progress: 19129 of 19130 (99%)
+                                                             
+ERROR - finished with errors, count: 280
+[94m
+** Scanning against 'org.coursera.android'
+[0m[92m
+[Amazon_AWS_S3_Bucket]
+[0m- coursera-assessments.s3.amazonaws.com
+- coursera-university-assets.s3.amazonaws.com
+[92m
+[Authorization_Basic]
+[0m- basic =
+- basic customer
+- basic events
+- basic information
+- basic readline
+- basic typing.
+- basic units
+[92m
+[Facebook_Secret_Key]
+[0m- FBF_HASH = "2438bce1ddb7bd026d5ff89f598b3b5e
+- FBI_HASH = "a4b7452e2ed8f5f191058ca7bbfd26b0
+- FBL_HASH = "df6b721c8b4d3b6eb44c861d4415007e
+- FBR2_HASH = "cc2751449a350f668590264ed7669269
+- FBR_HASH = "8a3c4b262d721acd49a4bf97d5213199
+[92m
+[Firebase]
+[0m- coursera-b823b.firebaseio.com
+[92m
+[Generic_API_Key]
+[0m- APIKeyTable", "APITokenDetailsScreen", "About", "AcademicsInfo", "AddLicensesSummary", "AdmissionInfo", "AppearanceSettings", "ApplicationRequirements", "ArticleList", "ArticlesCollection", "AssignedToLearners", "AtRiskRecommitmentScreen", "BottomBanner", "BrowseBy", "BrowseDomains", "CancellationDeflectionApplied", "CannedCollection", "CareerInfo", "CareerOutcomes", "Citation", "Collections", "ComparisionTable", "ComparisonTable", "CourseDayOneOnboardingBenchmarkScreen", "CourseDayOneOnboardingCommitmentScreen", "CourseFeedback", "CourseModulesCard", "CourseraPlusCollection", "CourseraPlusHero", "CtaBanner", "Curriculum", "Deadlines", "DegreeWebinars", "DiscussionForum", "DiscussionPrompt", "DomainIntroduction", "EligibleDegree", "EntWebsiteSearchResults", "EnterpriseAdminHomeConversationalAnalyticsDiscovery", "Eoi", "Events", "FAQ", "FAQList", "FinaidScholarships", "ForCreditNonDegree", "HeroBanner", "InCourseAuditUpsell", "InProgressPeerReviewMigrationBanner", "Information", "Instructor", "InstructorList", "InstructorMessage", "ItemFeedback", "Kim", "LatestNews", "LearnerActivity", "LearnerEngagement", "LearnerInsights", "LearnerOutcomes", "LearnerProgress", "LearnerStatistics", "LearnerTestimonials", "LearningPaths", "LearningPlan", "LearningPlanMilestone", "LearningPrograms", "LectureChaptersTabContent", "LicensesPurchasedBanner", "LoginModal", "LowEffortSubmissionReport", "LtiHubContextError", "LtiInstructorCourseShell", "LtiLearnerCourseShell", "LtiLearnerProgress", "LtiSessionExpired", "ManageLicensesSummary", "MostEngagedCourses", "MostRecommendedActions", "Outcomes", "PageBody", "PageFooter", "PageHeader", "PageHeaderPopupMenu", "PaginatedDegreeList", "PartnerLogoList", "PathwaysStackability", "PeerComment", "PeerFeedback", "PeerMigrationAnnouncementBanner", "PeerMigrationEntrypointBanner", "PeerMigrationInProgressBanner", "PeerMyProjectForm", "PeerMyProjectGraded", "PeerMyProjectSubmitted", "PeerReviewMigrationAnnouncementBanner", "PeerReviewMigrationEntrypointBanner"
+- APIKeyTerms", "AdminIntegrationsCopyAPIKeyClientID", "AdminIntegrationsCopyAPIKeyClientSecret", "AdminIntegrationsGenerateAPIKey", "AdminIntegrationsRevealAPIKeyClientSecret", "AdminIntegrationsRevokeAPIKey", "AdvanceMyCareer", "AppInstallPromptDownloadOnTheAppStore", "AppInstallPromptGetItOnGooglePlay", "AppInstallPromptGetTheApp", "Apply", "ApplyPromoCode", "ApplySearchFilters", "ArticlesPageBreadcrumb", "AssignmentAttemptCheck", "AssignmentAttemptExit", "AssignmentAttemptExitCancel", "AssignmentAttemptExitConfirm", "AssignmentAttemptNext", "AssignmentAttemptPrevious", "AssignmentAttemptQuestionCodeExpressionReset", "AssignmentAttemptQuestionCodeExpressionRunCode", "AssignmentAttemptQuestionFileUploadAddFile", "AssignmentAttemptQuestionFileUploadOpenFile", "AssignmentAttemptQuestionFileUploadRemoveFile", "AssignmentAttemptSave", "AssignmentAttemptSkip", "AssignmentAttemptSubmit", "AssignmentAttemptSubmitCancel", "AssignmentAuthoringAIGradedQuestionTest", "AssignmentAuthoringAIGradedQuestionTestGrade", "AssignmentAuthoringAIGradedQuestionTestRestart", "AssignmentAuthoringAddAIGradedQuestion", "AssignmentAuthoringCreateRubric", "AssignmentAuthoringDeleteRubric", "AssignmentAuthoringEditRubric", "AssignmentAuthoringExport", "AssignmentAuthoringImport", "AssignmentCoachClickRetry", "AssignmentCoachFeedbackRatingDislike", "AssignmentCoachFeedbackRatingLike", "AssignmentCoachRecommendedItemClose", "AssignmentCoachRecommendedItemOpen", "AssignmentCoachTriggerCoachChat", "AssignmentCoverSeeFeedback", "AssignmentCoverStart", "AssignmentCoverViewSubmission", "AssignmentFeedbackRetry", "AssignmentFeedbackRubricCloseDialog", "AssignmentFeedbackRubricOpenDialog", "AssignmentInstructionsStart", "AssignmentOpenDisputeForm", "AssignmentResume", "AssignmentRetry", "AssignmentSubmitDisputeForm", "AssignmentViewFeedback", "AssignmentViewFeedbackRetry", "AtRiskRecommitmentContinue", "AtRiskRecommitmentFullTextTooltip", "Audit", "AuthenticationContinue", "AuthoringDiscardDraft", "AuthoringDiscardDraftConfirm", "AuthoringPublishItem", "AuthoringPublishItemConfirm", "BackToLoginForm", "BackToSignupForm", "BoostChatOpen", "BrowseDomain", "BrowsePageBreadcrumb", "BrowseProjectsFilterChip", "BrowseRelatedSkill", "BrowseRelatedSkillCollapse", "BrowseRelatedSkillExpand", "Business", "BuyNewContract", "CPlusLearnMore", "CPlusPromoBanner", "CalendarCard", "CalendarMonthNext", "CalendarMonthPrevious", "CancelMyPlanLink", "CancelPeerReviewMigration", "CancelSubscription", "CancelWeeklyGoal", "CancellationDeflectionApplyDiscount", "CancellationDeflectionNoThanks", "CancellationReason", "CardtakeoverUpsellCardCta", "CareerAcademyCta", "CareerAcademyPageBreadcrumb", "CareerDetailsArticle", "CareerDetailsViewAllCourses", "CareersListDeselectCareerPill", "CareersListSelectCareerPill", "CareersListViewCareerDetails", "CertsCategoryHub", "CertsCoreHub", "CertsMastertracksHub", "CertsPersonaHub", "CertsProfCertsHub", "CertsUcertsHub", "ChallengeAIFeedbackThumbsDown", "ChallengeAIFeedbackThumbsUp", "ChallengeSubmitted", "ChangeGradeSyncDateConfirm", "ChangedMyMind", "ChatgptWidgetAssessmentAIQuestionSubmit", "ChatgptWidgetAssessmentMatchingSubmit", "ChatgptWidgetCourseComplete", "ChatgptWidgetCourseraLogoCta", "ChatgptWidgetEnrollCta", "ChatgptWidgetFlipcardFlip", "ChatgptWidgetNeedHelp", "ChatgptWidgetRefreshRecommendation", "ChatgptWidgetRelatedCourseCard", "ChatgptWidgetS12NSelectCourse", "ChatgptWidgetS12NViewDetails", "ChatgptWidgetSelectToExplain", "ChatgptWidgetSettings", "ChatgptWidgetSwitchCourse", "ChatgptWidgetTabAbout", "ChatgptWidgetTabRelated", "ChatgptWidgetTabTranscript", "ChatgptWidgetTranscriptItem", "ChatgptWidgetTranscriptLanguageSelector", "ChatgptWidgetVideoAITrigger", "ChatgptWidgetXdpFAQClick", "ChatgptWidgetXdpGoToCourse", "ChatgptWidgetXdpTakeSelfAssessment", "ChatgptWidgetXdpViewAll", "ClearAllSearchFilters", "ClickFeedDomain", "ClickLihpQuizStep", "ClickToastCta", "CloseLihpQuiz", "CloseRecoveryEmailModalButton", "CoachItemAuthoringAddFiles", "CoachItemAuthoringAddFilesConfirm", "CoachItemAuthoringAddTask", "CoachItemAuthoringDeleteTask", "CoachItemAuthoringPreviewHeaderReload", "CoachItemAuthoringPreviewNotificationReload", "CoachItemAuthoringPreviewPanelClose", "CoachItemChatLimitReachedStartChatInline", "CoachItemCloseChatInline", "CoachItemDebriefNotificationErrorStartNewChat", "CoachItemDebriefNotificationPracticeWithVoice", "CoachItemDialogeStartChatCoverPage", "CoachItemDialogueHowAmIDoing", "CoachItemDialogueIMStuck", "CoachItemEndDialogue", "CoachItemEndInteraction", "CoachItemEndRolePlay", "CoachItemErrorAllowAudio", "CoachItemErrorCheckMic", "CoachItemErrorReconnect", "CoachItemErrorRestartSession", "CoachItemErrorSwitchToText", "CoachItemGoToNextItem", "CoachItemGradedMicrophoneErrorViewFeedback", "CoachItemMarkComplete", "CoachItemMuteToggle", "CoachItemNavigateToNextItem", "CoachItemNavigateToNextItemInline", "CoachItemNewChat", "CoachItemPracticeAgain", "CoachItemProvideFeedbackInline", "CoachItemRolePlayAskForHint", "CoachItemRolePlayNewHint", "CoachItemRolePlayStartChatCoverPage", "CoachItemScenarioCompleteEndConversation", "CoachItemScenarioCompleteKeepChatting", "CoachItemSessionEndStartChatInline", "CoachItemStartNewChatTryAgain", "CoachItemStartSession", "CoachItemTimeLimitViewFeedback", "CoachItemTvBackButton", "CoachItemWaitingRoomJoinVoiceChat", "CoachItemWaitingRoomMicDeniedCheckAgain", "CoachItemWaitingRoomMicDeniedUseTextChat", "CoachItemWaitingRoomMicNotFoundUseTextChat", "CoachItemWaitingRoomSwitchToTextMode", "CoachItemWaitingRoomTryAgain", "CoachItemsContextualHelpAddingLearningResources", "CoachItemsContextualHelpBehaviorAIPersona", "CoachItemsContextualHelpCommunicationMode", "CoachItemsContextualHelpDefiningObjectives", "CoachItemsContextualHelpOverviewForLearners", "CoachItemsContextualHelpScenarioDefinition", "CoachItemsContextualHelpSettingRubricPrompts", "CoachItemsContextualHelpTitleAIPersona", "CoachItemsDialogueActivityLearnMore", "CoachTriggerButton", "CohortManagementClose", "CohortManagementJoin", "CohortManagementLeave", "CohortManagementOpen", "CohortManagementOptOut", "CohortManagementOptOutConfirm", "CollectionsFilterChip", "CollectionsPageBreadcrumb", "CollectionsSecondaryCta", "CommunicationPreferences", "ComparePlansIndividualCoursesCta", "ComparePlansTeamsCta", "ComputerScience", "ConfigureForCreditProfile", "ConfigureNonCreditProfile", "ConfirmCancellation", "ConfirmInferredRole", "ConfirmPeerReviewMigration", "ConfirmRefund", "ConfirmSkipPracticeFromContent", "ConfirmSkipPracticeFromInstructionPanel", "ConfirmSkipPracticeFromIntro", "ContentOptimizationCoachChatAcceptAllSuggestions", "ContentOptimizationCoachChatAcceptSuggestion", "ContentOptimizationCoachChatPreviewSuggestion", "ContentOptimizationCoachChatRejectAllSuggestions", "ContentOptimizationCoachChatRejectSuggestion", "ContentOptimizationDismissAIGenerationBanner", "ContentOptimizationGenerate", "ContentOptimizationItemAcceptSuggestion", "ContentOptimizationItemDelete", "ContentOptimizationLaunch", "ContentOptimizationOpenInfoDialog", "ContentOptimizationOptimizeCta", "ContentOptimizationReview", "ContentOptimizationSubmitForReview", "ContentOptimizationViewCourses", "ContentOptimizationViewItem", "ContentOptimizationViewOptimizationHistory", "ContentOptimizationViewSuggestions", "ContextualHelp", "Continue", "ContinueCancellation", "ContinueEditing", "ContinueFinaidApplication", "ContinueFinaidApplicationStepOne", "ContinueFinaidApplicationStepTwo", "ContinueProcess", "ContinueWatchingLearningItem", "ContinueWithRecoveryEmailButton", "ContinueWithoutRecoveryEmailButton", "ContractCardPayNow", "ConvertFreeTrialToActiveConfirm", "ConvertFreeTrialToActiveCta", "ConvertFreeTrialToActiveModalAcknowledge", "ConvertFreeTrialToActiveModalClose", "ConvertPeerReview", "ConvertPeerReviewCancel", "ConvertPeerReviewConfirm", "CoreLexReportBottomIssue", "CoreLexReportBottomIssueRemove", "CoreLexReportBottomIssueSubmit", "CoreLexReportTopIssue", "CoreLexReportTopIssueRemove", "CoreLexReportTopIssueSubmit", "CourseAddItem", "CourseAddLesson", "CourseAddLessonObjective", "CourseAddModule", "CourseBuilderAddRecommendedCourses", "CourseBuilderAssetsOpenUpload", "CourseBuilderAssetsUploadAssets", "CourseBuilderContextOnlyOpenUpload", "CourseBuilderContextOnlyUploadAssets", "CourseBuilderCourseOutlineOpenUpload", "CourseBuilderCourseOutlineUploadAssets", "CourseBuilderCourseReuseAddCourseContent", "CourseBuilderCourseReuseAddRecommendedCourses", "CourseBuilderCourseReuseConfirmCourses", "CourseBuilderCourseReuseExitGuide", "CourseBuilderCourseReuseGenerateAssessments", "CourseBuilderCourseReuseGenerateAssessmentsSkip", "CourseBuilderCourseReuseOpenAddCoursesSlideout", "CourseBuilderCourseReuseStartOver", "CourseBuilderCreateCourse", "CourseBuilderExitGuide", "CourseBuilderFromScratchExitGuide", "CourseBuilderFromScratchGenerateAssessments", "CourseBuilderFromScratchGenerateAssessmentsSkip", "CourseBuilderFromScratchGenerateItemOutline", "CourseBuilderFromScratchGenerateItemOutlineNextStep", "CourseBuilderFromScratchGenerateModuleOutline", "CourseBuilderFromScratchGenerateModuleOutlineNextStep", "CourseBuilderFromScratchGenerateModuleOutlineSyllabus", "CourseBuilderFromScratchStartOver", "CourseBuilderFromScratchUploadAssets", "CourseBuilderFromScratchUploadSyllabus", "CourseBuilderGenerateAssessments", "CourseBuilderGenerateAssessmentsSkip", "CourseBuilderGenerateOutline", "CourseBuilderGenerateOutlineNextStep", "CourseBuilderModuleRecommendationsContinue", "CourseBuilderModuleRecommendationsSearchBySkills", "CourseBuilderModuleRecommendationsSearchByTopic", "CourseBuilderNoCourseOutline", "CourseBuilderOpenAddCoursesSlideout", "CourseBuilderOpenStartOverModal", "CourseBuilderRecommendContent", "CourseBuilderSkillBasedCurationAddSkills", "CourseBuilderSkillBasedCurationAddSkillsNextStep", "CourseBuilderSkillBasedCurationDeleteSkill", "CourseBuilderSkillBasedCurationEnterGuide", "CourseBuilderSkillBasedCurationExitGuide", "CourseBuilderSkillBasedCurationGenerateOutline", "CourseBuilderSkillBasedCurationGenerateOutlineNextStep", "CourseBuilderSkillBasedCurationModuleHeaderAddModules", "CourseBuilderSkillBasedCurationModuleHeaderDeleteModule", "CourseBuilderSkillBasedCurationReorderSkill", "CourseBuilderSkillBasedCurationUnmatchedSkillAddModules", "CourseBuilderSkillBasedCurationUnmatchedSkillDelete", "CourseBuilderSmartIngestionCourseEnhancementsAnalyzeContent", "CourseBuilderSmartIngestionExitGuide", "CourseBuilderSmartIngestionGenerateAssessments", "CourseBuilderSmartIngestionGenerateAssessmentsSkip", "CourseBuilderSmartIngestionGoToCourseOverview", "CourseBuilderSmartIngestionImportExperienceClassicImport", "CourseBuilderSmartIngestionImportExperienceContinueImport", "CourseBuilderSmartIngestionReviewContentGapsAddPlaceholders", "CourseBuilderSmartIngestionReviewContentGapsAnalyzeContent", "CourseBuilderSmartIngestionReviewContentGapsNextStep", "CourseBuilderSmartIngestionReviewContentGapsSkip", "CourseBuilderSmartIngestionReviewCourseContentNextStep", "CourseBuilderSmartIngestionReviewCourseEnhancementsNextStep", "CourseBuilderSmartIngestionReviewCourseEnhancementsSkip", "CourseBuilderSmartIngestionStartOver", "CourseBuilderSmartIngestionUploadCourseFile", "CourseBuilderStartOver", "CourseBuilderStartingViewBuildNewCourse", "CourseBuilderStartingViewCuration", "CourseBuilderStartingViewFromScratch", "CourseBuilderStartingViewFromScratchPartner", "CourseBuilderStartingViewManualBuild", "CourseBuilderStartingViewManualBuildPartner", "CourseBuilderStartingViewSmartIngestionPartner", "CourseBuilderStartingViewUseExistingCourse", "CourseBuilderSyllabusAddRecommendedCourses", "CourseBuilderSyllabusExitGuide", "CourseBuilderSyllabusGenerateOutline", "CourseBuilderSyllabusGenerateOutlineNextStep", "CourseBuilderSyllabusOpenAddCoursesSlideout", "CourseBuilderSyllabusRecommendContent", "CourseBuilderSyllabusStartOver", "CourseBuilderSyllabusUpdateSearchCriteria", "CourseBuilderSyllabusUpdateSearchCriteriaNextStep", "CourseBuilderUpdateSearchCriteria", "CourseBuilderUpdateSearchCriteriaNextStep", "CourseBuilderUseCourseOutline", "CourseCompletedRecommendation", "CourseCompletionCelebrationCta", "CourseDayOneOnboardingGoToFirstItem", "CourseDeleteItem", "CourseDeleteLesson", "CourseDeleteLessonObjective", "CourseDeleteModule", "CourseEditItem", "CourseFrameCloseOutline", "CourseFrameCloseOutlineModule", "CourseFrameClosedOutlineDailyGoalsIcon", "CourseFrameCollapsedSidebarOpenOutlineItem", "CourseFrameCollapsedSidebarShowNextItems", "CourseFrameCollapsedSidebarShowNextModule", "CourseFrameFooterCourseHomeLink", "CourseFrameFooterNextCourseLink", "CourseFrameFooterNextItem", "CourseFrameFooterPreviousItem", "CourseFrameOpenOutline", "CourseFrameOpenOutlineItem", "CourseFrameOpenOutlineModule", "CourseFrameOutlineCourseHomeLink", "CourseHomeHeaderFreemiumUpgradeCta", "CourseHomeLockedCourseBranchItemLink", "CourseHomeUpgradeScreenFreemiumUpgradeCta", "CourseHomeUpsellBannerFreemiumUpgradeCta", "CourseLaunch", "CourseLinkFromFeed", "CourseProfileApplyChangesConfirm", "CourseProfileApplyChangesContinue", "CourseProfileConfirmRetroactiveConfirm", "CourseProfileConfirmRetroactiveContinue", "CourseProfileManageCourseMappings", "CourseShellPagination", "CourseShellRowActionSelected", "CourseShellRowActionsOverflow", "CourseSkillProgressProvideFeedback", "CourseraBlogCard", "CoverPageClickViewSubmissionForThisAssignment", "CplusMonthlyPrePurchaseUpsell", "CreateANewLabEnvironment", "CreateAnAccount", "CreateCourse", "CreateCourseSession", "CreateDuplicate", "CreateInstitution", "CreateLearningPlan", "CreateManualQuestionInBank", "CreatePasswordFormSubmit", "CurationLibraryAcceptAllSuggestions", "CurationLibraryAcceptSuggestion", "CurationLibraryAddContentManually", "CurationLibraryDismissAllSuggestions", "CurationLibraryDismissSuggestion", "CurationLibraryEditCuration", "CurationLibraryOptimizeCuration", "CurationLibraryRemoveContent", "CurationLibrarySaveCuration", "CurationLibrarySuggestAnotherSuggestion", "CurationLibraryViewSuggestions", "DailyGoalCompletionCelebrationCta", "DailyGoalItem", "DailyGoalsProgressTracker", "DarkModeBannerDismiss", "DarkModeBannerUpdateSettings", "DataScience", "DeclineCancellation", "DeclineRefund", "DegreeAppFeeWaiverLink", "DegreeApply", "DegreeApplyFromEoi", "DegreeFilterReset", "DegreeGridLink", "DegreeInfoLink", "DegreePathwaysCard", "DegreeRegisterEvent", "DegreeRelatedNews", "DegreeTopBannerLink", "DegreeWebinarRegistration", "DegreeWebinarWatchRecording", "DegreesCategoryHub", "DegreesCategoryHubExplore", "DegreesCoreHub", "DegreesCoreHubExplore", "DegreesLevelHub", "DegreesLevelHubExplore", "DeleteItemDownloads", "DeleteLinkedContentConfirm", "DeleteRecordingChallenge", "DeleteWeekDownloads", "DescriptCreateProject", "DescriptGoToDescriptHome", "DescriptGoToProjectDetailView", "DescriptStartEditingEntry", "DescriptionPageAce", "DescriptionPageAvailableLanguages", "DescriptionPageBreadcrumb", "DescriptionPageCPlusLearnMore", "DescriptionPageDegreeDetails", "DescriptionPageDegreeStackability", "DescriptionPageEmbeddedPartner", "DescriptionPageEmbeddedPartnersViewAll", "DescriptionPageFAQLink", "DescriptionPageInstructor", "DescriptionPageInstructorMore", "DescriptionPageOverviewDescriptionMore", "DescriptionPageOverviewSkillsToggle", "DescriptionPageOverviewToolsToggle", "DescriptionPagePartner", "DescriptionPagePartnerLearnMore", "DescriptionPagePartnerMore", "DescriptionPageRecommendedExperience", "DescriptionPageSkill", "DescriptionPageSyllabusLink", "DescriptionPageViewRatings", "DescriptionPageViewSyllabus", "DialogueGenerateSubmit", "DialogueGenerateWithAI", "DialogueItemViewYourFeedback", "DisableIntegrityCheck", "DisableLearnerFeedbackIntegrityCheck", "Dismiss", "DismissContinueLearningModule", "DisputeAcknowledgeCancel", "DisputeAcknowledgeContinue", "DisputeAcknowledgeDismiss", "DisputeConfirmationReturn", "DisputeFormCancel", "DisputeFormDismiss", "DisputeVisitSupportCenter", "DownloadCalendarFile", "DownloadItem", "DownloadItemAuthoringHistorySummary", "DownloadWeek", "EditAvailApplyChangesConfirm", "EditAvailApplyChangesContinue", "EditRecoveryEmailButton", "EmailAddress", "EmailMeLoginLink", "EmailVerificationBackToCoursera", "EmbeddedNewtabOpenCta", "EnableIntegrityCheck", "EnableLearnerFeedbackIntegrityCheck", "EnableNotificationAllow", "EnableNotificationMaybeLater", "EnableNotifications", "EndWebsiteSearchChipMachineLearning", "Enroll", "EnrollModalFreemiumPreviewCourseLink", "EnrolledProductCardDismissRecap", "EnrolledProductCardHideRecap", "EnrolledProductCardNotInterested", "EnrolledProductCardShowRecap", "EntMCPOauthAllowAccess", "EntMCPOauthCancel", "EntMCPOauthSwitchAccount", "EntWebsiteC4BComparePlans", "EntWebsiteC4BSplitCtaDropdownOptionBuyTeamsPlan", "EntWebsiteC4BSplitCtaDropdownOptionComparePlansLink", "EntWebsiteC4BSplitCtaDropdownOptionContactSales", "EntWebsiteC4BSplitCtaGetStarted", "EntWebsiteComparePlans", "EntWebsiteContactSales", "EntWebsiteContentfulButton", "EntWebsiteContentfulLink", "EntWebsiteCustomerListModuleContentfulCta", "EntWebsiteDecreaseLicenseCount", "EntWebsiteEmbeddedPDFDownload", "EntWebsiteForTeams", "EntWebsiteHeroModuleComparePlans", "EntWebsiteHeroModuleContactSales", "EntWebsiteHeroModuleFindYourFit", "EntWebsiteHowModuleV2ContentfulCta", "EntWebsiteIncreaseLicenseCount", "EntWebsiteLearnerCount", "EntWebsiteLicenseCounterStatusMessageCta", "EntWebsiteMarkdownLink", "EntWebsiteMarketoFormSecondaryCta", "EntWebsiteNavigationHeaderLogo", "EntWebsitePersonalizationCardBuyNow", "EntWebsitePersonalizationCardContactSales", "EntWebsitePricingContinueCheckout", "EntWebsitePricingEmailEstimate", "EntWebsitePricingEmailEstimateSend", "EntWebsiteProposalBuilderContactSalesCardCta", "EntWebsiteProposalBuilderDialogClose", "EntWebsiteProposalBuilderDownloadPDF", "EntWebsiteProposalBuilderDrawerClose", "EntWebsiteProposalBuilderEmailToMyself", "EntWebsiteProposalBuilderLearningPriorityChip", "EntWebsiteProposalBuilderModuleCtaBuild", "EntWebsiteProposalBuilderModuleCtaContactSales", "EntWebsiteProposalBuilderSendEmailSubmit", "EntWebsiteProposalBuilderViewSummary", "EntWebsiteSearchChipArtsAndHumanities", "EntWebsiteSearchChipBusiness", "EntWebsiteSearchChipCloudComputing", "EntWebsiteSearchChipComputerScience", "EntWebsiteSearchChipDataAnalysis", "EntWebsiteSearchChipDataScience", "EntWebsiteSearchChipGenerativeAI", "EntWebsiteSearchChipHealth", "EntWebsiteSearchChipInformationTechnology", "EntWebsiteSearchChipProjectManagement", "EntWebsiteSearchChipPythonProgramming", "EntWebsiteSearchCta", "EntWebsiteSearchFlowXdpBuyNowCta", "EntWebsiteSearchFlowXdpContactSalesCta", "EntWebsiteSearchWidgetContentfulCta", "EntWebsiteSearchWidgetViewAllSearchResults", "EntWebsiteTeamsBuyNow", "EntWebsiteTeamsGetStarted", "EntWebsiteVolumeDiscountCta", "EntWebsiteVolumeDiscountDialogBuyCta", "EnterpriseAddDomainAllowlist", "EnterpriseAdminAccountAddLicenseDecreaseLicenseCount", "EnterpriseAdminAccountAddLicenseIncreaseLicenseCount", "EnterpriseAdminAccountAddLicenseVolumeDiscountCta", "EnterpriseAdminAccountDashboardVolumeDiscountCta", "EnterpriseAdminAccountLicenseCounterStatusMessageCta", "EnterpriseAdminAccountManageLicenseDecreaseLicenseCount", "EnterpriseAdminAccountManageLicenseIncreaseLicenseCount", "EnterpriseAdminAccountManageLicenseVolumeDiscountCta", "EnterpriseAdminAddContentToCollection", "EnterpriseAdminAddLearnersToGroup", "EnterpriseAdminAddLicenses", "EnterpriseAdminAddNewCollection", "EnterpriseAdminAddSkills", "EnterpriseAdminAddSkillsConfirm", "EnterpriseAdminAddSkillsets", "EnterpriseAdminAddTargetGroup", "EnterpriseAdminAddToCatalog", "EnterpriseAdminAddToCollectionStep1", "EnterpriseAdminAddToCollectionStep2", "EnterpriseAdminAddToGroupStart", "EnterpriseAdminAdvancedGradebookReport", "EnterpriseAdminAssignContent", "EnterpriseAdminAssignContentViaCSV", "EnterpriseAdminAssignCourses", "EnterpriseAdminAssignedContent", "EnterpriseAdminAutoUpdateCollectionSave", "EnterpriseAdminChooseContract", "EnterpriseAdminChooseProgram", "EnterpriseAdminCollection", "EnterpriseAdminCollectionLibraryCard", "EnterpriseAdminConfirmProgram", "EnterpriseAdminContentActivityReportExportStep1", "EnterpriseAdminContentActivityReportExportStep2", "EnterpriseAdminContentAssignmentSave", "EnterpriseAdminContentChoiceContinue", "EnterpriseAdminContinueFileUpload", "EnterpriseAdminCourseSettings", "EnterpriseAdminCourseUsageReport", "EnterpriseAdminCreateGroupStart", "EnterpriseAdminCreateLearningProgram", "EnterpriseAdminCreateManually", "EnterpriseAdminCreateMessage", "EnterpriseAdminCreateNewMCPClient", "EnterpriseAdminCurateBuildWithAI", "EnterpriseAdminCurateCreateNew", "EnterpriseAdminCurateGuided", "EnterpriseAdminCurateReview", "EnterpriseAdminCurationOutlineGenerated", "EnterpriseAdminCustomize", "EnterpriseAdminDeleteCollection", "EnterpriseAdminDeleteCuratedContent", "EnterpriseAdminDeleteGroupAndLearnersConfirm", "EnterpriseAdminDeleteGroupConfirm", "EnterpriseAdminDeleteGroupStart", "EnterpriseAdminDeleteMCPClient", "EnterpriseAdminDownloadCSVTemplate", "EnterpriseAdminDownloadCurriculum", "EnterpriseAdminDownloadInviteErrorReport", "EnterpriseAdminDownloadLearners", "EnterpriseAdminDownloadUsageReport", "EnterpriseAdminEditCollection", "EnterpriseAdminEditCuratedContent", "EnterpriseAdminEditDomains", "EnterpriseAdminEditInvitations", "EnterpriseAdminEmailUsageReport", "EnterpriseAdminEmailUsageReportExport", "EnterpriseAdminEncourageOngoingLearning", "EnterpriseAdminExitPreview", "EnterpriseAdminExploreLearnerActivity", "EnterpriseAdminExploreLicenseUsageDashboard", "EnterpriseAdminExploreMastery", "EnterpriseAdminExploreSkillDevelopment", "EnterpriseAdminExploreSkillDevelopmentDashboard", "EnterpriseAdminExploreSkillsIndex", "EnterpriseAdminExportGradebook", "EnterpriseAdminExportGradebookExport", "EnterpriseAdminExportReport", "EnterpriseAdminGenerateProgram", "EnterpriseAdminGroupSettingsConfirm", "EnterpriseAdminGroupSettingsStart", "EnterpriseAdminGroupTrackProgress", "EnterpriseAdminHomeConversationalAnalyticsLearnMore", "EnterpriseAdminHomeConversationalAnalyticsWatchTutorial", "EnterpriseAdminHomeLearnMore", "EnterpriseAdminHomeWatchTutorial", "EnterpriseAdminInvite", "EnterpriseAdminInviteCSVContinueToGroup", "EnterpriseAdminInviteConfirmationContinue", "EnterpriseAdminInviteDomainLearners", "EnterpriseAdminInviteDomainLearnersContinue", "EnterpriseAdminInviteEmailContinueToGroup", "EnterpriseAdminInviteIndividualLearners", "EnterpriseAdminInviteIndividualLearnersContinue", "EnterpriseAdminInviteLearners", "EnterpriseAdminInviteReuploadCSV", "EnterpriseAdminInviteViaCSV", "EnterpriseAdminInviteViaDomain", "EnterpriseAdminInviteViaEmail", "EnterpriseAdminJoin", "EnterpriseAdminLearnerAssignContent", "EnterpriseAdminLearnerDetails", "EnterpriseAdminLearnerEditDetails", "EnterpriseAdminLearnerLink", "EnterpriseAdminLearnerProfile", "EnterpriseAdminLearnerProgramStatusReportExportStep1", "EnterpriseAdminLearnerProgramStatusReportExportStep2", "EnterpriseAdminLearningPath", "EnterpriseAdminManageLearners", "EnterpriseAdminMessagingAddTag", "EnterpriseAdminMessagingConfirmPauseAutoSend", "EnterpriseAdminMessagingConfirmSend", "EnterpriseAdminMessagingDiscard", "EnterpriseAdminMessagingDone", "EnterpriseAdminMessagingEditAndResend", "EnterpriseAdminMessagingEditLearnerList", "EnterpriseAdminMessagingGenerate", "EnterpriseAdminMessagingMessageDetails", "EnterpriseAdminMessagingPauseAutoSend", "EnterpriseAdminMessagingPreviewMessage", "EnterpriseAdminMessagingPreviewTemplate", "EnterpriseAdminMessagingRemindLearners", "EnterpriseAdminMessagingResetLearnerList", "EnterpriseAdminMessagingResetToOriginalMessage", "EnterpriseAdminMessagingSaveChanges", "EnterpriseAdminMessagingSaveLearners", "EnterpriseAdminMessagingSend", "EnterpriseAdminMessagingSetAudience", "EnterpriseAdminMessagingTemplates", "EnterpriseAdminMessagingUploadCSV", "EnterpriseAdminMessagingViewLearnerList", "EnterpriseAdminModifyColumns", "EnterpriseAdminPlagiarismReport", "EnterpriseAdminPreviewChangeGroupConfirm", "EnterpriseAdminPreviewLearnerHome", "EnterpriseAdminProgramGenerateOutline", "EnterpriseAdminProgramRecommendContent", "EnterpriseAdminPromotePopularCourse", "EnterpriseAdminReinforceCareerGrowth", "EnterpriseAdminRemindUpskillingBenefits", "EnterpriseAdminRemoveDomain", "EnterpriseAdminRemoveFromGroupConfirm", "EnterpriseAdminRemoveFromGroupStart", "EnterpriseAdminRemoveInvitations", "EnterpriseAdminRemoveInvitationsModal", "EnterpriseAdminRemoveLearners", "EnterpriseAdminRemoveLearnersModal", "EnterpriseAdminRemoveTargetGroups", "EnterpriseAdminRemoveTargetGroupsConfirm", "EnterpriseAdminRenameGroupConfirm", "EnterpriseAdminRenameGroupStart", "EnterpriseAdminReportCancelStep1", "EnterpriseAdminReportCancelStep2", "EnterpriseAdminReportConfigure", "EnterpriseAdminReportEditScheduleStep1", "EnterpriseAdminReportPreview", "EnterpriseAdminRequestEnrollments", "EnterpriseAdminRequestLicenses", "EnterpriseAdminSaveContent", "EnterpriseAdminScheduleMonthlyDigest", "EnterpriseAdminScheduleWeeklyReports", "EnterpriseAdminSelectContentToAssign", "EnterpriseAdminSendAccolades", "EnterpriseAdminSendMessage", "EnterpriseAdminSendReminderToBeActive", "EnterpriseAdminSendReminderToComplete", "EnterpriseAdminSendReminderToCompleteCourse", "EnterpriseAdminSendReminderToEnroll", "EnterpriseAdminSendReminderToJoin", "EnterpriseAdminShareCollection", "EnterpriseAdminShareCuratedContent", "EnterpriseAdminSkillsDownloadLearnerReport", "EnterpriseAdminSkipGroupAssignment", "EnterpriseAdminSsoMetadataDownload", "EnterpriseAdminSsoMetadataURLCopy", "EnterpriseAdminStartedAssignment", "EnterpriseAdminTurnOnAutoRenewal", "EnterpriseAdminUpdateLearnerAttributes", "EnterpriseAdminUploadFile", "EnterpriseAdminUseAIPrompt", "EnterpriseAdminUsersPageAssignContent", "EnterpriseAdminUsersPageDownloadLearners", "EnterpriseAdminUsersPageInviteLearners", "EnterpriseAdminUsersPageRemoveInvitations", "EnterpriseAdminUsersPageRemoveLearners", "EnterpriseAdminUsersPageSendMessage", "EnterpriseAdminUsersPageUpdateUserAttributes", "EnterpriseAdminUsersPageUserClick", "EnterpriseAdminViewCatalog", "EnterpriseAdminViewEnrolledLearners", "EnterpriseAdminViewEnrollmentReport", "EnterpriseAdminViewGradebookReport", "EnterpriseAdminViewGroup", "EnterpriseAdminViewLearners", "EnterpriseAdminViewPlagiarismHistory", "EnterpriseAdminViewProgramPlagiarismReport", "EnterpriseAdminViewReports", "EnterpriseAdminViewTrackedSkills", "EnterpriseAssignedContentTooltip", "EnterpriseAutoUpdateToggleOff", "EnterpriseAutoUpdateToggleOn", "EnterpriseBulkSendLearnerInvites", "EnterpriseCollectionItemLockToggleOff", "EnterpriseCollectionItemLockToggleOn", "EnterpriseContentAssignmentClose", "EnterpriseContractSelected", "EnterpriseCreateLearningPath", "EnterpriseCreateProgram", "EnterpriseCuratedCollectionsCancel", "EnterpriseCustomCoursesCreateCourse", "EnterpriseCustomCoursesCreateProject", "EnterpriseCustomCoursesEnable", "EnterpriseDeleteLearningPath", "EnterpriseEditDynamicCollectionAvailability", "EnterpriseEditDynamicCollectionContent", "EnterpriseEditLearningPathContent", "EnterpriseHelpCenterLink", "EnterpriseLearningObjectiveDelete", "EnterpriseLearningObjectiveSaveAdd", "EnterpriseLearningObjectiveSaveEdit", "EnterpriseLearningPathAssign", "EnterpriseLearningPathComplete", "EnterpriseLearningPathSaveEdit", "EnterpriseLearningPathShare", "EnterpriseLevelsetsTooltip", "EnterpriseProgramAddCollection", "EnterpriseProgramAddDynamicCollection", "EnterpriseProgramAddLearningPath", "EnterpriseProgramAddSkills", "EnterpriseProgramAddSkillsets", "EnterpriseProgramAssignContent", "EnterpriseProgramAssignMoreLearners", "EnterpriseProgramBulkAddDynamicCollections", "EnterpriseProgramCollectionSelected", "EnterpriseProgramConfirmSelectionsCollection", "EnterpriseProgramContinueBadgeConfiguration", "EnterpriseProgramContinueCreateCollection", "EnterpriseProgramContinueCreateLearningPath", "EnterpriseProgramContinueSelectionsLearningPath", "EnterpriseProgramContinueWithCustomCollection", "EnterpriseProgramContinueWithDynamicCollection", "EnterpriseProgramCreateContentRecommendation", "EnterpriseProgramCreateNewCollection", "EnterpriseProgramCreateNewLearningPath", "EnterpriseProgramCreationChooseContent", "EnterpriseProgramCreationContract", "EnterpriseProgramCreationCreateRecommendation", "EnterpriseProgramCreationFullAccess", "EnterpriseProgramCreationLimitedAccess", "EnterpriseProgramCreationSelectSkillsets", "EnterpriseProgramCreationShell", "EnterpriseProgramCreationSkipCuration", "EnterpriseProgramCurationOptions", "EnterpriseProgramEditInvitationMessage", "EnterpriseProgramExploreCourseraCollections", "EnterpriseProgramExploreCourseraLearningPaths", "EnterpriseProgramExploreCourseraLearningPathsSave", "EnterpriseProgramInvitationsClose", "EnterpriseProgramLearningPathBadgeUpload", "EnterpriseProgramLearningPathSelected", "EnterpriseProgramOpenUploadLearnerAttributes", "EnterpriseProgramSaveInvitationMessage", "EnterpriseProgramSendReminder", "EnterpriseProgramSettingsSave", "EnterpriseProgramUploadLearnerAttributes", "EnterpriseSendLearnerInvites", "EnterpriseSharedOrgCollectionEditContinue", "EnterpriseSsoV1AccountSelect", "EnterpriseSsoV1PasswordLoginCancel", "EnterpriseSsoV1PasswordLoginSubmit", "EnterpriseSsoV1RelinkCancel", "EnterpriseSsoV1RelinkConfirm", "EnterpriseStartInviteLearnerFlow", "EnterpriseUploadLearnerInviteCSV", "EntityQueryPageBreadcrumb", "EventSignup", "ExploreArticles", "ExploreCourses", "ExploreMoreDegrees", "ExternalLinkWarningCancel", "ExternalLinkWarningContinue", "FeedTheatreNextArrow", "FeedTheatrePreviousArrow", "FeedVideoCard", "FinaidEnroll", "FlashcardAutoplayReview", "FlashcardBannerReview", "FlashcardDisclosure", "FlashcardModuleFilter", "FlashcardPractice", "FlashcardReviewAll", "FlashcardReviewSaved", "ForgotPassword", "GoToCourse", "GoToSettings", "GoalCardEditGoalCta", "GoalCardSetWeeklyGoalCta", "GradedRolePlayGenerateSubmit", "GradedRolePlayGenerateWithAI", "HelpMenuHelpCenter", "HeroPrimaryCta", "HeroSecondaryCta", "HeroTrendingSearchQuery", "InfoDisclosure", "InformationTechnology", "InlinePathwaysOnboardingLearningGoal", "InstitutionAddStaff", "InstitutionStaffManagementDelete", "InstitutionStaffManagementEdit", "InstitutionStaffManagementResend", "InstructorOpenLabLabConfig", "InstructorOpenLabLabCreationDialog", "InstructorOpenLabLabManager", "InstructorPageBreadcrumb", "IntegrityCheckDone", "IntegrityCheckHelp", "IntegrityCheckHelpLearnMore", "IntegrityCheckViewAnalysis", "IntegrityCheckViewAnalysisConsistency", "IntegrityCheckViewAnalysisKnowledge", "IntegrityCheckViewAnalysisRelevance", "IntegrityCheckViewAnalysisUnderstanding", "IntegrityCheckViewIntegrityFlags", "IntegrityCheckViewLearnerDialogue", "IntegrityCheckViewPreviousSubmission", "IntegrityCheckViewRationaleConsistency", "IntegrityCheckViewRationaleKnowledge", "IntegrityCheckViewRationaleRelevance", "IntegrityCheckViewRationaleUnderstanding", "InviteLeanersLink", "InvoicesTabDownloadInvoice", "InvoicesTabPayNow", "ItemPagePushEndDateBtn", "ItemPersonalizationUpdateSkillDiagnostic", "JoinProgram", "JoinProgramAndEnrollInCourse", "KeepMyCurrentPlan", "LabBringYourOwnBrowserCopyLink", "LabBringYourOwnBrowserLearnSideBySide", "LabBringYourOwnBrowserOpenLink", "LabCancelRevert", "LabCloseVersionHistoryTable", "LabCreationDialogClose", "LabCreationDialogCloseOnLoad", "LabCreationFlowComplete", "LabDeleteImage", "LabEditImage", "LabGraded", "LabImageHeaderContextMenu", "LabNextInstruction", "LabOpenHelpArticle", "LabOpenLinkedCourse", "LabPractice", "LabPreviousInstruction", "LabPublish", "LabRebuildImage", "LabRevertImageVersion", "LabRubricGeneration", "LabSaveLabEnvironmentOpenDialog", "LabSaveLabEnvironmentSubmitDialog", "LabToolbarDownloadFiles", "LabToolbarGrades", "LabToolbarHelp", "LabToolbarInstructions", "LabToolbarLabFiles", "LabToolbarNavigate", "LabToolbarPracticePanel", "LabToolbarSettings", "LabToolbarUploadFiles", "LabVersionHistory", "LabViewContainerLogs", "LandMyFirstJob", "LanguageLearning", "LaunchChallenge", "LaunchLab", "LeaderboardCohortChip", "LearnForFun", "LearnMoreForCreditProfileCollectionCreation", "LearnMoreForCreditProfileLearningPathCreation", "LearnMoreForCreditProfileProgramCreation", "LearnerCheckIn", "LearnerCheckInSubmit", "LearnerCourseShellCertificate", "LearnerCourseShellPagination", "LearnerProgressBack", "LearnerProgressCertificate", "LearnerProgressFilterTrigger", "LearnerProgressPagination", "LearningPlanAddProduct", "LearningPlanAdjustYourGoal", "LearningPlanDescriptionShowLess", "LearningPlanDescriptionShowMore", "LearningPlanEditPlan", "LearningPlanGeneratorCancel", "LearningPlanGetStarted", "LearningPlanMilestoneAddCourse", "LearningPlanMilestoneOptions", "LearningPlanNextLessonResume", "LearningPlanNextLessonStart", "LearningPlanProductCard", "LearningPlanProductExploreAlternative", "LearningPlanProductMove", "LearningPlanProductOptions", "LearningPlanProductRemove", "LearningPlanProductStartCourse", "LearningPlanRemoveCourse", "LectureSaveNote", "Levelsets2AttemptExit", "Levelsets2AttemptNext", "Levelsets2AttemptSkip", "Levelsets2AttemptSubmit", "Levelsets2CardAboutMasteryLevels", "Levelsets2CardAttempt", "Levelsets2CardReattempt", "Levelsets2CardViewRecommendations", "Levelsets2CoverAboutMasteryLevels", "Levelsets2CoverStart", "Levelsets2ResultsAboutMasteryLevels", "Levelsets2ResultsExploreRecommendations", "LexWeekCompletionStatePathwayLearnMore", "LexWeekInProgressPathwayNotificationLearnMore", "LexWeekInProgressPathwayNotificationOpenDialog", "LifeSciences", "LihpBannerFindNewCareer", "LihpCourseCardFreemiumUpgradeCta", "LihpPathwayCollectionCta", "LikeFeedVideo", "LockingBrowserExcludeLearnerConfirm", "LockingBrowserExcludeLearnerUI", "LockingBrowserToolDisableProctoring", "LockingBrowserToolEnableProctoring", "LockingBrowserTroubleshootingGuide", "Login", "LoginWithEmail", "LoginWithLink", "LoginWithOrganization", "LohpBrowseDomain", "LohpBucket", "MCPWidgetCourseDetailsTitleCta", "MCPWidgetCourseraLogoCta", "MCPWidgetEnrollCta", "MCPWidgetReadMore", "MCPWidgetRefreshRecommendation", "MCPWidgetRelatedCourseCard", "MCPWidgetTabAbout", "MCPWidgetTabRelated", "MCPWidgetTabTranscript", "MCPWidgetTranscriptItem", "MCPWidgetTranscriptLanguageSelector", "MCPWidgetVideoOverlayTitleCta", "MacroGoalEducationChangeTargetDate", "MacroGoalEducationContinueLearning", "ManageLicencesLink", "ManageLicensesForNextTermLink", "ManageLicensesPreviewTotal", "ManageLicensesSave", "ManageSubscription", "MathAndLogic", "MerchandisingModule", "MixAndMatchChangeProgram", "ModuleCompleteCelebrationCta", "ModuleCompletionSeeSkillProgress", "MultiModuleCourseCompletionFreemiumUpgradeCta", "MyLearningSkillsTabFeedbackCta", "MyLearningSkillsTabGetEarlyAccess", "MyProgressDashboardPushEndDateBtn", "NextItem", "OffsiteNewsCard", "OnboardingBackButton", "OnboardingCancel", "OnboardingCplusUpsellNoThanks", "OnboardingEdit", "OnboardingModuleDismiss", "OnboardingModuleViewAll", "OnboardingModuleViewMore", "OnboardingRemindMeLater", "OnboardingRoleSelectShowMore", "OnboardingShowMore", "OnboardingSkip", "OnboardingSubmit", "OnboardingViewProfile", "OpenPreviewVideo", "Other", "PageHeaderCareerGoal", "PartnerCourseHub", "PartnerLogo", "PartnerSupportedAccessLearnMore", "PathwaysAddToLinkedin", "PathwaysNextcourseGetStarted", "PathwaysViewCertificate", "PauseRecordingChallenge", "PaymentCartHeader", "PeerReviewDisableGibberish", "PeerReviewDisablePlagiarism", "PeerReviewEnableGibberish", "PeerReviewEnablePlagiarismManual", "PeerReviewEnablePlagiarismWithFP", "PeerReviewStartNewAttempt", "PeerReviewStartReviewing", "PeerReviewSubmitAssignment", "PeerReviewSubmitFeedback", "PersonalDevelopment", "PersonalizationSettingsAddDesiredRole", "PersonalizationSettingsAddSkill", "PersonalizationSettingsConfirmAddCurrentRole", "PersonalizationSettingsConfirmInferredDesiredRole", "PersonalizationSettingsInferredDesiredRole", "PersonalizationSettingsRejectInferredDesiredRole", "PersonalizationSettingsRemoveDesiredRole", "PersonalizationSettingsRemoveSkill", "PersonalizationSettingsUndoRejectInferredDesiredRole", "PhysicalScienceAndEngineering", "PopupMessageSetWeeklyGoalCta", "PortfolioBuilderHide", "PortfolioBuilderHideConfirmation", "PortfolioBuilderLearnMore", "PortfolioBuilderOpenCourse", "PortfolioBuilderPublish", "PortfolioBuilderPublishConfirmation", "PortfolioBuilderSave", "PortfolioBuilderSaveDraft", "PortfolioCompletedProjectDialogAdd", "PortfolioCompletedProjectDialogEdit", "PortfolioCompletedProjectDialogView", "PostCourseCompletionCplusUpsellBannerCta", "PostCourseCompletionCplusUpsellCard", "PostCourseCompletionCplusUpsellCardCta", "PostPurchaseUpsellAccept", "PostPurchaseUpsellDecline", "PracticeToolsAutoplayReview", "PracticeToolsContinueLearning", "PracticeToolsDisclosure", "PracticeToolsFilter", "PracticeToolsMaximize", "PracticeToolsMinimize", "PracticeToolsReviewAll", "PracticeToolsReviewFlashcards", "PracticeToolsSkipFlashcardReview", "PracticeWidgetAskForHint", "PracticeWidgetBookmarkCourse", "PracticeWidgetEndRoleplay", "PracticeWidgetExitRolePlay", "PracticeWidgetGoToMyLearning", "PracticeWidgetMessageCopy", "PracticeWidgetMessageDislike", "PracticeWidgetMessageLike", "PracticeWidgetNewHint", "PracticeWidgetOverviewPanel", "PracticeWidgetSaveToMyLearning", "PracticeWidgetStartRoleplay", "PracticeWidgetTaskPanel", "PracticeWidgetTryAgain", "PrePurchaseUpsellCplusAnnualToggle", "PrePurchaseUpsellCplusMonthlyToggle", "PreviewCourse", "PreviewSeat", "PreviousChallengeFeedback", "PreviousItem", "PrimaryCta", "ProctoringBypassExtraMonitor", "ProctoringClearSearch", "ProctoringExamModeNonProctored", "ProctoringExamModeProctored", "ProctoringResultsPageNextPage", "ProctoringResultsPagePreviousPage", "ProctoringSearchLearner", "ProctoringStartVerificationSharing", "ProctoringToolDisableProctoring", "ProctoringToolEnableProctoring", "ProctoringToolViewResults", "ProctoringTroubleshootingGuide", "ProfileAddProject", "ProfileAddWebsiteLink", "ProfileBrowseProjects", "ProfileCHSBannerDismiss", "ProfileCHSBannerJoin", "ProfileCloseOnboardingStepperJoinedDialog", "ProfileCopyShareLink", "ProfileCredentialSkillTagsShowLess", "ProfileCredentialSkillTagsShowMore", "ProfileCredentialsInformationTooltip", "ProfileEditProject", "ProfileEducationHistoryBrowseProfessionalCertificates", "ProfileInformationTooltipSelfDrivenSkills", "ProfileInformationTooltipSkillsassessments", "ProfileInviteToApply", "ProfileInviteToApplyBanner", "ProfileJoinCHSDialogCancel", "ProfileJoinCHSDialogJoinNow", "ProfileJoinNowOnboardingStepper", "ProfileJoinNowOnboardingStepperV2", "ProfileNotFoundPrivate", "ProfileNotFoundRecruiter", "ProfileOnboardingStepperAddEducation", "ProfileOnboardingStepperCollapseClose", "ProfileOnboardingStepperCollapseOpen", "ProfileOnboardingStepperEditIntro", "ProfileOnboardingStepperWorkExperience", "ProfileOnboardingStepperWorkPreferences", "ProfileOnboardingV2StepperAddJobRelevantProjects", "ProfileOnboardingV2StepperCollapseClose", "ProfileOnboardingV2StepperCollapseOpen", "ProfileOnboardingV2StepperEditIntro", "ProfileOnboardingV2StepperLinksResume", "ProfileOnboardingV2StepperWorkExperience", "ProfileOnboardingV2StepperWorkPreferences", "ProfileOpenEducationHistoryBadgeItem", "ProfileOpenEducationHistoryCertificateItem", "ProfileOpenExternalLink", "ProfileOpenHighlightsCertificateItem", "ProfileProjectArtifactLink", "ProfileProjectShowMoreSkills", "ProfileProjectsInformationTooltip", "ProfileRemoveTalentPipelineEducationHistory", "ProfileRemoveTalentPipelineIntroProfile", "ProfileRemoveTalentPipelineWorkPreferences", "ProfileShareOnboardingStepper", "ProfileShareOnboardingStepperRecruiter", "ProfileShareProfile", "ProfileSharePublicProfileDialog", "ProfileShowAllProjects", "ProfileUndoOnboardingStepperJoinedDialog", "ProfileUpdateIntroProfileVisibility", "ProfileUpdatePrivacySettingsBanner", "ProfileViewProjectDetails", "ProgramAddAlternativeEmailModalBtn", "ProgramAddEmailModalBtn", "ProgramInfo", "ProgrammingAssignmentHeaderSubmitAssignment", "ProgrammingAssignmentItemLaunchButton", "ProgrammingAssignmentModalSubmitAssignment", "PromoBarCta", "PromoBarMd", "PromoCta", "PromoTemplateArticleCollectionCard", "PromoTemplateCannedCollectionCard", "PromoTemplatePrimaryCta", "PromoTemplateSecondaryCta", "PromoUnitCta", "ProratedPayNow", "ReactivateInactiveSubscriptionConfirm", "ReactivateInactiveSubscriptionContinueToCheckout", "ReactivateInactiveSubscriptionCta", "ReactivateInactiveSubscriptionGoToCheckout", "ReactivateInactiveSubscriptionRetry", "ReactivateInactiveSubscriptionSelectDifferentCard", "ReactivateSubscriptionConfirm", "ReactivateSubscriptionCta", "ReadingNarrationAutoplayToggleOff", "ReadingNarrationAutoplayToggleOn", "ReadingNarrationDismiss", "ReadingNarrationForward10_Seconds", "ReadingNarrationHighlightText", "ReadingNarrationListen", "ReadingNarrationPause", "ReadingNarrationPlay", "ReadingNarrationPlayer", "ReadingNarrationRewind10_Seconds", "ReadingNarrationSeek", "ReadingNarrationSpeedChange", "ReadingNarrationSpeedOne", "ReadingNarrationSpeedOnePtFive", "ReadingNarrationSpeedOnePtTwo", "ReadingNarrationSpeedPtFive", "ReadingNarrationSpeedPtSeven", "ReadingNarrationSpeedTwo", "ReadingNarrationToast", "ReadingNarrationToastAutoplay", "ReadingNarrationToastPause", "ReadingNarrationToastStart", "RecentSearchLink", "RecoveryEmailSettingsInput", "RecoveryEmailVerificationBackToCoursera", "RegenerateLearningPlan", "RemovePromoCode", "RemoveSavedProduct", "RenewalCancelReasons", "RequestIdvStart", "RequestRefund", "ResendMagicLink", "ResetPasswordEmailRequestFormSubmit", "ResetPasswordFormSubmit", "Restart", "RestartLihpQuiz", "ResumeRecordingChallenge", "RetryChallenge", "RetryRecordingChallenge", "ReviewsBackToXdp", "ReviewsEnroll", "ReviewsHelpfulUpvote", "ReviewsTableFilter", "ReviewsTableSort", "RoleDescriptionPageBreadcrumb", "RoleInfo", "RolePlayGenerateSubmit", "RolePlayGenerateWithAI", "RolePlayRegenerateOverview", "RolePlayTryAnExample", "RoleplayWidgetAskForHint", "RoleplayWidgetBookmarkCourse", "RoleplayWidgetEndRoleplay", "RoleplayWidgetExitRolePlay", "RoleplayWidgetGoToMyLearning", "RoleplayWidgetMessageCopy", "RoleplayWidgetMessageDislike", "RoleplayWidgetMessageLike", "RoleplayWidgetNewHint", "RoleplayWidgetOverviewPanel", "RoleplayWidgetSaveToMyLearning", "RoleplayWidgetStartRoleplay", "RoleplayWidgetTaskPanel", "RoleplayWidgetTryAgain", "SaveInsightSettings", "SaveRolePlayTryAnExample", "SaveWeeklyGoal", "ScheduleCardDeadlineLink", "ScheduleCardResetDeadlinesBtn", "ScheduleCardResetDeadlinesInfoBtn", "SearchAIOverviewCoachPrompt", "SearchAIOverviewFeedbackDislikeDeselect", "SearchAIOverviewFeedbackDislikeSelect", "SearchAIOverviewFeedbackLikeDeselect", "SearchAIOverviewFeedbackLikeSelect", "SearchAIOverviewFeedbackSubmit", "SearchCoachPanelClose", "SearchCompareAddSimilar", "SearchCompareOpen", "SearchCompareRemove", "SearchCompareSheetClear", "SearchCompareSheetRemove", "SearchCompareToggle", "SearchCompareViewDetails", "SearchXdpModalBack", "SecondaryCta", "SeeAllFeed", "SeeAllFeedLikes", "SeeCourseSkillProgress", "SeeEnrollmentOptions", "SetWeeklyGoalModalEditGoal", "Settings", "SettingsCancelRecoveryEmailButton", "SettingsEditRecoveryEmailButton", "SettingsRecoveryEmailButton", "SettingsResentRecoveryEmailButton", "ShareModalCopyToClipboard", "ShareModalDownload", "ShareModalEmail", "ShareModalFacebook", "ShareModalLinkedin", "ShareModalWhatsapp", "ShareModalX", "ShareWithModal", "ShowLessPostAssessmentSkillCards", "ShowLessXPTags", "ShowMorePostAssessmentSkillCards", "ShowMoreProductCards", "ShowMoreRelatedSkills", "ShowMoreXPTags", "ShowPromoCodeField", "Signup", "SignupLater", "SignupWithApple", "SignupWithEmail", "SignupWithFacebook", "SignupWithGoogle", "SignupWithOrganization", "SignupWithOtherSso", "SingleModuleCourseCompletionFreemiumUpgradeCta", "SingleModuleStandaloneCourseCompletedFreemiumUpgradeCta", "SkillDeltaFindGaps", "SkillDeltaSkillTab", "SkillDiagnosticCoverPageCancelDiagnostic", "SkillDiagnosticCoverPageEditDiagnostic", "SkillDiagnosticCoverPageKeepPreviousResponses", "SkillDiagnosticCoverPageResumeDiagnostic", "SkillDiagnosticCoverPageStartDiagnostic", "SkillDiagnosticQuestionPageSubmitDiagnostic", "SkillDiagnosticResultPageRestartDiagnostic", "SkillDiagnosticResultPageReviewAllContent", "SkillDiagnosticResultPageStartDefaultLearning", "SkillDiagnosticResultPageStartFocusedLearning", "SkillDiagnosticResultPageStartSkillAssessment", "SkillIntroContinueLearning", "SkillPathwayHeroCta", "SkillPathwaySkillAreaExpandAccordion", "SkillPathwaySkillAreaModuleClick", "SkillPathwaySkillAreaStartLearning", "SkillPathwaySkillAreaTakeAssessment", "SkillPathwayViewSkillsProgress", "SkillProgressModalSeeAllSkills", "SkillsPageBreadcrumb", "SkillsetsPageBreadcrumb", "SkipPracticeFromContent", "SkipPracticeFromInstructionPanel", "SkipPracticeFromIntro", "SocialSciences", "SpecializationCompletionCelebrationCta", "SsoAddRecoveryEmailButton", "SsoCancelAddRecoveryEmailButton", "SsoSetPasswordButton", "SsoTosContinue", "StackablyUnenrolledDegreeNotInterested", "StackablyUnenrolledShowLess", "StackablyUnenrolledShowMore", "StartCplusAnnually", "StartCplusMonthly", "StartFreeTrial", "StartIntegrityCheck", "StartOnboarding", "StartQuestionGenerationInBank", "StartRecordingChallenge", "StopRecordingChallenge", "StreakInfoIcon", "StreakInfoModalDismiss", "StreakInfoModalSetGoalCta", "SubmitFinaidApplication", "SwitchCareers", "TakeLihpQuiz", "ToolsBasedChallengeTroubleshootingGuide", "TranslationShowOriginal", "TranslationTranslate", "TriggerPeerReviewMigration", "TutorialsPageBreadcrumb", "UngradedLabItemPageLaunchLab", "UngradedLabItemPageShareLab", "UnlockCertificate", "UnlockLeaderboardClose", "UpNext", "UpdatePaymentMethodCancel", "UpdatePaymentMethodSave", "UpdatePaymentMethodSubmit", "UpdateSubscription", "UpgradeS12NFromEnrollmentError", "VerifiedSkillsAssessmentCoverResumeAssessment", "VerifiedSkillsAssessmentCoverStartAssessment", "VerifiedSkillsAssessmentFooterNextItem", "VerifiedSkillsAssessmentFooterNextSkillAreaCourse", "VerifiedSkillsAssessmentItemRecommendationClick", "VerifiedSkillsAssessmentResultsCloseSubmissionReview", "VerifiedSkillsAssessmentResultsFeedbackThumbsDown", "VerifiedSkillsAssessmentResultsFeedbackThumbsUp", "VerifiedSkillsAssessmentResultsRetryAssessment", "VerifiedSkillsAssessmentResultsReviewSubmission", "VerifiedSkillsAssessmentResultsSendFeedback", "VerifiedSkillsAssessmentResultsShareBadge", "VerifiedSkillsAssessmentResultsViewBadge", "VerifiedSkillsAssessmentViewSkillsProgress", "VerifiedSkillsProgressDialogRetryAssessment", "VerifiedSkillsProgressDialogStartAssessment", "VerifiedSkillsProgressDialogViewBadge", "VerifiedSkillsProgressDialogViewDetails", "VerifyName", "VideoAudioWarningTooltip", "VideoAudioWarningTooltipDismiss", "VideoAudioWarningTooltipSwitch", "VideoAutoVolumeToastEnable", "VideoAutoplayStart", "VideoAutoplayStop", "VideoCast", "VideoCenterPlay", "VideoFeedbackMomentIcon", "VideoFeedbackMomentPreview", "VideoFullScreen", "VideoFullScreenDoubleClickHotkey", "VideoFullScreenHotkey", "VideoMute", "VideoMuteHotkey", "VideoPause", "VideoPauseHotkey", "VideoPictureInPicture", "VideoPictureInPictureHotkey", "VideoPlay", "VideoPlayHotkey", "VideoPlaybackRateDecrease", "VideoPlaybackRateDecreaseHotkey", "VideoPlaybackRateIncrease", "VideoPlaybackRateIncreaseHotkey", "VideoPlaybackRateSwitcher", "VideoPlayer", "VideoPlayerRegionPause", "VideoPlayerRegionPlay", "VideoResolutionDecrease", "VideoResolutionIncrease", "VideoScrubBar", "VideoSeekBackward", "VideoSeekBackwardHotkey", "VideoSeekForward", "VideoSeekForwardHotkey", "VideoSettingsMenu", "VideoSettingsMenuAudioLanguage", "VideoSettingsMenuAudioLanguageOption", "VideoSettingsMenuAutoVolumeToggle", "VideoSettingsMenuAutoplayToggle", "VideoSettingsMenuPlaybackSpeed", "VideoSettingsMenuPlaybackSpeedOption", "VideoSettingsMenuQuality", "VideoSettingsMenuQualityOption", "VideoSettingsMenuSubtitleLanguage", "VideoSettingsMenuSubtitleLanguageOption", "VideoSubtitleMenu", "VideoSubtitleOption", "VideoSubtitleToggle", "VideoSwitchToAudioOnly", "VideoSwitchToVideo", "VideoTheaterMode", "VideoTheaterModeHotkey", "VideoTheaterModeTranscriptResume", "VideoTheaterModeTranscriptToggle", "VideoTranscriptOpen", "VideoTranscriptSwitch", "VideoTrimLearnViewFullVideo", "VideoTrimSaveRangeExistingItemPreview", "VideoTrimSaveRangeFromCoursebuilder", "VideoTrimSaveRangeItemAuthoring", "VideoTrimStartTrimmingExistingItemPreview", "VideoTrimStartTrimmingFromCoursebuilder", "VideoTrimStartTrimmingItemAuthoring", "VideoVolumeDecreaseHotkey", "VideoVolumeIncreaseHotkey", "VideoVolumeScrubBar", "ViewAllPlans", "ViewAllProducts", "ViewAllSkillsets", "ViewAsLearner", "ViewBadge", "ViewCertificate", "ViewDescriptionPage", "ViewFullRefundPolicyLink", "ViewProfile", "ViewReceipt", "ViewStackabilityCourses", "ViewUpdates", "ViewYourLearningPlan", "ViewYourUpdatedLearningPlan", "WeeklyStreakCompletionCelebrationCta", "WesFreeTrialConfirmationLaunchAdminSetupButton", "WesFreeTrialFormCloseButton", "WesFreeTrialFormContinueButton", "WesFreeTrialInterstitialModalContinueButton", "WesFreeTrialInterstitialModalNotNowButton", "WesFreeTrialOtpResend", "WesFreeTrialOtpVerify", "WesFunnel14_DayRefundPolicyLink", "WesFunnelBackupPaymentMethodAdd", "WesFunnelBackupPaymentMethodDefault", "WesFunnelBackupPaymentMethodDelete", "WesFunnelBackupPaymentMethodEdit", "WesFunnelBillingCycleInfoClose", "WesFunnelBillingCycleInfoOpen", "WesFunnelBillingInfoContactSalesLink", "WesFunnelBuyNow", "WesFunnelCancelSubscriptionLink", "WesFunnelContactSalesLink", "WesFunnelContinue", "WesFunnelCreateProgramLink", "WesFunnelDecreaseLicenseCount", "WesFunnelDisabledLicenseCount", "WesFunnelDownloadInvoice", "WesFunnelEditPlan", "WesFunnelFakePaymentMethodCta", "WesFunnelGenerateInvoice", "WesFunnelIncreaseLicenseCount", "WesFunnelLicenseCountInfoClose", "WesFunnelLicenseCountInfoOpen", "WesFunnelLicenseCounterStatusMessageCta", "WesFunnelOrganizationAgreementLink", "WesFunnelOtpResend", "WesFunnelOtpSend", "WesFunnelOtpVerify", "WesFunnelPayInvoice", "WesFunnelPaypalCancelLink", "WesFunnelPrintReceipt", "WesFunnelPrivacyPolicyLink", "WesFunnelProcessingDataLink", "WesFunnelPurchaseNow", "WesFunnelSecuredPaymentLogoLink", "WesFunnelTermsOfUseLink", "WesFunnelVolumeDiscountCta", "WesFunnelVolumeDiscountDialogBuyCta", "WesFunnelWorkEmailInfo", "WesGuidedProgramCreationDoItLater", "WesGuidedProgramCreationInviteContinue", "WesGuidedProgramCreationInviteCopyLink", "WesGuidedProgramCreationInviteDownloadCSVTemplate", "WesGuidedProgramCreationInviteMethodSwitch", "WesGuidedProgramCreationLearningPlanBack", "WesGuidedProgramCreationLearningPlanContinue", "WesGuidedProgramCreationLearningPlanFinishSetup", "WesGuidedProgramCreationOrganizationContinue", "WesGuidedProgramCreationSkipOnboarding", "WesGuidedProgramCreationStartSetup", "WesLearnerAskToKeepAccess", "WesLearnerReferralInviteDialogClose", "WesLearnerReferralInviteDialogSendRequest", "WesLearnerReferralInviteDialogSomeoneElse", "WesLearnerReferralInviteSendRequest", "WesStartFreeTrial", "WhatsAudioModeTooltipDismiss", "WritingAssistantAutoLayout", "WritingAssistantCancel", "WritingAssistantExpandText", "WritingAssistantGenerateList", "WritingAssistantGenerateTable", "WritingAssistantImproveClarity", "WritingAssistantInsertBelow", "WritingAssistantRegenerate", "WritingAssistantReplace", "WritingAssistantShortenText", "WritingAssistantStopGenerating", "XdpGenAIModal", "XdpNextToEnrollButtonFreemiumPreviewCourseLink", "XdpSyllabusSectionFreemiumPreviewCourseLink"
+- ApiKey("37a6259cc0c1dae299a7866489dff0bd"
+[92m
+[Generic_Secret]
+[0m- Secret", "AdminIntegrationsGenerateAPIKey", "AdminIntegrationsRevealAPIKeyClientSecret", "AdminIntegrationsRevokeAPIKey", "AdvanceMyCareer", "AppInstallPromptDownloadOnTheAppStore", "AppInstallPromptGetItOnGooglePlay", "AppInstallPromptGetTheApp", "Apply", "ApplyPromoCode", "ApplySearchFilters", "ArticlesPageBreadcrumb", "AssignmentAttemptCheck", "AssignmentAttemptExit", "AssignmentAttemptExitCancel", "AssignmentAttemptExitConfirm", "AssignmentAttemptNext", "AssignmentAttemptPrevious", "AssignmentAttemptQuestionCodeExpressionReset", "AssignmentAttemptQuestionCodeExpressionRunCode", "AssignmentAttemptQuestionFileUploadAddFile", "AssignmentAttemptQuestionFileUploadOpenFile", "AssignmentAttemptQuestionFileUploadRemoveFile", "AssignmentAttemptSave", "AssignmentAttemptSkip", "AssignmentAttemptSubmit", "AssignmentAttemptSubmitCancel", "AssignmentAuthoringAIGradedQuestionTest", "AssignmentAuthoringAIGradedQuestionTestGrade", "AssignmentAuthoringAIGradedQuestionTestRestart", "AssignmentAuthoringAddAIGradedQuestion", "AssignmentAuthoringCreateRubric", "AssignmentAuthoringDeleteRubric", "AssignmentAuthoringEditRubric", "AssignmentAuthoringExport", "AssignmentAuthoringImport", "AssignmentCoachClickRetry", "AssignmentCoachFeedbackRatingDislike", "AssignmentCoachFeedbackRatingLike", "AssignmentCoachRecommendedItemClose", "AssignmentCoachRecommendedItemOpen", "AssignmentCoachTriggerCoachChat", "AssignmentCoverSeeFeedback", "AssignmentCoverStart", "AssignmentCoverViewSubmission", "AssignmentFeedbackRetry", "AssignmentFeedbackRubricCloseDialog", "AssignmentFeedbackRubricOpenDialog", "AssignmentInstructionsStart", "AssignmentOpenDisputeForm", "AssignmentResume", "AssignmentRetry", "AssignmentSubmitDisputeForm", "AssignmentViewFeedback", "AssignmentViewFeedbackRetry", "AtRiskRecommitmentContinue", "AtRiskRecommitmentFullTextTooltip", "Audit", "AuthenticationContinue", "AuthoringDiscardDraft", "AuthoringDiscardDraftConfirm", "AuthoringPublishItem", "AuthoringPublishItemConfirm", "BackToLoginForm", "BackToSignupForm", "BoostChatOpen", "BrowseDomain", "BrowsePageBreadcrumb", "BrowseProjectsFilterChip", "BrowseRelatedSkill", "BrowseRelatedSkillCollapse", "BrowseRelatedSkillExpand", "Business", "BuyNewContract", "CPlusLearnMore", "CPlusPromoBanner", "CalendarCard", "CalendarMonthNext", "CalendarMonthPrevious", "CancelMyPlanLink", "CancelPeerReviewMigration", "CancelSubscription", "CancelWeeklyGoal", "CancellationDeflectionApplyDiscount", "CancellationDeflectionNoThanks", "CancellationReason", "CardtakeoverUpsellCardCta", "CareerAcademyCta", "CareerAcademyPageBreadcrumb", "CareerDetailsArticle", "CareerDetailsViewAllCourses", "CareersListDeselectCareerPill", "CareersListSelectCareerPill", "CareersListViewCareerDetails", "CertsCategoryHub", "CertsCoreHub", "CertsMastertracksHub", "CertsPersonaHub", "CertsProfCertsHub", "CertsUcertsHub", "ChallengeAIFeedbackThumbsDown", "ChallengeAIFeedbackThumbsUp", "ChallengeSubmitted", "ChangeGradeSyncDateConfirm", "ChangedMyMind", "ChatgptWidgetAssessmentAIQuestionSubmit", "ChatgptWidgetAssessmentMatchingSubmit", "ChatgptWidgetCourseComplete", "ChatgptWidgetCourseraLogoCta", "ChatgptWidgetEnrollCta", "ChatgptWidgetFlipcardFlip", "ChatgptWidgetNeedHelp", "ChatgptWidgetRefreshRecommendation", "ChatgptWidgetRelatedCourseCard", "ChatgptWidgetS12NSelectCourse", "ChatgptWidgetS12NViewDetails", "ChatgptWidgetSelectToExplain", "ChatgptWidgetSettings", "ChatgptWidgetSwitchCourse", "ChatgptWidgetTabAbout", "ChatgptWidgetTabRelated", "ChatgptWidgetTabTranscript", "ChatgptWidgetTranscriptItem", "ChatgptWidgetTranscriptLanguageSelector", "ChatgptWidgetVideoAITrigger", "ChatgptWidgetXdpFAQClick", "ChatgptWidgetXdpGoToCourse", "ChatgptWidgetXdpTakeSelfAssessment", "ChatgptWidgetXdpViewAll", "ClearAllSearchFilters", "ClickFeedDomain", "ClickLihpQuizStep", "ClickToastCta", "CloseLihpQuiz", "CloseRecoveryEmailModalButton", "CoachItemAuthoringAddFiles", "CoachItemAuthoringAddFilesConfirm", "CoachItemAuthoringAddTask", "CoachItemAuthoringDeleteTask", "CoachItemAuthoringPreviewHeaderReload", "CoachItemAuthoringPreviewNotificationReload", "CoachItemAuthoringPreviewPanelClose", "CoachItemChatLimitReachedStartChatInline", "CoachItemCloseChatInline", "CoachItemDebriefNotificationErrorStartNewChat", "CoachItemDebriefNotificationPracticeWithVoice", "CoachItemDialogeStartChatCoverPage", "CoachItemDialogueHowAmIDoing", "CoachItemDialogueIMStuck", "CoachItemEndDialogue", "CoachItemEndInteraction", "CoachItemEndRolePlay", "CoachItemErrorAllowAudio", "CoachItemErrorCheckMic", "CoachItemErrorReconnect", "CoachItemErrorRestartSession", "CoachItemErrorSwitchToText", "CoachItemGoToNextItem", "CoachItemGradedMicrophoneErrorViewFeedback", "CoachItemMarkComplete", "CoachItemMuteToggle", "CoachItemNavigateToNextItem", "CoachItemNavigateToNextItemInline", "CoachItemNewChat", "CoachItemPracticeAgain", "CoachItemProvideFeedbackInline", "CoachItemRolePlayAskForHint", "CoachItemRolePlayNewHint", "CoachItemRolePlayStartChatCoverPage", "CoachItemScenarioCompleteEndConversation", "CoachItemScenarioCompleteKeepChatting", "CoachItemSessionEndStartChatInline", "CoachItemStartNewChatTryAgain", "CoachItemStartSession", "CoachItemTimeLimitViewFeedback", "CoachItemTvBackButton", "CoachItemWaitingRoomJoinVoiceChat", "CoachItemWaitingRoomMicDeniedCheckAgain", "CoachItemWaitingRoomMicDeniedUseTextChat", "CoachItemWaitingRoomMicNotFoundUseTextChat", "CoachItemWaitingRoomSwitchToTextMode", "CoachItemWaitingRoomTryAgain", "CoachItemsContextualHelpAddingLearningResources", "CoachItemsContextualHelpBehaviorAIPersona", "CoachItemsContextualHelpCommunicationMode", "CoachItemsContextualHelpDefiningObjectives", "CoachItemsContextualHelpOverviewForLearners", "CoachItemsContextualHelpScenarioDefinition", "CoachItemsContextualHelpSettingRubricPrompts", "CoachItemsContextualHelpTitleAIPersona", "CoachItemsDialogueActivityLearnMore", "CoachTriggerButton", "CohortManagementClose", "CohortManagementJoin", "CohortManagementLeave", "CohortManagementOpen", "CohortManagementOptOut", "CohortManagementOptOutConfirm", "CollectionsFilterChip", "CollectionsPageBreadcrumb", "CollectionsSecondaryCta", "CommunicationPreferences", "ComparePlansIndividualCoursesCta", "ComparePlansTeamsCta", "ComputerScience", "ConfigureForCreditProfile", "ConfigureNonCreditProfile", "ConfirmCancellation", "ConfirmInferredRole", "ConfirmPeerReviewMigration", "ConfirmRefund", "ConfirmSkipPracticeFromContent", "ConfirmSkipPracticeFromInstructionPanel", "ConfirmSkipPracticeFromIntro", "ContentOptimizationCoachChatAcceptAllSuggestions", "ContentOptimizationCoachChatAcceptSuggestion", "ContentOptimizationCoachChatPreviewSuggestion", "ContentOptimizationCoachChatRejectAllSuggestions", "ContentOptimizationCoachChatRejectSuggestion", "ContentOptimizationDismissAIGenerationBanner", "ContentOptimizationGenerate", "ContentOptimizationItemAcceptSuggestion", "ContentOptimizationItemDelete", "ContentOptimizationLaunch", "ContentOptimizationOpenInfoDialog", "ContentOptimizationOptimizeCta", "ContentOptimizationReview", "ContentOptimizationSubmitForReview", "ContentOptimizationViewCourses", "ContentOptimizationViewItem", "ContentOptimizationViewOptimizationHistory", "ContentOptimizationViewSuggestions", "ContextualHelp", "Continue", "ContinueCancellation", "ContinueEditing", "ContinueFinaidApplication", "ContinueFinaidApplicationStepOne", "ContinueFinaidApplicationStepTwo", "ContinueProcess", "ContinueWatchingLearningItem", "ContinueWithRecoveryEmailButton", "ContinueWithoutRecoveryEmailButton", "ContractCardPayNow", "ConvertFreeTrialToActiveConfirm", "ConvertFreeTrialToActiveCta", "ConvertFreeTrialToActiveModalAcknowledge", "ConvertFreeTrialToActiveModalClose", "ConvertPeerReview", "ConvertPeerReviewCancel", "ConvertPeerReviewConfirm", "CoreLexReportBottomIssue", "CoreLexReportBottomIssueRemove", "CoreLexReportBottomIssueSubmit", "CoreLexReportTopIssue", "CoreLexReportTopIssueRemove", "CoreLexReportTopIssueSubmit", "CourseAddItem", "CourseAddLesson", "CourseAddLessonObjective", "CourseAddModule", "CourseBuilderAddRecommendedCourses", "CourseBuilderAssetsOpenUpload", "CourseBuilderAssetsUploadAssets", "CourseBuilderContextOnlyOpenUpload", "CourseBuilderContextOnlyUploadAssets", "CourseBuilderCourseOutlineOpenUpload", "CourseBuilderCourseOutlineUploadAssets", "CourseBuilderCourseReuseAddCourseContent", "CourseBuilderCourseReuseAddRecommendedCourses", "CourseBuilderCourseReuseConfirmCourses", "CourseBuilderCourseReuseExitGuide", "CourseBuilderCourseReuseGenerateAssessments", "CourseBuilderCourseReuseGenerateAssessmentsSkip", "CourseBuilderCourseReuseOpenAddCoursesSlideout", "CourseBuilderCourseReuseStartOver", "CourseBuilderCreateCourse", "CourseBuilderExitGuide", "CourseBuilderFromScratchExitGuide", "CourseBuilderFromScratchGenerateAssessments", "CourseBuilderFromScratchGenerateAssessmentsSkip", "CourseBuilderFromScratchGenerateItemOutline", "CourseBuilderFromScratchGenerateItemOutlineNextStep", "CourseBuilderFromScratchGenerateModuleOutline", "CourseBuilderFromScratchGenerateModuleOutlineNextStep", "CourseBuilderFromScratchGenerateModuleOutlineSyllabus", "CourseBuilderFromScratchStartOver", "CourseBuilderFromScratchUploadAssets", "CourseBuilderFromScratchUploadSyllabus", "CourseBuilderGenerateAssessments", "CourseBuilderGenerateAssessmentsSkip", "CourseBuilderGenerateOutline", "CourseBuilderGenerateOutlineNextStep", "CourseBuilderModuleRecommendationsContinue", "CourseBuilderModuleRecommendationsSearchBySkills", "CourseBuilderModuleRecommendationsSearchByTopic", "CourseBuilderNoCourseOutline", "CourseBuilderOpenAddCoursesSlideout", "CourseBuilderOpenStartOverModal", "CourseBuilderRecommendContent", "CourseBuilderSkillBasedCurationAddSkills", "CourseBuilderSkillBasedCurationAddSkillsNextStep", "CourseBuilderSkillBasedCurationDeleteSkill", "CourseBuilderSkillBasedCurationEnterGuide", "CourseBuilderSkillBasedCurationExitGuide", "CourseBuilderSkillBasedCurationGenerateOutline", "CourseBuilderSkillBasedCurationGenerateOutlineNextStep", "CourseBuilderSkillBasedCurationModuleHeaderAddModules", "CourseBuilderSkillBasedCurationModuleHeaderDeleteModule", "CourseBuilderSkillBasedCurationReorderSkill", "CourseBuilderSkillBasedCurationUnmatchedSkillAddModules", "CourseBuilderSkillBasedCurationUnmatchedSkillDelete", "CourseBuilderSmartIngestionCourseEnhancementsAnalyzeContent", "CourseBuilderSmartIngestionExitGuide", "CourseBuilderSmartIngestionGenerateAssessments", "CourseBuilderSmartIngestionGenerateAssessmentsSkip", "CourseBuilderSmartIngestionGoToCourseOverview", "CourseBuilderSmartIngestionImportExperienceClassicImport", "CourseBuilderSmartIngestionImportExperienceContinueImport", "CourseBuilderSmartIngestionReviewContentGapsAddPlaceholders", "CourseBuilderSmartIngestionReviewContentGapsAnalyzeContent", "CourseBuilderSmartIngestionReviewContentGapsNextStep", "CourseBuilderSmartIngestionReviewContentGapsSkip", "CourseBuilderSmartIngestionReviewCourseContentNextStep", "CourseBuilderSmartIngestionReviewCourseEnhancementsNextStep", "CourseBuilderSmartIngestionReviewCourseEnhancementsSkip", "CourseBuilderSmartIngestionStartOver", "CourseBuilderSmartIngestionUploadCourseFile", "CourseBuilderStartOver", "CourseBuilderStartingViewBuildNewCourse", "CourseBuilderStartingViewCuration", "CourseBuilderStartingViewFromScratch", "CourseBuilderStartingViewFromScratchPartner", "CourseBuilderStartingViewManualBuild", "CourseBuilderStartingViewManualBuildPartner", "CourseBuilderStartingViewSmartIngestionPartner", "CourseBuilderStartingViewUseExistingCourse", "CourseBuilderSyllabusAddRecommendedCourses", "CourseBuilderSyllabusExitGuide", "CourseBuilderSyllabusGenerateOutline", "CourseBuilderSyllabusGenerateOutlineNextStep", "CourseBuilderSyllabusOpenAddCoursesSlideout", "CourseBuilderSyllabusRecommendContent", "CourseBuilderSyllabusStartOver", "CourseBuilderSyllabusUpdateSearchCriteria", "CourseBuilderSyllabusUpdateSearchCriteriaNextStep", "CourseBuilderUpdateSearchCriteria", "CourseBuilderUpdateSearchCriteriaNextStep", "CourseBuilderUseCourseOutline", "CourseCompletedRecommendation", "CourseCompletionCelebrationCta", "CourseDayOneOnboardingGoToFirstItem", "CourseDeleteItem", "CourseDeleteLesson", "CourseDeleteLessonObjective", "CourseDeleteModule", "CourseEditItem", "CourseFrameCloseOutline", "CourseFrameCloseOutlineModule", "CourseFrameClosedOutlineDailyGoalsIcon", "CourseFrameCollapsedSidebarOpenOutlineItem", "CourseFrameCollapsedSidebarShowNextItems", "CourseFrameCollapsedSidebarShowNextModule", "CourseFrameFooterCourseHomeLink", "CourseFrameFooterNextCourseLink", "CourseFrameFooterNextItem", "CourseFrameFooterPreviousItem", "CourseFrameOpenOutline", "CourseFrameOpenOutlineItem", "CourseFrameOpenOutlineModule", "CourseFrameOutlineCourseHomeLink", "CourseHomeHeaderFreemiumUpgradeCta", "CourseHomeLockedCourseBranchItemLink", "CourseHomeUpgradeScreenFreemiumUpgradeCta", "CourseHomeUpsellBannerFreemiumUpgradeCta", "CourseLaunch", "CourseLinkFromFeed", "CourseProfileApplyChangesConfirm", "CourseProfileApplyChangesContinue", "CourseProfileConfirmRetroactiveConfirm", "CourseProfileConfirmRetroactiveContinue", "CourseProfileManageCourseMappings", "CourseShellPagination", "CourseShellRowActionSelected", "CourseShellRowActionsOverflow", "CourseSkillProgressProvideFeedback", "CourseraBlogCard", "CoverPageClickViewSubmissionForThisAssignment", "CplusMonthlyPrePurchaseUpsell", "CreateANewLabEnvironment", "CreateAnAccount", "CreateCourse", "CreateCourseSession", "CreateDuplicate", "CreateInstitution", "CreateLearningPlan", "CreateManualQuestionInBank", "CreatePasswordFormSubmit", "CurationLibraryAcceptAllSuggestions", "CurationLibraryAcceptSuggestion", "CurationLibraryAddContentManually", "CurationLibraryDismissAllSuggestions", "CurationLibraryDismissSuggestion", "CurationLibraryEditCuration", "CurationLibraryOptimizeCuration", "CurationLibraryRemoveContent", "CurationLibrarySaveCuration", "CurationLibrarySuggestAnotherSuggestion", "CurationLibraryViewSuggestions", "DailyGoalCompletionCelebrationCta", "DailyGoalItem", "DailyGoalsProgressTracker", "DarkModeBannerDismiss", "DarkModeBannerUpdateSettings", "DataScience", "DeclineCancellation", "DeclineRefund", "DegreeAppFeeWaiverLink", "DegreeApply", "DegreeApplyFromEoi", "DegreeFilterReset", "DegreeGridLink", "DegreeInfoLink", "DegreePathwaysCard", "DegreeRegisterEvent", "DegreeRelatedNews", "DegreeTopBannerLink", "DegreeWebinarRegistration", "DegreeWebinarWatchRecording", "DegreesCategoryHub", "DegreesCategoryHubExplore", "DegreesCoreHub", "DegreesCoreHubExplore", "DegreesLevelHub", "DegreesLevelHubExplore", "DeleteItemDownloads", "DeleteLinkedContentConfirm", "DeleteRecordingChallenge", "DeleteWeekDownloads", "DescriptCreateProject", "DescriptGoToDescriptHome", "DescriptGoToProjectDetailView", "DescriptStartEditingEntry", "DescriptionPageAce", "DescriptionPageAvailableLanguages", "DescriptionPageBreadcrumb", "DescriptionPageCPlusLearnMore", "DescriptionPageDegreeDetails", "DescriptionPageDegreeStackability", "DescriptionPageEmbeddedPartner", "DescriptionPageEmbeddedPartnersViewAll", "DescriptionPageFAQLink", "DescriptionPageInstructor", "DescriptionPageInstructorMore", "DescriptionPageOverviewDescriptionMore", "DescriptionPageOverviewSkillsToggle", "DescriptionPageOverviewToolsToggle", "DescriptionPagePartner", "DescriptionPagePartnerLearnMore", "DescriptionPagePartnerMore", "DescriptionPageRecommendedExperience", "DescriptionPageSkill", "DescriptionPageSyllabusLink", "DescriptionPageViewRatings", "DescriptionPageViewSyllabus", "DialogueGenerateSubmit", "DialogueGenerateWithAI", "DialogueItemViewYourFeedback", "DisableIntegrityCheck", "DisableLearnerFeedbackIntegrityCheck", "Dismiss", "DismissContinueLearningModule", "DisputeAcknowledgeCancel", "DisputeAcknowledgeContinue", "DisputeAcknowledgeDismiss", "DisputeConfirmationReturn", "DisputeFormCancel", "DisputeFormDismiss", "DisputeVisitSupportCenter", "DownloadCalendarFile", "DownloadItem", "DownloadItemAuthoringHistorySummary", "DownloadWeek", "EditAvailApplyChangesConfirm", "EditAvailApplyChangesContinue", "EditRecoveryEmailButton", "EmailAddress", "EmailMeLoginLink", "EmailVerificationBackToCoursera", "EmbeddedNewtabOpenCta", "EnableIntegrityCheck", "EnableLearnerFeedbackIntegrityCheck", "EnableNotificationAllow", "EnableNotificationMaybeLater", "EnableNotifications", "EndWebsiteSearchChipMachineLearning", "Enroll", "EnrollModalFreemiumPreviewCourseLink", "EnrolledProductCardDismissRecap", "EnrolledProductCardHideRecap", "EnrolledProductCardNotInterested", "EnrolledProductCardShowRecap", "EntMCPOauthAllowAccess", "EntMCPOauthCancel", "EntMCPOauthSwitchAccount", "EntWebsiteC4BComparePlans", "EntWebsiteC4BSplitCtaDropdownOptionBuyTeamsPlan", "EntWebsiteC4BSplitCtaDropdownOptionComparePlansLink", "EntWebsiteC4BSplitCtaDropdownOptionContactSales", "EntWebsiteC4BSplitCtaGetStarted", "EntWebsiteComparePlans", "EntWebsiteContactSales", "EntWebsiteContentfulButton", "EntWebsiteContentfulLink", "EntWebsiteCustomerListModuleContentfulCta", "EntWebsiteDecreaseLicenseCount", "EntWebsiteEmbeddedPDFDownload", "EntWebsiteForTeams", "EntWebsiteHeroModuleComparePlans", "EntWebsiteHeroModuleContactSales", "EntWebsiteHeroModuleFindYourFit", "EntWebsiteHowModuleV2ContentfulCta", "EntWebsiteIncreaseLicenseCount", "EntWebsiteLearnerCount", "EntWebsiteLicenseCounterStatusMessageCta", "EntWebsiteMarkdownLink", "EntWebsiteMarketoFormSecondaryCta", "EntWebsiteNavigationHeaderLogo", "EntWebsitePersonalizationCardBuyNow", "EntWebsitePersonalizationCardContactSales", "EntWebsitePricingContinueCheckout", "EntWebsitePricingEmailEstimate", "EntWebsitePricingEmailEstimateSend", "EntWebsiteProposalBuilderContactSalesCardCta", "EntWebsiteProposalBuilderDialogClose", "EntWebsiteProposalBuilderDownloadPDF", "EntWebsiteProposalBuilderDrawerClose", "EntWebsiteProposalBuilderEmailToMyself", "EntWebsiteProposalBuilderLearningPriorityChip", "EntWebsiteProposalBuilderModuleCtaBuild", "EntWebsiteProposalBuilderModuleCtaContactSales", "EntWebsiteProposalBuilderSendEmailSubmit", "EntWebsiteProposalBuilderViewSummary", "EntWebsiteSearchChipArtsAndHumanities", "EntWebsiteSearchChipBusiness", "EntWebsiteSearchChipCloudComputing", "EntWebsiteSearchChipComputerScience", "EntWebsiteSearchChipDataAnalysis", "EntWebsiteSearchChipDataScience", "EntWebsiteSearchChipGenerativeAI", "EntWebsiteSearchChipHealth", "EntWebsiteSearchChipInformationTechnology", "EntWebsiteSearchChipProjectManagement", "EntWebsiteSearchChipPythonProgramming", "EntWebsiteSearchCta", "EntWebsiteSearchFlowXdpBuyNowCta", "EntWebsiteSearchFlowXdpContactSalesCta", "EntWebsiteSearchWidgetContentfulCta", "EntWebsiteSearchWidgetViewAllSearchResults", "EntWebsiteTeamsBuyNow", "EntWebsiteTeamsGetStarted", "EntWebsiteVolumeDiscountCta", "EntWebsiteVolumeDiscountDialogBuyCta", "EnterpriseAddDomainAllowlist", "EnterpriseAdminAccountAddLicenseDecreaseLicenseCount", "EnterpriseAdminAccountAddLicenseIncreaseLicenseCount", "EnterpriseAdminAccountAddLicenseVolumeDiscountCta", "EnterpriseAdminAccountDashboardVolumeDiscountCta", "EnterpriseAdminAccountLicenseCounterStatusMessageCta", "EnterpriseAdminAccountManageLicenseDecreaseLicenseCount", "EnterpriseAdminAccountManageLicenseIncreaseLicenseCount", "EnterpriseAdminAccountManageLicenseVolumeDiscountCta", "EnterpriseAdminAddContentToCollection", "EnterpriseAdminAddLearnersToGroup", "EnterpriseAdminAddLicenses", "EnterpriseAdminAddNewCollection", "EnterpriseAdminAddSkills", "EnterpriseAdminAddSkillsConfirm", "EnterpriseAdminAddSkillsets", "EnterpriseAdminAddTargetGroup", "EnterpriseAdminAddToCatalog", "EnterpriseAdminAddToCollectionStep1", "EnterpriseAdminAddToCollectionStep2", "EnterpriseAdminAddToGroupStart", "EnterpriseAdminAdvancedGradebookReport", "EnterpriseAdminAssignContent", "EnterpriseAdminAssignContentViaCSV", "EnterpriseAdminAssignCourses", "EnterpriseAdminAssignedContent", "EnterpriseAdminAutoUpdateCollectionSave", "EnterpriseAdminChooseContract", "EnterpriseAdminChooseProgram", "EnterpriseAdminCollection", "EnterpriseAdminCollectionLibraryCard", "EnterpriseAdminConfirmProgram", "EnterpriseAdminContentActivityReportExportStep1", "EnterpriseAdminContentActivityReportExportStep2", "EnterpriseAdminContentAssignmentSave", "EnterpriseAdminContentChoiceContinue", "EnterpriseAdminContinueFileUpload", "EnterpriseAdminCourseSettings", "EnterpriseAdminCourseUsageReport", "EnterpriseAdminCreateGroupStart", "EnterpriseAdminCreateLearningProgram", "EnterpriseAdminCreateManually", "EnterpriseAdminCreateMessage", "EnterpriseAdminCreateNewMCPClient", "EnterpriseAdminCurateBuildWithAI", "EnterpriseAdminCurateCreateNew", "EnterpriseAdminCurateGuided", "EnterpriseAdminCurateReview", "EnterpriseAdminCurationOutlineGenerated", "EnterpriseAdminCustomize", "EnterpriseAdminDeleteCollection", "EnterpriseAdminDeleteCuratedContent", "EnterpriseAdminDeleteGroupAndLearnersConfirm", "EnterpriseAdminDeleteGroupConfirm", "EnterpriseAdminDeleteGroupStart", "EnterpriseAdminDeleteMCPClient", "EnterpriseAdminDownloadCSVTemplate", "EnterpriseAdminDownloadCurriculum", "EnterpriseAdminDownloadInviteErrorReport", "EnterpriseAdminDownloadLearners", "EnterpriseAdminDownloadUsageReport", "EnterpriseAdminEditCollection", "EnterpriseAdminEditCuratedContent", "EnterpriseAdminEditDomains", "EnterpriseAdminEditInvitations", "EnterpriseAdminEmailUsageReport", "EnterpriseAdminEmailUsageReportExport", "EnterpriseAdminEncourageOngoingLearning", "EnterpriseAdminExitPreview", "EnterpriseAdminExploreLearnerActivity", "EnterpriseAdminExploreLicenseUsageDashboard", "EnterpriseAdminExploreMastery", "EnterpriseAdminExploreSkillDevelopment", "EnterpriseAdminExploreSkillDevelopmentDashboard", "EnterpriseAdminExploreSkillsIndex", "EnterpriseAdminExportGradebook", "EnterpriseAdminExportGradebookExport", "EnterpriseAdminExportReport", "EnterpriseAdminGenerateProgram", "EnterpriseAdminGroupSettingsConfirm", "EnterpriseAdminGroupSettingsStart", "EnterpriseAdminGroupTrackProgress", "EnterpriseAdminHomeConversationalAnalyticsLearnMore", "EnterpriseAdminHomeConversationalAnalyticsWatchTutorial", "EnterpriseAdminHomeLearnMore", "EnterpriseAdminHomeWatchTutorial", "EnterpriseAdminInvite", "EnterpriseAdminInviteCSVContinueToGroup", "EnterpriseAdminInviteConfirmationContinue", "EnterpriseAdminInviteDomainLearners", "EnterpriseAdminInviteDomainLearnersContinue", "EnterpriseAdminInviteEmailContinueToGroup", "EnterpriseAdminInviteIndividualLearners", "EnterpriseAdminInviteIndividualLearnersContinue", "EnterpriseAdminInviteLearners", "EnterpriseAdminInviteReuploadCSV", "EnterpriseAdminInviteViaCSV", "EnterpriseAdminInviteViaDomain", "EnterpriseAdminInviteViaEmail", "EnterpriseAdminJoin", "EnterpriseAdminLearnerAssignContent", "EnterpriseAdminLearnerDetails", "EnterpriseAdminLearnerEditDetails", "EnterpriseAdminLearnerLink", "EnterpriseAdminLearnerProfile", "EnterpriseAdminLearnerProgramStatusReportExportStep1", "EnterpriseAdminLearnerProgramStatusReportExportStep2", "EnterpriseAdminLearningPath", "EnterpriseAdminManageLearners", "EnterpriseAdminMessagingAddTag", "EnterpriseAdminMessagingConfirmPauseAutoSend", "EnterpriseAdminMessagingConfirmSend", "EnterpriseAdminMessagingDiscard", "EnterpriseAdminMessagingDone", "EnterpriseAdminMessagingEditAndResend", "EnterpriseAdminMessagingEditLearnerList", "EnterpriseAdminMessagingGenerate", "EnterpriseAdminMessagingMessageDetails", "EnterpriseAdminMessagingPauseAutoSend", "EnterpriseAdminMessagingPreviewMessage", "EnterpriseAdminMessagingPreviewTemplate", "EnterpriseAdminMessagingRemindLearners", "EnterpriseAdminMessagingResetLearnerList", "EnterpriseAdminMessagingResetToOriginalMessage", "EnterpriseAdminMessagingSaveChanges", "EnterpriseAdminMessagingSaveLearners", "EnterpriseAdminMessagingSend", "EnterpriseAdminMessagingSetAudience", "EnterpriseAdminMessagingTemplates", "EnterpriseAdminMessagingUploadCSV", "EnterpriseAdminMessagingViewLearnerList", "EnterpriseAdminModifyColumns", "EnterpriseAdminPlagiarismReport", "EnterpriseAdminPreviewChangeGroupConfirm", "EnterpriseAdminPreviewLearnerHome", "EnterpriseAdminProgramGenerateOutline", "EnterpriseAdminProgramRecommendContent", "EnterpriseAdminPromotePopularCourse", "EnterpriseAdminReinforceCareerGrowth", "EnterpriseAdminRemindUpskillingBenefits", "EnterpriseAdminRemoveDomain", "EnterpriseAdminRemoveFromGroupConfirm", "EnterpriseAdminRemoveFromGroupStart", "EnterpriseAdminRemoveInvitations", "EnterpriseAdminRemoveInvitationsModal", "EnterpriseAdminRemoveLearners", "EnterpriseAdminRemoveLearnersModal", "EnterpriseAdminRemoveTargetGroups", "EnterpriseAdminRemoveTargetGroupsConfirm", "EnterpriseAdminRenameGroupConfirm", "EnterpriseAdminRenameGroupStart", "EnterpriseAdminReportCancelStep1", "EnterpriseAdminReportCancelStep2", "EnterpriseAdminReportConfigure", "EnterpriseAdminReportEditScheduleStep1", "EnterpriseAdminReportPreview", "EnterpriseAdminRequestEnrollments", "EnterpriseAdminRequestLicenses", "EnterpriseAdminSaveContent", "EnterpriseAdminScheduleMonthlyDigest", "EnterpriseAdminScheduleWeeklyReports", "EnterpriseAdminSelectContentToAssign", "EnterpriseAdminSendAccolades", "EnterpriseAdminSendMessage", "EnterpriseAdminSendReminderToBeActive", "EnterpriseAdminSendReminderToComplete", "EnterpriseAdminSendReminderToCompleteCourse", "EnterpriseAdminSendReminderToEnroll", "EnterpriseAdminSendReminderToJoin", "EnterpriseAdminShareCollection", "EnterpriseAdminShareCuratedContent", "EnterpriseAdminSkillsDownloadLearnerReport", "EnterpriseAdminSkipGroupAssignment", "EnterpriseAdminSsoMetadataDownload", "EnterpriseAdminSsoMetadataURLCopy", "EnterpriseAdminStartedAssignment", "EnterpriseAdminTurnOnAutoRenewal", "EnterpriseAdminUpdateLearnerAttributes", "EnterpriseAdminUploadFile", "EnterpriseAdminUseAIPrompt", "EnterpriseAdminUsersPageAssignContent", "EnterpriseAdminUsersPageDownloadLearners", "EnterpriseAdminUsersPageInviteLearners", "EnterpriseAdminUsersPageRemoveInvitations", "EnterpriseAdminUsersPageRemoveLearners", "EnterpriseAdminUsersPageSendMessage", "EnterpriseAdminUsersPageUpdateUserAttributes", "EnterpriseAdminUsersPageUserClick", "EnterpriseAdminViewCatalog", "EnterpriseAdminViewEnrolledLearners", "EnterpriseAdminViewEnrollmentReport", "EnterpriseAdminViewGradebookReport", "EnterpriseAdminViewGroup", "EnterpriseAdminViewLearners", "EnterpriseAdminViewPlagiarismHistory", "EnterpriseAdminViewProgramPlagiarismReport", "EnterpriseAdminViewReports", "EnterpriseAdminViewTrackedSkills", "EnterpriseAssignedContentTooltip", "EnterpriseAutoUpdateToggleOff", "EnterpriseAutoUpdateToggleOn", "EnterpriseBulkSendLearnerInvites", "EnterpriseCollectionItemLockToggleOff", "EnterpriseCollectionItemLockToggleOn", "EnterpriseContentAssignmentClose", "EnterpriseContractSelected", "EnterpriseCreateLearningPath", "EnterpriseCreateProgram", "EnterpriseCuratedCollectionsCancel", "EnterpriseCustomCoursesCreateCourse", "EnterpriseCustomCoursesCreateProject", "EnterpriseCustomCoursesEnable", "EnterpriseDeleteLearningPath", "EnterpriseEditDynamicCollectionAvailability", "EnterpriseEditDynamicCollectionContent", "EnterpriseEditLearningPathContent", "EnterpriseHelpCenterLink", "EnterpriseLearningObjectiveDelete", "EnterpriseLearningObjectiveSaveAdd", "EnterpriseLearningObjectiveSaveEdit", "EnterpriseLearningPathAssign", "EnterpriseLearningPathComplete", "EnterpriseLearningPathSaveEdit", "EnterpriseLearningPathShare", "EnterpriseLevelsetsTooltip", "EnterpriseProgramAddCollection", "EnterpriseProgramAddDynamicCollection", "EnterpriseProgramAddLearningPath", "EnterpriseProgramAddSkills", "EnterpriseProgramAddSkillsets", "EnterpriseProgramAssignContent", "EnterpriseProgramAssignMoreLearners", "EnterpriseProgramBulkAddDynamicCollections", "EnterpriseProgramCollectionSelected", "EnterpriseProgramConfirmSelectionsCollection", "EnterpriseProgramContinueBadgeConfiguration", "EnterpriseProgramContinueCreateCollection", "EnterpriseProgramContinueCreateLearningPath", "EnterpriseProgramContinueSelectionsLearningPath", "EnterpriseProgramContinueWithCustomCollection", "EnterpriseProgramContinueWithDynamicCollection", "EnterpriseProgramCreateContentRecommendation", "EnterpriseProgramCreateNewCollection", "EnterpriseProgramCreateNewLearningPath", "EnterpriseProgramCreationChooseContent", "EnterpriseProgramCreationContract", "EnterpriseProgramCreationCreateRecommendation", "EnterpriseProgramCreationFullAccess", "EnterpriseProgramCreationLimitedAccess", "EnterpriseProgramCreationSelectSkillsets", "EnterpriseProgramCreationShell", "EnterpriseProgramCreationSkipCuration", "EnterpriseProgramCurationOptions", "EnterpriseProgramEditInvitationMessage", "EnterpriseProgramExploreCourseraCollections", "EnterpriseProgramExploreCourseraLearningPaths", "EnterpriseProgramExploreCourseraLearningPathsSave", "EnterpriseProgramInvitationsClose", "EnterpriseProgramLearningPathBadgeUpload", "EnterpriseProgramLearningPathSelected", "EnterpriseProgramOpenUploadLearnerAttributes", "EnterpriseProgramSaveInvitationMessage", "EnterpriseProgramSendReminder", "EnterpriseProgramSettingsSave", "EnterpriseProgramUploadLearnerAttributes", "EnterpriseSendLearnerInvites", "EnterpriseSharedOrgCollectionEditContinue", "EnterpriseSsoV1AccountSelect", "EnterpriseSsoV1PasswordLoginCancel", "EnterpriseSsoV1PasswordLoginSubmit", "EnterpriseSsoV1RelinkCancel", "EnterpriseSsoV1RelinkConfirm", "EnterpriseStartInviteLearnerFlow", "EnterpriseUploadLearnerInviteCSV", "EntityQueryPageBreadcrumb", "EventSignup", "ExploreArticles", "ExploreCourses", "ExploreMoreDegrees", "ExternalLinkWarningCancel", "ExternalLinkWarningContinue", "FeedTheatreNextArrow", "FeedTheatrePreviousArrow", "FeedVideoCard", "FinaidEnroll", "FlashcardAutoplayReview", "FlashcardBannerReview", "FlashcardDisclosure", "FlashcardModuleFilter", "FlashcardPractice", "FlashcardReviewAll", "FlashcardReviewSaved", "ForgotPassword", "GoToCourse", "GoToSettings", "GoalCardEditGoalCta", "GoalCardSetWeeklyGoalCta", "GradedRolePlayGenerateSubmit", "GradedRolePlayGenerateWithAI", "HelpMenuHelpCenter", "HeroPrimaryCta", "HeroSecondaryCta", "HeroTrendingSearchQuery", "InfoDisclosure", "InformationTechnology", "InlinePathwaysOnboardingLearningGoal", "InstitutionAddStaff", "InstitutionStaffManagementDelete", "InstitutionStaffManagementEdit", "InstitutionStaffManagementResend", "InstructorOpenLabLabConfig", "InstructorOpenLabLabCreationDialog", "InstructorOpenLabLabManager", "InstructorPageBreadcrumb", "IntegrityCheckDone", "IntegrityCheckHelp", "IntegrityCheckHelpLearnMore", "IntegrityCheckViewAnalysis", "IntegrityCheckViewAnalysisConsistency", "IntegrityCheckViewAnalysisKnowledge", "IntegrityCheckViewAnalysisRelevance", "IntegrityCheckViewAnalysisUnderstanding", "IntegrityCheckViewIntegrityFlags", "IntegrityCheckViewLearnerDialogue", "IntegrityCheckViewPreviousSubmission", "IntegrityCheckViewRationaleConsistency", "IntegrityCheckViewRationaleKnowledge", "IntegrityCheckViewRationaleRelevance", "IntegrityCheckViewRationaleUnderstanding", "InviteLeanersLink", "InvoicesTabDownloadInvoice", "InvoicesTabPayNow", "ItemPagePushEndDateBtn", "ItemPersonalizationUpdateSkillDiagnostic", "JoinProgram", "JoinProgramAndEnrollInCourse", "KeepMyCurrentPlan", "LabBringYourOwnBrowserCopyLink", "LabBringYourOwnBrowserLearnSideBySide", "LabBringYourOwnBrowserOpenLink", "LabCancelRevert", "LabCloseVersionHistoryTable", "LabCreationDialogClose", "LabCreationDialogCloseOnLoad", "LabCreationFlowComplete", "LabDeleteImage", "LabEditImage", "LabGraded", "LabImageHeaderContextMenu", "LabNextInstruction", "LabOpenHelpArticle", "LabOpenLinkedCourse", "LabPractice", "LabPreviousInstruction", "LabPublish", "LabRebuildImage", "LabRevertImageVersion", "LabRubricGeneration", "LabSaveLabEnvironmentOpenDialog", "LabSaveLabEnvironmentSubmitDialog", "LabToolbarDownloadFiles", "LabToolbarGrades", "LabToolbarHelp", "LabToolbarInstructions", "LabToolbarLabFiles", "LabToolbarNavigate", "LabToolbarPracticePanel", "LabToolbarSettings", "LabToolbarUploadFiles", "LabVersionHistory", "LabViewContainerLogs", "LandMyFirstJob", "LanguageLearning", "LaunchChallenge", "LaunchLab", "LeaderboardCohortChip", "LearnForFun", "LearnMoreForCreditProfileCollectionCreation", "LearnMoreForCreditProfileLearningPathCreation", "LearnMoreForCreditProfileProgramCreation", "LearnerCheckIn", "LearnerCheckInSubmit", "LearnerCourseShellCertificate", "LearnerCourseShellPagination", "LearnerProgressBack", "LearnerProgressCertificate", "LearnerProgressFilterTrigger", "LearnerProgressPagination", "LearningPlanAddProduct", "LearningPlanAdjustYourGoal", "LearningPlanDescriptionShowLess", "LearningPlanDescriptionShowMore", "LearningPlanEditPlan", "LearningPlanGeneratorCancel", "LearningPlanGetStarted", "LearningPlanMilestoneAddCourse", "LearningPlanMilestoneOptions", "LearningPlanNextLessonResume", "LearningPlanNextLessonStart", "LearningPlanProductCard", "LearningPlanProductExploreAlternative", "LearningPlanProductMove", "LearningPlanProductOptions", "LearningPlanProductRemove", "LearningPlanProductStartCourse", "LearningPlanRemoveCourse", "LectureSaveNote", "Levelsets2AttemptExit", "Levelsets2AttemptNext", "Levelsets2AttemptSkip", "Levelsets2AttemptSubmit", "Levelsets2CardAboutMasteryLevels", "Levelsets2CardAttempt", "Levelsets2CardReattempt", "Levelsets2CardViewRecommendations", "Levelsets2CoverAboutMasteryLevels", "Levelsets2CoverStart", "Levelsets2ResultsAboutMasteryLevels", "Levelsets2ResultsExploreRecommendations", "LexWeekCompletionStatePathwayLearnMore", "LexWeekInProgressPathwayNotificationLearnMore", "LexWeekInProgressPathwayNotificationOpenDialog", "LifeSciences", "LihpBannerFindNewCareer", "LihpCourseCardFreemiumUpgradeCta", "LihpPathwayCollectionCta", "LikeFeedVideo", "LockingBrowserExcludeLearnerConfirm", "LockingBrowserExcludeLearnerUI", "LockingBrowserToolDisableProctoring", "LockingBrowserToolEnableProctoring", "LockingBrowserTroubleshootingGuide", "Login", "LoginWithEmail", "LoginWithLink", "LoginWithOrganization", "LohpBrowseDomain", "LohpBucket", "MCPWidgetCourseDetailsTitleCta", "MCPWidgetCourseraLogoCta", "MCPWidgetEnrollCta", "MCPWidgetReadMore", "MCPWidgetRefreshRecommendation", "MCPWidgetRelatedCourseCard", "MCPWidgetTabAbout", "MCPWidgetTabRelated", "MCPWidgetTabTranscript", "MCPWidgetTranscriptItem", "MCPWidgetTranscriptLanguageSelector", "MCPWidgetVideoOverlayTitleCta", "MacroGoalEducationChangeTargetDate", "MacroGoalEducationContinueLearning", "ManageLicencesLink", "ManageLicensesForNextTermLink", "ManageLicensesPreviewTotal", "ManageLicensesSave", "ManageSubscription", "MathAndLogic", "MerchandisingModule", "MixAndMatchChangeProgram", "ModuleCompleteCelebrationCta", "ModuleCompletionSeeSkillProgress", "MultiModuleCourseCompletionFreemiumUpgradeCta", "MyLearningSkillsTabFeedbackCta", "MyLearningSkillsTabGetEarlyAccess", "MyProgressDashboardPushEndDateBtn", "NextItem", "OffsiteNewsCard", "OnboardingBackButton", "OnboardingCancel", "OnboardingCplusUpsellNoThanks", "OnboardingEdit", "OnboardingModuleDismiss", "OnboardingModuleViewAll", "OnboardingModuleViewMore", "OnboardingRemindMeLater", "OnboardingRoleSelectShowMore", "OnboardingShowMore", "OnboardingSkip", "OnboardingSubmit", "OnboardingViewProfile", "OpenPreviewVideo", "Other", "PageHeaderCareerGoal", "PartnerCourseHub", "PartnerLogo", "PartnerSupportedAccessLearnMore", "PathwaysAddToLinkedin", "PathwaysNextcourseGetStarted", "PathwaysViewCertificate", "PauseRecordingChallenge", "PaymentCartHeader", "PeerReviewDisableGibberish", "PeerReviewDisablePlagiarism", "PeerReviewEnableGibberish", "PeerReviewEnablePlagiarismManual", "PeerReviewEnablePlagiarismWithFP", "PeerReviewStartNewAttempt", "PeerReviewStartReviewing", "PeerReviewSubmitAssignment", "PeerReviewSubmitFeedback", "PersonalDevelopment", "PersonalizationSettingsAddDesiredRole", "PersonalizationSettingsAddSkill", "PersonalizationSettingsConfirmAddCurrentRole", "PersonalizationSettingsConfirmInferredDesiredRole", "PersonalizationSettingsInferredDesiredRole", "PersonalizationSettingsRejectInferredDesiredRole", "PersonalizationSettingsRemoveDesiredRole", "PersonalizationSettingsRemoveSkill", "PersonalizationSettingsUndoRejectInferredDesiredRole", "PhysicalScienceAndEngineering", "PopupMessageSetWeeklyGoalCta", "PortfolioBuilderHide", "PortfolioBuilderHideConfirmation", "PortfolioBuilderLearnMore", "PortfolioBuilderOpenCourse", "PortfolioBuilderPublish", "PortfolioBuilderPublishConfirmation", "PortfolioBuilderSave", "PortfolioBuilderSaveDraft", "PortfolioCompletedProjectDialogAdd", "PortfolioCompletedProjectDialogEdit", "PortfolioCompletedProjectDialogView", "PostCourseCompletionCplusUpsellBannerCta", "PostCourseCompletionCplusUpsellCard", "PostCourseCompletionCplusUpsellCardCta", "PostPurchaseUpsellAccept", "PostPurchaseUpsellDecline", "PracticeToolsAutoplayReview", "PracticeToolsContinueLearning", "PracticeToolsDisclosure", "PracticeToolsFilter", "PracticeToolsMaximize", "PracticeToolsMinimize", "PracticeToolsReviewAll", "PracticeToolsReviewFlashcards", "PracticeToolsSkipFlashcardReview", "PracticeWidgetAskForHint", "PracticeWidgetBookmarkCourse", "PracticeWidgetEndRoleplay", "PracticeWidgetExitRolePlay", "PracticeWidgetGoToMyLearning", "PracticeWidgetMessageCopy", "PracticeWidgetMessageDislike", "PracticeWidgetMessageLike", "PracticeWidgetNewHint", "PracticeWidgetOverviewPanel", "PracticeWidgetSaveToMyLearning", "PracticeWidgetStartRoleplay", "PracticeWidgetTaskPanel", "PracticeWidgetTryAgain", "PrePurchaseUpsellCplusAnnualToggle", "PrePurchaseUpsellCplusMonthlyToggle", "PreviewCourse", "PreviewSeat", "PreviousChallengeFeedback", "PreviousItem", "PrimaryCta", "ProctoringBypassExtraMonitor", "ProctoringClearSearch", "ProctoringExamModeNonProctored", "ProctoringExamModeProctored", "ProctoringResultsPageNextPage", "ProctoringResultsPagePreviousPage", "ProctoringSearchLearner", "ProctoringStartVerificationSharing", "ProctoringToolDisableProctoring", "ProctoringToolEnableProctoring", "ProctoringToolViewResults", "ProctoringTroubleshootingGuide", "ProfileAddProject", "ProfileAddWebsiteLink", "ProfileBrowseProjects", "ProfileCHSBannerDismiss", "ProfileCHSBannerJoin", "ProfileCloseOnboardingStepperJoinedDialog", "ProfileCopyShareLink", "ProfileCredentialSkillTagsShowLess", "ProfileCredentialSkillTagsShowMore", "ProfileCredentialsInformationTooltip", "ProfileEditProject", "ProfileEducationHistoryBrowseProfessionalCertificates", "ProfileInformationTooltipSelfDrivenSkills", "ProfileInformationTooltipSkillsassessments", "ProfileInviteToApply", "ProfileInviteToApplyBanner", "ProfileJoinCHSDialogCancel", "ProfileJoinCHSDialogJoinNow", "ProfileJoinNowOnboardingStepper", "ProfileJoinNowOnboardingStepperV2", "ProfileNotFoundPrivate", "ProfileNotFoundRecruiter", "ProfileOnboardingStepperAddEducation", "ProfileOnboardingStepperCollapseClose", "ProfileOnboardingStepperCollapseOpen", "ProfileOnboardingStepperEditIntro", "ProfileOnboardingStepperWorkExperience", "ProfileOnboardingStepperWorkPreferences", "ProfileOnboardingV2StepperAddJobRelevantProjects", "ProfileOnboardingV2StepperCollapseClose", "ProfileOnboardingV2StepperCollapseOpen", "ProfileOnboardingV2StepperEditIntro", "ProfileOnboardingV2StepperLinksResume", "ProfileOnboardingV2StepperWorkExperience", "ProfileOnboardingV2StepperWorkPreferences", "ProfileOpenEducationHistoryBadgeItem", "ProfileOpenEducationHistoryCertificateItem", "ProfileOpenExternalLink", "ProfileOpenHighlightsCertificateItem", "ProfileProjectArtifactLink", "ProfileProjectShowMoreSkills", "ProfileProjectsInformationTooltip", "ProfileRemoveTalentPipelineEducationHistory", "ProfileRemoveTalentPipelineIntroProfile", "ProfileRemoveTalentPipelineWorkPreferences", "ProfileShareOnboardingStepper", "ProfileShareOnboardingStepperRecruiter", "ProfileShareProfile", "ProfileSharePublicProfileDialog", "ProfileShowAllProjects", "ProfileUndoOnboardingStepperJoinedDialog", "ProfileUpdateIntroProfileVisibility", "ProfileUpdatePrivacySettingsBanner", "ProfileViewProjectDetails", "ProgramAddAlternativeEmailModalBtn", "ProgramAddEmailModalBtn", "ProgramInfo", "ProgrammingAssignmentHeaderSubmitAssignment", "ProgrammingAssignmentItemLaunchButton", "ProgrammingAssignmentModalSubmitAssignment", "PromoBarCta", "PromoBarMd", "PromoCta", "PromoTemplateArticleCollectionCard", "PromoTemplateCannedCollectionCard", "PromoTemplatePrimaryCta", "PromoTemplateSecondaryCta", "PromoUnitCta", "ProratedPayNow", "ReactivateInactiveSubscriptionConfirm", "ReactivateInactiveSubscriptionContinueToCheckout", "ReactivateInactiveSubscriptionCta", "ReactivateInactiveSubscriptionGoToCheckout", "ReactivateInactiveSubscriptionRetry", "ReactivateInactiveSubscriptionSelectDifferentCard", "ReactivateSubscriptionConfirm", "ReactivateSubscriptionCta", "ReadingNarrationAutoplayToggleOff", "ReadingNarrationAutoplayToggleOn", "ReadingNarrationDismiss", "ReadingNarrationForward10_Seconds", "ReadingNarrationHighlightText", "ReadingNarrationListen", "ReadingNarrationPause", "ReadingNarrationPlay", "ReadingNarrationPlayer", "ReadingNarrationRewind10_Seconds", "ReadingNarrationSeek", "ReadingNarrationSpeedChange", "ReadingNarrationSpeedOne", "ReadingNarrationSpeedOnePtFive", "ReadingNarrationSpeedOnePtTwo", "ReadingNarrationSpeedPtFive", "ReadingNarrationSpeedPtSeven", "ReadingNarrationSpeedTwo", "ReadingNarrationToast", "ReadingNarrationToastAutoplay", "ReadingNarrationToastPause", "ReadingNarrationToastStart", "RecentSearchLink", "RecoveryEmailSettingsInput", "RecoveryEmailVerificationBackToCoursera", "RegenerateLearningPlan", "RemovePromoCode", "RemoveSavedProduct", "RenewalCancelReasons", "RequestIdvStart", "RequestRefund", "ResendMagicLink", "ResetPasswordEmailRequestFormSubmit", "ResetPasswordFormSubmit", "Restart", "RestartLihpQuiz", "ResumeRecordingChallenge", "RetryChallenge", "RetryRecordingChallenge", "ReviewsBackToXdp", "ReviewsEnroll", "ReviewsHelpfulUpvote", "ReviewsTableFilter", "ReviewsTableSort", "RoleDescriptionPageBreadcrumb", "RoleInfo", "RolePlayGenerateSubmit", "RolePlayGenerateWithAI", "RolePlayRegenerateOverview", "RolePlayTryAnExample", "RoleplayWidgetAskForHint", "RoleplayWidgetBookmarkCourse", "RoleplayWidgetEndRoleplay", "RoleplayWidgetExitRolePlay", "RoleplayWidgetGoToMyLearning", "RoleplayWidgetMessageCopy", "RoleplayWidgetMessageDislike", "RoleplayWidgetMessageLike", "RoleplayWidgetNewHint", "RoleplayWidgetOverviewPanel", "RoleplayWidgetSaveToMyLearning", "RoleplayWidgetStartRoleplay", "RoleplayWidgetTaskPanel", "RoleplayWidgetTryAgain", "SaveInsightSettings", "SaveRolePlayTryAnExample", "SaveWeeklyGoal", "ScheduleCardDeadlineLink", "ScheduleCardResetDeadlinesBtn", "ScheduleCardResetDeadlinesInfoBtn", "SearchAIOverviewCoachPrompt", "SearchAIOverviewFeedbackDislikeDeselect", "SearchAIOverviewFeedbackDislikeSelect", "SearchAIOverviewFeedbackLikeDeselect", "SearchAIOverviewFeedbackLikeSelect", "SearchAIOverviewFeedbackSubmit", "SearchCoachPanelClose", "SearchCompareAddSimilar", "SearchCompareOpen", "SearchCompareRemove", "SearchCompareSheetClear", "SearchCompareSheetRemove", "SearchCompareToggle", "SearchCompareViewDetails", "SearchXdpModalBack", "SecondaryCta", "SeeAllFeed", "SeeAllFeedLikes", "SeeCourseSkillProgress", "SeeEnrollmentOptions", "SetWeeklyGoalModalEditGoal", "Settings", "SettingsCancelRecoveryEmailButton", "SettingsEditRecoveryEmailButton", "SettingsRecoveryEmailButton", "SettingsResentRecoveryEmailButton", "ShareModalCopyToClipboard", "ShareModalDownload", "ShareModalEmail", "ShareModalFacebook", "ShareModalLinkedin", "ShareModalWhatsapp", "ShareModalX", "ShareWithModal", "ShowLessPostAssessmentSkillCards", "ShowLessXPTags", "ShowMorePostAssessmentSkillCards", "ShowMoreProductCards", "ShowMoreRelatedSkills", "ShowMoreXPTags", "ShowPromoCodeField", "Signup", "SignupLater", "SignupWithApple", "SignupWithEmail", "SignupWithFacebook", "SignupWithGoogle", "SignupWithOrganization", "SignupWithOtherSso", "SingleModuleCourseCompletionFreemiumUpgradeCta", "SingleModuleStandaloneCourseCompletedFreemiumUpgradeCta", "SkillDeltaFindGaps", "SkillDeltaSkillTab", "SkillDiagnosticCoverPageCancelDiagnostic", "SkillDiagnosticCoverPageEditDiagnostic", "SkillDiagnosticCoverPageKeepPreviousResponses", "SkillDiagnosticCoverPageResumeDiagnostic", "SkillDiagnosticCoverPageStartDiagnostic", "SkillDiagnosticQuestionPageSubmitDiagnostic", "SkillDiagnosticResultPageRestartDiagnostic", "SkillDiagnosticResultPageReviewAllContent", "SkillDiagnosticResultPageStartDefaultLearning", "SkillDiagnosticResultPageStartFocusedLearning", "SkillDiagnosticResultPageStartSkillAssessment", "SkillIntroContinueLearning", "SkillPathwayHeroCta", "SkillPathwaySkillAreaExpandAccordion", "SkillPathwaySkillAreaModuleClick", "SkillPathwaySkillAreaStartLearning", "SkillPathwaySkillAreaTakeAssessment", "SkillPathwayViewSkillsProgress", "SkillProgressModalSeeAllSkills", "SkillsPageBreadcrumb", "SkillsetsPageBreadcrumb", "SkipPracticeFromContent", "SkipPracticeFromInstructionPanel", "SkipPracticeFromIntro", "SocialSciences", "SpecializationCompletionCelebrationCta", "SsoAddRecoveryEmailButton", "SsoCancelAddRecoveryEmailButton", "SsoSetPasswordButton", "SsoTosContinue", "StackablyUnenrolledDegreeNotInterested", "StackablyUnenrolledShowLess", "StackablyUnenrolledShowMore", "StartCplusAnnually", "StartCplusMonthly", "StartFreeTrial", "StartIntegrityCheck", "StartOnboarding", "StartQuestionGenerationInBank", "StartRecordingChallenge", "StopRecordingChallenge", "StreakInfoIcon", "StreakInfoModalDismiss", "StreakInfoModalSetGoalCta", "SubmitFinaidApplication", "SwitchCareers", "TakeLihpQuiz", "ToolsBasedChallengeTroubleshootingGuide", "TranslationShowOriginal", "TranslationTranslate", "TriggerPeerReviewMigration", "TutorialsPageBreadcrumb", "UngradedLabItemPageLaunchLab", "UngradedLabItemPageShareLab", "UnlockCertificate", "UnlockLeaderboardClose", "UpNext", "UpdatePaymentMethodCancel", "UpdatePaymentMethodSave", "UpdatePaymentMethodSubmit", "UpdateSubscription", "UpgradeS12NFromEnrollmentError", "VerifiedSkillsAssessmentCoverResumeAssessment", "VerifiedSkillsAssessmentCoverStartAssessment", "VerifiedSkillsAssessmentFooterNextItem", "VerifiedSkillsAssessmentFooterNextSkillAreaCourse", "VerifiedSkillsAssessmentItemRecommendationClick", "VerifiedSkillsAssessmentResultsCloseSubmissionReview", "VerifiedSkillsAssessmentResultsFeedbackThumbsDown", "VerifiedSkillsAssessmentResultsFeedbackThumbsUp", "VerifiedSkillsAssessmentResultsRetryAssessment", "VerifiedSkillsAssessmentResultsReviewSubmission", "VerifiedSkillsAssessmentResultsSendFeedback", "VerifiedSkillsAssessmentResultsShareBadge", "VerifiedSkillsAssessmentResultsViewBadge", "VerifiedSkillsAssessmentViewSkillsProgress", "VerifiedSkillsProgressDialogRetryAssessment", "VerifiedSkillsProgressDialogStartAssessment", "VerifiedSkillsProgressDialogViewBadge", "VerifiedSkillsProgressDialogViewDetails", "VerifyName", "VideoAudioWarningTooltip", "VideoAudioWarningTooltipDismiss", "VideoAudioWarningTooltipSwitch", "VideoAutoVolumeToastEnable", "VideoAutoplayStart", "VideoAutoplayStop", "VideoCast", "VideoCenterPlay", "VideoFeedbackMomentIcon", "VideoFeedbackMomentPreview", "VideoFullScreen", "VideoFullScreenDoubleClickHotkey", "VideoFullScreenHotkey", "VideoMute", "VideoMuteHotkey", "VideoPause", "VideoPauseHotkey", "VideoPictureInPicture", "VideoPictureInPictureHotkey", "VideoPlay", "VideoPlayHotkey", "VideoPlaybackRateDecrease", "VideoPlaybackRateDecreaseHotkey", "VideoPlaybackRateIncrease", "VideoPlaybackRateIncreaseHotkey", "VideoPlaybackRateSwitcher", "VideoPlayer", "VideoPlayerRegionPause", "VideoPlayerRegionPlay", "VideoResolutionDecrease", "VideoResolutionIncrease", "VideoScrubBar", "VideoSeekBackward", "VideoSeekBackwardHotkey", "VideoSeekForward", "VideoSeekForwardHotkey", "VideoSettingsMenu", "VideoSettingsMenuAudioLanguage", "VideoSettingsMenuAudioLanguageOption", "VideoSettingsMenuAutoVolumeToggle", "VideoSettingsMenuAutoplayToggle", "VideoSettingsMenuPlaybackSpeed", "VideoSettingsMenuPlaybackSpeedOption", "VideoSettingsMenuQuality", "VideoSettingsMenuQualityOption", "VideoSettingsMenuSubtitleLanguage", "VideoSettingsMenuSubtitleLanguageOption", "VideoSubtitleMenu", "VideoSubtitleOption", "VideoSubtitleToggle", "VideoSwitchToAudioOnly", "VideoSwitchToVideo", "VideoTheaterMode", "VideoTheaterModeHotkey", "VideoTheaterModeTranscriptResume", "VideoTheaterModeTranscriptToggle", "VideoTranscriptOpen", "VideoTranscriptSwitch", "VideoTrimLearnViewFullVideo", "VideoTrimSaveRangeExistingItemPreview", "VideoTrimSaveRangeFromCoursebuilder", "VideoTrimSaveRangeItemAuthoring", "VideoTrimStartTrimmingExistingItemPreview", "VideoTrimStartTrimmingFromCoursebuilder", "VideoTrimStartTrimmingItemAuthoring", "VideoVolumeDecreaseHotkey", "VideoVolumeIncreaseHotkey", "VideoVolumeScrubBar", "ViewAllPlans", "ViewAllProducts", "ViewAllSkillsets", "ViewAsLearner", "ViewBadge", "ViewCertificate", "ViewDescriptionPage", "ViewFullRefundPolicyLink", "ViewProfile", "ViewReceipt", "ViewStackabilityCourses", "ViewUpdates", "ViewYourLearningPlan", "ViewYourUpdatedLearningPlan", "WeeklyStreakCompletionCelebrationCta", "WesFreeTrialConfirmationLaunchAdminSetupButton", "WesFreeTrialFormCloseButton", "WesFreeTrialFormContinueButton", "WesFreeTrialInterstitialModalContinueButton", "WesFreeTrialInterstitialModalNotNowButton", "WesFreeTrialOtpResend", "WesFreeTrialOtpVerify", "WesFunnel14_DayRefundPolicyLink", "WesFunnelBackupPaymentMethodAdd", "WesFunnelBackupPaymentMethodDefault", "WesFunnelBackupPaymentMethodDelete", "WesFunnelBackupPaymentMethodEdit", "WesFunnelBillingCycleInfoClose", "WesFunnelBillingCycleInfoOpen", "WesFunnelBillingInfoContactSalesLink", "WesFunnelBuyNow", "WesFunnelCancelSubscriptionLink", "WesFunnelContactSalesLink", "WesFunnelContinue", "WesFunnelCreateProgramLink", "WesFunnelDecreaseLicenseCount", "WesFunnelDisabledLicenseCount", "WesFunnelDownloadInvoice", "WesFunnelEditPlan", "WesFunnelFakePaymentMethodCta", "WesFunnelGenerateInvoice", "WesFunnelIncreaseLicenseCount", "WesFunnelLicenseCountInfoClose", "WesFunnelLicenseCountInfoOpen", "WesFunnelLicenseCounterStatusMessageCta", "WesFunnelOrganizationAgreementLink", "WesFunnelOtpResend", "WesFunnelOtpSend", "WesFunnelOtpVerify", "WesFunnelPayInvoice", "WesFunnelPaypalCancelLink", "WesFunnelPrintReceipt", "WesFunnelPrivacyPolicyLink", "WesFunnelProcessingDataLink", "WesFunnelPurchaseNow", "WesFunnelSecuredPaymentLogoLink", "WesFunnelTermsOfUseLink", "WesFunnelVolumeDiscountCta", "WesFunnelVolumeDiscountDialogBuyCta", "WesFunnelWorkEmailInfo", "WesGuidedProgramCreationDoItLater", "WesGuidedProgramCreationInviteContinue", "WesGuidedProgramCreationInviteCopyLink", "WesGuidedProgramCreationInviteDownloadCSVTemplate", "WesGuidedProgramCreationInviteMethodSwitch", "WesGuidedProgramCreationLearningPlanBack", "WesGuidedProgramCreationLearningPlanContinue", "WesGuidedProgramCreationLearningPlanFinishSetup", "WesGuidedProgramCreationOrganizationContinue", "WesGuidedProgramCreationSkipOnboarding", "WesGuidedProgramCreationStartSetup", "WesLearnerAskToKeepAccess", "WesLearnerReferralInviteDialogClose", "WesLearnerReferralInviteDialogSendRequest", "WesLearnerReferralInviteDialogSomeoneElse", "WesLearnerReferralInviteSendRequest", "WesStartFreeTrial", "WhatsAudioModeTooltipDismiss", "WritingAssistantAutoLayout", "WritingAssistantCancel", "WritingAssistantExpandText", "WritingAssistantGenerateList", "WritingAssistantGenerateTable", "WritingAssistantImproveClarity", "WritingAssistantInsertBelow", "WritingAssistantRegenerate", "WritingAssistantReplace", "WritingAssistantShortenText", "WritingAssistantStopGenerating", "XdpGenAIModal", "XdpNextToEnrollButtonFreemiumPreviewCourseLink", "XdpSyllabusSectionFreemiumPreviewCourseLink"
+[92m
+[Google_API_Key]
+[0m- AIzaSyAbbc9wC3CGQz9FKsjlbDYT8LVxppZSbgQ
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 572107887704-3i7ck8ul1qbo2lft024r3pjv00ftq16s.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.1.3.1
+- 1.22.233.4
+- 192.168.1.1
+- 2.1.1.1
+- 8.8.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-alpha03
+- 1.1.0-beta02
+- 1.1.0-beta11
+- 1.9.0-beta01
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.2.1
+- billing_client=9.1.0
+- c.cdn77.org
+- eastus2.azurestaticapps.net
+- integrity_client=1.4.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- recaptcha_client=18.9.3
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.4.0
+- version=16.1.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.4.0
+- version=18.0.1
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.11.0
+- version=18.12.0
+- version=18.4.1
+- version=18.9.3
+- version=19.0.0
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=21.3.0
+- version=23.0.0
+- version=24.0.0
+- version=9.1.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ../../lib/codemirror
+- ../../profiling/
+- ./api/grpc/mobilebff/search/v1/SearchAPI/Search:\u0001*Z0\u0012./api/grpc/mobilebff/search/v1/SearchAPI/Search\u0012\u0081\u0002\n\nTopQueries\u00125.coursera.proto.mobilebff.search.v1.TopQueriesRequest\u001a6.coursera.proto.mobilebff.search.v1.TopQueriesResponse\
+- ./api/grpc/mobilebff/search/v2/SearchAPI/Search:\u0001*Z0\u0012./api/grpc/mobilebff/search/v2/SearchAPI/Search\u0012\u0081\u0002\n\nTopQueries\u00125.coursera.proto.mobilebff.search.v2.TopQueriesRequest\u001a6.coursera.proto.mobilebff.search.v2.TopQueriesResponse\
+- /..
+- /...
+- /.well-known/oauth/openid/keys/
+- //ALLOW_IPV6
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //compute.googleapis.com/projects/PROJECT_ID/global/networks/NETWORK_ID
+- //iam.googleapis.com/projects/{PROJECT_ID}/serviceAccounts/{ACCOUNT}/keys/{key}
+- //{resource.service}/{resource.name}
+- /?.*
+- /AMS/Regular/Arrows.js
+- /AMS/Regular/BBBold.js
+- /AMS/Regular/BoxDrawing.js
+- /AMS/Regular/CombDiacritMarks.js
+- /AMS/Regular/Dingbats.js
+- /AMS/Regular/EnclosedAlphanum.js
+- /AMS/Regular/GeneralPunctuation.js
+- /AMS/Regular/GeometricShapes.js
+- /AMS/Regular/GreekAndCoptic.js
+- /AMS/Regular/Latin1Supplement.js
+- /AMS/Regular/LatinExtendedA.js
+- /AMS/Regular/LetterlikeSymbols.js
+- /AMS/Regular/MathOperators.js
+- /AMS/Regular/MiscMathSymbolsB.js
+- /AMS/Regular/MiscSymbols.js
+- /AMS/Regular/MiscTechnical.js
+- /AMS/Regular/PUA.js
+- /AMS/Regular/SpacingModLetters.js
+- /AMS/Regular/SuppMathOperators.js
+- /Any
+- /Arrows.js
+- /BasicLatin.js
+- /CloseX-31.png
+- /CombDiacritMarks.js
+- /CombDiactForSymbols.js
+- /Dingbats.js
+- /Fraktur/Bold/BasicLatin.js
+- /Fraktur/Bold/Other.js
+- /Fraktur/Bold/PUA.js
+- /Fraktur/Regular/BasicLatin.js
+- /Fraktur/Regular/Other.js
+- /Fraktur/Regular/PUA.js
+- /GeneralPunctuation.js
+- /GeometricShapes.js
+- /GreekAndCoptic.js
+- /HTML-CSS
+- /Latin1Supplement.js
+- /LetterlikeSymbols.js
+- /ListShelves
+- /Main/Bold/Arrows.js
+- /Main/Bold/CombDiacritMarks.js
+- /Main/Bold/CombDiactForSymbols.js
+- /Main/Bold/GeneralPunctuation.js
+- /Main/Bold/GeometricShapes.js
+- /Main/Bold/Latin1Supplement.js
+- /Main/Bold/LatinExtendedA.js
+- /Main/Bold/LatinExtendedB.js
+- /Main/Bold/LetterlikeSymbols.js
+- /Main/Bold/MathOperators.js
+- /Main/Bold/MiscMathSymbolsA.js
+- /Main/Bold/MiscSymbols.js
+- /Main/Bold/MiscTechnical.js
+- /Main/Bold/SpacingModLetters.js
+- /Main/Bold/SuppMathOperators.js
+- /Main/Bold/SupplementalArrowsA.js
+- /Main/Italic/CombDiacritMarks.js
+- /Main/Italic/GeneralPunctuation.js
+- /Main/Italic/Latin1Supplement.js
+- /Main/Italic/LetterlikeSymbols.js
+- /Main/Regular/CombDiacritMarks.js
+- /Main/Regular/GeometricShapes.js
+- /Main/Regular/MiscSymbols.js
+- /Main/Regular/SpacingModLetters.js
+- /MathEvents.js
+- /MathML
+- /MathOperators.js
+- /MenuArrow-15.png
+- /MiscMathSymbolsA.js
+- /MiscMathSymbolsB.js
+- /MiscSymbolsAndArrows.js
+- /MiscTechnical.js
+- /NativeMML
+- /SansSerif/Bold/BasicLatin.js
+- /SansSerif/Bold/CombDiacritMarks.js
+- /SansSerif/Bold/Other.js
+- /SansSerif/Italic/BasicLatin.js
+- /SansSerif/Italic/CombDiacritMarks.js
+- /SansSerif/Italic/Other.js
+- /SansSerif/Regular/BasicLatin.js
+- /SansSerif/Regular/CombDiacritMarks.js
+- /SansSerif/Regular/Other.js
+- /Script/Regular/BasicLatin.js
+- /Script/Regular/Other.js
+- /SpacingModLetters.js
+- /SuppMathOperators.js
+- /SupplementalArrowsA.js
+- /SupplementalArrowsB.js
+- /TeX
+- /Typewriter/Regular/BasicLatin.js
+- /Typewriter/Regular/CombDiacritMarks.js
+- /Typewriter/Regular/Other.js
+- /Unit
+- /WinIE6/Regular/AMS.js
+- /WinIE6/Regular/Bold.js
+- /ab_triggers
+- /ab_triggers/
+- /acceptGroupInvitation/
+- /ad
+- /android_asset/
+- /annotation-xml.js
+- /api/assess/v1/latex
+- /api/evalResults.v1
+- /api/grpc/learnercalendar/v1/LearnerCalendarsAPI/CreateLearnerCalendar
+- /api/grpc/learnercalendar/v1/LearnerCalendarsAPI/GetLearnerCalendar
+- /api/grpc/learnercalendar/v1/LearnerCalendarsAPI/ToggleShouldDisplayContent
+- /api/grpc/learninghours/v1/SendEventAPI/SendEvent
+- /api/grpc/learninghours/v1beta1/LearningSessionAPI/QueryAllByUser
+- /api/grpc/learninghours/v1beta1/LearningSessionAPI/QueryLatestByUser
+- /api/grpc/mobilebff/assessments/v1/MobileAssessmentsAPI/GetMobileAssessment
+- /api/grpc/mobilebff/assessments/v1/MobileAssessmentsAPI/GetMobileAssessmentCoverPage
+- /api/grpc/mobilebff/assessments/v1/MobileAssessmentsAPI/GetPreviousMobileAssessment
+- /api/grpc/mobilebff/assessments/v1/MobileAssessmentsAPI/SubmitMobileAssessment
+- /api/grpc/mobilebff/assessments/v2/MobileAssessmentsAPI/GetMobileAssessment
+- /api/grpc/mobilebff/assessments/v2/MobileAssessmentsAPI/GetMobileAssessmentCoverPage
+- /api/grpc/mobilebff/assessments/v2/MobileAssessmentsAPI/GetPreviousMobileAssessment
+- /api/grpc/mobilebff/assessments/v2/MobileAssessmentsAPI/SubmitMobileAssessment
+- /api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetMobileAssessment
+- /api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetMobileAssessmentCoverPage
+- /api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetMobileAssessmentCoverPageLimited
+- /api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetPreviousMobileAssessment
+- /api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/SubmitMobileAssessment
+- /api/grpc/mobilebff/careers/v1/CareersAPI/GetCareerDetails
+- /api/grpc/mobilebff/careers/v1/CareersAPI/GetCareers
+- /api/grpc/mobilebff/clips/v1/ClipsAPI/EnrollInCourse
+- /api/grpc/mobilebff/clips/v1/ClipsAPI/GetClip
+- /api/grpc/mobilebff/clips/v1/ClipsAPI/GetClips
+- /api/grpc/mobilebff/clips/v1/ClipsAPI/TrackClipProgress
+- /api/grpc/mobilebff/coursehome/v1/MobileCourseHomeAPI/GetMobileCourseHome
+- /api/grpc/mobilebff/coursehome/v2/MobileCourseHomeAPI/GetMobileCourseHome
+- /api/grpc/mobilebff/coursehome/v3/MobileCourseHomeAPI/GetMobileCourseHome
+- /api/grpc/mobilebff/coursehome/v4/MobileCourseHomeAPI/GetMobileCourseHome
+- /api/grpc/mobilebff/coursehome/v4/MobileCourseHomeAPI/GetReadingAudio
+- /api/grpc/mobilebff/courseinfo/v2/CurrentWeekAPI/GetCurrentWeek
+- /api/grpc/mobilebff/courseinfo/v2/MobileCourseInfoAPI/GetMobileCourseInfo
+- /api/grpc/mobilebff/courserasubscriptiontiers/v1/CourseraSubscriptionTiersAPI/GetCourseraSubscriptionTier
+- /api/grpc/mobilebff/enrollments/v1/EnrollmentsAPI/GetEnrollmentChoices
+- /api/grpc/mobilebff/enrollments/v2/EnrollmentsAPI/GenerateReactivateSubscriptionJson
+- /api/grpc/mobilebff/enrollments/v2/EnrollmentsAPI/GetCourseraPlusSku
+- /api/grpc/mobilebff/enrollments/v2/EnrollmentsAPI/GetEnrollmentChoices
+- /api/grpc/mobilebff/explore/v1/MobileExploreAPI/GetDegreesWithCategories
+- /api/grpc/mobilebff/explore/v1/MobileExploreAPI/GetMobileExplore
+- /api/grpc/mobilebff/explore/v1/MobileExploreAPI/GetSkill
+- /api/grpc/mobilebff/explore/v1/MobileExploreAPI/GetSkillSetInfo
+- /api/grpc/mobilebff/explore/v1/MobileExploreAPI/GetSkillSets
+- /api/grpc/mobilebff/explore/v2/MobileExploreAPI/GetDegreesWithCategories
+- /api/grpc/mobilebff/explore/v2/MobileExploreAPI/GetMobileExplore
+- /api/grpc/mobilebff/explore/v2/MobileExploreAPI/GetSkill
+- /api/grpc/mobilebff/explore/v2/MobileExploreAPI/GetSkillSetInfo
+- /api/grpc/mobilebff/explore/v2/MobileExploreAPI/GetSkillSets
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetDegreesWithCategories
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetMobileExplore
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetProgramCollection
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkill
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkillSetInfo
+- /api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkillSets
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetDegreesWithCategories
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetMobileExplore
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetProgramCollection
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetSkill
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetSkillSetInfo
+- /api/grpc/mobilebff/explore/v3beta1/MobileExploreAPI/GetSkillSets
+- /api/grpc/mobilebff/fileupload/v1/FileUploadAPI/PatchProfilePicture
+- /api/grpc/mobilebff/fileupload/v1/FileUploadAPI/PostFile
+- /api/grpc/mobilebff/flashcards/v1/FlashcardsAPI/GetFlashcards
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/GetForum
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/GetForums
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/GetQuestionAnswers
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/GetSubForums
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/SubmitAnswer
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/SubmitQuestion
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/SubscribePost
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/UndoUpvotePost
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/UnsubscribePost
+- /api/grpc/mobilebff/forums/v1/ForumsAPI/UpvotePost
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/FlagPost
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/GetForum
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/GetForums
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/GetQuestionAnswers
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/GetSubForums
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/SubmitAnswer
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/SubmitQuestion
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/SubscribePost
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/UndoUpvotePost
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/UnsubscribePost
+- /api/grpc/mobilebff/forums/v2/ForumsAPI/UpvotePost
+- /api/grpc/mobilebff/grades/v1/GradesAPI/GetGrades
+- /api/grpc/mobilebff/grades/v2/GradesAPI/GetGrades
+- /api/grpc/mobilebff/grades/v3/GradesAPI/GetGrades
+- /api/grpc/mobilebff/integritycheck/v1/IntegrityCheckAPI/GetIntegrityStatus
+- /api/grpc/mobilebff/itemsummary/v1/ItemSummaryAPI/GetItemSummary
+- /api/grpc/mobilebff/learntab/v1/LearnTabAPI/DeleteUserLevelGoal
+- /api/grpc/mobilebff/learntab/v1/LearnTabAPI/GetLearnTab
+- /api/grpc/mobilebff/learntab/v1/LearnTabAPI/GetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v1/LearnTabAPI/SetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v2/LearnTabAPI/DeleteUserLevelGoal
+- /api/grpc/mobilebff/learntab/v2/LearnTabAPI/GetLearnTab
+- /api/grpc/mobilebff/learntab/v2/LearnTabAPI/GetLearnTabProgramSwitcher
+- /api/grpc/mobilebff/learntab/v2/LearnTabAPI/GetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v2/LearnTabAPI/SetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/DeleteUserLevelGoal
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/GetLearnTab
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/GetLearnTabProgramSwitcher
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/GetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/SetUserLevelGoal
+- /api/grpc/mobilebff/learntab/v3/LearnTabAPI/UnEnrollFromCourse
+- /api/grpc/mobilebff/learntab/v4/LearnTabAPI/EnrollInCourse
+- /api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetAllCoursesInSeries
+- /api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetLearnTab
+- /api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetLearnTabProgramSwitcher
+- /api/grpc/mobilebff/learntab/v4/LearnTabAPI/UnEnrollFromCourse
+- /api/grpc/mobilebff/onboardinggoal/v1/OnboardingGoalAPI/GetOnboardingGoal
+- /api/grpc/mobilebff/onboardinggoal/v1/OnboardingGoalAPI/SetOnboardingGoal
+- /api/grpc/mobilebff/profileconsent/v1/ProfileConsentsAPI/AcceptTermsAndConditions
+- /api/grpc/mobilebff/profileconsent/v1/ProfileConsentsAPI/IsTermsAndConditionsRequired
+- /api/grpc/mobilebff/purchases/v1/PurchasesAPI/GetTransactionInfo
+- /api/grpc/mobilebff/search/v1/SearchAPI/Search
+- /api/grpc/mobilebff/search/v1/SearchAPI/TopQueries
+- /api/grpc/mobilebff/search/v2/SearchAPI/Search
+- /api/grpc/mobilebff/search/v2/SearchAPI/TopQueries
+- /api/grpc/mobilebff/unifiedhome/v1/UnifiedHomeAPI/IsUnifiedHomeEnabled
+- /api/grpc/mobilebff/xdp/v1/XdpAPI/GetXdp
+- /api/grpc/mobilebff/xdp/v2/XdpAPI/GetXdp
+- /api/grpc/mobilebff/xdp/v3/XdpAPI/GetXdp
+- /api/grpc/mobilebff/xdp/v4/XdpAPI/GetXdp
+- /api/grpc/mobilebff/xdp/v5/XdpAPI/GetXdp
+- /api/grpc/mobilebff/xdp/v5beta1/XdpAPI/GetXdp
+- /api/grpc/paymentprocessor/v1/GooglePlayBillingAPI/RefundUnacknowledgedPurchase
+- /api/grpc/paymentprocessor/v1/PaymentProcessorSkuAPI/FindPaymentProcessorSku
+- /api/grpc/paymentprocessor/v1beta2/SubscriptionProcessorAPI/CreateSubscription
+- /api/grpc/paymentprocessor/v1beta2/SubscriptionProcessorAPI/GetSubscriptionPaymentMethodUpdateUrl
+- /api/grpc/paymentprocessor/v1beta2/TransactionProcessorAPI/TransactionPreCheckout
+- /api/grpc/useremails/v1/UserEmailsAPI/FindUserEmailsByUserId
+- /api/grpc/useremails/v1/UserEmailsAPI/InsertUserEmail
+- /api/impersonation/{sessionId}
+- /api/impersonationSessions.v1
+- /api/login/v3
+- /api/logoutSsr/v1
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/lecture/videoEvents/ended
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/lecture/videoEvents/play
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/getAssignment
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/getLatestSubmission
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/getReviewQueue
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/getReviewStats
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/getSubmission/{submissionId}
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/save
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/submit
+- /api/opencourse.v1/user/{userId}/course/{courseSlug}/item/{itemId}/peer/submitReview/{submissionId}
+- /api/password/v2/requestReset
+- /api/register/v1
+- /api/rest/v1/client-gateway/bootstrap
+- /api/rest/v1/eventing/infobatch
+- /api/rest/v1/mobilegateway/basicprofiles
+- /api/rest/v1/mobilegateway/carts
+- /api/rest/v1/mobilegateway/courseraPlusEnrollments?action=enrollProduct
+- /api/rest/v1/mobilegateway/deviceRegistrations/{deviceId}
+- /api/rest/v1/mobilegateway/groupEnrollments
+- /api/rest/v1/mobilegateway/notificationpreferences
+- /api/rest/v1/mobilegateway/onDemandPeerSubmissions/{compositeKey}
+- /api/rest/v1/mobilegateway/onDemandPeerSubmissions?action=disableUrlSharing
+- /api/rest/v1/mobilegateway/onDemandSessionMemberships
+- /api/rest/v1/mobilegateway/onDemandSessionMemberships?action=switch
+- /api/rest/v1/mobilegateway/onDemandVideoProgresses/{id}
+- /api/rest/v1/mobilegateway/opencoursememberships
+- /api/rest/v1/mobilegateway/programEnrollments
+- /api/rest/v1/mobilegateway/programInvitations
+- /api/rest/v1/mobilegateway/programSwitcherSelections/
+- /api/rest/v1/mobilegateway/thirdPartyAuth/forceSsoLogin
+- /api/rest/v1/mobilegateway/thirdpartyorganizations/{action}
+- /api/subscriptions.v1?action=cancel
+- /api/thirdPartyAccounts.v1/
+- /api/thirdPartyAccounts.v1/{id}
+- /api/thirdPartyOrganizationEmailDomains.v1/{id}
+- /api/thirdpartyauth.v1/link
+- /api/thirdpartyauth.v1/web
+- /api/userAccountDelete.v1
+- /api/userNotes.v1
+- /api/userNotes.v1/{noteID}
+- /braze-html-inapp-messages
+- /browse
+- /browse/.*
+- /capi/
+- /career-academy
+- /client-gateway/initialize
+- /cloudbridge_settings
+- /collection/
+- /courseId
+- /courseSlug
+- /courseraplus
+- /courseraplus/special/.*
+- /courses
+- /custom_audience_third_party_id
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /dialog/
+- /discussion/
+- /discussionPrompt/
+- /discussions/weeks/
+- /enroll/.*
+- /enroll/.*/paidmedia
+- /enroll/learn/.*/paidmedia
+- /enrollment
+- /enrollments
+- /exam/
+- /flashcard
+- /fontdata-extra.js
+- /fontdata.js
+- /forum/
+- /forumName/
+- /forums
+- /groups/.*
+- /home/welcome
+- /index.html
+- /installations
+- /installations/
+- /internal/audio/media/
+- /item/
+- /itemSlug/
+- /itemType/
+- /jvm/functions/Function
+- /jvm/internal/
+- /learn/.*
+- /learn/.*/discussions/.*
+- /learn/.*/exam/.*
+- /learn/.*/home
+- /learn/.*/home/.*
+- /learn/.*/quiz/.*
+- /lecture/
+- /maction.js
+- /me/
+- /mglyph.js
+- /mmultiscripts.js
+- /module/
+- /ms.js
+- /mtable.js
+- /multiline.js
+- /peerReview/
+- /peerReviewInstruction/
+- /privacy_sandbox/mobile/register/trigger
+- /privacy_sandbox/pa/logic
+- /proc/
+- /proc/self/fd/
+- /professional-certificates/.*
+- /programs/.*
+- /quiz/
+- /raw/
+- /shortId/
+- /slug/
+- /specializationId
+- /specializationSlug
+- /specializations
+- /specializations/.*
+- /sso/return/.*/.*
+- /supplement/
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/bin/getprop
+- /system/xbin/su
+- /temp
+- /timestamp/
+- /topics/
+- /trends?utm_source=perf-android-sdk&utm_medium=android-ide
+- /troubleshooting/trace/DURATION_TRACE/
+- /troubleshooting/trace/SCREEN_TRACE/
+- /unsupportedItem
+- /v1/messages/{message_id}
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/{name=locations/*}
+- /v1/{name=locations}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=projects/*/locations/*}
+- /v1/{name=projects/*}/locations
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /videos
+- /videos/.*
+- /week/
+- /woff
+- /{searchQuery}
+- 100/request
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- AMS/Regular
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Ake3rgkWMjm/WV6IwjgYPC5W5wzEVsBo
+- America/New_York
+- BkCyvAwRMTm/WV6IwjgYPC5Y7R/NUsZm
+- BkCyvAwRMTm0TkOZyDYQMHRR/BfGWZQu16Q1Ljk3pdYDZK5S
+- CGiPgSorCUyTbWu/8h89FUJv2jv9YuYG54BUEgMB
+- Caligraphic/Bold
+- Caligraphic/Regular
+- CodeMirror/addon/edit/closebrackets.js
+- CodeMirror/addon/edit/closetag.js
+- CodeMirror/lib/codemirror.js
+- DWCPizoyE02Vb26y8hI/DFx53Cf2cuwL/YZBFxkK
+- Fraktur/Bold
+- Fraktur/Regular
+- GH2AjC4gAlaSf3mg4BswBkh/2iHkdv0G55BAEBUQhe0k
+- Greek/Bold
+- Greek/BoldItalic
+- Greek/Italic
+- Greek/Regular
+- HTML-CSS/handle-floats
+- KO/TR/
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/maven/
+- Main/Bold
+- Main/Italic
+- Main/Regular
+- Main/Regular/Main.js
+- Math/BoldItalic
+- Math/Italic
+- MathJax.js?config=default
+- NA/NA/NA
+- Pop/Funk
+- SHA256withRSA/PSS
+- SHA384withRSA/PSS
+- SHA512withRSA/PSS
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/SSA
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- Safe.js
+- SansSerif/Bold
+- SansSerif/Italic
+- SansSerif/Regular
+- Script/Regular
+- Size1/Regular
+- Size2/Regular
+- Size3/Regular
+- Size4/Regular
+- TeX/AMScd
+- TeX/AMSmath
+- TeX/AMSsymbols
+- TeX/HTML
+- TeX/action
+- TeX/autobold
+- TeX/autoload-all
+- TeX/bbox
+- TeX/begingroup
+- TeX/boldsymbol
+- TeX/cancel
+- TeX/color
+- TeX/enclose
+- TeX/extpfeil
+- TeX/mediawiki-texvc
+- TeX/mhchem
+- TeX/newcommand
+- TeX/noErrors
+- TeX/noUndefined
+- TeX/unicode
+- TeX/verb
+- Typewriter/Regular
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- WinChrome/Regular
+- WinIE6/Regular
+- api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetMobileAssessment
+- api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetMobileAssessmentCoverPageLimited
+- api/grpc/mobilebff/assessments/v3/MobileAssessmentsAPI/GetPreviousMobileAssessment
+- api/grpc/mobilebff/careers/v1/CareersAPI/GetCareerDetails
+- api/grpc/mobilebff/careers/v1/CareersAPI/GetCareers
+- api/grpc/mobilebff/clips/v1/ClipsAPI/EnrollInCourse
+- api/grpc/mobilebff/clips/v1/ClipsAPI/GetClips
+- api/grpc/mobilebff/coursehome/v4/MobileCourseHomeAPI/GetMobileCourseHome
+- api/grpc/mobilebff/coursehome/v4/MobileCourseHomeAPI/GetReadingAudio
+- api/grpc/mobilebff/courseinfo/v2/MobileCourseInfoAPI/GetMobileCourseInfo
+- api/grpc/mobilebff/courserasubscriptiontiers/v1/CourseraSubscriptionTiersAPI/GetCourseraSubscriptionTier
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetDegreesWithCategories
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetMobileExplore
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetProgramCollection
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkill
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkillSetInfo
+- api/grpc/mobilebff/explore/v3/MobileExploreAPI/GetSkillSets
+- api/grpc/mobilebff/forums/v2/ForumsAPI/FlagPost
+- api/grpc/mobilebff/forums/v2/ForumsAPI/GetForum
+- api/grpc/mobilebff/forums/v2/ForumsAPI/GetForums
+- api/grpc/mobilebff/forums/v2/ForumsAPI/GetQuestionAnswers
+- api/grpc/mobilebff/forums/v2/ForumsAPI/GetSubForums
+- api/grpc/mobilebff/forums/v2/ForumsAPI/SubmitAnswer
+- api/grpc/mobilebff/forums/v2/ForumsAPI/SubmitQuestion
+- api/grpc/mobilebff/forums/v2/ForumsAPI/SubscribePost
+- api/grpc/mobilebff/forums/v2/ForumsAPI/UndoUpvotePost
+- api/grpc/mobilebff/forums/v2/ForumsAPI/UnsubscribePost
+- api/grpc/mobilebff/forums/v2/ForumsAPI/UpvotePost
+- api/grpc/mobilebff/grades/v3/GradesAPI/GetGrades
+- api/grpc/mobilebff/integritycheck/v1/IntegrityCheckAPI/GetIntegrityStatus
+- api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetAllCoursesInSeries
+- api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetLearnTab
+- api/grpc/mobilebff/learntab/v4/LearnTabAPI/GetLearnTabProgramSwitcher
+- api/grpc/mobilebff/onboardinggoal/v1/OnboardingGoalAPI/GetOnboardingGoal
+- api/grpc/mobilebff/onboardinggoal/v1/OnboardingGoalAPI/SetOnboardingGoal
+- api/grpc/mobilebff/search/v2/SearchAPI/Search
+- api/grpc/mobilebff/search/v2/SearchAPI/TopQueries
+- api/grpc/mobilebff/unifiedhome/v1/UnifiedHomeAPI/IsUnifiedHomeEnabled
+- api/grpc/mobilebff/xdp/v5/XdpAPI/GetXdp
+- api/rest/v1/mobilegateway/carts
+- api/rest/v1/mobilegateway/enterpriseprograms/
+- api/rest/v1/mobilegateway/enterpriseprograms/slug/
+- api/rest/v1/mobilegateway/onDemandLectureAssets/
+- api/rest/v1/mobilegateway/onDemandLectureVideos/
+- api/rest/v1/mobilegateway/onDemandReferences
+- api/rest/v1/mobilegateway/onDemandSupplementCompletions
+- api/rest/v1/mobilegateway/onDemandSupplements/
+- api/rest/v1/mobilegateway/onDemandVideoProgresses/
+- api/rest/v1/mobilegateway/ondemandcourses/
+- api/rest/v1/mobilegateway/ondemandspecializations
+- api/rest/v1/mobilegateway/partners
+- api/rest/v1/mobilegateway/programMemberships
+- api/rest/v1/mobilegateway/programMemberships/
+- app/model_asset
+- asciimath2jax.js
+- banners/sync
+- bo/app/m2
+- braze-html-bridge.js
+- bug_report_logs.txt
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- config/app/
+- content/unknown
+- content://androidx.car.app.connection
+- content://com.facebook.app.FacebookContentProvider
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content_cards/sync
+- debugger/init
+- debugger/log
+- device/login
+- device/login_status
+- dexopt/baseline.prof
+- downloads/details
+- downloads/details/
+- downloads/list
+- dust/config
+- error/NonExistentClass
+- feature_flags/sync
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- geofence/report
+- geofence/request
+- html_renderer.html
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://apache.org/xml/features/nonvalidating/load-external-dtd
+- http://coursera-university-assets.s3.amazonaws.com/4a/cb36835ae3421187080898a7ecc11d/Google-G_360x360.png
+- http://coursera-university-assets.s3.amazonaws.com/73/e03b13a8e44df9b19eb279e5506396/360-x-360.png
+- http://coursera-university-assets.s3.amazonaws.com/bb/f5ced2bdd4437aa79f00eb1bf7fbf0/IBM-Logo-Blk---Square.png
+- http://coursera-university-assets.s3.amazonaws.com/cc/61dbdf2c1c475d82d3b8bf8eee1bda/MSFT-stacked-logo_FINAL.png
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://dashif.org/thumbnail_tile
+- http://example.com/some/info?color=red
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://javax.xml.XMLConstants/property/accessExternalDTD
+- http://javax.xml.XMLConstants/property/accessExternalStylesheet
+- http://myserver.com/images/mypic.jpg
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://www.mathjax.org/help-v2/user/
+- http://www.stixfonts.org/
+- http://www.w3.org/1998/Math/MathML
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://www.w3.org/ns/ttml#parameter
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://.facebook.com
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://[service.name]/
+- https://[service.name]/[google.protobuf.Api.name]
+- https://accounts.coursera.org/admin/impersonate
+- https://accounts.google.com/SignOutOptions
+- https://accounts.google.com/SignOutOptions?continue=
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://accounts.google.com/{id}
+- https://aomedia.org/emsg/ID3
+- https://api2.coursera.org
+- https://api2.coursera.org/api/grpc/mobilebff/coursehome/v4/MobileCourseHomeAPI/GetMobileCourseHome?course_slug=
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://calendar.google.com/calendar/u/0/r/settings/addbyurl
+- https://cloudflare-dns.com/dns-query
+- https://console.cloud.google.com
+- https://console.firebase.google.com/project/
+- https://console.statsig.com/client_sdk_debugger_redirect?sdkKey=
+- https://control.kochava.com/track/json
+- https://control.kochava.com/track/kvquery
+- https://coursera-assessments.s3.amazonaws.com/assessments/1767907800412/IMG_3064.png
+- https://coursera-university-assets.s3.amazonaws.com/4a/cb36835ae3421187080898a7ecc11d/Google-G_360x360.png
+- https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/
+- https://default.url
+- https://developer.apple.com/streaming/emsg-id3
+- https://developers.google.com/workspace/chat/images/quickstart-app-avatar.png
+- https://en.coursera.org/sso/return/
+- https://en.coursera.org/sso/return/{loginType}/{jwtToken}
+- https://en.wikipedia.org/wiki/World_Geodetic_System#1984_version
+- https://example.com/calendar
+- https://example.com/feedback
+- https://example.com/share
+- https://example.com/slides.pdf
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://featureassets.org/v1/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://iamcache.braze/
+- https://iamcache.braze/ab_triggers
+- https://kvinit-prod.api.kochava.com/track/kvinit
+- https://kvinit-prod.api.kochava.com/track/kvinit\
+- https://learner.coursera.help/hc/articles/209818863
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://location.api.kochava.com/geoevent
+- https://location.api.kochava.com/location
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/account/subscriptions
+- https://play.google.com/store/apps/details?id=
+- https://prodregistryv2.org/v1/
+- https://pubsub.googleapis.com/
+- https://smart.link/v1/links-sdk
+- https://sondheim.braze.com/api/v3/
+- https://token.api.kochava.com/token/add
+- https://token.api.kochava.com/token/remove
+- https://via.placeholder.com/100
+- https://via.placeholder.com/100?text=Google
+- https://www.coursera.org
+- https://www.coursera.org/
+- https://www.coursera.org/about/privacy
+- https://www.coursera.org/about/terms
+- https://www.coursera.org/about/terms\
+- https://www.coursera.org/account-settings?verificationType=id
+- https://www.coursera.org/api/rest/v1/client-gateway
+- https://www.coursera.org/browse
+- https://www.coursera.org/browse/
+- https://www.coursera.org/browse/{domainSlug}
+- https://www.coursera.org/browse/{domainSlug}#{subDomainSlug}
+- https://www.coursera.org/browse/{domainSlug}/{subDomainSlug}
+- https://www.coursera.org/career-academy
+- https://www.coursera.org/courseraplus
+- https://www.coursera.org/courseraplus/special/
+- https://www.coursera.org/courseraplus/special/{campaignSlug}
+- https://www.coursera.org/courses
+- https://www.coursera.org/degrees/
+- https://www.coursera.org/degrees/{degree}
+- https://www.coursera.org/enroll/
+- https://www.coursera.org/enroll/learn/
+- https://www.coursera.org/enroll/learn/{courseSlug}/paidmedia
+- https://www.coursera.org/enroll/{specializationSlug}/paidmedia
+- https://www.coursera.org/enrollments
+- https://www.coursera.org/graphql
+- https://www.coursera.org/graphql-gateway?op_name=RecentlyViewedProducts_AddRecentlyViewedProduct
+- https://www.coursera.org/groups/
+- https://www.coursera.org/groups/{groupSlug}/acceptGroupInvitation
+- https://www.coursera.org/groups/{groupSlug}/invitation
+- https://www.coursera.org/learn/
+- https://www.coursera.org/learn/{courseId}/videoItem/{itemId}
+- https://www.coursera.org/learn/{courseId}/videoItem/{itemId}/weekNum/{weekNum}
+- https://www.coursera.org/learn/{courseId}/{courseSlug}/{moduleId}/{lessonId}/{itemId}/{sessionId}/{quizTitle}/quiz/{isExam}/{isSubmitted}
+- https://www.coursera.org/learn/{courseId}/{courseSlug}/{moduleId}/{lessonId}/{itemId}/{sessionId}/{verifiableId}/{answersTotal}/{quizTitle}/exam/{isExam}/{isSubmitted}
+- https://www.coursera.org/learn/{courseSlug}
+- https://www.coursera.org/learn/{courseSlug}/discussions
+- https://www.coursera.org/learn/{courseSlug}/discussions/weeks/{weekNum}
+- https://www.coursera.org/learn/{courseSlug}/exam/{itemId}
+- https://www.coursera.org/learn/{courseSlug}/exam/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/forum/{forumId}/discussions
+- https://www.coursera.org/learn/{courseSlug}/gradedDiscussionPrompt/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/gradedLti/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/home/module/{weekNum}
+- https://www.coursera.org/learn/{courseSlug}/home/week/{weekNum}
+- https://www.coursera.org/learn/{courseSlug}/home/welcome
+- https://www.coursera.org/learn/{courseSlug}/item/{itemId}?hide_mobile_promo
+- https://www.coursera.org/learn/{courseSlug}/lecture/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/peer/{itemId}/{arg_title}
+- https://www.coursera.org/learn/{courseSlug}/peer/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/peer/{itemId}/{itemSlug}/give-feedback
+- https://www.coursera.org/learn/{courseSlug}/programming/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/quiz/{itemId}/{type}
+- https://www.coursera.org/learn/{courseSlug}/staffGraded/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/supplement/{itemId}
+- https://www.coursera.org/learn/{courseSlug}/team/{itemId}/{itemSlug}
+- https://www.coursera.org/learn/{courseSlug}/videoHttps/{itemId}
+- https://www.coursera.org/learn/{courseSlug}/{itemType}/{itemId}/{itemSlug}?hide_mobile_promo
+- https://www.coursera.org/login
+- https://www.coursera.org/mastertrack/
+- https://www.coursera.org/mastertrack/{mastertrack}
+- https://www.coursera.org/mobile/description-page/
+- https://www.coursera.org/my-learning
+- https://www.coursera.org/my-purchases
+- https://www.coursera.org/payments/financial-aid?cartId=
+- https://www.coursera.org/professional-certificates/
+- https://www.coursera.org/professional-certificates/{specializationSlug}
+- https://www.coursera.org/programs/
+- https://www.coursera.org/programs/{programSlug}
+- https://www.coursera.org/programs/{programSlug}/collections/{productId}
+- https://www.coursera.org/programs/{programSlug}/learn/{productSlug}
+- https://www.coursera.org/programs/{programSlug}/modal/course/{productId}
+- https://www.coursera.org/programs/{programSlug}/modal/s12n/{productId}
+- https://www.coursera.org/programs/{programSlug}/professional-certificates/{productSlug}
+- https://www.coursera.org/programs/{programSlug}/projects/{productSlug}
+- https://www.coursera.org/programs/{programSlug}/specializations/{productSlug}
+- https://www.coursera.org/projects/
+- https://www.coursera.org/projects/{courseSlug}
+- https://www.coursera.org/search
+- https://www.coursera.org/specializations
+- https://www.coursera.org/specializations/
+- https://www.coursera.org/specializations/{specializationSlug}
+- https://www.coursera.org/sso/
+- https://www.coursera.org/sso/return/
+- https://www.coursera.org/sso/return/{loginType}/{jwtToken}
+- https://www.coursera.org/sso/{programSlug}
+- https://www.coursera.org/user-verification
+- https://www.coursera.org/user/image/300x300
+- https://www.coursera.org/videos/
+- https://www.coursera.org/videos/{courseSlug}/{itemId}
+- https://www.coursera.support/s/article/learner-000002224-Advance-your-learning-with-Coursera-Coach
+- https://www.coursera.support/s/learner-help-center
+- https://www.example.com
+- https://www.example.com/image.png
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/monitoring
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.gstatic.com/recaptcha/verify_key/orcas/prod/android/verify_key.txt
+- https://www.recaptcha.net/recaptcha/api3
+- input/TeX
+- java/lang/
+- java/lang/Class
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/concurrent/atomic/
+- java/util/function/
+- jax/mml
+- jsMath2jax.js
+- jsmath2jax.js
+- local/anonymous
+- local/local.js
+- locations/asia-northeast3
+- manifest.json
+- math/tex
+- math_expression.html
+- me/friends
+- me/permissions
+- me/photos
+- me/staging_resources
+- me/videos
+- message/rfc822
+- messages/123456
+- mml2jax.js
+- mobile/config
+- mobile/notice
+- mobilegateway/basicprofiles
+- mobilegateway/notificationpreferences
+- mobilegateway/programMemberships
+- oauth/access_token
+- oauth/authorize
+- organization/123
+- overrides.txt
+- peer_review/instructions
+- peer_review/instructions/
+- peer_review/queue
+- peer_review/queue/
+- peer_review/submission
+- peer_review/submission/
+- peer_review/view_submission
+- peer_review/view_submission/
+- privacy-sandbox/register-app-conversion
+- projects/123
+- projects/123456
+- projects/PROJECT_ID/datasets/DATASET_ID
+- projects/PROJECT_ID/zones/us-central1-a/instances
+- projects/example-project/locations/us-east1
+- projects/example/locations/-
+- projects/project-123
+- push/delivery_events
+- push/redeliver
+- push/unregister
+- reflect/KFunction
+- siblingTestFile.txt
+- tex2jax.js
+- video_player_forward_animation.json
+- video_player_forward_arrows.json
+- video_player_rewind_animation.json
+- video_player_rewind_arrows.json
+- x-shader/x-vertex
+- /hG
+- /proc/[pid]/stat
+- CodeMirror/lib/codemirror.css
+- CodeMirror/mode/
+- CodeMirror/theme/solarized.css
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Coursera/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

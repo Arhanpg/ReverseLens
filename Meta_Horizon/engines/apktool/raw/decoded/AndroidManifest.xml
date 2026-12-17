@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:horizonos="http://schemas.horizonos/sdk" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:requiredSplitTypes="" android:splitTypes="" package="com.oculus.twilight" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="com.facebook.katana.provider.ACCESS"/>
+    <uses-permission android:name="com.facebook.wakizashi.provider.ACCESS"/>
+    <uses-permission android:name="com.facebook.receiver.permission.ACCESS"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+    <uses-permission android:name="android.permission.MICROPHONE"/>
+    <uses-feature android:glEsVersion="0x30000"/>
+    <uses-feature android:name="android.hardware.vulkan.level" android:required="true" android:version="0"/>
+    <uses-feature android:name="android.hardware.vulkan.version" android:required="true" android:version="0x400003"/>
+    <uses-permission android:name="horizonos.permission.METADEVICECONFIG_RECEIVE_FROM_SERVICE"/>
+    <uses-permission android:name="horizonos.permission.REPORT_EVENTS"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS"/>
+    <horizonos:library-uses-horizonos-sdk-supplement horizonos:minSupplementVersion="1" horizonos:name="meta_supplement_staging" horizonos:targetSupplementVersion="1" library="com.oculus.auth.libraries.accountauth"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL"/>
+    <uses-permission android:name="com.facebook.receiver.permission.ACCESS"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <permission android:name="com.oculus.twilight.permission.CROSS_PROCESS_BROADCAST_MANAGER" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.oculus.twilight.permission.CROSS_PROCESS_BROADCAST_MANAGER"/>
+    <permission android:name="com.oculus.twilight.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.oculus.twilight.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:allowCrossUidActivitySwitchFromBelow="false" android:appCategory="game" android:appComponentFactory="com.oculus.twilight.common.TwilightAppComponentFactory" android:debuggable="false" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="true" android:icon="@drawable/launcher_icon" android:label="@string/twilight_app_name" android:name="com.oculus.twilight.TwilightApplication" android:networkSecurityConfig="@xml/fb_network_security_config" android:requestLegacyExternalStorage="false" android:resizeableActivity="false" android:supportsRtl="true">
+        <meta-data android:name="com.facebook.mobileconfig.params_map" android:value="true"/>
+        <meta-data android:name="com.google.android.ALLOW_PHISHING_DETECTION" android:value="false"/>
+        <meta-data android:name="com.facebook.build_rule" android:value="twilight_prod_arm64_release_fbsign"/>
+        <meta-data android:name="com.facebook.package_type" android:value="release"/>
+        <meta-data android:name="com.facebook.build_time" android:value="1796553025000L"/>
+        <meta-data android:name="com.facebook.versioncontrol.branch" android:value="master"/>
+        <meta-data android:name="com.facebook.versioncontrol.revision" android:value="MASTER"/>
+        <meta-data android:name="com.facebook.build_id" android:value="1132890975"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.oculus.twilight.analytics.timechange.XOCTimeChangeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.oculus.twilight.modules.calling.platformsdk.intent.TwilightCallNotificationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.oculus.twilight.modules.calling.platformsdk.notification.CallAction"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.oculus.twilight.bugreporting.TwilightBugReportReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.oculus.twilight.action.TRIGGER_BUG_REPORT"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.crossapp.activity.IncomingCallActivity" android:screenOrientation="portrait" android:showOnLockScreen="true" android:theme="@style/Theme.AppCompat.Light.NoActionBar" android:turnScreenOn="true" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.oculus.twilight.splashscreen.TwilightSplashScreenActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Start"/>
+        <activity android:exported="true" android:name="com.oculus.twilight.crossapp.activity.XOCLoginActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Start" android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.facebook.catalyst.LOGIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:enabled="false" android:exported="true" android:launchMode="singleTask" android:name="com.oculus.twilight.crossapp.activity.XOCUrlHandlerActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Start" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="oculus"/>
+                <data android:scheme="oculus.store"/>
+                <data android:path="/google_oauth2"/>
+                <data android:path="/dropbox_oauth2"/>
+                <data android:path="/account_linking"/>
+                <data android:pathPrefix="/link"/>
+                <data android:pathPrefix="/view"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="hz.me"/>
+                <data android:pathAdvancedPattern="/w/[0-9]+.*"/>
+                <data android:pathAdvancedPattern="/join/[0-9]+.*"/>
+                <data android:pathPrefix="/world/"/>
+                <data android:pathPrefix="/horizon-create/world/"/>
+                <data android:pathPrefix="/profile/"/>
+                <data android:pathPrefix="/event/"/>
+                <data android:pathPrefix="/social/group/join"/>
+                <data android:pathPrefix="/games/"/>
+                <data android:pathPrefix="/redirect_to_fb"/>
+                <data android:pathPrefix="/avatar"/>
+                <data android:pathPrefix="/quest"/>
+                <data android:pathPrefix="/reward"/>
+                <data android:pathPrefix="/questhub"/>
+                <data android:pathPrefix="/reel/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="familycenter.meta.com" pathPrefix="/..*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GFP_QUEST3"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GFP_QUEST3S_DAY50"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GFP_QUEST3S_XBOX"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GFP_QUEST"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="auth.meta.com"/>
+                <data android:host="*.auth.meta.com"/>
+                <data android:pathPrefix="/recover/deeplinking"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="www.meta.com"/>
+                <data android:pathPrefix="/experiences"/>
+                <data android:pathPattern="/..*/experiences/.*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="oculus.com"/>
+                <data android:host="*.oculus.com"/>
+                <data android:host="www.meta.com"/>
+                <data android:host="*.www.meta.com"/>
+                <data android:pathPrefix="/deeplink"/>
+                <data android:pathPrefix="/group_launch"/>
+                <data android:pathPrefix="/leaderboard"/>
+                <data android:pathPrefix="/open_url"/>
+                <data android:pathPrefix="/my/friends"/>
+                <data android:pathPrefix="/my/people"/>
+                <data android:pathPrefix="/my/people/discover"/>
+                <data android:pathPrefix="/my/quest"/>
+                <data android:pathPrefix="/my/rift"/>
+                <data android:pathPrefix="/my/gear-vr-go"/>
+                <data android:pathPrefix="/referrals"/>
+                <data android:pathPrefix="/appreferrals"/>
+                <data android:pathPrefix="/appreferrals_m"/>
+                <data android:pathPrefix="/sendreferrals"/>
+                <data android:pathPrefix="/share_link"/>
+                <data android:pathPrefix="/inter_app_switch"/>
+                <data android:pathPrefix="/email/zdirect"/>
+                <data android:pathPrefix="/vr/"/>
+                <data android:pathPrefix="/tyi/mobile/redirect"/>
+                <data android:pathPrefix="/quest3/get-started"/>
+                <data android:pathPattern="/quest\\d+\\w*[-\\w]*/get-started"/>
+                <data android:pathPrefix="/social/group/join"/>
+                <data android:pathPrefix="/vclink"/>
+                <data android:pathPrefix="/addons/"/>
+                <data android:pathPrefix="/avatar"/>
+                <data android:pathPrefix="/experiences/rift"/>
+                <data android:pathPrefix="/experiences/go"/>
+                <data android:pathPrefix="/experiences/quest"/>
+                <data android:pathPrefix="/experiences/app"/>
+                <data android:pathPrefix="/experiences/challenge"/>
+                <data android:pathPrefix="/experiences/event"/>
+                <data android:pathPrefix="/experiences/rift/events"/>
+                <data android:pathPrefix="/experiences/go/events"/>
+                <data android:pathPrefix="/experiences/quest/events"/>
+                <data android:pathPrefix="/experiences/quest/meta-quest-plus"/>
+                <data android:pathPrefix="/account_link_auth"/>
+                <data android:pathPrefix="/frl_login"/>
+                <data android:pathPrefix="/questhub"/>
+                <data android:pathPrefix="/reward"/>
+                <data android:pathPrefix="/avatar_editor"/>
+                <data android:pathPrefix="/third_party_oauth"/>
+                <data android:pathPrefix="/oauth_account_linking/login_redirect"/>
+                <data android:pathPrefix="/oauth_account_linking_mobile/login_redirect"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="quest.meta.com" android:pathPrefix="/family"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="horizon.meta.com"/>
+                <data android:path=""/>
+                <data android:path="/"/>
+                <data android:pathPrefix="/world/"/>
+                <data android:pathPrefix="/horizon-create/world/"/>
+                <data android:pathPrefix="/worlds/"/>
+                <data android:pathPrefix="/profile/"/>
+                <data android:pathPrefix="/event/"/>
+                <data android:pathPrefix="/post/"/>
+                <data android:pathPrefix="/invite/"/>
+                <data android:pathPrefix="/landing/"/>
+                <data android:pathPrefix="/join/"/>
+                <data android:pathPrefix="/meetup/"/>
+                <data android:pathPrefix="/messaging"/>
+                <data android:pathPrefix="/challenge/"/>
+                <data android:pathPrefix="/social/group/join"/>
+                <data android:pathPrefix="/games/"/>
+                <data android:pathPrefix="/avatar"/>
+                <data android:pathPrefix="/reward"/>
+                <data android:pathPrefix="/leaderboard/"/>
+                <data android:pathPrefix="/quest"/>
+                <data android:pathPrefix="/questhub"/>
+                <data android:pathPrefix="/avatar_editor"/>
+                <data android:pathPrefix="/nux/devicesetup"/>
+                <data android:pathPrefix="/pair_controller"/>
+                <data android:pathPrefix="/reel/"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="libraries.fxmetalogin.webauth.MetaWebAuthenticationActivity" android:theme="@style/Theme.Start"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.bloks.twilight.activity.TwilightBloksActivity" android:theme="@style/Theme.TwilightBloksActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.oculus.bloks.twilight.activity.TwilightAsyncBloksActivity" android:theme="@style/Theme.TwilightBloksActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.bloks.twilight.activity.TwilightScreenQueryBottomSheetActivity" android:theme="@style/Theme.TwilightBloksActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.oculus.bloks.twilight.activity.TwilightSyncCDSBloksActivity" android:theme="@style/Theme.TwilightBloksActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.bloks.twilight.tyi.TwilightTYIOAuthRedirectActivity" android:theme="@style/Theme.Start"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.fx.thirdpartyoauth.FxTwilightThirdPartyOAuthActivity" android:theme="@style/Theme.Start"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.fx.oauthaccountlinking.TwilightOAuthAccountLinkingActivity" android:theme="@style/Theme.Start"/>
+        <activity android:exported="false" android:launchMode="singleInstance" android:name="com.oculus.twilight.gcm.GcmNotificationActionsHandlerActivity" android:theme="@style/InvisibleTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:enabled="false" android:launchMode="standard" android:name="com.oculus.twilight.crossapp.activity.XOCMainActivity" android:resizeableActivity="true" android:screenOrientation="portrait" android:theme="@style/Theme.MainActivity" android:windowSoftInputMode="adjustResize"/>
+        <service android:exported="false" android:name="com.oculus.twilight.ota.TwilightUpdateService"/>
+        <service android:enabled="false" android:foregroundServiceType="microphone" android:name="com.oculus.twilight.modules.calling.foregroundservice.ForegroundService"/>
+        <service android:exported="false" android:name="com.oculus.twilight.TwilightGcmListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+                <category android:name="com.oculus.twilight"/>
+            </intent-filter>
+            <meta-data android:name="coldpretos.whitelisted" android:value="true"/>
+        </service>
+        <service android:exported="false" android:name="com.oculus.twilight.GcmIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="false" android:name="com.oculus.twilight.notification.services.OCNotificationPrefetchDataService"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="fb624536201004543"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="8756aad13623c67131ae8e9becb30bbd"/>
+        <provider android:authorities="com.oculus.twilight.apkfileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.oculus.twilight.securefileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.facebook.secure.fileprovider.SecureFileProvider">
+            <meta-data android:name="com.facebook.secure.fileprovider.SECURE_FILE_PROVIDER_PATHS" android:resource="@xml/securefileprovider"/>
+        </provider>
+        <provider android:authorities="com.oculus.twilight.contentprovider.FamilyAppsUserValuesProvider" android:enabled="false" android:exported="true" android:grantUriPermissions="true" android:name="com.oculus.twilight.contentprovider.FamilyAppsUserValuesProvider"/>
+        <provider android:authorities="com.oculus.twilight.provider.phoneid" android:enabled="false" android:exported="true" android:name="com.oculus.twilight.phoneid.TwilightPhoneIdProvider">
+            <meta-data android:name="default-state" android:value="false"/>
+        </provider>
+        <receiver android:exported="false" android:name="com.oculus.twilight.gcm.GcmNotificationDeleteReceiver"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.oculus.twilight.phoneid.TwilightPhoneIdRequestReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.GET_PHONE_ID"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.secure.packagefinder.PackageFinderService">
+            <meta-data android:name="default-state" android:value="false"/>
+            <meta-data android:name="com.oculus.custom_profiles" android:value="non-guaranteed"/>
+            <intent-filter>
+                <action android:name="com.facebook.secure.packagefinder.intent.ACTION_QUERY_PACKAGES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="ocr"/>
+        <activity android:exported="false" android:name="com.facebook.fbreact.occardscanner.CardScannerActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="default-state" android:value="false"/>
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:exported="false" android:name="com.facebook.appupdate.WaitForInitActivity"/>
+        <service android:exported="false" android:name="com.facebook.appupdate.AppUpdateService"/>
+        <service android:exported="false" android:name="com.facebook.appupdate.DownloadCompleteService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.appupdate.DownloadNotificationClickReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_NOTIFICATION_CLICKED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.appupdate.DownloadCompleteReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.DOWNLOAD_COMPLETE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:enabled="false" android:excludeFromRecents="false" android:launchMode="singleTask" android:name="com.oculus.twilight.hsrmobile.HorizonWorldsGameActivity" android:screenOrientation="landscape" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"/>
+        <receiver android:exported="true" android:name="com.facebook.catalyst.appcomponentmanager.CatalystAppComponentReceiver" android:process=":pretosproc">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.appcomponentmanager.testreceivers.AppComponentManagerTestingReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.appcomponentmanager.ACTION_TEST"/>
+                <action android:name="com.facebook.appcomponentmanager.ACTION_PRINT_COMPONENTS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.facebook.appcomponentmanager.testreceivers.FirstEnableStageTestReceiver">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.appcomponentmanager.testreceivers.SecondEnableStageTestReceiver">
+            <meta-data android:name="enable-stage" android:value="enable-warm-pretos"/>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="com.facebook.common.errorreporting.memory.service.jobschedulercompat.twsvc.DumperUploadService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/job_scheduler_memory_dump_upload"/>
+        </service>
+        <service android:enabled="false" android:name="com.facebook.push.mqtt.service.MqttPushHelperService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.facebook.push.mqtt.receiver.BootCompleteBroadcastReceiver">
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:label="MessagingService" android:name="com.facebook.mqttlite.MqttService"/>
+        <provider android:authorities="com.oculus.twilight.experiments" android:enabled="false" android:name="com.facebook.abtest.qe.db.QuickExperimentContentProvider" android:permission="com.oculus.twilight.provider.ACCESS"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.facebook.abtest.qe.settings.QuickExperimentListActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.facebook.abtest.qe.settings.QuickExperimentViewActivity"/>
+        <service android:enabled="false" android:name="com.facebook.account.twofac.protocol.LoginApprovalNotificationService"/>
+        <meta-data android:name="com.oculus.deviceconfig.PARAMS_MAP_PATH" android:value="assets/params_map.txt"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.oculus.deviceconfigclient.DeviceConfigClientReceiver" android:permission="com.oculus.permission.DEVICE_CONFIG_PUSH_TO_CLIENT">
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_SET_CLIENT_VALUES"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.oculus.deviceconfigclient.DeviceConfigClientDebugReceiver">
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_EXPORT_CLIENT_ACCESS_LOG"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_EXPORT_CLIENT_CACHE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_CLIENT_HISTORY"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_CLIENT_PREDICT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oculus.intent.action.DC_CLIENT_TROUBLESHOOT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.PermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.facebook.smartcapture.view.IdCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.PhotoReviewActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentPermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.facebook.smartcapture.view.TranslucentIdCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentPhotoReviewActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.oculus.twilight.acp.security.TwilightACPSecurityKeySignInActivity" android:theme="@style/Theme.AppCompat.DayNight"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.oculus.bloks.twilight.signatures.bkactionfrlopenurlwithauth.bloksauthwebview.TwBloksAuthenticatedWebViewActivity" android:theme="@style/Theme.AppCompat.DayNight"/>
+        <activity android:exported="false" android:minSdkVersion="21" android:name="com.facebook.cats.recaptcha.LoginRecaptchaActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:label="Meta Horizon" android:launchMode="singleTask" android:name="com.facebook.cloudstreaming.backends.twilight.TwilightHorizon2DActivity" android:theme="@style/HorizonKeyboardFocusTheme"/>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:label="Meta Horizon" android:launchMode="singleInstance" android:name="com.facebook.cloudstreaming.backends.twilight.TwilightHorizon2DActivityWithOSPipSupport" android:resizeableActivity="false" android:supportsPictureInPicture="true" android:taskAffinity="com.facebook.cloudstreaming.backends.twilight.Horizon2DActivityWithOSPipSupport" android:theme="@style/HorizonKeyboardFocusTheme"/>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:label="Meta Horizon" android:launchMode="singleInstance" android:name="com.facebook.cloudstreaming.backends.twilight.TwilightHorizon2DActivityWithInAppPipSupport" android:taskAffinity="com.facebook.cloudstreaming.backends.twilight.TwilightHorizon2DActivityWithInAppPipSupport" android:theme="@style/HorizonKeyboardFocusTheme"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="9.1.0-billing-eap01"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieCapturePermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentSelfieCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentSelfieCapturePermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie.Translucent"/>
+        <activity android:exported="false" android:name="com.bloks.foa.screen.genericcontainer.BloksScreenQueryGenericContainerActivity" android:theme="@style/Theme.AppCompat.DayNight"/>
+        <activity android:exported="false" android:name="com.bloks.foa.screen.genericcontainer.BloksScreenQueryGenericContainerTransparentActivity" android:theme="@style/Theme.AppCompat.DayNight.Transparent"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.facebook.oauthaccountlinking.OAuthAccountLinkingActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.spotify.sdk.android.auth.browser.RedirectUriReceiverActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="oculus.com" android:pathPattern="/spotify-login-callback" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.spotify.sdk.android.auth.LoginActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:name="com.facebook.pushlite.PushLiteFallbackJobService"/>
+        <service android:exported="false" android:name="com.facebook.pushlite.PushLiteLollipopJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/jobscheduler_pushlite_job_ids"/>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.pushlite.PushLiteGCMJobService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/jobscheduler_pushlite_job_ids"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.facebook.voltron.download.scheduledinstaller.OxygenScheduledInstallerJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="false" android:name="com.facebook.conditionalworker.ConditionalWorkerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.facebook.conditionalworker.ConditionalWorkerServiceReceiver" android:permission="com.facebook.permission.prod.FB_APP_COMMUNICATION">
+            <intent-filter>
+                <action android:name="com.facebook.intent.action.prod.FOR_CONDITIONAL_WORKER_SERVICE"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.conditionalworker.LollipopConditionalWorkerService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/job_scheduler_conditionalworker_alljobs"/>
+            <meta-data android:name="enable-stage" android:value="enable-warm-pretos"/>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.conditionalworker.GooglePlayConditionalWorkerService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/job_scheduler_conditionalworker_alljobs"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.privacy.alaska.TwilightConsentHostActivity" android:screenOrientation="portrait" android:theme="@style/Theme.ConsentHostActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.privacy.alaska.TwilightConsentDeeplinkHandlerActivity" android:theme="@style/Theme.Transparent"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.oculus.twilight.privacy.alaska.TwilightConsentFlowInAppBrowserActivity" android:theme="@style/Theme.Transparent"/>
+        <provider android:authorities="com.oculus.twilight.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="default-state" android:value="@bool/enable_system_job_service_default"/>
+        </service>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.nobreak.CrashLoop$LastState">
+            <meta-data android:name="crash.loop.exclude" android:value="true"/>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:enabled="false" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:enabled="false" android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.oculus.twilight" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.oculus.twilight.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.meta.foa.twilight.quickworlds.TwilightQuickWorldsActivity" android:theme="@style/Theme.AppCompat.Light" android:windowSoftInputMode="adjustPan"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:enabled="true" android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.oculus.twilight.firebaseinitprovider" android:directBootAware="true" android:enabled="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <service android:exported="false" android:name="com.facebook.rtc.connectionservice.RtcSelfManagedConnectionService" android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.ConnectionService"/>
+            </intent-filter>
+        </service>
+        <activity android:allowBackup="false" android:enabled="false" android:excludeFromRecents="true" android:finishOnTaskLaunch="true" android:launchMode="singleTask" android:name="com.facebook.rtc.runtimepermissions.activity.defaultimpl.DefaultRtcRuntimePermissionsActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Transparent"/>
+        <activity android:enabled="false" android:name="com.facebook.catalyst.shell.CatalystDevFBSettingsActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.facebook.flipper.android.diagnostics.FlipperDiagnosticActivity"/>
+        <service android:exported="false" android:name="com.facebook.reportaproblem.base.bugreport.BugReportUploadService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="true" android:name="com.facebook.tracing.perfetto.entrypoints.receiver.PerfettoTraceReceiver">
+            <intent-filter>
+                <action android:name="androidx.tracing.perfetto.action.ENABLE_TRACING"/>
+                <action android:name="com.facebook.perfetto.action.ENABLE_ONDEVICE_SDK"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:foregroundServiceType="phoneCall|microphone" android:name="com.facebook.rtc.notification.RtcNotificationForegroundService" android:permission="com.facebook.permission.prod.FB_APP_COMMUNICATION"/>
+        <receiver android:exported="false" android:name="com.facebook.rtc.notification.NotificationDeletedBroadcastReceiver"/>
+        <receiver android:exported="false" android:name="com.facebook.rtc.notification.RtcMultiCallActionReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.rtc.notification.DECLINE_MULTI_CALL_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME" android:value="com.facebook.catalyst.modules.chromecast.CastOptionsProvider"/>
+        <receiver android:exported="false" android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"/>
+        <service android:exported="false" android:name="com.google.android.gms.cast.framework.ReconnectionService"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <service android:enabled="true" android:exported="false" android:label="MessagingService" android:name="com.facebook.mqtt.service.MqttServiceV2"/>
+        <service android:exported="false" android:name="com.facebook.video.heroplayer.service.HeroKeepAliveService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.facebook.katana.app.mainactivity.FbMainActivity" android:noHistory="true">
+            <meta-data android:name="coldpretos.whitelisted" android:value="true"/>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.providerevents.playservices.ProviderEventsMetadataHolder">
+            <meta-data android:name="androidx.credentials.providerevents.PROVIDER_EVENTS_API_PROVIDER_KEY" android:value="androidx.credentials.providerevents.playservices.ProviderEventsApiProviderPlayServices"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.providerevents.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <provider android:authorities="com.oculus.twilight.importexport.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.credentials.providerevents.playservices.ImportExportFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/import_export_filepaths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.Play.AgeSignals.Transparent"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.Play.AgeSignals.Transparent"/>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.SecureShutdownBootBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="com.instagram.android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.instagram.android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.ProtectedLockScreenBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_SCREEN_ON"/>
+                <action android:name="android.intent.action.ACTION_SCREEN_OFF"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.PublicLockScreenBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.instagram.android.intent.action.ACTION_SCREEN_ON"/>
+                <action android:name="com.instagram.android.intent.action.ACTION_SCREEN_OFF"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.facebook.appcomponentmanager.AppComponentManagerService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":pretosproc">
+            <meta-data android:name="coldpretos.whitelisted" android:value="true"/>
+        </service>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.device_id.UniqueIdSupplier" android:permission="com.facebook.receiver.permission.ACCESS">
+            <intent-filter>
+                <action android:name="com.facebook.GET_UNIQUE_ID"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.fdidlite.FDIDSyncLiteReceiver" android:process=":fdidsync">
+            <intent-filter>
+                <action android:name="com.facebook.GET_PHONE_ID"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.oculus.twilight.provider.phoneid" android:enabled="false" android:exported="true" android:name="com.facebook.fdidlite.FDIDLiteProvider" android:process=":fdidsync"/>
+        <service android:exported="false" android:name="com.facebook.graphql.executor.offlinemutations.OfflineMutationsRetryJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/jobscheduler_offline_mutations_retry_ids"/>
+        </service>
+        <service android:exported="false" android:name="com.facebook.fbservice.service.BlueService">
+            <meta-data android:name="enable-stage" android:value="enable-warm-pretos"/>
+        </service>
+        <service android:exported="false" android:name="com.facebook.fbservice.service.BlueServiceJobIntentService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="enable-stage" android:value="enable-warm-pretos"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.controllers.identityauth.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <service android:exported="false" android:name="libraries.accessv2.src.authenticator.AccessLibraryAuthenticatorService">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data android:name="android.accounts.AccountAuthenticator" android:resource="@xml/access_library_authenticator"/>
+        </service>
+        <provider android:authorities="com.oculus.twilight.provider.AccessLibraryContentProvider" android:enabled="false" android:exported="true" android:grantUriPermissions="true" android:name="libraries.accessv2.src.provider.AccessLibraryContentProvider"/>
+        <activity android:exported="false" android:name="com.facebook.quicklog.module.QPLRecorderDumpActivity"/>
+        <activity android:exported="false" android:name="com.facebook.quicklog.module.QPLEventFlushActivity"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:enabled="false" android:name="com.facebook.delayedworker.DelayedWorkerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.facebook.delayedworker.DelayedWorkerServiceReceiver" android:permission="com.facebook.permission.prod.FB_APP_COMMUNICATION">
+            <intent-filter>
+                <action android:name="com.facebook.intent.action.prod.FOR_DELAYED_WORKER_SERVICE"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.analytics2.logger.GooglePlayUploadService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.service.LollipopUploadSafeService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.LollipopUploadService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.Analytics2UploadService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.AlarmBasedUploadService"/>
+        <receiver android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.HighPriUploadRetryReceiver"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+    <queries>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <package android:name="com.meta.eclipse"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="eclipse"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.spotify.music"/>
+        <package android:name="com.spotify.music.debug"/>
+        <package android:name="com.spotify.music.canary"/>
+        <package android:name="com.spotify.music.partners"/>
+        <intent>
+            <action android:name="com.spotify.sso.action.START_AUTH_FLOW"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.google.android.gms.policy_cast_dynamite"/>
+        <package android:name="com.facebook.appmanager"/>
+        <package android:name="com.facebook.system"/>
+        <package android:name="com.facebook.services"/>
+        <package android:name="com.LogiaGroup.LogiaDeck"/>
+        <intent>
+            <action android:name="com.facebook.secure.packagefinder.intent.ACTION_QUERY_PACKAGES"/>
+        </intent>
+        <intent>
+            <action android:name="com.facebook.GET_PHONE_ID"/>
+        </intent>
+        <intent>
+            <action android:name="com.facebook.GET_UNIQUE_ID"/>
+        </intent>
+    </queries>
+</manifest>

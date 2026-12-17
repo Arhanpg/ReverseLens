@@ -1,0 +1,60 @@
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080133, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080131, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080133, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080131, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080032, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080031, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080076, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080076, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080075, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080038, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080037, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080059, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080059, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080052, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080058, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080058, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080052, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080059, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080059, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080052, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080058, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080058, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080052, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080055, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080053, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080054, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080053, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080070, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f08003a, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080039, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080076, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080069, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080075, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080069, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080065, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080064, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080064, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080061, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080061, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080063, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080062, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080077, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080077, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080078, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080078, type=ref}
+W: Unresolved attr reference: ns=android, name=usesAssistData, id=0x010106b1
+W: Could not decode attribute value: ns=android, name=usesAssistData, type=0x12, value=0xffffffff
+W: Unresolved attr reference: ns=android, name=usesAssistScreenshots, id=0x010106b2
+W: Could not decode attribute value: ns=android, name=usesAssistScreenshots, type=0x12, value=0xffffffff
+W: Unresolved attr reference: ns=android, name=usesAssistStructureScreenContent, id=0x010106b3
+W: Could not decode attribute value: ns=android, name=usesAssistStructureScreenContent, type=0x12, value=0xffffffff
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080051, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080051, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f08005c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080051, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080051, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f08005c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f08002c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f08006e, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=ai.perplexity.app.android}, id=0x7f080044, type=ref}

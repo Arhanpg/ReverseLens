@@ -1,0 +1,225 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 8007 (0%)
+INFO  - progress: 1015 of 8007 (12%)
+INFO  - progress: 1040 of 8007 (12%)
+INFO  - progress: 1072 of 8007 (13%)
+INFO  - progress: 1161 of 8007 (14%)
+INFO  - progress: 1437 of 8007 (17%)
+INFO  - progress: 1911 of 8007 (23%)
+INFO  - progress: 2129 of 8007 (26%)
+INFO  - progress: 2441 of 8007 (30%)
+INFO  - progress: 2797 of 8007 (34%)
+INFO  - progress: 3040 of 8007 (37%)
+INFO  - progress: 3261 of 8007 (40%)
+INFO  - progress: 3505 of 8007 (43%)
+INFO  - progress: 3695 of 8007 (46%)
+INFO  - progress: 4113 of 8007 (51%)
+INFO  - progress: 4970 of 8007 (62%)
+INFO  - progress: 5197 of 8007 (64%)
+INFO  - progress: 5420 of 8007 (67%)
+INFO  - progress: 5653 of 8007 (70%)
+INFO  - progress: 5774 of 8007 (72%)
+INFO  - progress: 5953 of 8007 (74%)
+INFO  - progress: 6130 of 8007 (76%)
+INFO  - progress: 6380 of 8007 (79%)
+INFO  - progress: 6622 of 8007 (82%)
+INFO  - progress: 6795 of 8007 (84%)
+INFO  - progress: 6912 of 8007 (86%)
+INFO  - progress: 7052 of 8007 (88%)
+INFO  - progress: 7286 of 8007 (90%)
+INFO  - progress: 7442 of 8007 (92%)
+INFO  - progress: 7577 of 8007 (94%)
+INFO  - progress: 7774 of 8007 (97%)
+INFO  - progress: 7840 of 8007 (97%)
+INFO  - progress: 7895 of 8007 (98%)
+INFO  - progress: 7987 of 8007 (99%)
+                                                             
+ERROR - finished with errors, count: 21
+[94m
+** Scanning against 'com.wbtech.tokenapp'
+[0m[92m
+[Authorization_Basic]
+[0m- basic events
+[92m
+[Google_API_Key]
+[0m- AIzaSyAIfAHfbM2tKHIwBo7T4Y8XUXap27gi5BM
+- AIzaSyC2o1JflqK18U3QQFPDsx9mDErunpp0QYY
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 1074623333399-4b7v8379a10o36h288mp2cppt8iqo93h.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 10.0.1.1
+- 10.0.2.2
+- 10.0.3.2
+- 115.245.104.1
+[92m
+[JSON_Web_Token]
+[0m- 1.2.0-rc01
+- 1.5.0-alpha03
+- androidGradlePluginVersion=8.6.1
+- common_client=18.11.0
+- googleid_client=1.1.0
+- image_client=1.0.0-beta1
+- integrity_client=1.3.0
+- recaptcha_client=18.6.1
+- version=1.0.0-beta1
+- version=1.1.0
+- version=1.3.0
+- version=16.0.0
+- version=16.2.0
+- version=16.3.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.3.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.11.0
+- version=18.2.0
+- version=18.3.1
+- version=18.5.0
+- version=18.6.1
+- version=19.0.0
+- version=2.0.3
+- version=2.1.0
+- version=20.0.0
+- version=20.1.0
+- version=21.0.1
+- version=21.4.0
+- version=23.2.0
+[92m
+[LinkFinder]
+[0m- /...
+- /.well-known/oauth/openid/keys/
+- /10000000
+- /?.*
+- /FirebaseCore-Android
+- /FirebaseUI-Android
+- /RNFetchBlobTmp_
+- /accounts/mfaEnrollment:finalize
+- /accounts/mfaEnrollment:start
+- /accounts/mfaEnrollment:withdraw
+- /accounts/mfaSignIn:finalize
+- /accounts/mfaSignIn:start
+- /accounts:revokeToken
+- /ad
+- /app/
+- /capi/
+- /capture.json
+- /cloudbridge_settings
+- /createAuthUri
+- /data/local/tmp/exopackage/%s//secondary-dex
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /deleteAccount
+- /dialog/
+- /display_photo
+- /emailLinkSignin
+- /getAccountInfo
+- /getOobConfirmationCode
+- /getRecaptchaParam
+- /index.html
+- /me/
+- /open-stack-frame
+- /photo
+- /privacy_sandbox/mobile/register/trigger
+- /privacy_sandbox/pa/logic
+- /proc/
+- /proc/self/exe
+- /proc/self/fd
+- /proc/self/fd/
+- /raw/
+- /react-native-image-crop-picker
+- /recaptchaConfig
+- /resetPassword
+- /sendVerificationCode
+- /setAccountInfo
+- /signupNewUser
+- /storage/
+- /sys/devices/system/cpu/
+- /system/bin/getprop
+- /system/lib64:/vendor/lib64
+- /temp/
+- /token
+- /topics/
+- /verifyAssertion
+- /verifyCustomToken
+- /verifyPassword
+- /verifyPhoneNumber
+- /videos
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- ReactNativeDevBundle.js
+- SM-A715F/DSM
+- app/model_asset
+- auth/invalid-cert-hash
+- auth/invalid-provider-id
+- auth/network-request-failed
+- auth/operation-not-allowed
+- auth/web-storage-unsupported
+- capture/unknown
+- content/unknown
+- content://com.android.badge/badge
+- content://com.android.launcher3.cornermark.unreadbadge
+- content://com.facebook.app.FacebookContentProvider
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.sonymobile.home.resourceprovider/badge
+- content://com.teslacoilsw.notifier/unread_count
+- device/login
+- device/login_status
+- dexopt/baseline.prof
+- emulator/auth/handler
+- google/sdk_gphone
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.android.com/
+- https://.facebook.com
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://pinterest.com/pin/create/button/?url={url}&media=$media&description={message}
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=com.discord
+- https://play.google.com/store/apps/details?id=com.instagram.android
+- https://plus.google.com/
+- https://plus.google.com/share?url={url}
+- https://twitter.com/intent/tweet?text={message}&url={url}
+- https://www.facebook.com/sharer/sharer.php?u={url}
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.recaptcha.net/recaptcha/api3
+- market://details?id=com.android.mms
+- market://details?id=com.facebook.katana
+- market://details?id=com.facebook.orca
+- market://details?id=com.google.android.apps.plus
+- market://details?id=com.google.android.tts
+- market://details?id=com.linkedin.android
+- market://details?id=com.pinterest
+- market://details?id=com.snapchat.android
+- market://details?id=com.viber.voip
+- market://details?id=com.whatsapp
+- market://details?id=com.whatsapp.w4b
+- market://details?id=org.telegram.messenger
+- me/permissions
+- me/staging_resources
+- oauth/access_token
+- oauth/authorize
+- overrides.txt
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Jain_Tirth/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

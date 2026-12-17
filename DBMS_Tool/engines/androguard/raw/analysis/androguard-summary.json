@@ -1,0 +1,71 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "com.example.dbmstool.MainActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes8.dex",
+      "size_bytes": 5700
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 18660
+    },
+    {
+      "name": "classes11.dex",
+      "size_bytes": 978132
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 41568
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 2988
+    },
+    {
+      "name": "classes10.dex",
+      "size_bytes": 13672664
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 44367364
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 13864
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 29912
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 61352
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 458472
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.example.dbmstool",
+  "permissions": [
+    "android.permission.INTERNET",
+    "com.example.dbmstool.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [],
+  "version_code": "1",
+  "version_name": "1.0"
+}

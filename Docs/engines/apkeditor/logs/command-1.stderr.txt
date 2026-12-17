@@ -1,0 +1,32 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Docs/input/Docs.apk   
+                  -o = /var/tmp/reverselens_batch_scratch/Docs/engines/apkeditor
+                     = /raw/apkeditor/decoded                                   
+ ______________________________________________________________________________ 
+00.026 I: [DECOMPILE] Loading ...
+00.347 I: [DECOMPILE] Decompiling to xml ...
+00.868 I: [DECOMPILE] Initializing android framework ...
+00.868 I: [DECOMPILE] Loading android framework for version: 37
+01.001 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.050 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.114 I: [DECOMPILE] Validating resource names ...
+01.310 I: [DECOMPILE] All resource names are valid
+01.311 I: [DECOMPILE] Decode: archive-info.json
+01.318 I: [DECOMPILE] Decode: uncompressed-files.json
+01.346 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.513 I: [DECOMPILE] public.xml: com.google.android.apps.docs.editors.docs -> package_1
+01.657 I: [DECOMPILE] Res files: resources
+05.575 I: [DECOMPILE] Dex files: 6
+07.297 I: [DECOMPILE] Baksmali: v035<9241> classes.dex
+28.276 I: [DECOMPILE] Baksmali: v035<9980> classes2.dex
+44.901 I: [DECOMPILE] Baksmali: v035<11267> classes3.dex
+01:02.861 I: [DECOMPILE] Baksmali: v035<10158> classes4.dex
+01:20.372 I: [DECOMPILE] Baksmali: v035<9842> classes5.dex
+01:35.391 I: [DECOMPILE] Baksmali: v035<641> classes6.dex
+01:36.333 I: [DECOMPILE] Extracting root files ...
+01:36.932 I: [DECOMPILE] Dumping signatures ...
+01:36.935 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Docs/engines/apkeditor/raw/apkeditor/decoded

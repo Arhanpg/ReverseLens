@@ -1,0 +1,142 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk",
+      "matches": {
+        "manipulator": [
+          "Resources Confusion"
+        ],
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "ro.hardware check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!classes2.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!classes3.dex",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!classes4.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libbreakpad.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libcoldstart.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libdexload.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libdistract.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libfbunwindstack.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Meta_Horizon/input/Meta Horizon.apk!lib/arm64-v8a/libsigmux.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

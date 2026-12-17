@@ -1,0 +1,175 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 20744 (0%)
+INFO  - progress: 510 of 20744 (2%)
+INFO  - progress: 514 of 20744 (2%)
+INFO  - progress: 535 of 20744 (2%)
+INFO  - progress: 694 of 20744 (3%)
+INFO  - progress: 1281 of 20744 (6%)
+INFO  - progress: 1395 of 20744 (6%)
+INFO  - progress: 1606 of 20744 (7%)
+INFO  - progress: 1721 of 20744 (8%)
+INFO  - progress: 2144 of 20744 (10%)
+INFO  - progress: 2365 of 20744 (11%)
+INFO  - progress: 2599 of 20744 (12%)
+INFO  - progress: 2807 of 20744 (13%)
+INFO  - progress: 2985 of 20744 (14%)
+INFO  - progress: 3106 of 20744 (14%)
+INFO  - progress: 3547 of 20744 (17%)
+INFO  - progress: 4299 of 20744 (20%)
+INFO  - progress: 4443 of 20744 (21%)
+INFO  - progress: 4531 of 20744 (21%)
+INFO  - progress: 4644 of 20744 (22%)
+INFO  - progress: 4739 of 20744 (22%)
+INFO  - progress: 4787 of 20744 (23%)
+INFO  - progress: 4830 of 20744 (23%)
+INFO  - progress: 4830 of 20744 (23%)
+INFO  - progress: 4830 of 20744 (23%)
+INFO  - progress: 5002 of 20744 (24%)
+INFO  - progress: 5081 of 20744 (24%)
+INFO  - progress: 5207 of 20744 (25%)
+INFO  - progress: 5345 of 20744 (25%)
+INFO  - progress: 5599 of 20744 (26%)
+INFO  - progress: 5743 of 20744 (27%)
+INFO  - progress: 5826 of 20744 (28%)
+INFO  - progress: 5889 of 20744 (28%)
+INFO  - progress: 6009 of 20744 (28%)
+INFO  - progress: 6132 of 20744 (29%)
+INFO  - progress: 6416 of 20744 (30%)
+INFO  - progress: 6587 of 20744 (31%)
+INFO  - progress: 7000 of 20744 (33%)
+INFO  - progress: 7355 of 20744 (35%)
+INFO  - progress: 7391 of 20744 (35%)
+INFO  - progress: 7418 of 20744 (35%)
+INFO  - progress: 7530 of 20744 (36%)
+INFO  - progress: 7719 of 20744 (37%)
+INFO  - progress: 7847 of 20744 (37%)
+INFO  - progress: 7953 of 20744 (38%)
+INFO  - progress: 8002 of 20744 (38%)
+INFO  - progress: 8023 of 20744 (38%)
+INFO  - progress: 8055 of 20744 (38%)
+INFO  - progress: 8216 of 20744 (39%)
+INFO  - progress: 8504 of 20744 (40%)
+INFO  - progress: 9461 of 20744 (45%)
+INFO  - progress: 10373 of 20744 (50%)
+INFO  - progress: 11733 of 20744 (56%)
+INFO  - progress: 13058 of 20744 (62%)
+INFO  - progress: 15486 of 20744 (74%)
+INFO  - progress: 17185 of 20744 (82%)
+INFO  - progress: 19082 of 20744 (91%)
+INFO  - progress: 19901 of 20744 (95%)
+INFO  - progress: 20112 of 20744 (96%)
+INFO  - progress: 20265 of 20744 (97%)
+INFO  - progress: 20430 of 20744 (98%)
+INFO  - progress: 20475 of 20744 (98%)
+INFO  - progress: 20580 of 20744 (99%)
+INFO  - progress: 20651 of 20744 (99%)
+INFO  - progress: 20657 of 20744 (99%)
+INFO  - progress: 20718 of 20744 (99%)
+                                                             
+ERROR - finished with errors, count: 225
+[94m
+** Scanning against 'com.arhan.frugalcctv'
+[0m[92m
+[IP_Address]
+[0m- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.2.1.1
+- 1.2.1.2
+- 127.0.0.1
+- 192.168.1.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.2.1.1
+- 2.6.1.1
+- 255.255.255.2
+- 5.1.1.2
+[92m
+[JSON_Web_Token]
+[0m- androidGradlePluginVersion=8.7.2
+- common_client=18.11.0
+- image_client=1.0.0-beta1
+- version=1.0.0-beta1
+- version=16.0.0
+- version=16.1.0
+- version=16.1.7
+- version=17.0.0
+- version=17.0.9
+- version=17.1.0
+- version=17.3.0
+- version=18.1.0
+- version=18.11.0
+- version=18.2.0
+- version=18.2.3
+- version=18.4.0
+- version=18.5.0
+- version=2.2.1
+- version=2.2.6
+- version=2.3.3
+[92m
+[LinkFinder]
+[0m- /...
+- /10000000
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /index.html
+- /m/0bl9f
+- /m/0jbk
+- /proc/
+- /proc/self/fd/
+- /v1/advisor?alt=PROTO
+- META-INF/MANIFEST.MF
+- META-INF/services/
+- activity_choser_model_history.xml
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt__BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/ScrollIntoView
+- androidx/compose/foundation/relocation/ScrollIntoView__ScrollIntoViewRequesterKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- dexopt/baseline.prof
+- go/gmscore-restrictedinheritance
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.w3.org/2000/svg\
+- https://firebaseinstallations.googleapis.com/v1
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://mobilemlaccelerationcompatibility.googleapis.com
+- https://plus.google.com/
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- labels.txt
+- manifest.json
+- mlkit_label_default_model/mobile_ica_8bit_with_metadata_tflite
+- oh/AACypu7EhHIzJlqtCgyEK8MToFuQ8E7pIO7A
+- okio/Okio
+- okio/Okio__JvmOkioKt
+- share_history.xml
+- wss://socketsbay.com/wss/v2/1/frugalcctv_
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/FrugalCCTV/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

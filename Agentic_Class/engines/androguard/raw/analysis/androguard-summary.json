@@ -1,0 +1,124 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "androidx.credentials.playservices.HiddenActivity",
+    "com.example.agenticclass.MainActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.google.firebase.auth.internal.GenericIdpActivity",
+    "com.google.firebase.auth.internal.RecaptchaActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes13.dex",
+      "size_bytes": 1096
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 115888
+    },
+    {
+      "name": "classes16.dex",
+      "size_bytes": 7380588
+    },
+    {
+      "name": "classes15.dex",
+      "size_bytes": 12378040
+    },
+    {
+      "name": "classes17.dex",
+      "size_bytes": 13064652
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 44161312
+    },
+    {
+      "name": "classes10.dex",
+      "size_bytes": 69244
+    },
+    {
+      "name": "classes11.dex",
+      "size_bytes": 120892
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 125344
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 24324
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 85324
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 73856
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 12492
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 34216
+    },
+    {
+      "name": "classes14.dex",
+      "size_bytes": 130908
+    },
+    {
+      "name": "classes18.dex",
+      "size_bytes": 151088
+    },
+    {
+      "name": "classes8.dex",
+      "size_bytes": 46436
+    },
+    {
+      "name": "classes12.dex",
+      "size_bytes": 46468
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.example.agenticclass",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_MEDIA_VIDEO",
+    "android.permission.WAKE_LOCK",
+    "com.example.agenticclass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.google.firebase.provider.FirebaseInitProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+  ],
+  "services": [
+    "androidx.credentials.playservices.CredentialProviderMetadataHolder",
+    "com.example.agenticclass.core.service.AgenticFcmService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService"
+  ],
+  "version_code": "1",
+  "version_name": "1.0"
+}

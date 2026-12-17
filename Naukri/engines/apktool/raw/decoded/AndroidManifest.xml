@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="naukriApp.appModules.login" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_SYNC_STATS"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <permission android:name="com.naukri.auth.ACCESS_AUTH" android:protectionLevel="normal"/>
+    <meta-data android:name="search-engine" android:resource="@xml/noindex"/>
+    <queries>
+        <intent>
+            <action android:name="com.dropbox.android.intent.action.GET_CONTENT"/>
+        </intent>
+        <intent>
+            <action android:name="com.dropbox.android.intent.action.GET_DIRECT"/>
+        </intent>
+        <intent>
+            <action android:name="com.dropbox.android.intent.action.GET_PREVIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.linkedin.android"/>
+        <package android:name="org.telegram.messenger"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="androidx.test.orchestrator"/>
+        <package android:name="androidx.test.services"/>
+        <package android:name="com.google.android.apps.common.testing.services"/>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+    </queries>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <permission android:name="naukriApp.appModules.login.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="naukriApp.appModules.login.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:fullBackupContent="@xml/appsflyer_backup_rules" android:fullBackupOnly="false" android:hardwareAccelerated="true" android:icon="@mipmap/appiconrect" android:label="@string/app_name" android:name="com.naukri.fragments.NaukriApplication" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true" android:theme="@style/NaukriAppMaterialDesignTheme" android:usesCleartextTraffic="false">
+        <service android:exported="true" android:name="com.naukri.naukriDataSharing.NaukriDataSharingService" android:permission="com.naukri.auth.ACCESS_AUTH">
+            <intent-filter>
+                <action android:name="com.naukri.auth.BIND"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="google_analytics_deferred_deep_link_enabled" android:value="true"/>
+        <activity android:exported="false" android:name="com.naukri.bottomnav_common_features.resumeUpload.activities.ResumeUpdateActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.naukri.android.appdeeplinksdk.activity.DeeplinkSdkActivity" android:theme="@style/theme_transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/durl/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/dl.*" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="dl.naukri.com" android:pathPattern="*" android:scheme="https"/>
+                <data android:host="dl.naukri.com" android:pathPrefix="/" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.naukri.aprofilesegment.campus.CampusDashboardNavHostActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.naukri.aprofilesegment.campus.SegmentGenericWebviewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.naukri.inappauth.view.AuthenticatedWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.naukri.diversity.views.videoplayer.VideoWebViewContainer"/>
+        <meta-data android:name="CLEVERTAP_ACCOUNT_ID" android:value="@string/clever_tap_account_id"/>
+        <meta-data android:name="CLEVERTAP_TOKEN" android:value="@string/clever_tap_token"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="asset_statements" android:resource="@string/asset_statements"/>
+        <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="com.naukri.splash.SplashActivity" android:screenOrientation="portrait" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_naukri_pro" android:name="naukriApp.appModules.login.NaukriProAlias" android:roundIcon="@mipmap/app_icon_naukri_pro" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.SplashActivity" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/appicon_new_year" android:name="naukriApp.appModules.login.NewYearAlias" android:roundIcon="@mipmap/appicon_new_year_round" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.SplashActivity" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_bpm" android:name="naukriApp.appModules.login.BpmAlias" android:roundIcon="@mipmap/app_icon_bpm_round" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.SplashActivity" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_womens_day_26" android:name="naukriApp.appModules.login.WomenDayAlias" android:roundIcon="@mipmap/app_icon_womens_day_26" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.SplashActivity" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/appicon_engineers_day" android:name="naukriApp.appModules.login.EngWeekAlias" android:roundIcon="@mipmap/appicon_engineers_day_round" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.SplashActivity" android:theme="@style/splashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="com.naukri.splash.TopTierSplashActivity" android:screenOrientation="portrait" android:theme="@style/topTierSplashTheme"/>
+        <activity-alias android:configChanges="keyboardHidden|orientation" android:enabled="false" android:exported="true" android:icon="@mipmap/appicon_toptier" android:name="naukriApp.appModules.login.TopTierSplashActivityAlias" android:roundIcon="@mipmap/appicon_toptier_round" android:screenOrientation="portrait" android:targetActivity="com.naukri.splash.TopTierSplashActivity" android:theme="@style/topTierSplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="com.naukri.sduikmp.SduiKmpActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.naukri.aido.AidoActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="com.naukri.sdui.screen.SDUIActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="com.naukri.sdui.screen.SDUIApplyRenderActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="com.naukri.resman.sdui.ResmanSduiActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:name="com.naukri.promo.views.PromoJobsActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.naukri.diversity.views.videoplayer.VideoPlayerActivity"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.promo.views.DLPromoJobsActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/promojob/listing" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/promojob/listing" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/promojob/listing" android:scheme="promohttps"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.aprofileperformance.view.DLS2JListingActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/recommended-sarjobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/recommended-sarjobs" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.diversity.DLVideoPlayerActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/video" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/video" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/video" android:scheme="diversityhttps"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.naukri.deeplinking.DLNativeVideoPlayerActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/nativeVideo" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/nativeVideo" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.home.login.LoginActivity" android:theme="@style/Theme.TransparentActivity" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.home.login.LoginMainActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.HomeDeeplinkInterceptActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="naukriApp.appModules.login">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/similar-jobs-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/similar-jobs-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/apply/saveApply" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/performance" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/performance" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/profilePerformance" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/profilePerformance" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/recommended-earjobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/notifications" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/notifications" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/savedjobs" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/savedjobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/askNaukriBot" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/job-search-status" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/profile-verification" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.powerprofile.DLPopularSkillsActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="naukriApp.appModules.login">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/naukri360pro/popularSkills"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.ApplyDeeplinkInterceptActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="naukriApp.appModules.login">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/myapply/historypage" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/myapply/historypage" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/apply/historypage" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/apply/historypage" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/AL/ApplyHistoryView" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/AL/ApplyHistoryView" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/apply/detailpage" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/apply/detailpage" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.InboxDeeplinkInterceptActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="naukriApp.appModules.login">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mynaukri/mn_newminnernew.php" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mynaukri/mn_newminnernew.php" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/auth-for-chat" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/auth-for-chat" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/applyProcessRMJ" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/applyProcessRMJ" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/detailsView" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/detailsView" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/walkinApply" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/walkinApply" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/jobDetail" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/jobDetail" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mail/.*/recruiter/.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mail/.*/recruiter/.*" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/replyView" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/ResdexRMJMail/alid/.*/redirectParam/replyView" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/inbox" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/inbox" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/Inbox/viewRecruiterMails/client/.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/Inbox/viewRecruiterMails/client/.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.ProfileDeeplinkInterceptActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="naukriApp.appModules.login">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/resumeUpload" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/resumeUpload" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/keySkills/edit" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/viewAssessmentTest" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/viewAssessmentTest" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/profile" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/profile" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/fullProfile" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/fullProfile" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/employmentDetails" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/employmentDetails" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/updateProfile" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/AL/updateProfile" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/basicDetails" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/basicDetails" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/updatePhoto" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/updatePhoto" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/personalDetails" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/personalDetails" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/educationDetails" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/educationDetails" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.home.ui.DashboardActivity" android:screenOrientation="portrait" android:theme="@style/materialDesignBaseTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.aprofilesegment.campus.CampusDashboardDeeplinkActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/campus"/>
+                <data android:pathPattern="/campus/tpo-assessment/.*"/>
+                <data android:pathPattern="/campus/search"/>
+                <data android:pathPattern="/campus/find-work"/>
+                <data android:pathPattern="/campus/prepare"/>
+                <data android:pathPattern="/campus/participate"/>
+                <data android:pathPattern="/campus/contests"/>
+                <data android:pathPattern="/campus/contests/.*"/>
+                <data android:pathPattern="/campus/pathfinder"/>
+                <data android:pathPattern="/campus/pathfinder/.*"/>
+                <data android:pathPattern="/campus/interview-questions-and-answers"/>
+                <data android:pathPattern="/campus/interview-questions-and-answers/.*"/>
+                <data android:pathPattern="/campus/ncat-aptitude-test"/>
+                <data android:pathPattern="/campus/ncat-aptitude-test/.*"/>
+                <data android:pathPattern="/campus/webinars"/>
+                <data android:pathPattern="/campus/webinars/.*"/>
+                <data android:pathPattern="/campus/career-guidance"/>
+                <data android:pathPattern="/campus/career-guidance/.*"/>
+                <data android:pathPattern="/campus/resume-maker"/>
+                <data android:pathPattern="/campus/resume-maker/.*"/>
+                <data android:pathPattern="/campus/resume-editor/.*"/>
+                <data android:pathPattern="/campus/dashboard-operations"/>
+                <data android:pathPattern="/campus/search"/>
+                <data android:pathPattern="/campus/opportunities"/>
+                <data android:pathPattern="/campus/apply"/>
+                <data android:pathPattern="/campus/resume-editor"/>
+                <data android:pathPattern="/campus/chatbot"/>
+                <data android:pathPattern="/campus/apply/.*"/>
+                <data android:pathPattern="/campus/chatbot/.*"/>
+                <data android:pathPattern="/campus/myprofile/.*"/>
+                <data android:pathPattern="/campus/ambassador-program/.*"/>
+                <data android:pathPattern="/campus/ambassador-program"/>
+                <data android:pathPattern="/campus/scholarship-for-engineering-students"/>
+                <data android:pathPattern="/campus/scholarship-for-engineering-students/.*"/>
+                <data android:pathPattern="/campus/interview-experiences"/>
+                <data android:pathPattern="/campus/interview-experiences/.*"/>
+                <data android:pathPattern="/campus/speech-assessment"/>
+                <data android:pathPattern="/campus/speech-assessment/.*"/>
+                <data android:pathPattern="/campus/online-contest-not-supported"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:name="com.naukri.ffads.activity.FFAdWebviewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.naukri.fragments.GenericAppNavigationWebViewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.ffads.activity.ChromeTabUbaActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.fragments.CompanyPageWebviewActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriResumeUploadResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriExperienceResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriEducationResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriWorkPrefResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.videoprofile.walkthrough.WalkthroughActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="com.naukri.fragments.AboutUsActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/aboutus"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.aprofileperformance.view.SearchAppearancesListingActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriResmanWorkExpActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriResumeHeadlineResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.video.YoutubePlayerActivity" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.video.DLYoutubePlayer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/player/youtubeVideo" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/player/youtubeVideo" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.authentication.view.ForgotPasswordActivity" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobsforyou.view.ACPContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobs.similar.ui.SimilarJobsContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.settings.PrivacyPolicyActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobdescription.JDViewContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobdescription.SendQueryActivity" android:screenOrientation="portrait" android:theme="@style/resman_theme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLResumeUploaderActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+                <data android:mimeType="application/msword"/>
+                <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+                <data android:mimeType="application/rtf"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.dashboard.view.UpdateNaukri" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="com.naukri.home.bundledjobs.viewall.BundleJobsActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobsforyou.RecommendedJobsContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.nav_whtma.WhtmaListingContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.aSetting.SettingsContainerActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.minisWebStories.feature.activity.MinisWebStoriesActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.fragments.BlockerWebViewActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.fragments.TermsAndConditionActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.dashboard.view.HowNaukriWorks" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobdescription.ChatBotWebViewActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="com.naukri.whatsNew.WhatsNewActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/whatsNew" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.appsflyer.MultipleInstallBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.naukri.modules.reachability.Reachability">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.naukri.receiver.LibErrorReceiver"/>
+        <service android:name="com.naukri.callIntent.CallIntentActionHandle"/>
+        <service android:exported="true" android:name="com.naukri.fcm.handler.NaukriFCMListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.google.android.gms.analytics.CampaignTrackingService"/>
+        <receiver android:exported="true" android:name="com.naukri.analytics.UpdateReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.naukri.sync.NaukriAccountService">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data android:name="android.accounts.AccountAuthenticator" android:resource="@xml/authenticator"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.fragments.FrequentlyAskedQuestionsPage" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:name="com.naukri.jobsforyou.view.WalkinActivity"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLWhatsAppLogin">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/central-login-services/v0/auto-login/.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLNaukri360">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/resume-editor" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/subscription" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/visual-resume-maker" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/industry-insights" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/resume-score-checker" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/lite-register" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/subscription-product" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/resume-display" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/priority-job-application" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/contact-recruiters-hr" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/resume-critique" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/job-alerts-on-mobile-mail" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/interview-preparation-tips" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/value-pack" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/mid-level-experienced-professionals-resume-writing" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/mid-level-experienced-professionals-visual-resume-writing" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/resume-builder" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/subscription" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/jobsearch-booster" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/resume-quality-score" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/ai-mock-interview" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/ai-mock-interview/feedback" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/ai-mock-interview/test" android:scheme="https"/>
+                <data android:host="resume.naukri.com" android:pathPattern="/resume-editor" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/resume-maker" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/ai-interview-questions" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mock-interview-questions" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mock-interview-questions/test" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mock-interview-questions/feedback" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mock-interview-questions/previous-attempts" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/auto-add-cart" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/resume-writing-service" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/products/ai-portfolio" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/products/ai-portfolio/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/ai-audio-interview" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/ai-interview-questions/question-bank" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/expert-power-profile" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLAIBootcamp">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/ai-bootcamp" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/ai-bootcamp" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/ai-bootcamp.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/ai-bootcamp.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/bootcamp.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/bootcamp.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/offering" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/campaigns/jobseeker/next-naukri-navigator" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLFFAds">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/engineers-day-2023" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/engineers-week-2023" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri-engineers-week" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri-engineers-.*-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/engineers-week-.*-.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLEvents">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-event-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/women-at-work.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri-pro-talent" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri-pro-talent.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLRCB360">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/rcb-the-coolest-job" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/rcb-the-coolest-job" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLWalkthroughScreen">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/walkthrough-screen" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/walkthrough-screen" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCompanyPage">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/step-up-list-of-companies-hiring-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/step-up-job-opportunities-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/blog/how-to-get-a-job-through-naukri-.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLLoginForm">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/nlogin/login" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLAcpEarlyAccessRoles">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/myapply/jobInterest" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLJDYoutubePlayer">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/play/youtubeVideo" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSalaryInsights">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/salary-insights" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLLoginFromMnj">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/login" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLNaukriResmanActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/registration/createAccount*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLJobDescription">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/DLNaukriJobDescription"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/jd/.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/job-listings-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/job-listings-.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSearchForm">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/DLNaukriSearchForm"/>
+                <data android:host="www.naukri.com" android:pathPattern="/searchform" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/searchform" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.settings.dl.DlCommSetting">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/communicationPrivacy" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/communicationPrivacy" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.cja.deeplinking.DLCreateCJAView">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/free-job-alerts" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/free-job-alerts" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLMainDashboard">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/DLNaukriMnjDashboard"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/homepage" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/homepage" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/homepage/dashboard" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/homepage/dashboard" android:scheme="http"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="naukri.onelink.me" android:pathPrefix="/BAg2" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/dashboard" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DL360Dashboard">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri360" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri360" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri360-pro" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/naukri360-pro" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/offerings/naukri360-pro" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/offerings/naukri360-pro" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/offerings/resume-writing" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/offerings/resume-writing" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCJA">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/merged" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/merged" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/manage" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/manage" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/modify" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/modify" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLPendingAction">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/pendingAction" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/pendingAction" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLRecommendedJobs">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/recommendedjobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/recommendedjobs" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/recommendedjobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/recommendedjobs" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/alert/feedback" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.authentication.view.ResetPasswordActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.widgets.WidgetSdk.view.WidgetBlankContainer" android:theme="@style/theme_transparent_bg" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/DLWidgetContainer"/>
+                <data android:scheme="@string/DLPromoJobBtmSheet"/>
+                <data android:scheme="@string/DLAssessmentBtmSheet"/>
+                <data android:scheme="@string/DLWidgetCommunitySheet"/>
+                <data android:scheme="@string/DLResumeUpdateBottomSheet"/>
+                <data android:scheme="@string/DLChatbotBottomSheet"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.NaukriKeySkillResmanActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.naukri.search.view.AdvSearchContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.naukri.search.view.CJAContainer" android:screenOrientation="portrait" android:theme="@style/search_theme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation" android:name="com.naukri.resman.view.NaukriKeywordSuggestorActivity" android:screenOrientation="portrait"/>
+        <provider android:authorities="naukriApp.appModules.login.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="naukriApp.appModules.login.provider" android:exported="false" android:multiprocess="true" android:name="com.naukri.database.NaukriProvider"/>
+        <activity android:configChanges="orientation" android:name="com.naukri.analytics.NotificationClickTrackActivity" android:screenOrientation="portrait"/>
+        <service android:exported="false" android:name="com.naukri.service.WhatsAppIntentService"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLJobPreferenceActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/updateJobPreferences" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/updateJobPreferences" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCertificationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/certificateDetails" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/certificateDetails" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.settings.deeplink.DlBlockCompaniesActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/settings/blockcompany" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/settings/blockcompany" android:scheme="https"/>
+                <data android:host="my.naukri.com" android:pathPattern="/BlockCompany/blockOneCompany" android:scheme="http"/>
+                <data android:host="my.naukri.com" android:pathPattern="/BlockCompany/blockOneCompany" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.naukri.deeplinking.DlEmailVerification" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/changeEmail" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/changeEmail" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.naukri.techminivideos.MinisVideoActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSettings" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/settings" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnj/settings" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/settings/account" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/mnjuser/settings/account" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.nav_whtma.views.WhtmaReviewsWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.jobdescription.ImageZoomInAndOutPinchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.resman.view.CompleteResmanFlowNewActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.otp.DLVerifyOtpActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/verifyOtpOnAndroid" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/verifyOtpOnAndroid" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.naukri.home.login.DLGoogleVerificationActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/verifyGoogleOnAndroid"/>
+                <data android:scheme="http"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/verifyGoogleOnAndroid"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.otp.VerifyOTPActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.home.login.LoginWithOtpActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:launchMode="singleTask" android:name="com.naukri.assessment.AssessmentActivity" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLTechAssessment">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/startAssessmentTest" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/howAssessmentHelps" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/assessmentResults" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.naukri.jobdescription.JDVideoPlayerActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.companycluster.view.CompanyListingActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.premiumAndStandardBranding.container.BrandingListingActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLPremiumBrandingActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingListing" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingListing" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCompanyListingActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/cardClusters" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/cardClusters" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/allcompanies" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/allcompanies" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/companies-hiring-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/companies-hiring-.*" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.companybranding.view.CompanyBrandingActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLBrandingListingActivity" android:screenOrientation="portrait">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingCardClusters" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingCardClusters" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingWidgets" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/brandingWidgets" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:label="@string/search" android:launchMode="singleTask" android:name="com.naukri.jobs.SearchContainerClone" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:label="@string/search" android:launchMode="singleTask" android:name="com.naukri.jobs.SearchContainer" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme"/>
+        <activity android:excludeFromRecents="true" android:name="com.naukri.callIntent.CallIntentNotifCallBackAction" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:name="com.naukri.gcm.CommonNotificationAction" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:name="com.naukri.gcm.CommonNotificationOutsideAppAction" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:name="com.naukri.gcm.ChatbotHandlingOnNotiClick" android:taskAffinity=""/>
+        <activity android:exported="false" android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity" android:theme="@android:style/Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity" android:theme="@android:style/Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity" android:theme="@android:style/Theme.Dialog">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="com.naukri.fragments.FeedbackActivity" android:screenOrientation="portrait" android:theme="@style/NaukriAppMaterialDesignTheme">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/mnj/rating-feedback"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.features.aurus.AurusActivity" android:screenOrientation="portrait" android:theme="@style/aurusBaseTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.features.aurus.settings.AurusSettingsActivity" android:screenOrientation="portrait" android:theme="@style/aurusBaseTheme"/>
+        <activity android:name="com.naukri.features.aurus.OnboardingAurusActivity" android:screenOrientation="portrait" android:theme="@style/aurusBaseTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLAurus" android:screenOrientation="portrait" android:theme="@style/aurusBaseTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCommonDeeplinkInterceptor">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/dept-insights/.*" android:scheme="https"/>
+                <data android:host="naukri.com" android:pathPattern="/toptier/.*" android:scheme="https"/>
+                <data android:host="naukri.com" android:pathPattern="/skill360/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/toptier" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/toptier/early-jobs/.*" android:scheme="https"/>
+                <data android:host="naukri.com" android:pathPattern="/aurus/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/aurus/early-jobs/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/working-at-.*-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-overview-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/profile-pid-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/creator-dashboard" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/creator-dashboard/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/quiz" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/quiz/.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/campaign-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/video-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/article-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/slide-.*" android:scheme="https"/>
+                <data android:scheme="@string/DLNaukriSRP"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/jobs-in-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+                <data android:host="www.naukri.com" android:pathPattern="/.*-.*-.*-.*-.*-.*-.*-.*-.*-.*-jobs-careers-.*" android:scheme="http"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLCompanyBranding"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLTechMinis"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLUnifiedMinis"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSavedMinis"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSearchResultPage"/>
+        <activity android:name="com.naukri.deeplinking.DLMinisListing" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLMinisCreatorDetail"/>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLMinisWebStories"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLMinisArticles"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLSDUIPage">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/app/sdui/.*" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLAido">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:path="/aido" android:scheme="https"/>
+                <data android:host="www.naukri.com" android:path="/aido/" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLMinisCreatorVideo">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.naukri.com" android:pathPattern="/minis/creator-video" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.naukri.powerprofile.PowerProfileKeyskillsActivity" android:screenOrientation="portrait" android:theme="@style/materialDesignBaseTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.aProfile.outlier.ui.deeplink.DLOutlierBottomSheet" android:theme="@style/theme_transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/outlier-sheet"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.jobApplyAgent.ui.deeplink.DLJobApplyAgent" android:theme="@style/theme_transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/job-apply-agent*"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="com.naukri.deeplinking.DLJobSpeak"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.naukri.jobSearchAgent.deeplink.DLJobSearchAgent" android:theme="@style/theme_transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="www.naukri.com"/>
+                <data android:pathPattern="/job-search-agent*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="uiMode" android:name="com.naukri.features.cem.activites.ConfigAwareActivity" android:screenOrientation="portrait"/>
+        <receiver android:exported="false" android:name="com.naukri.gcm.NotificationDismissBroadcastReceiver"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTop" android:name="com.naukri.camxcorder.videoPlayer.FullscreenActivity" android:theme="@style/NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTop" android:name="com.naukri.camxcorder.trimmer.view.TrimmerActivity" android:screenOrientation="landscape" android:theme="@style/NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTop" android:name="com.naukri.camxcorder.recorder.view.LandscapeActivity" android:theme="@style/NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTop" android:name="com.naukri.camxcorder.recorder.view.PreviewActivity" android:theme="@style/NoTitleBar"/>
+        <provider android:authorities="naukriApp.appModules.login" android:exported="false" android:grantUriPermissions="false" android:initOrder="101" android:name="com.naukri.crashlytics.contentprovider.UncaughtExceptionHandlerContentProvider"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:name="com.naukri.chatbot.ui.ChatBotActivity" android:screenOrientation="portrait" android:theme="@style/BotAppTheme"/>
+        <activity android:exported="false" android:name="com.naukri.mockinterview.MockInterviewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <service android:exported="false" android:name="com.microsoft.clarity.jobs.UploadSessionJob" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="naukriApp.appModules.login.resources.AndroidContextProvider" android:enabled="true" android:exported="false" android:name="org.jetbrains.compose.resources.AndroidContextProvider"/>
+        <activity android:name="com.karumi.dexter.DexterActivity" android:theme="@style/Dexter.Internal.Theme.Transparent"/>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.ktx.FirebaseDynamicLinksLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.FirebaseDynamicLinksKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.ktx.FirebasePerfLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <property android:name="android.adservices.AD_SERVICES_CONFIG" android:resource="@xml/ga_ad_services_config"/>
+        <provider android:authorities="naukriApp.appModules.login.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.naukriApp.appModules.login" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="naukriApp.appModules.login.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="naukriApp.appModules.login.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+    </application>
+</manifest>

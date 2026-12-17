@@ -1,0 +1,570 @@
+2026-12-17 07:48:11.042 +00:00 | INFO     | androguard.core.apk:_apk_analysis:420 - Starting analysis on AndroidManifest.xml
+2026-12-17 07:48:11.043 +00:00 | DEBUG    | androguard.core.axml:__init__:1136 - AXMLPrinter
+2026-12-17 07:48:11.043 +00:00 | DEBUG    | androguard.core.axml:__init__:449 - AXMLParser
+2026-12-17 07:48:11.043 +00:00 | DEBUG    | androguard.core.axml:__init__:482 - FIRST HEADER <ARSCHeader idx='0x00000000' type='3' header_size='8' size='6212'>
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:__init__:540 - STRING_POOL <ARSCHeader idx='0x00000008' type='1' header_size='28' size='3492'>
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT -1
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000dac' type='384' header_size='8' size='96'>
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:617 - AXML contains a RESOURCE MAP
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000e0c' type='256' header_size='16' size='24'>
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:685 - Start of Namespace mapping: prefix 27: 'android' --> uri 49: 'http://schemas.android.com/apk/res/android'
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000e24' type='256' header_size='16' size='24'>
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:685 - Start of Namespace mapping: prefix 48: 'horizonos' --> uri 50: 'http://schemas.horizonos/sdk'
+2026-12-17 07:48:11.044 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000e3c' type='258' header_size='16' size='196'>
+2026-12-17 07:48:11.045 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.045 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: manifest (line=2)
+2026-12-17 07:48:11.046 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.046 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.046 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.047 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.047 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.053 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}versionCode='b'1''
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}versionName='b'1.0''
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 2
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 2
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 2
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 2
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 2
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}installLocation='b'0''
+2026-12-17 07:48:11.054 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 3
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 3
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 3
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 3
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 3
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}compileSdkVersion='b'34''
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 4
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}compileSdkVersionCodename='b'14''
+2026-12-17 07:48:11.055 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 5
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: package='b'org.adinath.jainsamavasaranapoc.mobile''
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 6
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 6
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 6
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 6
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 6
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: platformBuildVersionCode='b'34''
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 7
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 7
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 7
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 7
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 7
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: platformBuildVersionName='b'14''
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000f00' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: uses-sdk (line=9)
+2026-12-17 07:48:11.056 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}minSdkVersion='b'34''
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}targetSdkVersion='b'34''
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000f4c' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.057 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000f64' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: uses-permission (line=15)
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'android.permission.INTERNET''
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000f9c' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000fb4' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: uses-permission (line=16)
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.058 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'android.permission.MODIFY_AUDIO_SETTINGS''
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00000fec' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001004' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: permission (line=18)
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'org.adinath.jainsamavasaranapoc.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION''
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.059 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}protectionLevel='b'0x00000002''
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001050' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001068' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: uses-permission (line=22)
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'org.adinath.jainsamavasaranapoc.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION''
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.060 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000010a0' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000010b8' type='258' header_size='16' size='136'>
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: application (line=24)
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.061 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}label='b'JainSamavasaranaPoc''
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}debuggable='b'true''
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 2
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 2
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 2
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 2
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 2
+2026-12-17 07:48:11.062 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}allowBackup='b'false''
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 3
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 3
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 3
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 3
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 3
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}extractNativeLibs='b'false''
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 4
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}appComponentFactory='b'androidx.core.app.CoreComponentFactory''
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001140' type='258' header_size='16' size='116'>
+2026-12-17 07:48:11.063 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: activity (line=30)
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}theme='b'@android:0103022E''
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'org.adinath.jainsamavasaranapoc.MobilePreviewActivity''
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 2
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 2
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 2
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 2
+2026-12-17 07:48:11.064 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 2
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}exported='b'true''
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 3
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 3
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 3
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 3
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 3
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}hardwareAccelerated='b'true''
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000011b4' type='258' header_size='16' size='36'>
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: intent-filter (line=35)
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000011d8' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.065 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: action (line=36)
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'android.intent.action.MAIN''
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001210' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001228' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: category (line=38)
+2026-12-17 07:48:11.066 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'android.intent.category.LAUNCHER''
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001260' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001278' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001290' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.067 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000012a8' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: activity (line=41)
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.activity.ComponentActivity''
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}exported='b'true''
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.068 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000012f4' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000130c' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: activity (line=44)
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.compose.ui.tooling.PreviewActivity''
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.069 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}exported='b'true''
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001358' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001370' type='258' header_size='16' size='96'>
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: provider (line=48)
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.070 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.startup.InitializationProvider''
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}exported='b'false''
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}authorities='b'org.adinath.jainsamavasaranapoc.mobile.androidx-startup''
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.071 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000013d0' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: meta-data (line=52)
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.emoji2.text.EmojiCompatInitializer''
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}value='b'androidx.startup''
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000141c' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.072 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001434' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: meta-data (line=55)
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.lifecycle.ProcessLifecycleInitializer''
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}value='b'androidx.startup''
+2026-12-17 07:48:11.073 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001480' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001498' type='258' header_size='16' size='76'>
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: meta-data (line=58)
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.074 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.ProfileInstallerInitializer''
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}value='b'androidx.startup''
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000014e4' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000014fc' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.075 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001514' type='258' header_size='16' size='136'>
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: receiver (line=63)
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.076 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.077 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.ProfileInstallReceiver''
+2026-12-17 07:48:11.077 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 1
+2026-12-17 07:48:11.077 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 1
+2026-12-17 07:48:11.077 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 1
+2026-12-17 07:48:11.077 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 1
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 1
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 1
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}permission='b'android.permission.DUMP''
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 2
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 2
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 2
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 2
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 2
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}enabled='b'true''
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 3
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 3
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 3
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 3
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 3
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}exported='b'true''
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 4
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 4
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 4
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 4
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 4
+2026-12-17 07:48:11.078 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}directBootAware='b'false''
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000159c' type='258' header_size='16' size='36'>
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: intent-filter (line=69)
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000015c0' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: action (line=70)
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.action.INSTALL_PROFILE''
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000015f8' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.079 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001610' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001628' type='258' header_size='16' size='36'>
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: intent-filter (line=72)
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000164c' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: action (line=73)
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.action.SKIP_FILE''
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001684' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.080 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000169c' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000016b4' type='258' header_size='16' size='36'>
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: intent-filter (line=75)
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000016d8' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: action (line=76)
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.081 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.action.SAVE_PROFILE''
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001710' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001728' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001740' type='258' header_size='16' size='36'>
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: intent-filter (line=78)
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001764' type='258' header_size='16' size='56'>
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 2
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1167 - START_TAG: action (line=79)
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeNamespace:981 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeUri:968 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeName:997 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueType:1027 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeValueData:1038 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:getAttributeValue:1052 - 0
+2026-12-17 07:48:11.082 +00:00 | DEBUG    | androguard.core.axml:__init__:1195 - found an attribute: {http://schemas.android.com/apk/res/android}name='b'androidx.profileinstaller.action.BENCHMARK_OPERATION''
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 2
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000179c' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000017b4' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000017cc' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000017e4' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x000017fc' type='259' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:593 - M_EVENT 3
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x00001814' type='257' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:_do_next:608 - NEXT HEADER <ARSCHeader idx='0x0000182c' type='257' header_size='16' size='24'>
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:__init__:1146 - DEBUG ARSC TYPE 1
+2026-12-17 07:48:11.083 +00:00 | DEBUG    | androguard.core.axml:is_valid:575 - True
+2026-12-17 07:48:11.086 +00:00 | INFO     | androguard.core.apk:_apk_analysis:506 - APK file was successfully validated!
+2026-12-17 07:48:11.086 +00:00 | DEBUG    | androguard.core.api_specific_resources:load_permissions:56 - Available API levels: 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36
+2026-12-17 07:48:11.132 +00:00 | DEBUG    | androguard.core.api_specific_resources:load_permissions:56 - Available API levels: 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36

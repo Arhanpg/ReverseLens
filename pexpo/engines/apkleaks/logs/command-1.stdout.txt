@@ -1,0 +1,146 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 16134 (0%)
+INFO  - progress: 123 of 16134 (0%)
+INFO  - progress: 124 of 16134 (0%)
+INFO  - progress: 127 of 16134 (0%)
+INFO  - progress: 151 of 16134 (0%)
+INFO  - progress: 220 of 16134 (1%)
+INFO  - progress: 257 of 16134 (1%)
+INFO  - progress: 305 of 16134 (1%)
+INFO  - progress: 542 of 16134 (3%)
+INFO  - progress: 781 of 16134 (4%)
+INFO  - progress: 909 of 16134 (5%)
+INFO  - progress: 1067 of 16134 (6%)
+INFO  - progress: 1178 of 16134 (7%)
+INFO  - progress: 1274 of 16134 (7%)
+INFO  - progress: 1351 of 16134 (8%)
+INFO  - progress: 1465 of 16134 (9%)
+INFO  - progress: 1527 of 16134 (9%)
+INFO  - progress: 1609 of 16134 (9%)
+INFO  - progress: 1688 of 16134 (10%)
+INFO  - progress: 1738 of 16134 (10%)
+INFO  - progress: 1784 of 16134 (11%)
+INFO  - progress: 1830 of 16134 (11%)
+INFO  - progress: 1860 of 16134 (11%)
+INFO  - progress: 1865 of 16134 (11%)
+INFO  - progress: 1871 of 16134 (11%)
+INFO  - progress: 1898 of 16134 (11%)
+INFO  - progress: 1967 of 16134 (12%)
+INFO  - progress: 2052 of 16134 (12%)
+INFO  - progress: 2174 of 16134 (13%)
+INFO  - progress: 2209 of 16134 (13%)
+INFO  - progress: 2242 of 16134 (13%)
+INFO  - progress: 2378 of 16134 (14%)
+INFO  - progress: 2478 of 16134 (15%)
+INFO  - progress: 2517 of 16134 (15%)
+INFO  - progress: 2593 of 16134 (16%)
+INFO  - progress: 2685 of 16134 (16%)
+INFO  - progress: 2741 of 16134 (16%)
+INFO  - progress: 2771 of 16134 (17%)
+INFO  - progress: 2812 of 16134 (17%)
+INFO  - progress: 2862 of 16134 (17%)
+INFO  - progress: 2992 of 16134 (18%)
+INFO  - progress: 3052 of 16134 (18%)
+INFO  - progress: 3087 of 16134 (19%)
+INFO  - progress: 3115 of 16134 (19%)
+INFO  - progress: 3153 of 16134 (19%)
+INFO  - progress: 3177 of 16134 (19%)
+INFO  - progress: 3203 of 16134 (19%)
+INFO  - progress: 3215 of 16134 (19%)
+INFO  - progress: 3241 of 16134 (20%)
+INFO  - progress: 3340 of 16134 (20%)
+INFO  - progress: 3378 of 16134 (20%)
+INFO  - progress: 3447 of 16134 (21%)
+INFO  - progress: 3511 of 16134 (21%)
+INFO  - progress: 3539 of 16134 (21%)
+INFO  - progress: 3579 of 16134 (22%)
+INFO  - progress: 3594 of 16134 (22%)
+INFO  - progress: 3639 of 16134 (22%)
+INFO  - progress: 3688 of 16134 (22%)
+INFO  - progress: 3734 of 16134 (23%)
+INFO  - progress: 3816 of 16134 (23%)
+INFO  - progress: 4376 of 16134 (27%)
+INFO  - progress: 5404 of 16134 (33%)
+INFO  - progress: 6666 of 16134 (41%)
+INFO  - progress: 7772 of 16134 (48%)
+INFO  - progress: 9016 of 16134 (55%)
+INFO  - progress: 10877 of 16134 (67%)
+INFO  - progress: 12389 of 16134 (76%)
+INFO  - progress: 13527 of 16134 (83%)
+INFO  - progress: 14599 of 16134 (90%)
+INFO  - progress: 15373 of 16134 (95%)
+INFO  - progress: 15546 of 16134 (96%)
+INFO  - progress: 15604 of 16134 (96%)
+INFO  - progress: 15772 of 16134 (97%)
+INFO  - progress: 15862 of 16134 (98%)
+INFO  - progress: 15906 of 16134 (98%)
+INFO  - progress: 15964 of 16134 (98%)
+INFO  - progress: 15985 of 16134 (99%)
+INFO  - progress: 16011 of 16134 (99%)
+INFO  - progress: 16050 of 16134 (99%)
+INFO  - progress: 16088 of 16134 (99%)
+INFO  - progress: 16119 of 16134 (99%)
+INFO  - progress: 16133 of 16134 (99%)
+INFO  - progress: 16133 of 16134 (99%)
+INFO  - progress: 16133 of 16134 (99%)
+                                                             
+ERROR - finished with errors, count: 246
+[94m
+** Scanning against 'com.example.pexpo'
+[0m[92m
+[IP_Address]
+[0m- 1.1.1.1
+- 1.1.1.2
+- 1.1.2.1
+- 1.2.1.1
+- 1.2.1.2
+- 127.0.0.1
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.1
+- 2.2.1.1
+- 2.6.1.1
+- 5.1.1.2
+[92m
+[JSON_Web_Token]
+[0m- androidGradlePluginVersion=8.9.1
+[92m
+[LinkFinder]
+[0m- /...
+- /NULL 
+- /NULL
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /proc/self/fd/
+- META-INF/services/
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/BringIntoViewRequesterKt__BringIntoViewRequesterKt
+- androidx/compose/foundation/relocation/ScrollIntoView
+- androidx/compose/foundation/relocation/ScrollIntoView__ScrollIntoViewRequesterKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt
+- androidx/compose/runtime/PrimitiveSnapshotStateKt__SnapshotFloatStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotDoubleStateKt__SnapshotDoubleStateKt
+- androidx/compose/runtime/SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotIntStateKt__SnapshotIntStateKt
+- androidx/compose/runtime/SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotLongStateKt__SnapshotLongStateKt
+- androidx/compose/runtime/SnapshotStateKt
+- androidx/compose/runtime/SnapshotStateKt__DerivedStateKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- androidx/savedstate/SavedStateKt
+- androidx/savedstate/SavedStateKt__SavedStateKt
+- androidx/savedstate/SavedStateReaderKt
+- androidx/savedstate/SavedStateReaderKt__SavedStateReaderKt
+- androidx/savedstate/SavedStateWriterKt
+- androidx/savedstate/SavedStateWriterKt__SavedStateWriter_androidKt
+- dexopt/baseline.prof
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.w3.org/2000/svg\
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/pexpo/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

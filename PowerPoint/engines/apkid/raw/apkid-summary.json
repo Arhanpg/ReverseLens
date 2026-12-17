@@ -1,0 +1,158 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes2.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "SIM operator check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "possible Build.SERIAL check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes4.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes5.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes6.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes7.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!classes8.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "yara_issue": [
+          "yara issue - dex file recognized by apkid but not yara module"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/PowerPoint/input/PowerPoint.apk!lib/arm64-v8a/libhockey_exception_handler.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,63 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 2876 (0%)
+INFO  - progress: 922 of 2876 (32%)
+INFO  - progress: 925 of 2876 (32%)
+INFO  - progress: 929 of 2876 (32%)
+INFO  - progress: 971 of 2876 (33%)
+INFO  - progress: 1072 of 2876 (37%)
+INFO  - progress: 1123 of 2876 (39%)
+INFO  - progress: 1191 of 2876 (41%)
+INFO  - progress: 1239 of 2876 (43%)
+INFO  - progress: 1328 of 2876 (46%)
+INFO  - progress: 1543 of 2876 (53%)
+INFO  - progress: 1688 of 2876 (58%)
+INFO  - progress: 1753 of 2876 (60%)
+INFO  - progress: 1828 of 2876 (63%)
+INFO  - progress: 1846 of 2876 (64%)
+INFO  - progress: 1909 of 2876 (66%)
+INFO  - progress: 1974 of 2876 (68%)
+INFO  - progress: 2069 of 2876 (71%)
+INFO  - progress: 2200 of 2876 (76%)
+INFO  - progress: 2260 of 2876 (78%)
+INFO  - progress: 2293 of 2876 (79%)
+INFO  - progress: 2308 of 2876 (80%)
+INFO  - progress: 2358 of 2876 (81%)
+INFO  - progress: 2427 of 2876 (84%)
+INFO  - progress: 2508 of 2876 (87%)
+INFO  - progress: 2560 of 2876 (89%)
+INFO  - progress: 2615 of 2876 (90%)
+INFO  - progress: 2671 of 2876 (92%)
+INFO  - progress: 2722 of 2876 (94%)
+INFO  - progress: 2748 of 2876 (95%)
+INFO  - progress: 2755 of 2876 (95%)
+INFO  - progress: 2869 of 2876 (99%)
+                                                             
+ERROR - finished with errors, count: 77
+[94m
+** Scanning against 'app.netmirror.netmirror'
+[0m[92m
+[IP_Address]
+[0m- 127.0.0.1
+[92m
+[JSON_Web_Token]
+[0m- androidGradlePluginVersion=8.6.0
+[92m
+[LinkFinder]
+[0m- /...
+- /NULL 
+- /NULL
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /proc/self/fd/
+- M/d/yy
+- META-INF/services/
+- activity_choser_model_history.xml
+- dexopt/baseline.prof
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- share_history.xml
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/NetMirror/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

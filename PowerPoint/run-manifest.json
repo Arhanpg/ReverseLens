@@ -1,0 +1,225 @@
+{
+  "apk_name": "PowerPoint.apk",
+  "apk_slug": "PowerPoint",
+  "completed": true,
+  "completed_at": "2026-12-17T13:02:41Z",
+  "engines": {
+    "androguard": {
+      "duration_ms": 1778,
+      "exit_code": 0,
+      "observation_count": 162,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 1533603,
+      "retained_bytes": 1518860,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkeditor": {
+      "duration_ms": 103877,
+      "exit_code": 0,
+      "observation_count": 158,
+      "raw_artifact_count": 78969,
+      "raw_output_bytes": 767792146,
+      "retained_bytes": 172607,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkid": {
+      "duration_ms": 13227,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 6609,
+      "retained_bytes": 11195,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apkleaks": {
+      "duration_ms": 563799,
+      "exit_code": 0,
+      "observation_count": 13,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 7792861,
+      "retained_bytes": 7791573,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "apktool": {
+      "duration_ms": 17119,
+      "exit_code": 0,
+      "observation_count": 20000,
+      "raw_artifact_count": 78946,
+      "raw_output_bytes": 718365452,
+      "retained_bytes": 10319074,
+      "status": "succeeded",
+      "warnings": []
+    },
+    "blutter": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "Blutter requires a Flutter AOT libapp.so.",
+        "Optional Blutter executable is not provisioned in tooling/blutter."
+      ]
+    },
+    "bundletool": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "incompatible",
+      "warnings": [
+        "No compatibility rule is defined for this engine.",
+        "bundletool supports AAB and APKS inputs, not standalone APK files."
+      ]
+    },
+    "exodus-standalone": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional Exodus Standalone checkout is not provisioned in tooling/exodus-standalone."
+      ]
+    },
+    "ghidra": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional Ghidra 12.2 distribution is not provisioned in tooling/ghidra."
+      ]
+    },
+    "hermes-dec": {
+      "duration_ms": 0,
+      "exit_code": 0,
+      "observation_count": 0,
+      "raw_artifact_count": 2,
+      "raw_output_bytes": 2854,
+      "retained_bytes": 2854,
+      "status": "incompatible",
+      "warnings": [
+        "No Hermes HBC bundle magic was found in the APK."
+      ]
+    },
+    "jadx": {
+      "duration_ms": 150384,
+      "exit_code": 232,
+      "observation_count": 20000,
+      "raw_artifact_count": 35268,
+      "raw_output_bytes": 491683674,
+      "retained_bytes": 10131104,
+      "status": "failed",
+      "warnings": [
+        "Command 1 exited with code 232"
+      ]
+    },
+    "mobsf": {
+      "duration_ms": 0,
+      "observation_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "skipped",
+      "warnings": [
+        "Optional self-hosted MobSF service (MOBSF_URL/MOBSF_API_KEY) is not configured."
+      ]
+    }
+  },
+  "input_sha256": "9a24954a6016a3bf9981fc33d0c5d0d556f3607d09a71d49e72d041563990c60",
+  "input_size_bytes": 288820029,
+  "run_id": "run-ca6513ac4576",
+  "runtime_profile": {
+    "abis": [
+      "arm64-v8a"
+    ],
+    "classifier_version": "1.0.0",
+    "dex_count": 8,
+    "evidence": [
+      "native/libhermes.so:arm64-v8a",
+      "DEX files:8"
+    ],
+    "flutter_libapp_abis": [],
+    "hermes_bundle_path": null,
+    "hermes_bytecode_version": null,
+    "native_libraries": [
+      "lib/arm64-v8a/lib7zofficeassetdecoder.so",
+      "lib/arm64-v8a/libOcsClient.so",
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/arm64-v8a/libappcodemarkerandroid.so",
+      "lib/arm64-v8a/libc++_shared.so",
+      "lib/arm64-v8a/libchartandroid.so",
+      "lib/arm64-v8a/libcrypto.so",
+      "lib/arm64-v8a/libcsiandroid.so",
+      "lib/arm64-v8a/libcsisoap.so",
+      "lib/arm64-v8a/libdwritecore.so",
+      "lib/arm64-v8a/libdwriteshim.so",
+      "lib/arm64-v8a/libfbjni.so",
+      "lib/arm64-v8a/libgdi.so",
+      "lib/arm64-v8a/libgfxandroid.so",
+      "lib/arm64-v8a/libhermes.so",
+      "lib/arm64-v8a/libhermestooling.so",
+      "lib/arm64-v8a/libhockey_exception_handler.so",
+      "lib/arm64-v8a/libiacom2android.so",
+      "lib/arm64-v8a/libigxandroid.so",
+      "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "lib/arm64-v8a/libimagepipeline.so",
+      "lib/arm64-v8a/libivy.so",
+      "lib/arm64-v8a/libjsi.so",
+      "lib/arm64-v8a/liblicensebridge.so",
+      "lib/arm64-v8a/libmso.frameprotocol.so",
+      "lib/arm64-v8a/libmso20android.so",
+      "lib/arm64-v8a/libmso30android.so",
+      "lib/arm64-v8a/libmso40uiandroid.so",
+      "lib/arm64-v8a/libmso50android.so",
+      "lib/arm64-v8a/libmso98android.so",
+      "lib/arm64-v8a/libmsoandroid.so",
+      "lib/arm64-v8a/libmsosvg.so",
+      "lib/arm64-v8a/libmsspell7.so",
+      "lib/arm64-v8a/libmsxml.so",
+      "lib/arm64-v8a/libnative-filters.so",
+      "lib/arm64-v8a/libnative-imagetranscoder.so",
+      "lib/arm64-v8a/liboartandroid.so",
+      "lib/arm64-v8a/libofficereacthost.so",
+      "lib/arm64-v8a/libofficereactmodules.so",
+      "lib/arm64-v8a/libofficevoicesdk.so",
+      "lib/arm64-v8a/libonecopilotmobilesdk.so",
+      "lib/arm64-v8a/libosfliteandroid.so",
+      "lib/arm64-v8a/libosfuiandroid.so",
+      "lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so",
+      "lib/arm64-v8a/libplat.so",
+      "lib/arm64-v8a/libppt_android.so",
+      "lib/arm64-v8a/libppt_earlyboot.so",
+      "lib/arm64-v8a/libpptjni.so",
+      "lib/arm64-v8a/libreactnative.so",
+      "lib/arm64-v8a/libreactrekadroid.so",
+      "lib/arm64-v8a/librichedit.so",
+      "lib/arm64-v8a/librnxreacthost.so",
+      "lib/arm64-v8a/libsaext.so",
+      "lib/arm64-v8a/libsdxruntime.so",
+      "lib/arm64-v8a/libskiaoffice.so",
+      "lib/arm64-v8a/libssl.so",
+      "lib/arm64-v8a/libstg.so",
+      "lib/arm64-v8a/libsurface_util_jni.so",
+      "lib/arm64-v8a/libtextinputdriver.so",
+      "lib/arm64-v8a/libwic.so",
+      "lib/arm64-v8a/libxmllite.so"
+    ],
+    "native_library_count": 61,
+    "runtime_families": [
+      "android-java-kotlin",
+      "native-elf",
+      "react-native-hermes-runtime"
+    ],
+    "warnings": []
+  },
+  "schema_version": "1.0.0",
+  "source_origin": "drive-download-20261215T191410Z-1-003.zip",
+  "total_duration_ms": 911458,
+  "total_retained_bytes": 29947267
+}

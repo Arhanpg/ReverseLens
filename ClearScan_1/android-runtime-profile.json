@@ -1,0 +1,36 @@
+{
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 11,
+  "evidence": [
+    "DEX files:11"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/libandroidx.graphics.path.so",
+    "lib/arm64-v8a/libdatastore_shared_counter.so",
+    "lib/arm64-v8a/libmlkit_google_ocr_pipeline.so",
+    "lib/armeabi-v7a/libandroidx.graphics.path.so",
+    "lib/armeabi-v7a/libdatastore_shared_counter.so",
+    "lib/armeabi-v7a/libmlkit_google_ocr_pipeline.so",
+    "lib/x86/libandroidx.graphics.path.so",
+    "lib/x86/libdatastore_shared_counter.so",
+    "lib/x86/libmlkit_google_ocr_pipeline.so",
+    "lib/x86_64/libandroidx.graphics.path.so",
+    "lib/x86_64/libdatastore_shared_counter.so",
+    "lib/x86_64/libmlkit_google_ocr_pipeline.so"
+  ],
+  "native_library_count": 12,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": []
+}

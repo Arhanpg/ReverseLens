@@ -1,0 +1,41 @@
+version: 3.0.3
+apkFileName: Spotify.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 149442989
+  versionName: 9.2.8.2987
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- png
+- webp
+- META-INF/services/com.fasterxml.jackson.core.JsonFactory
+- META-INF/services/com.fasterxml.jackson.core.ObjectCodec
+- META-INF/services/p.euo
+- META-INF/services/p.oi70
+- META-INF/services/p.qm4
+- META-INF/services/p.t8u0
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/rcs_overrides.json
+- car-app-api.level
+- res/raw/alexa_media_player_metadata.json
+- res/raw/book_flip_animation.lottie
+- res/raw/book_onboarding_animation.lottie
+- res/raw/entity_explorer_deck.lottie
+- res/raw/entity_explorer_deck_artwork_accessory.lottie
+- res/raw/gta_vi.lottie
+- res/raw/mixing_transition_artwork.lottie
+- res/raw/mixing_transition_background.lottie
+- res/raw/plus_selected_confetti_subdued_transparent.lottie
+- res/raw/puffin_animation_autodetect.lottie
+- res/raw/puffin_animation_intro.lottie
+- res/raw/puffin_animation_not_compatible.lottie
+- res/raw/rectangular_entry_point_grey.lottie

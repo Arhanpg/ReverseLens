@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/Smartplay_Studio/input/Sm
+                     = artplay Studio.apk"                                      
+                  -o = /tmp/reverselens_batch_scratch/Smartplay_Studio/engines/a
+                     = pkeditor/raw/apkeditor/decoded                           
+ ______________________________________________________________________________ 
+00.025 I: [DECOMPILE] Loading ...
+00.172 I: [DECOMPILE] Decompiling to xml ...
+00.421 I: [DECOMPILE] Initializing android framework ...
+00.421 I: [DECOMPILE] Loading android framework for version: 36
+00.555 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.572 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.580 I: [DECOMPILE] Validating resource names ...
+00.618 I: [DECOMPILE] All resource names are valid
+00.618 I: [DECOMPILE] Decode: archive-info.json
+00.624 I: [DECOMPILE] Decode: uncompressed-files.json
+00.635 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.704 I: [DECOMPILE] public.xml: com.harman.smartlink -> package_1
+00.729 I: [DECOMPILE] Res files: resources
+01.429 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+01.429 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+01.601 I: [DECOMPILE] Dex files: 1
+01.601 I: [DECOMPILE] Loading full dex files ...
+02.713 I: [DECOMPILE] Baksmali: v035<6192> classes.dex
+09.710 I: [DECOMPILE] Extracting root files ...
+09.808 I: [DECOMPILE] Dumping signatures ...
+09.809 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Smartplay_Studio/engines/apkeditor/raw/apkeditor/decoded

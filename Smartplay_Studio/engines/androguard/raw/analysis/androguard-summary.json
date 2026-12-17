@@ -1,0 +1,81 @@
+{
+  "activities": [
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.harman.smartlink.StreamActivity",
+    "com.harman.smartlink.hts.authentication.AddUserActivity",
+    "com.harman.smartlink.hts.authentication.AddUserDialogActivity",
+    "com.harman.smartlink.hts.authentication.AddUserOTPActivity",
+    "com.harman.smartlink.hts.authentication.MyVehiclesActivity",
+    "com.harman.smartlink.hts.authentication.OTPActivity",
+    "com.harman.smartlink.hts.authentication.PhoneNumberActivity",
+    "com.harman.smartlink.hts.authentication.PrimaryUserRegistrationActivity",
+    "com.harman.smartlink.hts.authentication.firebase.AuthNotificationActivity",
+    "com.harman.smartlink.hts.remotelinkmgr.CAoapNetworkMonitor",
+    "com.harman.smartlink.hts.ui.FeedbackActivity",
+    "com.harman.smartlink.hts.ui.SplashScreen",
+    "com.pairip.licensecheck.LicenseActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 4646488
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.harman.smartlink",
+  "permissions": [
+    "android.hardware.usb.host",
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_LOCATION",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.USB_PERMISSION",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.android.vending.CHECK_LICENSE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.harman.smartlink.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "com.google.firebase.provider.FirebaseInitProvider",
+    "com.pairip.licensecheck.LicenseContentProvider"
+  ],
+  "receivers": [
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "com.harman.smartlink.CStartup",
+    "com.harman.smartlink.NotificationActionReceiver",
+    "com.harman.smartlink.hts.remotelinkmgr.CAoapDetachMonitor"
+  ],
+  "services": [
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.harman.smartlink.CHTS",
+    "com.harman.smartlink.hts.authentication.firebase.AuthFirebaseMessagingService"
+  ],
+  "version_code": "27",
+  "version_name": "1920-3.1.5"
+}

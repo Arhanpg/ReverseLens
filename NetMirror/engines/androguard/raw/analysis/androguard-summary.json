@@ -1,0 +1,43 @@
+{
+  "activities": [
+    "app.netmirror.netmirror.MainActivity",
+    "app.netmirror.netmirror.SplashActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes4.dex",
+      "size_bytes": 17708
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 3160
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 511232
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 10326168
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "app.netmirror.netmirror",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.INTERNET",
+    "app.netmirror.netmirror.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [],
+  "version_code": "1",
+  "version_name": "2.1"
+}

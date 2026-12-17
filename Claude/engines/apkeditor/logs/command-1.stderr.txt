@@ -1,0 +1,34 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Claude/input/Claude.ap
+                     = k                                                        
+                  -o = /var/tmp/reverselens_batch_scratch/Claude/engines/apkedit
+                     = or/raw/apkeditor/decoded                                 
+ ______________________________________________________________________________ 
+00.029 I: [DECOMPILE] Loading ...
+00.223 I: [DECOMPILE] Decompiling to xml ...
+00.762 I: [DECOMPILE] Initializing android framework ...
+00.763 I: [DECOMPILE] Loading android framework for version: 37
+00.912 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.954 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.969 I: [DECOMPILE] Validating resource names ...
+01.336 I: [DECOMPILE] Spec names validated, duplicates = 12087, bad = 0, removed specs
+01.337 I: [DECOMPILE] Decode: archive-info.json
+01.349 I: [DECOMPILE] Decode: uncompressed-files.json
+01.361 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.495 I: [DECOMPILE] public.xml: com.anthropic.claude -> package_1
+01.571 I: [DECOMPILE] Res files: resources
+03.552 I: [DECOMPILE] Dex files: 7
+05.307 I: [DECOMPILE] Baksmali: v038<9613> classes.dex
+23.080 I: [DECOMPILE] Baksmali: v038<9088> classes2.dex
+36.268 I: [DECOMPILE] Baksmali: v038<9965> classes3.dex
+49.832 I: [DECOMPILE] Baksmali: v038<12006> classes4.dex
+01:09.333 I: [DECOMPILE] Baksmali: v038<12860> classes5.dex
+01:27.139 I: [DECOMPILE] Baksmali: v038<12342> classes6.dex
+01:43.914 I: [DECOMPILE] Baksmali: v038<5404> classes7.dex
+01:48.914 I: [DECOMPILE] Extracting root files ...
+01:49.047 I: [DECOMPILE] Dumping signatures ...
+01:49.049 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Claude/engines/apkeditor/raw/apkeditor/decoded

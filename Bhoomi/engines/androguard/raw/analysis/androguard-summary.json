@@ -1,0 +1,76 @@
+{
+  "activities": [
+    "com.bmc.bhoomilandrecords.view.ui.AppLauncher",
+    "com.bmc.bhoomilandrecords.view.ui.DownloadRTCActivity",
+    "com.bmc.bhoomilandrecords.view.ui.EndorsementReportWebViewActivity",
+    "com.bmc.bhoomilandrecords.view.ui.HistoryActivity",
+    "com.bmc.bhoomilandrecords.view.ui.KnowYourLandIDActivity",
+    "com.bmc.bhoomilandrecords.view.ui.LandConvBasedOnAffidavitIdActivity",
+    "com.bmc.bhoomilandrecords.view.ui.LandConvBasedOnUserIdActivity",
+    "com.bmc.bhoomilandrecords.view.ui.LandConversionFinalOrderActivity",
+    "com.bmc.bhoomilandrecords.view.ui.LandConversionRequestStatusActivity",
+    "com.bmc.bhoomilandrecords.view.ui.Language",
+    "com.bmc.bhoomilandrecords.view.ui.Login",
+    "com.bmc.bhoomilandrecords.view.ui.MainActivity",
+    "com.bmc.bhoomilandrecords.view.ui.MutationPendencyDetailsActivity",
+    "com.bmc.bhoomilandrecords.view.ui.MutationSummaryReportActivity",
+    "com.bmc.bhoomilandrecords.view.ui.OTPVerify",
+    "com.bmc.bhoomilandrecords.view.ui.RTCDetailsActivity",
+    "com.bmc.bhoomilandrecords.view.ui.RTC_XML_VerificationActivity",
+    "com.bmc.bhoomilandrecords.view.ui.RestrictionOnLandActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ReviewsScreen",
+    "com.bmc.bhoomilandrecords.view.ui.ShowLandConvFinalOrderActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowLandIDActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowMutationPendencyDetailsActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowMutationStatusDetailsActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowMutationSummeryReportActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowRestrictionOnLandActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowRtcDetailsBYOwnerNameActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ShowRtcVerificationDataActivity",
+    "com.bmc.bhoomilandrecords.view.ui.User_FeedBack",
+    "com.bmc.bhoomilandrecords.view.ui.ViewDownloadedRTCActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ViewMutationStatusActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ViewRTCActivity",
+    "com.bmc.bhoomilandrecords.view.ui.ViewRtcByOwnerNameActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 8261556
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 1936684
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.bmc.bhoomilandrecords",
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CALL_PHONE",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.INTERNET",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.bmc.bhoomilandrecords.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.bmc.bhoomilandrecords.util.GenericFileProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [
+    "androidx.room.MultiInstanceInvalidationService"
+  ],
+  "version_code": "11",
+  "version_name": "1.0.0.0"
+}

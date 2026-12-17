@@ -1,0 +1,19 @@
+{
+  "abis": [],
+  "classifier_version": "1.0.0",
+  "dex_count": 7,
+  "evidence": [
+    "Hermes HBC header:assets/index.android.bundle",
+    "DEX files:7"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": "assets/index.android.bundle",
+  "hermes_bytecode_version": 96,
+  "native_libraries": [],
+  "native_library_count": 0,
+  "runtime_families": [
+    "android-java-kotlin",
+    "react-native-hermes"
+  ],
+  "warnings": []
+}

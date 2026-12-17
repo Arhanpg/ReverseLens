@@ -1,0 +1,29 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/Jain_eBooks/input/Jain   
+                     = eBooks.apk"                                              
+                  -o = /tmp/reverselens_batch_scratch/Jain_eBooks/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.022 I: [DECOMPILE] Loading ...
+00.158 I: [DECOMPILE] Decompiling to xml ...
+00.337 I: [DECOMPILE] Initializing android framework ...
+00.338 I: [DECOMPILE] Loading android framework for version: 37
+00.515 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.525 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.535 I: [DECOMPILE] Validating resource names ...
+00.568 I: [DECOMPILE] All resource names are valid
+00.568 I: [DECOMPILE] Decode: archive-info.json
+00.574 I: [DECOMPILE] Decode: uncompressed-files.json
+00.594 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.670 I: [DECOMPILE] public.xml: com.multygraphics.jainebooks -> package_1
+00.684 I: [DECOMPILE] Res files: resources
+00.965 I: [DECOMPILE] Dex files: 1
+00.965 I: [DECOMPILE] Loading full dex files ...
+01.872 I: [DECOMPILE] Baksmali: v038<3594> classes.dex
+09.224 I: [DECOMPILE] Extracting root files ...
+09.382 I: [DECOMPILE] Dumping signatures ...
+09.383 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Jain_eBooks/engines/apkeditor/raw/apkeditor/decoded

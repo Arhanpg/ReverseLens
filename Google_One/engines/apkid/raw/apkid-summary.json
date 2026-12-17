@@ -1,0 +1,77 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "manipulator": [
+          "Resources Confusion"
+        ],
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk!classes.dex",
+      "matches": {
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "compiler": [
+          "dexlib 1.x",
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk!classes2.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_disassembly": [
+          "illegal class name"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.HARDWARE check",
+          "SIM operator check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

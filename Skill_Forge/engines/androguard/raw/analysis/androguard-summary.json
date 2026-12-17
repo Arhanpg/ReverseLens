@@ -1,0 +1,134 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "androidx.credentials.playservices.controllers.identityauth.HiddenActivity",
+    "androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity",
+    "com.example.skillforge.MainActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.google.firebase.auth.internal.GenericIdpActivity",
+    "com.google.firebase.auth.internal.RecaptchaActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes8.dex",
+      "size_bytes": 9136
+    },
+    {
+      "name": "classes13.dex",
+      "size_bytes": 63424
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 68592
+    },
+    {
+      "name": "classes10.dex",
+      "size_bytes": 57256
+    },
+    {
+      "name": "classes12.dex",
+      "size_bytes": 75156
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 68740
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 241936
+    },
+    {
+      "name": "classes11.dex",
+      "size_bytes": 51620
+    },
+    {
+      "name": "classes16.dex",
+      "size_bytes": 5185216
+    },
+    {
+      "name": "classes15.dex",
+      "size_bytes": 10668652
+    },
+    {
+      "name": "classes14.dex",
+      "size_bytes": 15651892
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 42107536
+    },
+    {
+      "name": "classes17.dex",
+      "size_bytes": 1632
+    },
+    {
+      "name": "classes7.dex",
+      "size_bytes": 88544
+    },
+    {
+      "name": "classes5.dex",
+      "size_bytes": 96008
+    },
+    {
+      "name": "classes9.dex",
+      "size_bytes": 152716
+    },
+    {
+      "name": "classes6.dex",
+      "size_bytes": 153332
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.aistudio.skillforge.kxmpzq",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+    "android.permission.INTERNET",
+    "android.permission.PACKAGE_USAGE_STATS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.WAKE_LOCK",
+    "com.aistudio.skillforge.kxmpzq.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.google.firebase.provider.FirebaseInitProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+  ],
+  "services": [
+    "androidx.credentials.playservices.CredentialProviderMetadataHolder",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.example.skillforge.data.service.FocusTrackingService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.sessions.SessionLifecycleService"
+  ],
+  "version_code": "1",
+  "version_name": "1.0"
+}

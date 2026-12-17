@@ -1,0 +1,46 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/Skill_Forge/input/Skill  
+                     = Forge.apk"                                               
+                  -o = /tmp/reverselens_batch_scratch/Skill_Forge/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.027 I: [DECOMPILE] Loading ...
+00.194 I: [DECOMPILE] Decompiling to xml ...
+00.593 I: [DECOMPILE] Initializing android framework ...
+00.593 I: [DECOMPILE] Loading android framework for version: 36
+00.704 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.743 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.755 I: [DECOMPILE] Validating resource names ...
+00.791 I: [DECOMPILE] All resource names are valid
+00.791 I: [DECOMPILE] Decode: archive-info.json
+00.796 I: [DECOMPILE] Decode: uncompressed-files.json
+00.824 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.899 I: [DECOMPILE] public.xml: com.aistudio.skillforge.kxmpzq -> package_1
+00.914 I: [DECOMPILE] Res files: resources
+01.455 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+01.455 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+01.662 I: [DECOMPILE] Dex files: 17
+06.183 I: [DECOMPILE] Baksmali: v037<17171> classes.dex
+39.368 I: [DECOMPILE] Baksmali: v037<384> classes2.dex
+39.595 I: [DECOMPILE] Baksmali: v037<18> classes3.dex
+39.648 I: [DECOMPILE] Baksmali: v037<57> classes4.dex
+39.706 I: [DECOMPILE] Baksmali: v037<39> classes5.dex
+39.774 I: [DECOMPILE] Baksmali: v037<54> classes6.dex
+39.914 I: [DECOMPILE] Baksmali: v037<33> classes7.dex
+39.990 I: [DECOMPILE] Baksmali: v037<6> classes8.dex
+40.012 I: [DECOMPILE] Baksmali: v037<81> classes9.dex
+40.145 I: [DECOMPILE] Baksmali: v037<25> classes10.dex
+40.200 I: [DECOMPILE] Baksmali: v037<24> classes11.dex
+40.240 I: [DECOMPILE] Baksmali: v037<27> classes12.dex
+40.286 I: [DECOMPILE] Baksmali: v037<24> classes13.dex
+41.310 I: [DECOMPILE] Baksmali: v037<8397> classes14.dex
+53.729 I: [DECOMPILE] Baksmali: v037<9576> classes15.dex
+01:04.374 I: [DECOMPILE] Baksmali: v037<2695> classes16.dex
+01:07.900 I: [DECOMPILE] Baksmali: v037<1> classes17.dex
+01:07.903 I: [DECOMPILE] Extracting root files ...
+01:07.999 I: [DECOMPILE] Dumping signatures ...
+01:08.000 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Skill_Forge/engines/apkeditor/raw/apkeditor/decoded

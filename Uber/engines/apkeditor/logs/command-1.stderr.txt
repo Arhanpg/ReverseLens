@@ -1,0 +1,48 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Uber/input/Uber.apk   
+                  -o = /var/tmp/reverselens_batch_scratch/Uber/engines/apkeditor
+                     = /raw/apkeditor/decoded                                   
+ ______________________________________________________________________________ 
+00.030 I: [DECOMPILE] Loading ...
+00.658 I: [DECOMPILE] Decompiling to xml ...
+01.407 I: [DECOMPILE] Initializing android framework ...
+01.408 I: [DECOMPILE] Loading android framework for version: 36
+01.557 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.635 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.760 I: [DECOMPILE] Validating resource names ...
+01.993 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1, removed specs
+01.994 I: [DECOMPILE] Decode: archive-info.json
+02.000 I: [DECOMPILE] Decode: uncompressed-files.json
+02.027 I: [DECOMPILE] Decoding: AndroidManifest.xml
+02.157 I: [DECOMPILE] public.xml: com.ubercab -> package_1
+02.303 I: [DECOMPILE] Res files: resources
+07.767 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+07.767 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+07.770 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+08.345 I: [DECOMPILE] Dex files: 19
+09.222 I: [DECOMPILE] Baksmali: v039<4452> classes.dex
+17.214 I: [DECOMPILE] Baksmali: v039<10881> classes2.dex
+33.537 I: [DECOMPILE] Baksmali: v039<10430> classes3.dex
+47.880 I: [DECOMPILE] Baksmali: v039<9300> classes4.dex
+01:03.152 I: [DECOMPILE] Baksmali: v039<12057> classes5.dex
+01:21.906 I: [DECOMPILE] Baksmali: v039<11980> classes6.dex
+01:39.376 I: [DECOMPILE] Baksmali: v039<9929> classes7.dex
+01:54.903 I: [DECOMPILE] Baksmali: v039<11864> classes8.dex
+02:10.447 I: [DECOMPILE] Baksmali: v039<12522> classes9.dex
+02:26.059 I: [DECOMPILE] Baksmali: v039<11861> classes10.dex
+02:41.665 I: [DECOMPILE] Baksmali: v039<10980> classes11.dex
+02:56.299 I: [DECOMPILE] Baksmali: v039<10046> classes12.dex
+03:07.541 I: [DECOMPILE] Baksmali: v039<10534> classes13.dex
+03:22.656 I: [DECOMPILE] Baksmali: v039<9260> classes14.dex
+03:37.624 I: [DECOMPILE] Baksmali: v039<10498> classes15.dex
+03:51.993 I: [DECOMPILE] Baksmali: v039<11220> classes16.dex
+04:07.601 I: [DECOMPILE] Baksmali: v039<10839> classes17.dex
+04:22.522 I: [DECOMPILE] Baksmali: v039<11327> classes18.dex
+04:37.310 I: [DECOMPILE] Baksmali: v039<5924> classes19.dex
+04:44.648 I: [DECOMPILE] Extracting root files ...
+04:46.282 I: [DECOMPILE] Dumping signatures ...
+04:46.285 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Uber/engines/apkeditor/raw/apkeditor/decoded

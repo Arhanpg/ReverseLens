@@ -1,0 +1,1181 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 12164 (0%)
+INFO  - progress: 1818 of 12164 (14%)
+INFO  - progress: 1856 of 12164 (15%)
+INFO  - progress: 1886 of 12164 (15%)
+INFO  - progress: 1909 of 12164 (15%)
+INFO  - progress: 1993 of 12164 (16%)
+INFO  - progress: 2415 of 12164 (19%)
+INFO  - progress: 2655 of 12164 (21%)
+INFO  - progress: 2733 of 12164 (22%)
+INFO  - progress: 2733 of 12164 (22%)
+INFO  - progress: 2787 of 12164 (22%)
+INFO  - progress: 2830 of 12164 (23%)
+INFO  - progress: 2894 of 12164 (23%)
+INFO  - progress: 2951 of 12164 (24%)
+INFO  - progress: 3035 of 12164 (24%)
+INFO  - progress: 3086 of 12164 (25%)
+INFO  - progress: 3143 of 12164 (25%)
+INFO  - progress: 3178 of 12164 (26%)
+INFO  - progress: 3214 of 12164 (26%)
+INFO  - progress: 3252 of 12164 (26%)
+INFO  - progress: 3297 of 12164 (27%)
+INFO  - progress: 3329 of 12164 (27%)
+INFO  - progress: 3359 of 12164 (27%)
+INFO  - progress: 3391 of 12164 (27%)
+INFO  - progress: 3406 of 12164 (28%)
+INFO  - progress: 3424 of 12164 (28%)
+INFO  - progress: 3561 of 12164 (29%)
+INFO  - progress: 3615 of 12164 (29%)
+INFO  - progress: 3760 of 12164 (30%)
+INFO  - progress: 3888 of 12164 (31%)
+INFO  - progress: 3921 of 12164 (32%)
+INFO  - progress: 4007 of 12164 (32%)
+INFO  - progress: 4088 of 12164 (33%)
+INFO  - progress: 4206 of 12164 (34%)
+INFO  - progress: 4271 of 12164 (35%)
+INFO  - progress: 4363 of 12164 (35%)
+INFO  - progress: 4496 of 12164 (36%)
+INFO  - progress: 4580 of 12164 (37%)
+INFO  - progress: 4719 of 12164 (38%)
+INFO  - progress: 4764 of 12164 (39%)
+INFO  - progress: 4864 of 12164 (39%)
+INFO  - progress: 4951 of 12164 (40%)
+INFO  - progress: 5124 of 12164 (42%)
+INFO  - progress: 5252 of 12164 (43%)
+INFO  - progress: 5293 of 12164 (43%)
+INFO  - progress: 5364 of 12164 (44%)
+INFO  - progress: 5441 of 12164 (44%)
+INFO  - progress: 5493 of 12164 (45%)
+INFO  - progress: 5639 of 12164 (46%)
+INFO  - progress: 6189 of 12164 (50%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6273 of 12164 (51%)
+INFO  - progress: 6308 of 12164 (51%)
+INFO  - progress: 6369 of 12164 (52%)
+INFO  - progress: 6400 of 12164 (52%)
+INFO  - progress: 6413 of 12164 (52%)
+INFO  - progress: 6440 of 12164 (52%)
+INFO  - progress: 6455 of 12164 (53%)
+INFO  - progress: 6482 of 12164 (53%)
+INFO  - progress: 6499 of 12164 (53%)
+INFO  - progress: 6507 of 12164 (53%)
+INFO  - progress: 6507 of 12164 (53%)
+INFO  - progress: 6507 of 12164 (53%)
+INFO  - progress: 6512 of 12164 (53%)
+INFO  - progress: 6592 of 12164 (54%)
+INFO  - progress: 6613 of 12164 (54%)
+INFO  - progress: 6705 of 12164 (55%)
+INFO  - progress: 6810 of 12164 (55%)
+INFO  - progress: 6853 of 12164 (56%)
+INFO  - progress: 6915 of 12164 (56%)
+INFO  - progress: 6993 of 12164 (57%)
+INFO  - progress: 7044 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7045 of 12164 (57%)
+INFO  - progress: 7081 of 12164 (58%)
+INFO  - progress: 7107 of 12164 (58%)
+INFO  - progress: 7139 of 12164 (58%)
+INFO  - progress: 7175 of 12164 (58%)
+INFO  - progress: 7189 of 12164 (59%)
+INFO  - progress: 7194 of 12164 (59%)
+INFO  - progress: 7220 of 12164 (59%)
+INFO  - progress: 7255 of 12164 (59%)
+INFO  - progress: 7261 of 12164 (59%)
+INFO  - progress: 7290 of 12164 (59%)
+INFO  - progress: 7312 of 12164 (60%)
+INFO  - progress: 7350 of 12164 (60%)
+INFO  - progress: 7390 of 12164 (60%)
+INFO  - progress: 7393 of 12164 (60%)
+INFO  - progress: 7405 of 12164 (60%)
+INFO  - progress: 7426 of 12164 (61%)
+INFO  - progress: 7444 of 12164 (61%)
+INFO  - progress: 7469 of 12164 (61%)
+INFO  - progress: 7503 of 12164 (61%)
+INFO  - progress: 7530 of 12164 (61%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7544 of 12164 (62%)
+INFO  - progress: 7556 of 12164 (62%)
+INFO  - progress: 7649 of 12164 (62%)
+INFO  - progress: 7673 of 12164 (63%)
+INFO  - progress: 7724 of 12164 (63%)
+INFO  - progress: 7749 of 12164 (63%)
+INFO  - progress: 7780 of 12164 (63%)
+INFO  - progress: 7830 of 12164 (64%)
+INFO  - progress: 7935 of 12164 (65%)
+INFO  - progress: 7978 of 12164 (65%)
+INFO  - progress: 7996 of 12164 (65%)
+INFO  - progress: 8002 of 12164 (65%)
+INFO  - progress: 8002 of 12164 (65%)
+INFO  - progress: 8002 of 12164 (65%)
+INFO  - progress: 8002 of 12164 (65%)
+INFO  - progress: 8002 of 12164 (65%)
+INFO  - progress: 8098 of 12164 (66%)
+INFO  - progress: 8174 of 12164 (67%)
+INFO  - progress: 8282 of 12164 (68%)
+INFO  - progress: 8342 of 12164 (68%)
+INFO  - progress: 8443 of 12164 (69%)
+INFO  - progress: 8444 of 12164 (69%)
+INFO  - progress: 8502 of 12164 (69%)
+INFO  - progress: 8609 of 12164 (70%)
+INFO  - progress: 8701 of 12164 (71%)
+INFO  - progress: 8743 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8751 of 12164 (71%)
+INFO  - progress: 8863 of 12164 (72%)
+INFO  - progress: 8913 of 12164 (73%)
+INFO  - progress: 9039 of 12164 (74%)
+INFO  - progress: 9203 of 12164 (75%)
+INFO  - progress: 9314 of 12164 (76%)
+INFO  - progress: 9382 of 12164 (77%)
+INFO  - progress: 9393 of 12164 (77%)
+INFO  - progress: 9455 of 12164 (77%)
+INFO  - progress: 9519 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+INFO  - progress: 9532 of 12164 (78%)
+[94m
+** Scanning against 'org.telegram.messenger'
+[0m[92m
+[Firebase]
+[0m- tmessages2.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyA-t0jLPjUt2FxrA8VPK2EiYHcYcboIR6k
+- AIzaSyDqt8P-7F7CPCseMkOiVRgb1LY8RN1bvH8
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 760348033671-2hh8ebmuflsnjoc0kldkfells9rhtfni.apps.googleusercontent.com
+- 760348033671-81kmi3pi84p11ub8hp9a1funsv0rn2p9.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 1.1.1.0
+- 10.0.2.1
+- 105.0.0.0
+- 127.0.0.1
+- 5.5.2.2
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-alpha03
+- 1.6.0-alpha04
+- androidGradlePluginVersion=9.5.2
+- billing_client=8.0.0
+- common_client=18.11.0
+- googleid_client=1.1.0
+- image_client=1.0.0-beta1
+- integrity_client=1.4.0
+- recaptcha_client=18.7.1
+- version=1.0.0-beta1
+- version=1.1.0
+- version=1.4.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.0.0-beta1
+- version=16.0.8
+- version=16.1.0
+- version=16.1.1
+- version=16.3.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.0.6
+- version=17.1.0
+- version=17.3.0
+- version=17.4.0
+- version=18.0.0
+- version=18.0.1
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.11.0
+- version=18.4.0
+- version=18.7.1
+- version=18.9.0
+- version=19.0.0
+- version=19.1.0
+- version=19.1.3
+- version=2.0.4
+- version=20.0.0
+- version=20.1.3
+- version=21.0.0
+- version=21.0.1
+- version=21.1.1
+- version=21.4.0
+- version=8.0.0
+[92m
+[LinkFinder]
+[0m- ../..
+- ../../.
+- ../../..
+- ./..
+- ./../..
+- ././.
+- /./
+- //ALLOW_IPV6
+- /1/
+- /4\n
+- /?#
+- /ACTUAL
+- /Android
+- /Android/data/com.bluestacks.home
+- /BigNoxGameHD
+- /Camera/
+- /_bl2
+- /addemoji/
+- /addstickers/
+- /addtheme/
+- /android_asset/
+- /api/v2/runGetMethod
+- /api/v3/walletInformation
+- /audio
+- /blog/
+- /bot
+- /button
+- /c/
+- /cache/
+- /cmdline
+- /code
+- /data/data/
+- /data/data/org.telegram.messenger/files
+- /data/misc/profiles/cur/0
+- /data/misc/zoneinfo/current/tzdata
+- /dev/block/vold
+- /dev/socket/genyd
+- /dev/socket/qemud
+- /dev/urandom
+- /drawable/contact_blue
+- /file
+- /footer
+- /h1
+- /h2
+- /h3
+- /h4
+- /h5
+- /h6
+- /image
+- /img
+- /invoice/
+- /json
+- /language_
+- /latex
+- /libtmessages.49.so
+- /list
+- /logs
+- /logs/
+- /map
+- /mappings_
+- /math
+- /mnt
+- /mp4
+- /mtproto_
+- /nft/
+- /null
+- /org/commonmark/internal/util/entities.properties
+- /player_
+- /png
+- /premium_multigift
+- /proc/
+- /proc/bus/input/devices
+- /proc/mounts
+- /proc/self/cmdline
+- /proc/self/fd/
+- /proc/tty/drivers
+- /proxy
+- /pullquote
+- /quote
+- /raw/
+- /s/
+- /sdcard
+- /signature/
+- /socks
+- /start
+- /storage/
+- /storage/emulated/
+- /storage/emulated/\\d+
+- /symbols_
+- /sys/devices/system/cpu/cpu
+- /system/bin/
+- /system/bin/netcfg
+- /system/fonts
+- /table
+- /tg-wear-auth/
+- /tg-wear-auth/answer
+- /tg-wear-auth/offer
+- /tmessages.49
+- /todo
+- /toggle
+- /tonconnect-manifest.json
+- /topics/
+- /vid
+- /video
+- /wallet-engine
+- /webproxy
+- /xml
+- AES/CBC/PKCS7Padding
+- AES/GCM/NoPadding
+- America/Nassau
+- Australia/Darwin
+- DefaultTeXFont.xml
+- Filled-/-Page-/-page_bold
+- Filled-/-Page-/-page_code
+- Filled-/-Page-/-page_equation
+- Filled-/-Page-/-page_numbered
+- Filled-/-Page-/-page_superscript
+- Filled-/-Page-/-page_table
+- Filled-/-filled_crown_on
+- Filled-/-filled_messages_paid
+- GlueSettings.xml
+- NA/NA/NA
+- Pop/Funk
+- PredefinedTeXFormulas.xml
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/PKCS1Padding
+- RSA/NONE/OAEPWithSHA1AndMGF1Padding
+- TeXFormulaSettings.xml
+- TeXSymbols.xml
+- WidgetSandbox/WidgetJS/
+- WidgetSandbox/manifest.txt
+- _mtproto.txt
+- _net.txt
+- assets/WidgetSandbox/
+- athumb://itunes.apple.com/search?term=
+- content://(\\d+@)?com\\.whatsapp\\.provider\\.media/export_chat/
+- content://androidx.car.app.connection
+- content://com.android.badge/badge
+- content://com.google.android.gms.phenotype/com.google.android.gms.clearcut.public
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.huawei.android.launcher.settings/badge/
+- content://com.sec.badge/apps?notify=true
+- content://com.sonymobile.home.resourceprovider/badge
+- content://com.teslacoilsw.notifier/unread_count
+- context/address
+- countries.txt
+- currencies.json
+- delta_poc_s0/1_minus1
+- dexopt/baseline.prof
+- emoji/compound/0_
+- http://maps.google.com/maps?saddr=%f,%f&daddr=%f,%f
+- http://maps.google.com/maps?saddr=&daddr=%f,%f
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense
+- http://t.me/
+- http://www.aparat.com/video/video/embed/vt/frame/showvideo/yes/videohash/
+- http://www.google.com
+- http://www.w3.org/1998/Math/MathML
+- http://www.w3.org/1999/02/22-rdf-syntax-ns#\
+- http://www.w3.org/1999/xhtml
+- http://www.w3.org/2000/svg
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://aomedia.org/emsg/ID3
+- https://api.stripe.com/v1/tokens
+- https://api.twitch.tv/api/channels/
+- https://api.twitch.tv/kraken/streams/
+- https://attheme.org?slug=
+- https://coub.com/api/v2/coubs/
+- https://default.url
+- https://developer.apple.com/streaming/emsg-id3
+- https://developers.google.com/actions?invocation=
+- https://dns.google.com/resolve?name=
+- https://firebaseinstallations.googleapis.com/v1/
+- https://instagram.com/
+- https://maps.googleapis.com/maps/api/staticmap?center=%.6f,%.6f&zoom=%d&size=%dx%d&maptype=roadmap&scale=%d&markers=color:red%%7Csize:mid%%7C%.6f,%.6f&sensor=false
+- https://maps.googleapis.com/maps/api/staticmap?center=%.6f,%.6f&zoom=%d&size=%dx%d&maptype=roadmap&scale=%d&markers=color:red%%7Csize:mid%%7C%.6f,%.6f&sensor=false&key=%s
+- https://messenger.telegram.org/
+- https://mozilla.cloudflare-dns.com/dns-query?name=
+- https://nft.fragment.com/gift/
+- https://nft.fragment.com/number/
+- https://nft.fragment.com/username/
+- https://play.google.com/store
+- https://play.google.com/store/account/subscriptions?sku=telegram_premium&package=org.telegram.messenger
+- https://play.google.com/store/apps/details?id=com.google.android.webview
+- https://play.google.com/store/apps/details?id=org.telegram.messenger
+- https://player.vimeo.com/video/
+- https://promote.telegram.org/guidelines
+- https://static-maps.yandex.ru/1.x/?ll=%.6f,%.6f&z=%d&size=%d,%d&l=map&scale=%d&lang=%s
+- https://static-maps.yandex.ru/1.x/?ll=%.6f,%.6f&z=%d&size=%d,%d&l=map&scale=%d&pt=%.6f,%.6f,vkbkm&lang=%s
+- https://t.me/
+- https://t.me/$
+- https://t.me/+PublicChat
+- https://t.me/BotFather
+- https://t.me/BotFather?start=
+- https://t.me/BotFather?start=deletebot
+- https://t.me/boost/
+- https://t.me/boost/?c=
+- https://t.me/call/
+- https://t.me/socks?
+- https://t\\.me/(\\w+)(?:/(\\d+))?
+- https://telegram.org/blog/telegram-stars
+- https://telegram.org/deactivate?phone=
+- https://telegram.org/dl
+- https://telegram.org/embed
+- https://toncenter.com/api/v3/transactions?hash=
+- https://tonviewer.com/
+- https://translate.googleapis.com/translate_a/single?client=gtx&sl=
+- https://twitter.com/
+- https://twitter.com/hashtag/
+- https://usher.ttvnw.net/api/channel/hls/
+- https://www.google.com/resolve?name=
+- https://www.google.com/search?q=
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.instagram.com/explore/tags/
+- https://www.recaptcha.net/recaptcha/api3
+- https://www.youtube.com/iframe_api
+- https://www.youtube.com/watch?v=
+- https://youtube.googleapis.com/v/
+- manifest.txt
+- models/coin_border.png
+- models/deal_border.png
+- models/diamond_ios/
+- org/scilab/forge/jlatexmath/
+- rasterized/wallpaper
+- renderer-bundle.js
+- sandbox-bundle.js
+- secure_config.json
+- shaders/diamond/
+- shaders/fragment4.glsl
+- shaders/vertex2.glsl
+- sound/ogg
+- targets.xml
+- tg://telegram.org
+- tg://telegram.org/
+- unsupport_video/av01
+- used_by_curr_pic_s0/1_flag
+- validator-bundle.js
+- voip_persistent_state.json
+- wallet_card_2d/face_
+- wallet_card_2d/icon_
+- wallpaper/image
+- /index.html
+- DefaultTeXFont.xml
+- PredefinedTeXFormulas.xml
+- TeXFormulaSettings.xml
+- TeXSymbols.xml
+[92m
+[TryHackMe_CTF_Flag]
+[0m- t||{}){with(this){${n}
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Telegram/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

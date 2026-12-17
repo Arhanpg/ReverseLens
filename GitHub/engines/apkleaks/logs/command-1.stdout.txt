@@ -1,0 +1,732 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 32943 (0%)
+INFO  - progress: 2276 of 32943 (6%)
+INFO  - progress: 3088 of 32943 (9%)
+INFO  - progress: 3088 of 32943 (9%)
+INFO  - progress: 3172 of 32943 (9%)
+INFO  - progress: 3324 of 32943 (10%)
+INFO  - progress: 4167 of 32943 (12%)
+INFO  - progress: 4306 of 32943 (13%)
+INFO  - progress: 4565 of 32943 (13%)
+INFO  - progress: 4679 of 32943 (14%)
+INFO  - progress: 4967 of 32943 (15%)
+INFO  - progress: 5482 of 32943 (16%)
+INFO  - progress: 5600 of 32943 (16%)
+INFO  - progress: 5791 of 32943 (17%)
+INFO  - progress: 6071 of 32943 (18%)
+INFO  - progress: 6290 of 32943 (19%)
+INFO  - progress: 6542 of 32943 (19%)
+INFO  - progress: 6773 of 32943 (20%)
+INFO  - progress: 7273 of 32943 (22%)
+INFO  - progress: 7814 of 32943 (23%)
+INFO  - progress: 7987 of 32943 (24%)
+INFO  - progress: 8290 of 32943 (25%)
+INFO  - progress: 8518 of 32943 (25%)
+INFO  - progress: 8637 of 32943 (26%)
+INFO  - progress: 8974 of 32943 (27%)
+INFO  - progress: 9306 of 32943 (28%)
+INFO  - progress: 9550 of 32943 (28%)
+INFO  - progress: 9965 of 32943 (30%)
+INFO  - progress: 10240 of 32943 (31%)
+INFO  - progress: 10581 of 32943 (32%)
+INFO  - progress: 10819 of 32943 (32%)
+INFO  - progress: 11324 of 32943 (34%)
+INFO  - progress: 11582 of 32943 (35%)
+INFO  - progress: 12042 of 32943 (36%)
+INFO  - progress: 12493 of 32943 (37%)
+INFO  - progress: 12596 of 32943 (38%)
+INFO  - progress: 12774 of 32943 (38%)
+INFO  - progress: 13525 of 32943 (41%)
+INFO  - progress: 13909 of 32943 (42%)
+INFO  - progress: 14266 of 32943 (43%)
+INFO  - progress: 14660 of 32943 (44%)
+INFO  - progress: 14996 of 32943 (45%)
+INFO  - progress: 15145 of 32943 (45%)
+INFO  - progress: 15437 of 32943 (46%)
+INFO  - progress: 15634 of 32943 (47%)
+INFO  - progress: 15778 of 32943 (47%)
+INFO  - progress: 16038 of 32943 (48%)
+INFO  - progress: 16232 of 32943 (49%)
+INFO  - progress: 16320 of 32943 (49%)
+INFO  - progress: 16481 of 32943 (50%)
+INFO  - progress: 16696 of 32943 (50%)
+INFO  - progress: 16918 of 32943 (51%)
+INFO  - progress: 17121 of 32943 (51%)
+INFO  - progress: 17160 of 32943 (52%)
+INFO  - progress: 18589 of 32943 (56%)
+INFO  - progress: 19805 of 32943 (60%)
+INFO  - progress: 20518 of 32943 (62%)
+INFO  - progress: 21015 of 32943 (63%)
+INFO  - progress: 21701 of 32943 (65%)
+INFO  - progress: 22014 of 32943 (66%)
+INFO  - progress: 22391 of 32943 (67%)
+INFO  - progress: 22866 of 32943 (69%)
+INFO  - progress: 23251 of 32943 (70%)
+INFO  - progress: 23640 of 32943 (71%)
+INFO  - progress: 24165 of 32943 (73%)
+INFO  - progress: 24309 of 32943 (73%)
+INFO  - progress: 24618 of 32943 (74%)
+INFO  - progress: 24710 of 32943 (75%)
+INFO  - progress: 25107 of 32943 (76%)
+INFO  - progress: 25466 of 32943 (77%)
+INFO  - progress: 25692 of 32943 (77%)
+INFO  - progress: 27094 of 32943 (82%)
+INFO  - progress: 28179 of 32943 (85%)
+INFO  - progress: 28726 of 32943 (87%)
+INFO  - progress: 29476 of 32943 (89%)
+INFO  - progress: 29926 of 32943 (90%)
+INFO  - progress: 30886 of 32943 (93%)
+INFO  - progress: 31401 of 32943 (95%)
+INFO  - progress: 31916 of 32943 (96%)
+INFO  - progress: 32230 of 32943 (97%)
+INFO  - progress: 32441 of 32943 (98%)
+INFO  - progress: 32815 of 32943 (99%)
+INFO  - progress: 32941 of 32943 (99%)
+INFO  - progress: 32942 of 32943 (99%)
+INFO  - progress: 32942 of 32943 (99%)
+                                                             
+ERROR - finished with errors, count: 611
+[94m
+** Scanning against 'com.github.android'
+[0m[92m
+[Authorization_Basic]
+[0m- basic sorting
+- basic web
+- basic website.
+[92m
+[Authorization_Bearer]
+[0m- bearer identity
+[92m
+[Facebook_Secret_Key]
+[0m- fb37353f46f2", 2, "680f2ee8d14d4f274ac24bdd749d6cd7
+[92m
+[Firebase]
+[0m- github-mobile-cc45e.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyDCtGsFDYicuqE-6xaeiOImwjaP5cvgut8
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 890224420307-q6cpvf4l2gtu7uq46058a55ti4i2mu5q.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 138.112.25.2
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.3.3
+- billing_client=8.3.0
+- c.cdn77.org
+- eastus2.azurestaticapps.net
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=0.0.4
+- version=16.0.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=18.0.0
+- version=18.4.0
+- version=18.5.0
+- version=18.9.0
+- version=19.0.0
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=23.2.0
+- version=8.3.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ./run.bat run me
+- /.*
+- /..
+- /...
+- /.well-known/oauth-authorization-server
+- /SKILL.md
+- /Users/me/dev/mobile-android
+- /Users/me/octo-app
+- /a[^uc].*
+- /ac
+- /ac[^c].*
+- /acc
+- /acc[^o].*
+- /acco
+- /accou
+- /accou[^n].*
+- /accoun
+- /accoun[^t].*
+- /account[^_].*
+- /account_
+- /account_[^v].*
+- /account_v
+- /account_v[^e].*
+- /account_ve
+- /account_ve[^r].*
+- /account_ver
+- /account_ver[^i].*
+- /account_veri
+- /account_veri[^f].*
+- /account_verif
+- /account_verif[^i].*
+- /account_verifi
+- /account_verifi[^c].*
+- /account_verific
+- /account_verific[^a].*
+- /account_verifica
+- /account_verifica[^t].*
+- /account_verificat
+- /account_verificat[^i].*
+- /account_verificati
+- /account_verificati[^o].*
+- /account_verificatio
+- /account_verificatio[^n].*
+- /account_verification[^s].*
+- /account_verifications
+- /account_verifications/.*
+- /account_verifications[a-zA-Z0-9\\-\\_].*
+- /agents/swe/models
+- /android_asset/
+- /android_res/
+- /android_res/font/inter_regular.otf
+- /api/v3/gitignore/templates
+- /api/v3/licenses
+- /api/v3/markdown
+- /api/v3/user/repos
+- /applications/
+- /au
+- /au[^t].*
+- /aut
+- /aut[^h].*
+- /auth
+- /auth/.*
+- /auth[a-zA-Z0-9\\-\\_].*
+- /authorize
+- /chat
+- /client/hubs/
+- /cmc_internal/api/agents/environments
+- /cmc_internal/api/agents/environments/tokens
+- /cmc_internal/api/agents/environments/tokens/scoped
+- /cmc_internal/api/agents/environments/{environment_id}
+- /cmc_internal/api/agents/environments/{environment_id}/connect
+- /cmc_internal/api/agents/environments/{environment_id}/reconnect
+- /cmc_internal/api/agents/feed/connect
+- /cmc_internal/api/agents/grouped-tasks
+- /cmc_internal/api/agents/pins
+- /cmc_internal/api/agents/repos/{owner_name}/{repo_name}/tasks/{task_id}/pulls
+- /cmc_internal/api/agents/sessions
+- /cmc_internal/api/agents/sessions/{session_id}
+- /cmc_internal/api/agents/tasks
+- /cmc_internal/api/agents/tasks/{task_id}
+- /cmc_internal/api/agents/tasks/{task_id}/archive
+- /cmc_internal/api/agents/tasks/{task_id}/events
+- /cmc_internal/api/agents/tasks/{task_id}/pin
+- /cmc_internal/api/agents/tasks/{task_id}/steer
+- /cmc_internal/api/agents/tasks/{task_id}/unarchive
+- /cmdline
+- /copilot
+- /copilot/.*
+- /copilot/agent-sessions
+- /copilot/c/
+- /copilot/tasks/.*
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /dev/null
+- /enterprises/github/sso
+- /github/chat/models
+- /gitignore/templates
+- /home/runner/mobile-android
+- /index.html
+- /installations
+- /installations/
+- /j[^o].*
+- /jo
+- /jo[^i].*
+- /joi
+- /joi[^n].*
+- /join
+- /join/.*
+- /join[a-zA-Z0-9\\-\\_].*
+- /jsoup.spans
+- /jsoup.userdata
+- /l[^o].*
+- /licenses
+- /lo
+- /lo[^g].*
+- /log
+- /log[^io].*
+- /logi
+- /logi[^n].*
+- /login
+- /login/.*
+- /login[a-zA-Z0-9\\-\\_].*
+- /logo
+- /logo[^u].*
+- /logou
+- /logou[^t].*
+- /logout
+- /logout/*
+- /logout[a-zA-Z0-9\\-\\_].*
+- /m[^c].*
+- /markdown
+- /mc
+- /mc[^p].*
+- /mcp
+- /mcp/.*
+- /mcp[a-zA-Z0-9\\-\\_].*
+- /meta
+- /mobile/upload/policy
+- /models/{id}/policy
+- /oauth
+- /p[^a].*
+- /pa
+- /pa[^s].*
+- /pas
+- /pas[^s].*
+- /pass
+- /pass[^w].*
+- /passw
+- /passw[^o].*
+- /passwo
+- /passwo[^r].*
+- /passwor
+- /passwor[^d].*
+- /password
+- /password[^_].*
+- /password_
+- /password_[^r].*
+- /password_r
+- /password_r[^e].*
+- /password_re
+- /password_re[^s].*
+- /password_res
+- /password_res[^e].*
+- /password_rese
+- /password_reset
+- /password_reset/.*
+- /password_reset[a-zA-Z0-9\\-\\_].*
+- /proc/
+- /proc/self/fd
+- /pull/
+- /raw/
+- /regex/
+- /repos
+- /s[^aeiupw].*
+- /sa
+- /sa[^m].*
+- /sam
+- /sam[^l].*
+- /saml
+- /saml/.*
+- /saml[a-zA-Z0-9\\-\\_].*
+- /se
+- /se[^s].*
+- /ses[^s].*
+- /sess
+- /sess[^i].*
+- /sessi
+- /sessi[^o].*
+- /sessio
+- /sessio[^n].*
+- /session
+- /session/.*
+- /session[^s/].*
+- /sessions
+- /sessions/.*
+- /sessions[a-zA-Z0-9\\-\\_].*
+- /si
+- /si[^g].*
+- /sig
+- /sig[^n].*
+- /sign
+- /sign[^u].*
+- /signu
+- /signu[^p].*
+- /signup
+- /signup/.*
+- /signup[a-zA-Z0-9\\-\\_].*
+- /sp
+- /sp[^a].*
+- /spa
+- /spa[^r].*
+- /spar
+- /spar[^k].*
+- /spark
+- /spark/.*
+- /spark[a-zA-Z0-9\\-\\_].*
+- /su
+- /su[^s].*
+- /sus
+- /sus[^p].*
+- /susp
+- /susp[^e].*
+- /suspe
+- /suspe[^n].*
+- /suspen
+- /suspen[^d].*
+- /suspend
+- /suspend[^e].*
+- /suspende
+- /suspende[^d].*
+- /suspended
+- /suspended/.*
+- /suspended[a-zA-Z0-9\\-\\_].*
+- /sw
+- /sw[^i].*
+- /swi
+- /swi[^t].*
+- /swit
+- /swit[^c].*
+- /switc
+- /switc[^h].*
+- /switch
+- /switch[^_].*
+- /switch_
+- /switch_[^a].*
+- /switch_a
+- /switch_a[^c].*
+- /switch_ac
+- /switch_ac[^c].*
+- /switch_acc
+- /switch_acc[^o].*
+- /switch_acco
+- /switch_acco[^u].*
+- /switch_accou
+- /switch_accou[^n].*
+- /switch_accoun
+- /switch_accoun[^t].*
+- /switch_account
+- /switch_account/.*
+- /switch_account[a-zA-Z0-9\\-\\_].*
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /topics/
+- /twirp/clientappsfe.identity.v1.ViewerAPI/GetFeatureFlags
+- /twirp/clientappsfe.mobile.v1.ViewerAPI/FlagAgeSignal
+- /twirp/clientappsfe.mobile.v1.ViewerAPI/FlagForReview
+- /twirp/clientappsfe.observability.v1.TelemetryAPI/SubmitMetrics
+- /usage
+- /user
+- /user/repos
+- /views/
+- /working
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Bower.json
+- CHANGELOG.txt
+- CHANGES.txt
+- CMAKELISTS.txt
+- CMakeLists.txt
+- COMPILING.txt
+- CONTRIBUTING.txt
+- COPYING.txt
+- Gruntfile.js
+- LICENCE.txt
+- LICENSE.txt
+- META-INF/MANIFEST.MF
+- README.txt
+- RatingPromptManager.xml
+- TODO.txt
+- VERSION.txt
+- actions/starter-workflows/blob/main/code-scanning/new/README.md
+- annotations/entryRemoved
+- annotations/entrySet
+- annotations/removed
+- annotations/set
+- annotations/updated
+- api/v1/assignments
+- app/di/AppModule.kt
+- app/src/main/java/com/github/android/fileschanged/ui/DiffColors.kt
+- app/src/main/java/com/github/android/fileschanged/ui/FileDiffBlock.kt
+- auth/required
+- automation/createRequested
+- automation/removed
+- automation/set
+- automation/updateRequested
+- automationRun/cancelRequested
+- automationRun/lifecycleChanged
+- automationRun/primarySessionChanged
+- automationRun/sessionRemoved
+- automationRun/sessionSet
+- bower.json
+- canvas/stateChanged
+- changeset/cleared
+- changeset/contentChanged
+- changeset/fileRemoved
+- changeset/fileSet
+- changeset/filesReviewChanged
+- changeset/operationStatusChanged
+- changeset/operationsChanged
+- changeset/statusChanged
+- chat/activityChanged
+- chat/backgroundWorkRemoved
+- chat/backgroundWorkSet
+- chat/canvasesChanged
+- chat/changesetsChanged
+- chat/delta
+- chat/draftChanged
+- chat/error
+- chat/inputAnswerChanged
+- chat/inputCompleted
+- chat/inputRequested
+- chat/isArchivedChanged
+- chat/isReadChanged
+- chat/movableChanged
+- chat/pendingMessageRemoved
+- chat/pendingMessageSet
+- chat/queuedMessagesReordered
+- chat/reasoning
+- chat/responsePart
+- chat/toolCallAuthRequired
+- chat/toolCallAuthResolved
+- chat/toolCallComplete
+- chat/toolCallConfirmed
+- chat/toolCallContentChanged
+- chat/toolCallDelta
+- chat/toolCallReady
+- chat/toolCallResultConfirmed
+- chat/toolCallStart
+- chat/truncated
+- chat/turnCancelled
+- chat/turnComplete
+- chat/turnResume
+- chat/turnStarted
+- chat/turnsLoaded
+- chat/usage
+- chat/workingDirectoryRemoved
+- chat/workingDirectorySet
+- cmakelists.txt
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- config/app/
+- content://com.google.android.gms.phenotype/
+- copilot_internal/feedback
+- copilot_internal/managed_settings
+- dexopt/baseline.prof
+- extensions/addProject
+- extensions/cloneProject
+- extensions/getPlan
+- extensions/removeProject
+- feature/login-flow
+- firebase.json
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- github/chat/threads
+- github://com.github.android/oauth
+- github://github.com/?anchor=
+- gruntfile.js
+- gulpfile.js
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.w3.org/1998/Math/MathML
+- http://www.w3.org/1999/xhtml
+- http://www.w3.org/2000/svg
+- https://api.github.com
+- https://api.github.com/graphql
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://appassets.androidplatform.net/android_asset/webview/
+- https://avatars2.githubusercontent.com/u/10137?s=400&u=b1951d34a583cf12ec0d3b0781ba19be97726318&v=4
+- https://cafe.github.com
+- https://central.github.com/api/usage/mobile
+- https://docs.github.com/github/getting-started-with-github/github-for-mobile#managing-accounts
+- https://exp.individual.githubcopilot.com
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://gh.io/copilot-coding-agent-docs
+- https://github.com/BigBadaboom/androidsvg
+- https://github.com/YarikSOffice/lingver
+- https://github.com/apollographql/apollo-android
+- https://github.com/coil-kt/coil
+- https://github.com/contact/report-content
+- https://github.com/github.png
+- https://github.com/github/mobile-android/issues/16977
+- https://github.com/github/mobile-android/issues/18630
+- https://github.com/github/mobile-android/issues/18684
+- https://github.com/github/mobile-android/issues/18734
+- https://github.com/github/mobile-android/issues/19001
+- https://github.com/github/mobile-android/issues/19278
+- https://github.com/github/mobile-android/issues/19927
+- https://github.com/github/mobile-android/issues/20198
+- https://github.com/github/mobile-android/issues/21059
+- https://github.com/github/mobile-android/issues/21442
+- https://github.com/github/mobile-android/issues/21463
+- https://github.com/github/mobile-android/issues/21645
+- https://github.com/github/mobile-android/issues/21963
+- https://github.com/github/mobile-android/pull/1
+- https://github.com/github/mobile/issues/7001
+- https://github.com/github/mobile/issues/7194
+- https://github.com/github/mobile/issues/7470
+- https://github.com/hubgit
+- https://github.com/jesseweed/seti-ui
+- https://github.com/jhy/jsoup
+- https://github.com/koral--/android-gif-drawable
+- https://github.com/login/oauth/access_token
+- https://github.com/login/oauth/authorize
+- https://github.com/openid/AppAuth-Android
+- https://github.com/stevepopovich
+- https://github.com/stevepopovich.png
+- https://github.com/twbs/bootstrap/releases/tag/v50.3.1
+- https://github.com/twbs/strap_boot
+- https://github.com/voghDev/PdfViewPager
+- https://github.com\
+- https://github.githubassets.com/images/icons/emoji/accessibility.png?v8
+- https://github.githubassets.com/images/icons/emoji/unicode/1f44d.png?v8
+- https://github.zendesk.com/api/v2/uploads.json?filename=
+- https://google.com/search?
+- https://jhy.io/
+- https://jsoup.org/
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://source.android.com/
+- https://square.github.io/okhttp/
+- https://support.github.com/api/contact/mobile
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.x.com/
+- login/oauth/access_token
+- login/oauth/authorize
+- markdown.js
+- overrides.txt
+- plugin.json
+- pom.xml
+- privacy-sandbox/register-app-conversion
+- recent-searches.txt
+- refs/heads/
+- resourceWatch/changed
+- root/activeSessionsChanged
+- root/agentsChanged
+- root/configChanged
+- root/terminalsChanged
+- session/activeClientRemoved
+- session/activeClientSet
+- session/activityChanged
+- session/changesetsChanged
+- session/chatAdded
+- session/chatRemoved
+- session/chatUpdated
+- session/chatsReordered
+- session/configChanged
+- session/creationFailed
+- session/customizationRemoved
+- session/customizationToggled
+- session/customizationUpdated
+- session/customizationsChanged
+- session/defaultChatChanged
+- session/inputNeededRemoved
+- session/inputNeededSet
+- session/isArchivedChanged
+- session/isReadChanged
+- session/mcpServerBackgroundRequested
+- session/mcpServerStartRequested
+- session/mcpServerStateChanged
+- session/mcpServerStopRequested
+- session/metaChanged
+- session/ready
+- session/serverToolsChanged
+- session/titleChanged
+- session/workingDirectoryRemoved
+- session/workingDirectoryReplaced
+- session/workingDirectorySet
+- siblingTestFile.txt
+- src/auth/LoginService.kt
+- src/main/java/com/github/android/Config.kt
+- src/main/java/com/github/android/login/LoginService.kt
+- swagger.json
+- terminal/claimed
+- terminal/cleared
+- terminal/commandDetectionAvailable
+- terminal/commandExecuted
+- terminal/commandFinished
+- terminal/cwdChanged
+- terminal/data
+- terminal/exited
+- terminal/input
+- terminal/resized
+- terminal/titleChanged
+- tsconfig.json
+- url/url
+- webview/template.html
+- webview/template_dark.html
+- x-copilot/session
+- /=]+
+- /blob/
+- /hG
+- https://raw.githubusercontent.com
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/GitHub/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

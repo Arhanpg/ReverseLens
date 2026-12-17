@@ -1,0 +1,3 @@
+
+[+] Disassembly output wrote to "/var/tmp/reverselens_batch_scratch/Landeed/engines/hermes-dec/raw/hermes/bundle.hasm"
+

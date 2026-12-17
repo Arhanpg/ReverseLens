@@ -1,0 +1,828 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 18086 (0%)
+INFO  - progress: 1206 of 18086 (6%)
+INFO  - progress: 1675 of 18086 (9%)
+INFO  - progress: 1691 of 18086 (9%)
+INFO  - progress: 1747 of 18086 (9%)
+INFO  - progress: 1842 of 18086 (10%)
+INFO  - progress: 1972 of 18086 (10%)
+INFO  - progress: 2851 of 18086 (15%)
+INFO  - progress: 3379 of 18086 (18%)
+INFO  - progress: 3887 of 18086 (21%)
+INFO  - progress: 4385 of 18086 (24%)
+INFO  - progress: 4733 of 18086 (26%)
+INFO  - progress: 5260 of 18086 (29%)
+INFO  - progress: 5472 of 18086 (30%)
+INFO  - progress: 5716 of 18086 (31%)
+INFO  - progress: 5954 of 18086 (32%)
+INFO  - progress: 6182 of 18086 (34%)
+INFO  - progress: 6415 of 18086 (35%)
+INFO  - progress: 6833 of 18086 (37%)
+INFO  - progress: 7033 of 18086 (38%)
+INFO  - progress: 7460 of 18086 (41%)
+INFO  - progress: 7770 of 18086 (42%)
+INFO  - progress: 8045 of 18086 (44%)
+INFO  - progress: 8273 of 18086 (45%)
+INFO  - progress: 8480 of 18086 (46%)
+INFO  - progress: 8738 of 18086 (48%)
+INFO  - progress: 8958 of 18086 (49%)
+INFO  - progress: 9057 of 18086 (50%)
+INFO  - progress: 9218 of 18086 (50%)
+INFO  - progress: 9419 of 18086 (52%)
+INFO  - progress: 9587 of 18086 (53%)
+INFO  - progress: 9777 of 18086 (54%)
+INFO  - progress: 9981 of 18086 (55%)
+INFO  - progress: 10841 of 18086 (59%)
+INFO  - progress: 11128 of 18086 (61%)
+INFO  - progress: 11220 of 18086 (62%)
+INFO  - progress: 11444 of 18086 (63%)
+INFO  - progress: 11787 of 18086 (65%)
+INFO  - progress: 12055 of 18086 (66%)
+INFO  - progress: 12312 of 18086 (68%)
+INFO  - progress: 12658 of 18086 (69%)
+INFO  - progress: 12760 of 18086 (70%)
+INFO  - progress: 13057 of 18086 (72%)
+INFO  - progress: 13400 of 18086 (74%)
+INFO  - progress: 13764 of 18086 (76%)
+INFO  - progress: 14070 of 18086 (77%)
+INFO  - progress: 14320 of 18086 (79%)
+INFO  - progress: 14667 of 18086 (81%)
+INFO  - progress: 14800 of 18086 (81%)
+INFO  - progress: 15130 of 18086 (83%)
+INFO  - progress: 15347 of 18086 (84%)
+INFO  - progress: 15619 of 18086 (86%)
+INFO  - progress: 15789 of 18086 (87%)
+INFO  - progress: 15940 of 18086 (88%)
+INFO  - progress: 16059 of 18086 (88%)
+INFO  - progress: 16180 of 18086 (89%)
+INFO  - progress: 16267 of 18086 (89%)
+INFO  - progress: 16386 of 18086 (90%)
+INFO  - progress: 16439 of 18086 (90%)
+INFO  - progress: 16547 of 18086 (91%)
+INFO  - progress: 16657 of 18086 (92%)
+INFO  - progress: 16798 of 18086 (92%)
+INFO  - progress: 16918 of 18086 (93%)
+INFO  - progress: 17047 of 18086 (94%)
+INFO  - progress: 17222 of 18086 (95%)
+INFO  - progress: 17258 of 18086 (95%)
+INFO  - progress: 17262 of 18086 (95%)
+INFO  - progress: 17358 of 18086 (95%)
+INFO  - progress: 17423 of 18086 (96%)
+INFO  - progress: 17503 of 18086 (96%)
+INFO  - progress: 17589 of 18086 (97%)
+INFO  - progress: 17684 of 18086 (97%)
+INFO  - progress: 17744 of 18086 (98%)
+INFO  - progress: 17767 of 18086 (98%)
+INFO  - progress: 17833 of 18086 (98%)
+INFO  - progress: 17852 of 18086 (98%)
+INFO  - progress: 17852 of 18086 (98%)
+INFO  - progress: 17852 of 18086 (98%)
+INFO  - progress: 17852 of 18086 (98%)
+INFO  - progress: 17897 of 18086 (98%)
+INFO  - progress: 17897 of 18086 (98%)
+INFO  - progress: 17897 of 18086 (98%)
+INFO  - progress: 17981 of 18086 (99%)
+INFO  - progress: 18074 of 18086 (99%)
+INFO  - progress: 18081 of 18086 (99%)
+INFO  - progress: 18081 of 18086 (99%)
+INFO  - progress: 18085 of 18086 (99%)
+                                                             
+ERROR - finished with errors, count: 333
+[94m
+** Scanning against 'com.digilocker.android'
+[0m[92m
+[Authorization_Basic]
+[0m- basic structure
+- basic whitelist
+[92m
+[Firebase]
+[0m- digilocker-1032.firebaseio.com
+[92m
+[Generic_Secret]
+[0m- SecretKey", "sachetDataEndpoint", "logoutEndpoint", "captureLocation", "authTokenRefresh", "authLoginRefresh", "approveQrLogin", "<init>", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V", "getHelpUs", "()Ljava/lang/String;", "Lcom/google/gson/annotations/SerializedName;", "value", "help_us", "getHelpUsProfile", "help_us_profile", "getHelpUsIssued", "help_us_issued", "getHelpUsUploadDoc", "help_us_upload_document", "getSupportDigilockerUrl", "support_digilocker_url", "getHelpUsMisc", "help_us_miscellaneous", "getAboutAppMenu", "about_app_menu", "getRaiseTicketUrl", "raise_ticket_url", "getMobileStaticImageHost", "mobile_static_image_host", "getLanguageFilePath", "language_file_path", "getMetaTemplateFilePath", "meta_template_file_path", "getIssuerLogoUrl", "issuer_logo_url", "getIssuerDoctypeIconUrl", "issuer_doctype_icon_url", "getDashboardTemplateFilePath", "dashboard_template_file_path", "getQrcodeLabelFilePath", "qrcode_label_file_path", "getStatisticsReportFilePath", "statistics_report_file_path", "getUserCountFilePath", "user_count_file_path", "getPartnersCascadeListUrl", "partners_cascade_list_url", "getPartnersNextCascadeListUrl", "partners_next_cascade_list_url", "getEsignBase", "esign_base", "getPartnerCategoryList", "partner_category_list", "getPartnerRecordApi", "partner_record_api", "getPartnerMostPopular", "partner_most_popular", "getPartnerTrending", "partner_trending", "getPartnerNewlyAdded", "partner_newly_added", "getIssuedDocPullRequest", "issued_doc_pull_request", "getIssuedDocPullRequestStatus", "issued_doc_pull_request_status", "getIssuedDocList", "issued_doc_list", "getIssuedDocListRefresh", "issued_doc_refresh_list", "getIssuedDocMetaData", "issued_doc_meta_data", "getIssuedDocMetaDataRefresh", "issued_doc_meta_data_refresh", "getIssuedDocPdf", "issued_doc_pdf", "getIssuedDocPdfRefresh", "issued_doc_pdf_refresh", "getIssuedDocXml", "issued_doc_xml", "getIssuedDocJson", "issued_doc_json", "getIssuedDocDelete", "issued_doc_delete", "getDriveDocumentList", "drive_document_list", "getDriveDocumentRename", "drive_document_rename", "getDriveDocumentDelete", "drive_document_delete", "getDriveDocumentRead", "drive_document_read", "getDriveDocumentUpload", "drive_document_upload", "getDriveCreateFolder", "drive_create_folder", "getDriveDeleteFolder", "drive_delete_folder", "getDriveRenameFolder", "drive_rename_folder", "getDriveMoveFile", "drive_move_file", "getDriveMoveFolder", "drive_move_folder", "getOcrDataFetch", "ocr_data_fetch", "getJwtRefreshToken", "jwt_refresh_token", "getResetSecurityPin", "reset_security_pin", "getGetProfilePhoto", "get_profile_photo", "getGetUserProfile", "get_user_profile", "getGenerateQRToken", "generate_qr_token", "getCheckUserAuthentication", "check_user_authentication", "getUpdateUserProfile", "update_user_profile", "getVerifyProfileUid", "verify_profile_uid", "getSendOtpForUpdateUserMobile", "send_otp_for_update_user_mobile", "getVerifyOtpForUpdateUserMobile", "verify_otp_for_update_user_mobile", "getSendOtpForUpdateUserEmail", "send_otp_for_update_user_email", "getVerifyOtpForUpdateUserEmail", "verify_otp_for_update_user_email", "getLinkUidUsingDemoAuthentication", "link_uid_using_demo_authentication", "getSendOtpForAadhaarKyc", "send_otp_for_aadhaar_kyc", "getVerifyOtpForAadhaarKyc", "verify_otp_for_aadhaar_kyc", "getGetNominee", "get_nominee", "getGetNomineeV2", "get_nominee_v2", "getAddNominee", "add_nominee", "getDeleteNominee", "delete_nominee", "getProfileSendOtp", "profile_send_otp", "getProfileVerifyOtp", "profile_verify_otp", "getFetchActivity", "fetch_activity", "getGetStorage", "get_storage", "getGetExtendedProfile", "get_extended_profile", "getProfileShareApi", "profile_share_api", "getProfileShareEmailApi", "profile_share_email_api", "getShareProfileQrApi", "share_profile_qr_api", "getGetConsentDataUrl", "get_consent_data_url", "getUpdateConsentUrl", "update_consent_url", "getRevokeConsentUrl", "revoke_consent_url", "getAddressUpdateDocsList", "address_update_docs_list", "getAddressRequestList", "address_request_list", "getAddressUpdateList", "address_update_list", "getAddressUpdateSentOtp", "address_update_sent_otp", "getAddressVerifyOtp", "address_verify_otp", "getAddressDocDetail", "address_doc_detail", "getSavePushToken", "save_push_token", "getLoginSignUpMobile", "login_signup_mobile", "getLoginSignUpAadhaar", "login_signup_aadhaar", "getMobileVerifyPinSendOtp", "mobile_verify_pin_send_otp", "getAadhaarVerifyPinSendOtp", "aadhaar_verify_pin_send_otp", "getLoginVerifyMobileOtp", "login_verify_mobile_otp", "getLoginVerifyAadhaarOtp", "login_verify_aadhaar_otp", "getSignupMobileGenerateOtp", "signup_mobile_generate_otp", "getSignupAadhaarGenerateOtp", "signup_aadhaar_generate_otp", "getSignupMobileVerifyOtp", "signup_mobile_verify_otp", "getSignupAadhaarVerifyOtp", "signup_aadhaar_verify_otp", "getSignupLinkAadhaarSendOtp", "signup_link_aadhaar_send_otp", "getSignupLinkAadhaarVerifyOtp", "signup_link_aadhaar_verify_otp", "getSignupSetPin", "signup_set_pin", "getAddMobileSendOtp", "add_mobile_send_otp", "getAddMobileVerifyOtp", "add_mobile_verify_otp", "getSignupNonAadhaar", "signup_non_aadhaar", "getVerifyDob", "verify_dob", "getMobileForgotPinVerifyOtp", "mobile_forgot_pin_verify_otp", "getAadhaarForgotPinVerifyOtp", "aadhaar_forgot_pin_verify_otp", "getLoginVerifyPin", "login_verify_pin", "getFaceAuthVerifyPid", "face_auth_verify_pid", "getGetJwt", "get_jwt", "getSmsGenerateCode", "sms_generate_code", "getSmsCheckStatusGetUser", "sms_check_status_get_user", "getLoginMobileSync", "login_mobile_sync", "getGetIssuerList", "get_issuer_list", "getCreateCredentials", "create_credentials", "getCreateCredentialsJwt", "create_credentials_jwt", "getSendVcKeyPair", "send_vc_key_pair", "getVerifyVc", "verify_vc", "getVerifiablePresentation", "verifiable_presentation", "getVerifiablePresentationJwt", "verifiable_presentation_jwt", "getCreateVcEducational", "create_vc_educational", "getGenerateUmangToken", "generate_umang_token", "getAbhaAadhaarRegister", "abha_aadhaar_register", "getAbhaAadhaarOtpVerify", "abha_aadhaar_otp_verify", "getAbhaAddressSuggestionList", "abha_address_suggestion", "getRegisterNewAbhaAddress", "register_new_abha_address", "getGetAuthModesForAbhaAddress", "get_auth_modes_for_abha_address", "getRequestAbhaAddressOtpUsingMobile", "request_abha_address_otp_using_mobile", "getVerifyOtpSentFromMobileForAbhaAddressLogin", "verify_otp_sent_from_mobile_for_abha_address_login", "getAbhaMobileLoginRequestOtp", "abha_mobile_login_request_otp", "getAbhaMobileLoginVerifyOtp", "abha_mobile_login_verify_otp", "getAbhaMobileLoginPostAbhaAddress", "abha_mobile_login_post_abha_address", "getRequestAbhaOtpUsingAbhaNumber", "request_abha_otp_using_abha_number", "getVerifyAbhaOtpUsingAbhaNumber", "verify_abha_otp_using_abha_number", "getGetAbhaList", "get_abha_list", "getUnlinkAbhaAccount", "unlink_abha_account", "getGetAbhaProfile", "get_abha_profile", "getGetAbhaCrsStatus", "get_abha_crs_status", "getGetAbhaDriveDocumentList", "get_abha_drive_document_list", "getReadAbhaDriveDocument", "read_abha_drive_document", "getDeleteAbhaDriveDocument", "delete_abha_drive_document", "getUploadAbhaDriveDocument", "upload_abha_drive_document", "getNominatorList", "nominator_list", "getNominatorIssuedDoc", "nominator_issued_doc", "getNominatorIssuedFile", "nominator_issued_file", "getNominatorDrive", "nominator_drive", "getNominatorDriveFile", "nominator_drive_file", "getGetIndividualAnnadataList", "get_individual_annadata_list", "getGetIndividualAnnadataIssuedDoc"
+- SecretKeySpec secretKeySpec = new SecretKeySpec("5828g691d66ee77feb0986egbc29gg91"
+[92m
+[Google_API_Key]
+[0m- AIzaSyAB_vvn04v8RgErmcnZ0Ocb4zd09-CrjLY
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 621720315069-vik021g6uosb25opi7f5huouo1eslms1.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 1.1.1.1
+- 1.3.14.3
+- 11.6.4.9
+- 2.1.1.1
+- 2.1.1.2
+- 2.1.2.3
+- 40.1.101.3
+- 45.4.3.1
+- 45.4.3.2
+- 45.4.3.3
+- 45.4.3.4
+- 49.1.1.1
+- 49.1.1.4
+- 49.1.1.5
+- 49.1.7.2
+- 49.1.9.3
+- 49.1.9.4
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta02
+- 1.1.0-beta11
+- 1.2.0-rc01
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.3.3
+- c.cdn77.org
+- common_client=18.11.0
+- eastus2.azurestaticapps.net
+- googleid_client=1.1.0
+- image_client=1.0.0-beta1
+- integrity_client=1.6.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- recaptcha_client=18.6.1
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.0.0-beta1
+- version=1.1.0
+- version=1.6.0
+- version=16.0.0
+- version=16.1.7
+- version=16.3.0
+- version=17.0.0
+- version=17.1.0
+- version=17.3.0
+- version=17.4.0
+- version=18.0.10
+- version=18.1.0
+- version=18.1.1
+- version=18.11.0
+- version=18.2.0
+- version=18.3.1
+- version=18.4.0
+- version=18.6.1
+- version=18.9.0
+- version=19.1.3
+- version=2.0.4
+- version=20.0.0
+- version=20.0.1
+- version=20.1.0
+- version=20.1.3
+- version=21.4.0
+- version=22.0.0
+- version=23.2.0
+- version=24.2.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- /..
+- /...
+- /.images/
+- //sdcard//Download//
+- /1000
+- /10000
+- /Any
+- /DeviceInfo/@dc
+- /DeviceInfo/@dpId
+- /DeviceInfo/@mc
+- /DeviceInfo/@mi
+- /DeviceInfo/@rdsId
+- /DeviceInfo/@rdsVer
+- /DeviceInfo/@srno
+- /DigiLocker/
+- /DigiLocker/Issued/
+- /DigiLocker/Nominee/
+- /Download/
+- /FirebaseCore-Android
+- /HealthDocumentRecord
+- /PidData/DeviceInfo/@dc
+- /PidData/DeviceInfo/@dpId
+- /PidData/DeviceInfo/@mc
+- /PidData/DeviceInfo/@mi
+- /PidData/DeviceInfo/@rdsId
+- /PidData/DeviceInfo/@rdsVer
+- /PidData/Resp/@errCode
+- /PidData/Skey/@ci
+- /SharedProfile.pdf
+- /Unit
+- /about-digilocker
+- /app/
+- /assets/img/mob_1_en.png
+- /assets/img/mob_2_en.jpg
+- /assets/img/mob_3_en.jpg
+- /assets/img/mob_4_en.jpg
+- /assets/img/mob_5_en.jpg
+- /assets/img/mob_6_en.jpg
+- /assets/img/mob_7_en.jpg
+- /assets/img/mobile/img/en/whats-new/promotional-1-v43.jpg
+- /assets/img/mobile/img/en/whats-new/promotional-2-v38.jpg
+- /assets/img/mobile/img/en/whats-new/promotional-3-v34.jpg
+- /assets/img/mobile/img/en/whats-new/promotional-4-v36.jpg
+- /assets/img/mobile/img/en/whats-new/promotional-5-v34.jpg
+- /assets/img/post_login_1_en.jpg
+- /assets/img/post_login_2_en.jpg
+- /assets/img/post_login_3_en.jpg
+- /assets/img/post_login_4_en.jpg
+- /assets/img/post_login_en.jpg
+- /assets/img/web_1_en.png
+- /assets/img/web_2_en.jpg
+- /assets/img/web_3_en.jpg
+- /assets/img/web_4_en.jpg
+- /assets/img/web_5_en.jpg
+- /assets/img/web_6_en.jpg
+- /assets/img/web_7_en.jpg
+- /assets/img/web_8_en.jpg
+- /authdocs
+- /baseUri
+- /batch
+- /bt7/{resource=**}:getAcl
+- /collect
+- /dashboard
+- /data
+- /data/local/
+- /data/local/tmp/frida-server
+- /data/magisk_mount
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /emailLinkSignin
+- /files/my_images/
+- /getAccountInfo
+- /help
+- /help/issued-doc-section
+- /help/miscellaneous-section
+- /help/profile-section
+- /help/uploaded-doc-section
+- /index.html
+- /installations
+- /installations/
+- /jvm/functions/Function
+- /jvm/internal/
+- /language
+- /mp4agriaudio.mp3
+- /proc/
+- /proc/cpuinfo
+- /proc/self/fd
+- /proc/self/maps
+- /raw/
+- /recaptchaConfig
+- /shared_prefs/call_once_digilocker_pref.xml
+- /signupNewUser
+- /statistics
+- /store/apps/developer
+- /system
+- /system/
+- /system/app/Superuser.apk
+- /system/xbin/qemu-props
+- /system/xbin/su
+- /system/xbin/which
+- /system_root/system/etc/init/lsposed.rc
+- /token
+- /topics/
+- /tos
+- /tryagain
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /verifiable/1/presentation
+- /verifyAssertion
+- /verifyPassword
+- /verifyPhoneNumber
+- /web/drive
+- 2711210XXXX/002XXX
+- 30/03/1997
+- AES/CBC/PKCS5Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Africa/Addis_Ababa
+- Africa/Cairo
+- Africa/Harare
+- America/Anchorage
+- America/Argentina/Buenos_Aires
+- America/Chicago
+- America/Indiana/Indianapolis
+- America/Los_Angeles
+- America/Phoenix
+- America/Puerto_Rico
+- America/Sao_Paulo
+- America/St_Johns
+- Android/Fallback/
+- AndroidManifest.xml
+- Asia/Dhaka
+- Asia/Ho_Chi_Minh
+- Asia/Karachi
+- Asia/Kolkata
+- Asia/Shanghai
+- Asia/Tokyo
+- Asia/Yerevan
+- Australia/Darwin
+- Australia/Sydney
+- Documents/DigiLocker/
+- Europe/Paris
+- GA/LogCatTransport
+- Issuer/Requester
+- M/d/yy
+- MEG/EDN/12486
+- MEG/MED/3158
+- META-INF/MANIFEST.MF
+- Pacific/Apia
+- Pacific/Auckland
+- Pacific/Guadalcanal
+- RNC/POL/1234
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- SHA256withRSA/PSS
+- SHA512withRSA/PSS
+- SM-A715F/DSM
+- Semester/Year
+- UMANG/PAN
+- Upstock/RKSV
+- XWING/HKDF_SHA256/AES_128_GCM
+- XWING/HKDF_SHA256/AES_256_GCM
+- XWING/HKDF_SHA256/CHACHA20POLY1305
+- androidx/camera/camera2/pipe/compat/d0
+- androidx/camera/camera2/pipe/compat/f0
+- androidx/camera/camera2/pipe/compat/y
+- androidx/compose/ui/b
+- androidx/compose/ui/graphics/layer/b
+- androidx/compose/ui/h
+- androidx/compose/ui/node/e
+- androidx/lifecycle/k
+- androidx/savedstate/serialization/serializers/w
+- auth/invalid-cert-hash
+- auth/invalid-provider-id
+- auth/network-request-failed
+- auth/operation-not-allowed
+- auth/web-storage-unsupported
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/canhub/cropper/b
+- com/canhub/cropper/c
+- com/canhub/cropper/d
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- com/google/firebase/sessions/b
+- config/app/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- core-encv1/ws1/biolist
+- core-profile/ws1/logout
+- dashboard/api_endpoint
+- dashboard/dashboard_template
+- dashboard/govt_docs
+- dashboard/partner_category
+- dashboard/partner_state
+- dashboard/vc_issuer_list
+- dd/MM/yyyy
+- delete_animation.json
+- dexopt/baseline.prof
+- download/public
+- error/NonExistentClass
+- firebase/defaultRemotConfig
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- foo/bar/manually_tested
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://apache.org/xml/features/nonvalidating/load-external-dtd
+- http://img1.digitallocker.gov.in/nad/assets/img/bangalore_university_logo.png
+- http://img1.digitallocker.gov.in/nad/assets/img/christ_university_logo.png
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://javax.xml.XMLConstants/property/accessExternalDTD
+- http://javax.xml.XMLConstants/property/accessExternalStylesheet
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.google-analytics.com
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://acsapi.digilocker.gov.in/consent/v2/find_by_sub/
+- https://acsapi.digilocker.gov.in/consent/v2/revoke/
+- https://acsapi.digilocker.gov.in/consent/v2/update/
+- https://acsapi.digilocker.gov.in/devices/v2/save
+- https://acsapi.digilocker.gov.in/jwe/v2/generate/1.0
+- https://acsapi.digilocker.gov.in/mystery/v2/initials
+- https://acsapi.digilocker.gov.in/totp/v2/get_secret/2.0
+- https://acsapi.digilocker.gov.in/v1/approve_qr
+- https://acsapi.digilocker.gov.in/v1/capture_location
+- https://acsapi.digilocker.gov.in/v1/generate
+- https://acsapi.digilocker.gov.in/verifiable/v3/credential
+- https://acsapi.digilocker.gov.in/verifiable/v3/presentation
+- https://acsapi.digilocker.gov.in/verifiable/v3/public-key
+- https://acsapi.digilocker.gov.in/verifiable/v4/credential
+- https://acsapi.digilocker.gov.in/verifiable/v4/presentation
+- https://activity.digilocker.gov.in/activity/fetch/
+- https://api-delhi-accounts-10001.digitallocker.gov.in/Nominee/add
+- https://api-delhi-accounts-10001.digitallocker.gov.in/Nominee/delete
+- https://api-delhi-accounts-10001.digitallocker.gov.in/Nominee/get
+- https://api-delhi-accounts-10001.digitallocker.gov.in/demoaadhaarsignupapi/linkdemoauth
+- https://api-delhi-accounts-10001.digitallocker.gov.in/email/send_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/email/verify_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/linkaadhaar/send_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/linkaadhaar/verify_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/nominee/get_v2
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/get_storage
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/mobileupdate_send_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/mobileupdate_verify_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/photo
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/reset_pin
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/send_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/verify_otp
+- https://api-delhi-accounts-10001.digitallocker.gov.in/profile/verify_uid
+- https://api-delhi-accounts-10001.digitallocker.gov.in/users/auth
+- https://api-delhi-accounts-10001.digitallocker.gov.in/users/extended_profile
+- https://api-delhi-accounts-10001.digitallocker.gov.in/users/jwt_refresh
+- https://api-delhi-accounts-10001.digitallocker.gov.in/users/profile
+- https://api-delhi-accounts-10001.digitallocker.gov.in/users/updateProfile
+- https://api.apisetu.gov.in/public/api/cascades/
+- https://api.apisetu.gov.in/public/api/v2/nextcascades/
+- https://api.digilocker.gov.in/pullsms/generate_code
+- https://apigw.umangapp.in/
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://cdn.apisetu.gov.in/directory/digiapi/v2/
+- https://cdn.apisetu.gov.in/directory/digiapi/v2/categories
+- https://cdn.apisetu.gov.in/directory/digiapi/v2/mostpopular
+- https://cdn.apisetu.gov.in/directory/digiapi/v2/newlyadded
+- https://cdn.apisetu.gov.in/directory/digiapi/v2/trending
+- https://cdn.apisetu.gov.in/logo/doctypes/
+- https://cdn.apisetu.gov.in/logo/doctypes/ALLTR.png
+- https://cdn.apisetu.gov.in/logo/doctypes/EPRAN.png
+- https://cdn.apisetu.gov.in/logo/doctypes/GOVID.png
+- https://cdn.apisetu.gov.in/logo/doctypes/GPFCR.png
+- https://cdn.apisetu.gov.in/logo/doctypes/OSFRM.png
+- https://cdn.apisetu.gov.in/logo/doctypes/SBOCR.png
+- https://cdn.apisetu.gov.in/logo/doctypes/doc_type_img.png
+- https://cdn.apisetu.gov.in/logo/doctypes/from_16_icon.png
+- https://cdn.apisetu.gov.in/logo/issuers/
+- https://cdn.apisetu.gov.in/logo/issuers/000036.png
+- https://cdn.apisetu.gov.in/logo/issuers/001938.jpg
+- https://cdn.apisetu.gov.in/logo/issuers/002276.png
+- https://cdn.apisetu.gov.in/logo/issuers/002307.png
+- https://cdn.apisetu.gov.in/logo/issuers/002318.png
+- https://cdn.apisetu.gov.in/logo/issuers/002379.png
+- https://cdn.apisetu.gov.in/logo/issuers/002401.png
+- https://cdn.apisetu.gov.in/logo/issuers/002468.jpg
+- https://cdn.apisetu.gov.in/logo/issuers/002586.png
+- https://cdn.apisetu.gov.in/logo/issuers/002662.png
+- https://cdn.apisetu.gov.in/logo/issuers/002768.png
+- https://cdn.apisetu.gov.in/logo/issuers/003184.jpg
+- https://cdn.apisetu.gov.in/logo/issuers/003434.png
+- https://cdn.apisetu.gov.in/logo/issuers/003521.png
+- https://cdn.apisetu.gov.in/logo/issuers/003813.jpg
+- https://cdn.apisetu.gov.in/logo/issuers/005399.png
+- https://cdn.apisetu.gov.in/logo/issuers/005489.png
+- https://cdn.apisetu.gov.in/logo/issuers/005604.jpeg
+- https://cdn.apisetu.gov.in/logo/issuers/005663.png
+- https://cdn.apisetu.gov.in/logo/issuers/009474.png
+- https://cdn.apisetu.gov.in/logo/issuers/009967.png
+- https://cdn.apisetu.gov.in/logo/issuers/017685.png
+- https://cdn.apisetu.gov.in/logo/issuers/020363.png
+- https://cdn.apisetu.gov.in/logo/issuers/020444.png
+- https://cdn.apisetu.gov.in/logo/issuers/021366.png
+- https://cdn.apisetu.gov.in/logo/issuers/042024.jpg
+- https://cdn.apisetu.gov.in/logo/issuers/051223.png
+- https://cdn.apisetu.gov.in/logo/issuers/055587.png
+- https://cdn.apisetu.gov.in/logo/issuers/064307.png
+- https://cdn.apisetu.gov.in/logo/issuers/065289.png
+- https://cdn.apisetu.gov.in/logo/issuers/065371.png
+- https://cdn.apisetu.gov.in/logo/issuers/065727.png
+- https://cdn.apisetu.gov.in/logo/issuers/066371.png
+- https://cdn.apisetu.gov.in/logo/issuers/066740.png
+- https://cdn.apisetu.gov.in/logo/issuers/084016.png
+- https://cdn.apisetu.gov.in/logo/issuers/092732.png
+- https://cdn.apisetu.gov.in/logo/issuers/102914.png
+- https://cdn.apisetu.gov.in/logo/state/ALL.png
+- https://cdn.apisetu.gov.in/logo/state/AS.png
+- https://cdn.apisetu.gov.in/logo/state/DL.png
+- https://cdn.apisetu.gov.in/logo/state/GJ.png
+- https://cdn.apisetu.gov.in/logo/state/HR.png
+- https://cdn.apisetu.gov.in/logo/state/JH.png
+- https://cdn.apisetu.gov.in/logo/state/JK.png
+- https://cdn.apisetu.gov.in/logo/state/KA.png
+- https://cdn.apisetu.gov.in/logo/state/KL.png
+- https://cdn.apisetu.gov.in/logo/state/MH.png
+- https://cdn.apisetu.gov.in/logo/state/ML.png
+- https://cdn.apisetu.gov.in/logo/state/MZ.png
+- https://cdn.apisetu.gov.in/logo/state/NL.png
+- https://cdn.apisetu.gov.in/logo/state/OD.png
+- https://cdn.apisetu.gov.in/logo/state/TN.png
+- https://cdn.apisetu.gov.in/logo/state/TS.png
+- https://cdn.apisetu.gov.in/logo/state/UK.png
+- https://cdn.apisetu.gov.in/logo/state/WB.png
+- https://cdn.apisetu.gov.in/portal/assets/img/digilocker-logo/category/CGVCAT.png
+- https://cdn.apisetu.gov.in/portal/assets/img/states/
+- https://cdn.apisetu.gov.in/statsfiles/statistic_reports.json
+- https://cdn.digilocker.gov.in/mobile/img/
+- https://cdn.digilocker.gov.in/mobile/metatemplates-android/
+- https://cdn.digilocker.gov.in/mobile/qrmaster/
+- https://cf-media.api-setu.in/logo/issuers/000048.png
+- https://cf-media.api-setu.in/logo/issuers/001891.png
+- https://cf-media.api-setu.in/logo/issuers/001926.png
+- https://cf-media.api-setu.in/logo/issuers/003607.png
+- https://cf-media.api-setu.in/logo/issuers/056565.png
+- https://cf-media.api-setu.in/logo/issuers/113003.png
+- https://dashboard.digitallocker.gov.in/users_data.json
+- https://dl-abha-api.digilocker.gov.in/healthDrive/delete
+- https://dl-abha-api.digilocker.gov.in/healthDrivev5/list
+- https://dl-abha-api.digilocker.gov.in/healthDrivev5/read
+- https://dl-abha-api.digilocker.gov.in/healthDrivev5/upload
+- https://dl-abha-api.digilocker.gov.in/profile/download
+- https://dl-abha-api.digilocker.gov.in/profile/mail
+- https://dl-abha-api.digilocker.gov.in/profile/qr
+- https://dl-abha-api.digilocker.gov.in/v3/getAbhaAddressSuggestions
+- https://dl-abha-api.digilocker.gov.in/v3/get_crstatus
+- https://dl-abha-api.digilocker.gov.in/v3/phrAuthMethods
+- https://dl-abha-api.digilocker.gov.in/v3/phrPostLoginCalls
+- https://dl-abha-api.digilocker.gov.in/v5/aadharRegister
+- https://dl-abha-api.digilocker.gov.in/v5/confirmAadharRegisterWithOtp
+- https://dl-abha-api.digilocker.gov.in/v5/phrAuthConfirmAddress
+- https://dl-abha-api.digilocker.gov.in/v5/phrAuthConfirmNumber
+- https://dl-abha-api.digilocker.gov.in/v5/phrAuthInitAddress
+- https://dl-abha-api.digilocker.gov.in/v5/phrAuthInitNumber
+- https://dl-abha-api.digilocker.gov.in/v5/phrAuthNumberVerifyUser
+- https://dl-abha-api.digilocker.gov.in/v5/phrMobileLoginConfirmOtp
+- https://dl-abha-api.digilocker.gov.in/v5/phrMobileLoginRequestOtp
+- https://dl-abha-api.digilocker.gov.in/v5/registerAabhaAddress
+- https://dl-alpha.dl6.in/assets/AddressUpdateDocs.json
+- https://dl-cdn.dl6.in/mobile/img/
+- https://dl-cdn.dl6.in/mobile/metatemplates-android/
+- https://dl-cdn.dl6.in/mobile/qrmaster/
+- https://drive-api.digilocker.gov.in/list/1.0/nominee
+- https://drive-api.digilocker.gov.in/read/1.0/nominee
+- https://drive-api.digilocker.gov.in/v1/create_folder
+- https://drive-api.digilocker.gov.in/v1/delete
+- https://drive-api.digilocker.gov.in/v1/delete_folder
+- https://drive-api.digilocker.gov.in/v1/list
+- https://drive-api.digilocker.gov.in/v1/move_file
+- https://drive-api.digilocker.gov.in/v1/move_folder
+- https://drive-api.digilocker.gov.in/v1/read
+- https://drive-api.digilocker.gov.in/v1/rename
+- https://drive-api.digilocker.gov.in/v1/rename_folder
+- https://drive-api.digilocker.gov.in/v1/upload
+- https://en.wikipedia.org/
+- https://esign.digilocker.gov.in/v2/
+- https://fcmregistrations.googleapis.com/v1/projects/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://ids.digilocker.gov.in/abha-lists/1.0
+- https://ids.digilocker.gov.in/abha-unlink/1.0
+- https://ids.digilocker.gov.in/api/1.0/get-dvc-document
+- https://ids.digilocker.gov.in/api/1.0/get-dvc-list
+- https://ids.digilocker.gov.in/api/1.0/issueddocs/nominee
+- https://ids.digilocker.gov.in/api/1.0/send_otp
+- https://ids.digilocker.gov.in/api/1.0/showfile/nominee
+- https://ids.digilocker.gov.in/api/1.0/vc
+- https://ids.digilocker.gov.in/api/send-otp/1.0
+- https://ids.digilocker.gov.in/api/verify-otp/1.0
+- https://ids.digilocker.gov.in/fast/ocr/api/v2/extract
+- https://ids.digilocker.gov.in/mobile/api/datatype/json
+- https://ids.digilocker.gov.in/mobile/api/datatype/xml
+- https://ids.digilocker.gov.in/mobile/api/delete
+- https://ids.digilocker.gov.in/mobile/api/issueddocs
+- https://ids.digilocker.gov.in/mobile/api/metadata
+- https://ids.digilocker.gov.in/mobile/api/metadata/refresh
+- https://ids.digilocker.gov.in/mobile/api/pull-uri-requests
+- https://ids.digilocker.gov.in/mobile/api/pull-uri-requests/status
+- https://ids.digilocker.gov.in/mobile/api/refresh
+- https://ids.digilocker.gov.in/mobile/api/refreshlist
+- https://ids.digilocker.gov.in/mobile/api/showfile
+- https://ids.digilocker.gov.in/ndhm-healthid/v2/registration/aadhaar/generateOtp
+- https://img1.digitallocker.gov.in/assets/img/digilocker-verified-new.png
+- https://img1.digitallocker.gov.in/core/img/aadhaar.png
+- https://img1.digitallocker.gov.in/nad/assets/img/cbse_logo.png
+- https://mbauthjwe.digilocker.gov.in/mobile/1.0/token/login
+- https://mbauthjwe.digilocker.gov.in/mobile/1.0/token/logout
+- https://mbauthjwe.digilocker.gov.in/mobile/1.0/token/refresh
+- https://meripehchaan.gov.in
+- https://nominee-api.digilocker.gov.in/nominator/1.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/send_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/send_otp/2.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/verify_otp
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/verify_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/verify_otp/2.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar/verify_pid/1.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar_link/send_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/aadhaar_link/verify_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/add_mobile/send_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/add_mobile/verify_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/get_user/1.0
+- https://odrvapi.digilocker.gov.in/v1/get_users/2.0
+- https://odrvapi.digilocker.gov.in/v1/get_users/3.0
+- https://odrvapi.digilocker.gov.in/v1/mobile/send_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/mobile/verify_otp
+- https://odrvapi.digilocker.gov.in/v1/mobile/verify_otp/1.0
+- https://odrvapi.digilocker.gov.in/v1/mobile_sync
+- https://odrvapi.digilocker.gov.in/v1/refresh_token/1.0
+- https://odrvapi.digilocker.gov.in/v1/set_pin/1.0
+- https://odrvapi.digilocker.gov.in/v1/signin_request/1.0
+- https://odrvapi.digilocker.gov.in/v1/signup_request/1.0
+- https://odrvapi.digilocker.gov.in/v1/verify/pin/1.0
+- https://odrvapi.digilocker.gov.in/v1/verify_dob/2.0
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://play.google.com/store/apps/details?id=$url
+- https://play.google.com/store/apps/details?id=com.digilocker.android
+- https://play.google.com/store/apps/details?id=com.digilocker.android\n\n
+- https://play.google.com/store/apps/details?id=com.mantra.rdservice
+- https://play.google.com/store/apps/details?id=com.scl.rdservice
+- https://play.google.com/store/apps/details?id=in.gov.uidai.facerd
+- https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c
+- https://play.google.com/store/apps/details?id=org.geometerplus.zlibrary.ui.android
+- https://results.digilocker.gov.in/CBSE10th2026tenthXbzvbkajsgqw.html
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_andaman.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_andhra.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_arunachal.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_assam.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_bihar.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_chandigarh.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_chhattisgarh.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_dadra.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_delhi.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_goa.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_gujarat.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_haryana.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_himachal.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_jammu.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_jharkhand.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_karnataka.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_kerala.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_ladakh.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_lakshadweep.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_madhya.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_maharashtra.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_manipur.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_meghalaya.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_mizoram.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_nagaland.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_odisha.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_puducherry.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_punjab.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_rajasthan.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_sikkim.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_tamil.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_telangana.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_tripura.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_uttar.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_uttarakhand.xml
+- https://sachet.ndma.gov.in/cap_public_website/rss/rss_west.xml
+- https://ssl.google-analytics.com
+- https://support.digilocker.gov.in/
+- https://support.digitallocker.gov.in/
+- https://vc.digilocker.gov.in/verifiable/1/issuers
+- https://vc.digilocker.gov.in/verify
+- https://vc.dl6.in/credentials/v1/
+- https://w3id.org/security/data-integrity/v1
+- https://w3id.org/vc/status-list/2021/v1
+- https://web.umang.gov.in/assistive?tenantId=digilocker.gov.in&domain=digilocker.gov.in&token=
+- https://www.abc.gov.in/
+- https://www.digilocker.gov.in
+- https://www.digilocker.gov.in/assets/data/statistics/dashboard_template.json
+- https://www.digilocker.gov.in/assets/i18n/
+- https://www.digilocker.gov.in/web/about-app
+- https://www.digilocker.gov.in/web/about-app/privacy-policy
+- https://www.digilocker.gov.in/web/about-app/tos
+- https://www.digilocker.gov.in/web/trueid/
+- https://www.google.com/maps/
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.recaptcha.net/recaptcha/api3
+- https://www.w3.org/2018/credentials/examples/v1
+- https://www.w3.org/2018/credentials/v1
+- https://www.w3.org/ns/credentials/v2
+- https://www.youtube.com/iframe_api
+- java/lang/
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/function/
+- language/locale_list
+- local/anonymous
+- manifest.json
+- market://details?id=com.mantra.rdservice
+- market://details?id=com.scl.rdservice
+- market://details?id=in.gov.uidai.facerd
+- market://details?id=in.gov.umang.negd.g2c
+- metatemplate/templateId_
+- okhttp3/internal/publicsuffix/PublicSuffixDatabase.list
+- onbording/01.png
+- overrides.txt
+- partner_category.json
+- privacy-sandbox/register-app-conversion
+- reflect/KFunction
+- services/umang_deep_link_v1.png
+- services/vc_banner1.png
+- suggestions/fetch?q={\
+- top-banner/top-banner-1-v2.png
+- top-banner/top-banner-3-v2.png
+- trak/mdia/minf/stbl/stsz
+- umang://web.umang.gov.in/nsso?data=
+- whats-new/promotional-web-114.png
+- whats-new/promotional-web-116.png
+- whats-new/promotional-web-117.png
+- whats-new/promotional-web-118.png
+- whats-new/promotional-web-119.png
+- whats-new/promotional-web-122.png
+- /hG
+- https://accounts.digitallocker.gov.in/signin
+- https://appointments.uidai.gov.in/easearch.aspx?AspxAutoDetectCookieSupport=1
+- https://digilocker.gov.in
+- https://eaadhaar.uidai.gov.in/
+- https://img1.digitallocker.gov.in/assets/img/digi_locker_rules_and_amendment.pdf
+- https://negd.gov.in/
+- https://openforge.gov.in
+- https://parivahan.gov.in/rcdlstatus/?pur_cd=101
+- https://support.digitallocker.gov.in/
+- https://support.digitallocker.gov.in/open
+- https://uidai.gov.in/ecosystem/enrolment-ecosystem/aadhaar-seva-kendra.html
+- https://uidai.gov.in/ecosysteএম/enrolএমent-ecosysteএম/aadhaar-seva-kendra.htএমl
+- https://vahan.nic.in/nrservices/faces/user/citizen/citizenlogin.xhtml
+- https://www.digilocker.gov.in/
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Digilocker/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

@@ -1,0 +1,1432 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 46671 (0%)
+INFO  - progress: 1722 of 46671 (3%)
+INFO  - progress: 3487 of 46671 (7%)
+INFO  - progress: 4552 of 46671 (9%)
+INFO  - progress: 6680 of 46671 (14%)
+INFO  - progress: 6680 of 46671 (14%)
+INFO  - progress: 6698 of 46671 (14%)
+INFO  - progress: 6746 of 46671 (14%)
+INFO  - progress: 6780 of 46671 (14%)
+INFO  - progress: 6805 of 46671 (14%)
+INFO  - progress: 6869 of 46671 (14%)
+INFO  - progress: 6922 of 46671 (14%)
+INFO  - progress: 7028 of 46671 (15%)
+INFO  - progress: 7544 of 46671 (16%)
+INFO  - progress: 8560 of 46671 (18%)
+INFO  - progress: 8982 of 46671 (19%)
+INFO  - progress: 9673 of 46671 (20%)
+INFO  - progress: 9818 of 46671 (21%)
+INFO  - progress: 10045 of 46671 (21%)
+INFO  - progress: 10246 of 46671 (21%)
+INFO  - progress: 10597 of 46671 (22%)
+INFO  - progress: 10869 of 46671 (23%)
+INFO  - progress: 11196 of 46671 (23%)
+INFO  - progress: 11735 of 46671 (25%)
+INFO  - progress: 12382 of 46671 (26%)
+INFO  - progress: 12846 of 46671 (27%)
+INFO  - progress: 12938 of 46671 (27%)
+INFO  - progress: 13129 of 46671 (28%)
+INFO  - progress: 13290 of 46671 (28%)
+INFO  - progress: 13472 of 46671 (28%)
+INFO  - progress: 13731 of 46671 (29%)
+INFO  - progress: 13870 of 46671 (29%)
+INFO  - progress: 13992 of 46671 (29%)
+INFO  - progress: 14160 of 46671 (30%)
+INFO  - progress: 14525 of 46671 (31%)
+INFO  - progress: 14622 of 46671 (31%)
+INFO  - progress: 14719 of 46671 (31%)
+INFO  - progress: 14933 of 46671 (31%)
+INFO  - progress: 15137 of 46671 (32%)
+INFO  - progress: 15231 of 46671 (32%)
+INFO  - progress: 15363 of 46671 (32%)
+INFO  - progress: 15633 of 46671 (33%)
+INFO  - progress: 15766 of 46671 (33%)
+INFO  - progress: 15942 of 46671 (34%)
+INFO  - progress: 16224 of 46671 (34%)
+INFO  - progress: 16629 of 46671 (35%)
+INFO  - progress: 16928 of 46671 (36%)
+INFO  - progress: 17144 of 46671 (36%)
+INFO  - progress: 17241 of 46671 (36%)
+INFO  - progress: 17518 of 46671 (37%)
+INFO  - progress: 17956 of 46671 (38%)
+INFO  - progress: 18088 of 46671 (38%)
+INFO  - progress: 18167 of 46671 (38%)
+INFO  - progress: 18438 of 46671 (39%)
+INFO  - progress: 18672 of 46671 (40%)
+INFO  - progress: 18887 of 46671 (40%)
+INFO  - progress: 19067 of 46671 (40%)
+INFO  - progress: 19281 of 46671 (41%)
+INFO  - progress: 19543 of 46671 (41%)
+INFO  - progress: 19686 of 46671 (42%)
+INFO  - progress: 19898 of 46671 (42%)
+INFO  - progress: 20206 of 46671 (43%)
+INFO  - progress: 20465 of 46671 (43%)
+INFO  - progress: 20587 of 46671 (44%)
+INFO  - progress: 20862 of 46671 (44%)
+INFO  - progress: 21926 of 46671 (46%)
+INFO  - progress: 22158 of 46671 (47%)
+INFO  - progress: 22286 of 46671 (47%)
+INFO  - progress: 22528 of 46671 (48%)
+INFO  - progress: 22774 of 46671 (48%)
+INFO  - progress: 23082 of 46671 (49%)
+INFO  - progress: 23260 of 46671 (49%)
+INFO  - progress: 23515 of 46671 (50%)
+INFO  - progress: 23775 of 46671 (50%)
+INFO  - progress: 23982 of 46671 (51%)
+INFO  - progress: 24169 of 46671 (51%)
+INFO  - progress: 24424 of 46671 (52%)
+INFO  - progress: 24621 of 46671 (52%)
+INFO  - progress: 24855 of 46671 (53%)
+INFO  - progress: 24951 of 46671 (53%)
+INFO  - progress: 25095 of 46671 (53%)
+INFO  - progress: 25299 of 46671 (54%)
+INFO  - progress: 25512 of 46671 (54%)
+INFO  - progress: 25639 of 46671 (54%)
+INFO  - progress: 25808 of 46671 (55%)
+INFO  - progress: 26015 of 46671 (55%)
+INFO  - progress: 26282 of 46671 (56%)
+INFO  - progress: 26362 of 46671 (56%)
+INFO  - progress: 26497 of 46671 (56%)
+INFO  - progress: 26601 of 46671 (56%)
+INFO  - progress: 26755 of 46671 (57%)
+INFO  - progress: 26865 of 46671 (57%)
+INFO  - progress: 26956 of 46671 (57%)
+INFO  - progress: 27069 of 46671 (57%)
+INFO  - progress: 27246 of 46671 (58%)
+INFO  - progress: 27405 of 46671 (58%)
+INFO  - progress: 27626 of 46671 (59%)
+INFO  - progress: 27833 of 46671 (59%)
+INFO  - progress: 28007 of 46671 (60%)
+INFO  - progress: 28172 of 46671 (60%)
+INFO  - progress: 28358 of 46671 (60%)
+INFO  - progress: 28456 of 46671 (60%)
+INFO  - progress: 28598 of 46671 (61%)
+INFO  - progress: 28701 of 46671 (61%)
+INFO  - progress: 28934 of 46671 (61%)
+INFO  - progress: 29101 of 46671 (62%)
+INFO  - progress: 29282 of 46671 (62%)
+INFO  - progress: 29347 of 46671 (62%)
+INFO  - progress: 29436 of 46671 (63%)
+INFO  - progress: 29596 of 46671 (63%)
+INFO  - progress: 29713 of 46671 (63%)
+INFO  - progress: 29869 of 46671 (63%)
+INFO  - progress: 29905 of 46671 (64%)
+INFO  - progress: 30036 of 46671 (64%)
+INFO  - progress: 30094 of 46671 (64%)
+INFO  - progress: 30221 of 46671 (64%)
+INFO  - progress: 30308 of 46671 (64%)
+INFO  - progress: 30371 of 46671 (65%)
+INFO  - progress: 30523 of 46671 (65%)
+INFO  - progress: 30674 of 46671 (65%)
+INFO  - progress: 30818 of 46671 (66%)
+INFO  - progress: 31016 of 46671 (66%)
+INFO  - progress: 31219 of 46671 (66%)
+INFO  - progress: 31320 of 46671 (67%)
+INFO  - progress: 31510 of 46671 (67%)
+INFO  - progress: 31698 of 46671 (67%)
+INFO  - progress: 31875 of 46671 (68%)
+INFO  - progress: 31994 of 46671 (68%)
+INFO  - progress: 32099 of 46671 (68%)
+INFO  - progress: 32158 of 46671 (68%)
+INFO  - progress: 32269 of 46671 (69%)
+INFO  - progress: 32330 of 46671 (69%)
+INFO  - progress: 32382 of 46671 (69%)
+INFO  - progress: 32464 of 46671 (69%)
+INFO  - progress: 32549 of 46671 (69%)
+INFO  - progress: 32629 of 46671 (69%)
+INFO  - progress: 32708 of 46671 (70%)
+INFO  - progress: 32801 of 46671 (70%)
+INFO  - progress: 32864 of 46671 (70%)
+INFO  - progress: 32978 of 46671 (70%)
+INFO  - progress: 33078 of 46671 (70%)
+INFO  - progress: 33187 of 46671 (71%)
+INFO  - progress: 33270 of 46671 (71%)
+INFO  - progress: 33368 of 46671 (71%)
+INFO  - progress: 33506 of 46671 (71%)
+INFO  - progress: 33604 of 46671 (72%)
+INFO  - progress: 33700 of 46671 (72%)
+INFO  - progress: 33818 of 46671 (72%)
+INFO  - progress: 33867 of 46671 (72%)
+INFO  - progress: 33950 of 46671 (72%)
+INFO  - progress: 34075 of 46671 (73%)
+INFO  - progress: 34132 of 46671 (73%)
+INFO  - progress: 34219 of 46671 (73%)
+INFO  - progress: 34224 of 46671 (73%)
+INFO  - progress: 34302 of 46671 (73%)
+INFO  - progress: 34397 of 46671 (73%)
+INFO  - progress: 34415 of 46671 (73%)
+INFO  - progress: 34467 of 46671 (73%)
+INFO  - progress: 34487 of 46671 (73%)
+[94m
+** Scanning against 'com.application.zomato'
+[0m[92m
+[Authorization_Basic]
+[0m- basic information
+- basic means
+- basic units
+[92m
+[Firebase]
+[0m- zomato-com-plenary-beach-838.firebaseio.com
+[92m
+[Generic_API_Key]
+[0m- API_KEY, "7749b19667964b87a3efc739e254ada2"
+[92m
+[Google_API_Key]
+[0m- AIzaSyAl_Fof0Z3tdsEzhTs8zDcKjypUhh-XQok
+- AIzaSyDA19COOUwwl5vhbpG0Ymor1Y78yjkK32A
+[92m
+[IP_Address]
+[0m- 1.1.3.1
+- 192.168.1.1
+- 8.8.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.3.1
+- c.cdn77.org
+- common_client=18.11.0
+- eastus2.azurestaticapps.net
+- image_client=1.0.0-beta1
+- integrity_client=1.6.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.0.0-alpha1
+- version=1.0.0-beta1
+- version=1.0.0-beta4
+- version=1.6.0
+- version=16.0.0
+- version=16.3.0
+- version=16.5.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.3.0
+- version=17.4.0
+- version=18.0.1
+- version=18.0.4
+- version=18.1.1
+- version=18.11.0
+- version=18.3.0
+- version=18.3.1
+- version=18.4.0
+- version=18.9.0
+- version=19.0.1
+- version=19.0.2
+- version=19.1.0
+- version=19.1.3
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.0
+- version=20.0.1
+- version=20.1.3
+- version=20.7.0
+- version=21.3.0
+- version=21.4.0
+- version=23.2.0
+- version=24.8.0
+- version=25.0.0
+- version=3.2.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- -//WcardshillsteamsPhototruthclean.php?saintmetallouismeantproofbriefrow\
+- ../app_CleverTap.Push
+- ./0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+- /...
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //pagead2.googlesyndication.com/pagead/gen_204
+- //{resource.service}/{resource.name}
+- /1000
+- /10000
+- /?.*
+- /CT_FILE_
+- /CrashEvent
+- /ListShelves
+- /MetricEvent
+- /a/
+- /a1
+- /ad
+- /address_audio.aac
+- /android_asset/
+- /androidevent?app_id=
+- /androidevent?buildnumber=6.16.0&app_id=
+- /ap/oa
+- /ap/oacerror
+- /auth/V2/generate/token/
+- /auth/o2/token
+- /c-
+- /c/
+- /card/profile/V1/resend/otp
+- /card/profile/V1/setpin
+- /card/profile/V1/setpin/validate/otp
+- /card/profile/V1/view/attribute
+- /card/profile/V1/view/attribute/validate/otp
+- /cardDetails
+- /cashlesswebviews
+- /cashlesswebviews/
+- /cloudbridge_settings
+- /cmdline
+- /com.application.zomato
+- /config_settings.json
+- /cpufreq/scaling_cur_freq
+- /customer/profile/V1/validate/selfie/image
+- /customer/profile/V2/initiate/minKyc/
+- /data/local/
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /date:
+- /deeplink/
+- /defineVars
+- /dev/socket/genyd
+- /dev/socket/qemud
+- /dialog/
+- /dialog/oauth
+- /dine/
+- /dining-gw/consumer/discovery/events/get
+- /dining-gw/consumer/qr/get-view
+- /dining-gw/consumer/qr/resolve
+- /editorsnotes/
+- /events/
+- /fetchUniqueHash
+- /ff_cache.json
+- /fp
+- /gateway/search/
+- /gateway/search/v1/get_listing_by_usecase
+- /gold
+- /goto
+- /gw/aesthetics
+- /gw/auth/onetap/get/users
+- /gw/auth/onetap/remove/user
+- /gw/bats/google-ads/store
+- /gw/benefit/apply-manual-promo
+- /gw/cart/checkout
+- /gw/cart/create
+- /gw/consumer/chatbot/audio-to-text
+- /gw/consumer/chatbot/initialise
+- /gw/consumer/chatbot/message
+- /gw/consumer/dining/deals/cart
+- /gw/consumer/dining/deals/checkout
+- /gw/consumer/dining/pay/cart
+- /gw/consumer/dining/pay/checkout
+- /gw/consumer/dining/qr/get-view
+- /gw/consumer/dining/qr/resolve
+- /gw/consumer/discovery
+- /gw/consumer/event/order/reschedule/data
+- /gw/consumer/get_aerobar
+- /gw/consumer/get_aerobar_v2
+- /gw/consumer/movies/v1/fetchCinemaGallery
+- /gw/consumer/play/game/v2
+- /gw/consumer/play/order-sharing/initiate
+- /gw/consumer/profile/presigned-url
+- /gw/consumer/push/live-activity
+- /gw/consumer/search
+- /gw/consumer/shopping/gallery/product
+- /gw/consumer/shopping/product/list
+- /gw/consumer/shopping/product_drop/cart
+- /gw/consumer/shopping/product_drop/checkout
+- /gw/consumer/vibe-listing
+- /gw/countries
+- /gw/faq-page
+- /gw/get-login-configs
+- /gw/gift-cards/claim-page
+- /gw/highway/landing-page
+- /gw/inventory/validation
+- /gw/login-with-zomato/get-consent
+- /gw/menu/image_instruction/retrieve
+- /gw/menu/image_instruction/upload
+- /gw/menu/subscriptions
+- /gw/menu/subscriptions/shuffle
+- /gw/menu/{resID}
+- /gw/nugget/auth/get-tokens
+- /gw/onesupport/auth/get-access-token
+- /gw/onesupport/auth/get-payload-token
+- /gw/onesupport/auth/get-tokens
+- /gw/payments/in/sbmd/request/polling
+- /gw/payments/wallet/kyc/result
+- /gw/push/user-preference/update
+- /gw/reward/faq
+- /gw/reward/playgame
+- /gw/reward/reward_page
+- /gw/social/sharing/resolve-link
+- /gw/subscription/cart
+- /gw/subscription/delivery-details
+- /gw/subscription/landing
+- /gw/subscription/manage-plan
+- /gw/subscription/order-status
+- /gw/subscription/purchase
+- /gw/subscription/submit-delivery-details
+- /gw/support/get-access-token
+- /gw/support/get-payload-token
+- /gw/support/nugget/get-tokens
+- /gw/tabbed-location
+- /gw/train/journey-details
+- /gw/train/search
+- /gw/user/add-address
+- /gw/user/add-address-page
+- /gw/user/address-sharing/create-address
+- /gw/user/address-sharing/generate-link
+- /gw/user/address-sharing/get-info
+- /gw/user/address/add-page
+- /gw/user/address/create
+- /gw/user/address/delete
+- /gw/user/address/save
+- /gw/user/address/update
+- /gw/user/address/update-pinned-state
+- /gw/user/addresses
+- /gw/user/location/details
+- /gw/user/location/search
+- /gw/user/location/selection
+- /gw/user/notification_preferences?
+- /gw/user/v2/info
+- /gw/vernacular/messages/static
+- /gw/zomaland/faqs
+- /gw/zpl/faq-page
+- /gw/zpl/rewards
+- /hello
+- /home
+- /index.html
+- /live-event/
+- /login/phone/create_user/verify
+- /maps
+- /me/
+- /movie-sessions-listing
+- /mqtt
+- /nye/
+- /order
+- /pay
+- /privacy_sandbox/mobile/register/trigger
+- /privacy_sandbox/pa/logic
+- /pro
+- /proc/
+- /proc/cpuinfo
+- /proc/net/tcp
+- /proc/self/fd
+- /proc/version
+- /pv/
+- /qr/
+- /r/
+- /raw/
+- /raw/pt_silent_sound
+- /restaurant/
+- /result
+- /review/
+- /se/
+- /sneakpeek/
+- /stories
+- /summary
+- /sys/block/mmcblk1/device/cid
+- /sys/class/mmc_host/mmc1/
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /sys/devices/system/cpu/cpu%d/cpufreq/cpuinfo_max_freq
+- /system
+- /system/
+- /system/app/Superuser.apk
+- /system/bin/cat
+- /system/etc/fonts.xml
+- /system/etc/system_fallback.xml
+- /system/etc/system_fonts.xml
+- /system/fonts/
+- /system/framework/XposedBridge.jar
+- /system/xbin/su
+- /system/xbin/which
+- /t/
+- /topics/
+- /toro_cache/
+- /transaction_id
+- /trends?utm_source=perf-android-sdk&utm_medium=android-ide
+- /troubleshooting/trace/DURATION_TRACE/
+- /troubleshooting/trace/SCREEN_TRACE/
+- /u/
+- /uc/
+- /v1/messages/{message_id}
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/{database=projects/*/databases/*}/documents:batchGet
+- /v1/{database=projects/*/databases/*}/documents:beginTransaction
+- /v1/{database=projects/*/databases/*}/documents:commit
+- /v1/{database=projects/*/databases/*}/documents:listen
+- /v1/{database=projects/*/databases/*}/documents:rollback
+- /v1/{database=projects/*/databases/*}/documents:write
+- /v1/{document.name=projects/*/databases/*/documents/*/**}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=projects/*/databases/*/documents/*/**}
+- /v1/{name=users/*}/operations
+- /v1/{parent=projects/*/databases/*/documents/**}/{collection_id}
+- /v1/{parent=projects/*/databases/*/documents/*/**}/{collection_id}
+- /v1/{parent=projects/*/databases/*/documents/*/**}:listCollectionIds
+- /v1/{parent=projects/*/databases/*/documents/*/**}:runAggregationQuery
+- /v1/{parent=projects/*/databases/*/documents/*/**}:runQuery
+- /v1/{parent=projects/*/databases/*/documents}/{collection_id}
+- /v1/{parent=projects/*/databases/*/documents}:listCollectionIds
+- /v1/{parent=projects/*/databases/*/documents}:runAggregationQuery
+- /v1/{parent=projects/*/databases/*/documents}:runQuery
+- /v1/{resource=**}:getAcl
+- /v1beta1/{database=projects/*/databases/*}:executePipeline
+- /v2/acls/{resource=**}:getAcl
+- /v2/addrestaurantphoto.json
+- /v2/sdk/add_card
+- /v2/sdk/add_money
+- /v2/sdk/add_wallet
+- /v2/sdk/autopay_payment_methods
+- /v2/sdk/cancel_payment
+- /v2/sdk/card/verify_card
+- /v2/sdk/complete_lazypay_payment
+- /v2/sdk/complete_payment
+- /v2/sdk/complete_recharge_order
+- /v2/sdk/configure
+- /v2/sdk/edit_card
+- /v2/sdk/fallback_payment_consent
+- /v2/sdk/get_all_wallets
+- /v2/sdk/get_banks
+- /v2/sdk/get_card_validation_data
+- /v2/sdk/get_country_details
+- /v2/sdk/get_credit_line_signup_data
+- /v2/sdk/get_payment_methods_v3
+- /v2/sdk/get_payment_methods_v5
+- /v2/sdk/get_promo_based_payment_methods
+- /v2/sdk/get_touchpoints_data
+- /v2/sdk/get_user_default_payment
+- /v2/sdk/get_zomato_wallet
+- /v2/sdk/init
+- /v2/sdk/initiate_recharge_order
+- /v2/sdk/link_payment_method
+- /v2/sdk/link_wallet
+- /v2/sdk/make_payment
+- /v2/sdk/payment_pref_override
+- /v2/sdk/remove_card
+- /v2/sdk/remove_user_vpa
+- /v2/sdk/remove_wallet
+- /v2/sdk/resend_complete_payment_otp
+- /v2/sdk/resend_native_otp
+- /v2/sdk/single_click_de_enroll
+- /v2/sdk/verify_and_save_vpa
+- /v2/sdk/verify_payment_status
+- /v2/tabbed/side_menu.json
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /videos
+- /wapp/
+- /webview
+- /webviews/
+- /xmas/
+- /zhistory
+- /zlwv
+- /zomarks
+- /{gateway}/{service}/cross-app
+- /{gateway}/{service}/device-info
+- /{gateway}/{service}/play-integrity/config
+- /{gateway}/{service}/play-integrity/token
+- 100/request
+- AES/CBC/PKCS5Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- America/New_York
+- Asia/Kolkata
+- CardKit/Statements
+- L/FbmWbspirEkeYL9qg45J2bSjk0BOivJzTagUzEG4E
+- M/d/yy
+- Measure/Layout
+- NA/NA/NA
+- Pop/Funk
+- RSA/ECB/OAEPWithMD5AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-1AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- Rive/Artboard
+- Rive/Audio
+- Rive/File
+- Rive/Font
+- Rive/Frame
+- Rive/Frame/Advance
+- Rive/Frame/Advance/Animations
+- Rive/Frame/Advance/PollViewModelChanges
+- Rive/Frame/Advance/ProcessInputs
+- Rive/Frame/Advance/StateMachines
+- Rive/Frame/Draw
+- Rive/Image
+- Rive/ImageReader
+- Rive/Layout/ResetArtboardSize
+- Rive/Layout/ResizeArtboard
+- Rive/PointerInput
+- Rive/PollMessages
+- Rive/RCPointer
+- Rive/RenderBuffer/CopyInto
+- Rive/RenderBuffer/Hardware
+- Rive/RenderBuffer/Hardware/Callback/AcquireLatestImage
+- Rive/RenderBuffer/Hardware/Callback/PublishBitmap
+- Rive/RenderBuffer/Hardware/Callback/WrapHardwareBuffer
+- Rive/RenderBuffer/Hardware/Draw
+- Rive/RenderBuffer/Hardware/WaitFirstFrame
+- Rive/RenderBuffer/Render
+- Rive/RenderBuffer/Software/ConvertRgbaToArgb
+- Rive/RenderBuffer/Software/DrawToBuffer
+- Rive/RenderBuffer/Software/SetPixels
+- Rive/RenderBuffer/ToBitmap
+- Rive/RenderContextGL
+- Rive/RenderContextVulkan
+- Rive/Surface
+- Rive/SurfaceGL
+- Rive/SurfaceGLPBuffer
+- Rive/SurfaceVulkan
+- Rive/SurfaceVulkanImage
+- Rive/UI/Draw
+- Rive/UI/SM
+- Rive/UniquePointer
+- RiveL/CDNAssetLoader
+- RiveL/Renderer
+- RiveL/RendererMetrics
+- RiveL/RiveAnimationView
+- RiveL/RiveArtboardRenderer
+- RiveL/RiveFileController
+- RiveL/RiveTextureView
+- SM-A715F/DSM
+- add_user_device.json
+- addreviewcomment.json?
+- aerobar.json
+- alpha/group/info
+- alpha/group/participants
+- android-bridge.js
+- androidx/appcompat/app/d
+- androidx/camera/camera2/compat/quirk/d
+- androidx/lifecycle/c
+- androidx/work/g
+- app/model_asset
+- auth.json?isFacebook=true
+- auth.json?isGoogle=true
+- auth/token
+- awards/faqs
+- blue_tick_lottie.json
+- bookmark_lottie.json
+- bookmark_lottie_dark.json
+- bookmark_lottie_light.json
+- bookmark_lottie_with_border.json
+- builder/user/get-user-page
+- card/v1/application-form
+- card/v1/landing-page
+- cart/checkout
+- cashless/first_time_res_visit_state
+- cashless/make_payment
+- cashless/payment_confirmation_dialog
+- cashless/payment_status_v2
+- cashless/promo
+- cashless/restaurant
+- cashless/transaction_status
+- cashless_webview/assets
+- cashless_webview/index.html
+- checkbox_lottie.json
+- collection_lottie_red_outline.json
+- com/application/edition/commons/base/i
+- com/application/edition/commons/filters/j
+- com/application/edition/commons/gallery/ui/gallery_v2/b
+- com/application/edition/commons/genericListing/navigation/k
+- com/application/edition/commons/genericOverlay/navigation/g
+- com/application/edition/commons/play/navigation/h
+- com/application/edition/commons/scratchCard/u
+- com/application/edition/commons/spotlight/navigation/f
+- com/application/edition/commons/vibes/navigation/l
+- com/application/edition/commons/vibes/navigation/o
+- com/application/zomato/aerobar/a
+- com/application/zomato/app/m
+- com/application/zomato/app/p
+- com/application/zomato/app/r
+- com/application/zomato/eduikit/base/staggered/g
+- com/application/zomato/eduikit/pillsnippet/type2/b
+- com/application/zomato/eduikit/queue/o
+- com/application/zomato/eduikit/split/g
+- com/application/zomato/eduikit/tabsnippet/type1/d
+- com/application/zomato/eduikit/utils/y0
+- com/application/zomato/gold/membership/c
+- com/application/zomato/red/screens/search/recyclerview/viewholder/a
+- com/application/zomato/red/webview/e
+- com/application/zomato/tabbed/data/v
+- com/application/zomato/user/profile/network/a
+- com/application/zomato/user/profile/views/profile2fa/network/b
+- com/bumptech/glide/e
+- com/bumptech/glide/g
+- com/bumptech/glide/h
+- com/clevertap/android/sdk/certificates/AmazonRootCA1.cer
+- com/clevertap/android/sdk/inapp/b
+- com/clevertap/android/sdk/inapp/customtemplates/e
+- com/eternal/districtkit/details_v3/e
+- com/facebook/appevents/g
+- com/facebook/appevents/n
+- com/facebook/login/o
+- com/facebook/login/x
+- com/google/android/gms/internal/mlkit_common/u
+- com/google/android/gms/internal/mlkit_vision_barcode/cf
+- com/google/android/gms/internal/mlkit_vision_barcode/gd
+- com/google/android/gms/internal/mlkit_vision_barcode/ma
+- com/google/android/gms/internal/mlkit_vision_barcode/na
+- com/google/android/gms/internal/mlkit_vision_barcode/pc
+- com/google/android/gms/internal/mlkit_vision_barcode/s1
+- com/google/android/gms/internal/mlkit_vision_barcode/sa
+- com/google/android/gms/internal/mlkit_vision_barcode/uc
+- com/google/android/gms/internal/mlkit_vision_common/h9
+- com/google/android/gms/internal/mlkit_vision_common/j9
+- com/google/android/gms/internal/mlkit_vision_common/k8
+- com/google/android/gms/internal/mlkit_vision_common/t6
+- com/google/android/gms/measurement/internal/e
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/crashlytics/c
+- com/google/firebase/perf/logging/b
+- com/google/firebase/sessions//
+- com/library/zomato/home/history/repo/b
+- com/library/zomato/ordering/action/a
+- com/library/zomato/ordering/action/d
+- com/library/zomato/ordering/crystalrevolution/view/a
+- com/library/zomato/ordering/dine/commons/snippets/bottomSheet/a
+- com/library/zomato/ordering/dine/commons/snippets/bottomSheet/b
+- com/library/zomato/ordering/dine/commons/snippets/checkoutCartBillItemType1/a
+- com/library/zomato/ordering/dine/commons/snippets/checkoutCartPayOptHeader/a
+- com/library/zomato/ordering/dine/commons/snippets/enclosedBillsView/a
+- com/library/zomato/ordering/dine/commons/snippets/invoiceDetailsView/a
+- com/library/zomato/ordering/dine/commons/snippets/paymentHeader/b
+- com/library/zomato/ordering/dine/commons/snippets/paymentPendingSnippet/a
+- com/library/zomato/ordering/dine/commons/snippets/popup/a
+- com/library/zomato/ordering/dine/commons/snippets/popup/d
+- com/library/zomato/ordering/dine/commons/snippets/suborderHeader/a
+- com/library/zomato/ordering/dine/commons/snippets/suborderOptions/a
+- com/library/zomato/ordering/dine/commons/snippets/suborderOptions/b
+- com/library/zomato/ordering/dine/commons/snippets/timelineHeader/a
+- com/library/zomato/ordering/dine/paymentStatus/domain/k
+- com/library/zomato/ordering/fullScreenVideoType1/view/FullScreenVideoPlayer0Activity
+- com/library/zomato/ordering/gold/c
+- com/library/zomato/ordering/healthysubs/components/carousel/a
+- com/library/zomato/ordering/home/bounceback/a
+- com/library/zomato/ordering/menucart/bottomcontainer/fab/list/a
+- com/library/zomato/ordering/menucart/models/l
+- com/library/zomato/ordering/menucart/models/o
+- com/library/zomato/ordering/menucart/models/t
+- com/library/zomato/ordering/menucart/models/u
+- com/library/zomato/ordering/menucart/snippets/combos/menuCombosType1/d
+- com/library/zomato/ordering/menucart/views/c0
+- com/library/zomato/ordering/menusubscription/ui/snippet/y1
+- com/library/zomato/ordering/newRestaurant/view/y
+- com/library/zomato/ordering/newcart/serializer/t
+- com/library/zomato/ordering/newpromos/repo/network/b
+- com/library/zomato/ordering/offerwall/v3/repo/c
+- com/library/zomato/ordering/offlineSearchManager/alias/a
+- com/library/zomato/ordering/orderForSomeOne/compose/v0
+- com/library/zomato/ordering/orderForSomeOne/compose/w0
+- com/library/zomato/ordering/searchv14/network/a
+- com/library/zomato/ordering/utils/e0
+- com/library/zomato/ordering/utils/x
+- com/library/zomato/ordering/zconversation/b
+- com/oplus/flashbacksdk/b
+- com/oplus/flashbacksdk/g
+- com/squareup/wire/b
+- com/squareup/wire/y
+- com/zomato/android/locationkit/data/t0
+- com/zomato/android/locationkit/utils/e
+- com/zomato/android/zcommons/dialogs/e
+- com/zomato/android/zcommons/genericformbottomsheet/j0
+- com/zomato/android/zcommons/search/data/v
+- com/zomato/android/zcommons/tabbed/data/j
+- com/zomato/android/zcommons/utils/m0
+- com/zomato/android/zcommons/v2_filters/data/l
+- com/zomato/android/zcommons/zStories/db/e
+- com/zomato/android/zcommons/zStories/n
+- com/zomato/android/zmediakit/viewzoom/zoom/zoomy/c
+- com/zomato/cardKit/utils/network/d
+- com/zomato/cardKit/view/components/g
+- com/zomato/cartkit/genericOfferWall/commonPromoHelpers/data/a
+- com/zomato/cartkit/genericOfferWall/commonPromoHelpers/data/b
+- com/zomato/cartkit/promos/a
+- com/zomato/chatsdk/chatcorekit/network/response/g7
+- com/zomato/chatsdk/chatcorekit/network/response/q7
+- com/zomato/chatsdk/chatcorekit/network/response/v1
+- com/zomato/chatsdk/chatcorekit/utils/c
+- com/zomato/chatsdk/utils/helpers/m
+- com/zomato/district/jumbo/tables/event_bussiness_metrics/a
+- com/zomato/gamification/handcricket/a
+- com/zomato/kits/interactiveanimation/rive/y
+- com/zomato/library/locations/address/model/a
+- com/zomato/library/locations/search/ui/m
+- com/zomato/restaurantkit/newRestaurant/v14respage/models/h
+- com/zomato/restaurantkit/newRestaurant/v14respage/respage/models/b
+- com/zomato/reviewsFeed/feedback/repo/a
+- com/zomato/ui/atomiclib/data/action/f
+- com/zomato/ui/atomiclib/data/action/k
+- com/zomato/ui/atomiclib/data/button/c
+- com/zomato/ui/atomiclib/data/image/c
+- com/zomato/ui/atomiclib/data/text/c
+- com/zomato/ui/atomiclib/snippets/k0
+- com/zomato/ui/atomiclib/uitracking/b
+- com/zomato/ui/atomiclib/utils/rv/helper/v
+- com/zomato/ui/lib/compose/components/overlaySnippet/g
+- com/zomato/ui/lib/compose/snippets/connectinglink/type2/c
+- com/zomato/ui/lib/compose/snippets/emptySnippet/a
+- com/zomato/ui/lib/compose/snippets/error/type1/a
+- com/zomato/ui/lib/compose/snippets/formfield/type2/a
+- com/zomato/ui/lib/compose/snippets/header/type5/b
+- com/zomato/ui/lib/compose/snippets/header/v2type4/a
+- com/zomato/ui/lib/compose/snippets/imagetext/type14/a
+- com/zomato/ui/lib/compose/snippets/imagetext/type30/e
+- com/zomato/ui/lib/compose/snippets/imagetext/type43/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v1/type13/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v1/type35/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v2/d
+- com/zomato/ui/lib/compose/snippets/imagetext/v2/e
+- com/zomato/ui/lib/compose/snippets/imagetext/v2/f
+- com/zomato/ui/lib/compose/snippets/imagetext/v2/type1/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v2/type19/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v2type40/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v2type72/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v2type74/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v3/type25/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v3type27/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v3type34/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v4/type38/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type18/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type32/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type35/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type36/c
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type37/a
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type42/e
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type45/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type50/b
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type51/f
+- com/zomato/ui/lib/compose/snippets/imagetext/v4type70/b
+- com/zomato/ui/lib/compose/snippets/infoRail/type4/a
+- com/zomato/ui/lib/compose/snippets/interactive/a
+- com/zomato/ui/lib/compose/snippets/itemselection/type1/f
+- com/zomato/ui/lib/compose/snippets/masthead/imageType2/a
+- com/zomato/ui/lib/compose/snippets/radiobutton/type12/e
+- com/zomato/ui/lib/compose/snippets/rescards/v2type14/e
+- com/zomato/ui/lib/compose/snippets/rescards/v2type3/g
+- com/zomato/ui/lib/compose/snippets/rescards/v3type1/e
+- com/zomato/ui/lib/compose/snippets/stepperitems/type1/f
+- com/zomato/ui/lib/compose/snippets/tabs/l
+- com/zomato/ui/lib/compose/snippets/tabs/type7/a
+- com/zomato/ui/lib/compose/snippets/tabs/type8/c
+- com/zomato/ui/lib/compose/snippets/textField/type5/a
+- com/zomato/ui/lib/compose/snippets/textField/type7/b
+- com/zomato/ui/lib/compose/snippets/textSnippet/d0
+- com/zomato/ui/lib/compose/snippets/textSnippet/k
+- com/zomato/ui/lib/compose/snippets/textSnippet/l
+- com/zomato/ui/lib/compose/snippets/textSnippet/m
+- com/zomato/ui/lib/compose/snippets/textSnippet/multilineType3/b
+- com/zomato/ui/lib/compose/snippets/textSnippet/n
+- com/zomato/ui/lib/compose/snippets/textSnippet/r
+- com/zomato/ui/lib/compose/snippets/textSnippet/type1/b
+- com/zomato/ui/lib/compose/snippets/textSnippet/type24/a
+- com/zomato/ui/lib/compose/snippets/ticket/type15/a
+- com/zomato/ui/lib/compose/snippets/timeline/type2/a
+- com/zomato/ui/lib/compose/snippets/timeline/type4/b
+- com/zomato/ui/lib/compose/snippets/videotext/type8/r
+- com/zomato/ui/lib/compose/utils/q1
+- com/zomato/ui/lib/compose/utils/r1
+- com/zomato/ui/lib/compose/utils/s1
+- com/zomato/ui/lib/molecules/swipeablestackedview/c
+- com/zomato/ui/lib/molecules/swipeablestackedview/d
+- com/zomato/ui/lib/organisms/snippets/bannerSnippets/type1/l
+- com/zomato/ui/lib/organisms/snippets/checkbox/type9/a
+- com/zomato/ui/lib/organisms/snippets/imagetext/interactiveType10/b
+- com/zomato/ui/lib/organisms/snippets/imagetext/v2type67/d
+- com/zomato/ui/lib/organisms/snippets/menu/info/type1/a
+- com/zomato/ui/lib/organisms/snippets/staggered_horizontal/c
+- com/zomato/ui/lib/organisms/snippets/timeline/type1/a
+- com/zomato/ui/lib/snippets/a0
+- com/zomato/ui/lib/utils/rv/data/d
+- com/zomato/walletkit/models/b
+- com/zomato/zcommons/compose/screens/genericformpage/n
+- com/zomato/zcommons/compose/screens/genericformpage/p
+- com/zomato/zcommons/compose/screens/genericformpage/q
+- com/zomato/zcommons/compose/screens/genericformpage/r
+- com/zomato/zcommons/compose/screens/genericlisting/d
+- com/zomato/zcommons/compose/screens/genericlisting/e
+- config/app/
+- config_settings.json
+- contact.json?
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.lite.provider.InstallReferrerProvider/
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.huawei.appmarket.commondata/item/5
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.samsung.android.mapsagent.providers.apptracking/info
+- dd/MM/yyyy
+- delete_review_comment.json?
+- device/login
+- device/login_status
+- dexopt/baseline.prof
+- digital_market/google_deferred_deeplink
+- edit_review_comment.json?
+- edituser.json
+- facebookconnect.json
+- feedback.json?
+- feedingindia/get_cart
+- feedingindia/get_order_status
+- feedingindia/make_order
+- feedpost/like/get_all
+- ff_cache.json
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- follow.json
+- font/ttf
+- foo/bar/manually_tested
+- foodboard/faq-page
+- foodiewall/follow_suggestions/get
+- foodiewall/get
+- get_login_configs.json
+- get_masked_number.json
+- get_photo_likes.json?
+- get_unread_notification_count.json
+- get_user_collection_details.json?
+- guest_login.json
+- gw/aerobar/get-aerobars
+- gw/aibot/intro
+- gw/auth/generate_otp
+- gw/auth/login_with_zomato
+- gw/auth/onetap/login
+- gw/auth/onetap/remove-trusted-user
+- gw/auth/onetap/trusted-users
+- gw/auth/refresh_token
+- gw/auth/skip_login
+- gw/auth/user/delete/initiate
+- gw/auth/user/delete/verify
+- gw/auth/validate_otp
+- gw/benefit/cart-offers
+- gw/benefit/multi-cart-offers
+- gw/benefit/offer-savings-info
+- gw/config/priority_tracking_events
+- gw/consumer/about-us
+- gw/consumer/cart/fulfillment/status
+- gw/consumer/community/create-post
+- gw/consumer/community/feed
+- gw/consumer/community/post_details
+- gw/consumer/community/profile
+- gw/consumer/dining/experiences/details
+- gw/consumer/dining/order-sharing/contacts/list
+- gw/consumer/dining/pay/order-history
+- gw/consumer/dining/review/details
+- gw/consumer/dining/review/listing
+- gw/consumer/dining/review/my-listing
+- gw/consumer/discovery
+- gw/consumer/event/artist-page
+- gw/consumer/event/artist/layout-v2
+- gw/consumer/event/event-group-page
+- gw/consumer/event/event-page
+- gw/consumer/event/event-page-footer
+- gw/consumer/event/event-page-footer-v2
+- gw/consumer/event/event-page-v2
+- gw/consumer/event/league-tour-page/ipl
+- gw/consumer/event/tour-page
+- gw/consumer/event/venue-page
+- gw/consumer/fetchCinemaDetails
+- gw/consumer/fetchMovieDetails
+- gw/consumer/fetchSessions
+- gw/consumer/lists/get-list-entities
+- gw/consumer/lists/get-user-lists
+- gw/consumer/maps/get-view
+- gw/consumer/membership/details
+- gw/consumer/movie/reminder
+- gw/consumer/movies/v2/fetchCinemaDetails
+- gw/consumer/movies/v3/fetchSessions
+- gw/consumer/notification_blocker
+- gw/consumer/order_history
+- gw/consumer/play/cart/addItems
+- gw/consumer/play/event
+- gw/consumer/play/fitness
+- gw/consumer/play/game
+- gw/consumer/play/item-details
+- gw/consumer/play/slots
+- gw/consumer/pre_home
+- gw/consumer/profile/contact/generate_otp_for_update
+- gw/consumer/profile/contact/validate_otp_for_update
+- gw/consumer/profile/delete_account
+- gw/consumer/profile/delete_account/confirm
+- gw/consumer/profile/delete_account/send_otp
+- gw/consumer/reward/select
+- gw/consumer/shopping/booking/menu
+- gw/consumer/shopping/booking/slot
+- gw/consumer/shopping/gv-deals/page
+- gw/consumer/shopping/store/page
+- gw/consumer/shopping/store/page/v2
+- gw/consumer/social/contacts/page
+- gw/consumer/sub_tabs
+- gw/corporate/cart/business_detail/get_bottom_sheet
+- gw/corporate/get_landing_page
+- gw/corporate/get_polling_status
+- gw/corporate/meal_plan/bottom_sheet
+- gw/corporate/meal_plans/dashboard
+- gw/corporate/meal_plans/transactions
+- gw/countries
+- gw/eternal_card/landing
+- gw/eternal_card/management
+- gw/eternal_card/transactions
+- gw/feedback/add-feedback-page
+- gw/gamification/badges/page-details
+- gw/gamification/hand-cricket/
+- gw/gamification/hand-cricket/get-dual-player-game-state
+- gw/gamification/hand-cricket/start-game
+- gw/gamification/hand-cricket/update-dual-player-game-state
+- gw/gamification/hand-cricket/update-game-status
+- gw/gamification/zpl/home
+- gw/get_countries
+- gw/gift-cards/faq
+- gw/goout/events/search
+- gw/goout/restaurant/info
+- gw/logout
+- gw/mcp/landing_page_v2
+- gw/menu/config
+- gw/menu/recommendation/csao
+- gw/menu/search_config
+- gw/menu/tab/party_combos
+- gw/order/history/online_order
+- gw/payments/in/get-sdk-token
+- gw/payments/in/wallet/transactions
+- gw/payments/in/wallet_sdk/configure
+- gw/payments/in/zomato_money/fetch_balance
+- gw/payments/in/zomato_money/landing
+- gw/payments/in/zomato_money/settings
+- gw/payments/in/zomato_money_v2/bottom_sheet
+- gw/payments/zomato_money/balance_tag
+- gw/payments/zomato_wallet/dashboard
+- gw/reward/reward_page
+- gw/stories/collection
+- gw/stories/feed
+- gw/subscription/intro
+- gw/subscription/ledger
+- gw/subscription/membership
+- gw/subscription/status
+- gw/subscription/verify
+- gw/train/landing-page
+- gw/user/auth/verification/init
+- gw/user/auth/verification/verify
+- gw/user/email/update/init
+- gw/user/email/update/verify
+- gw/user/info
+- gw/user/info?source=edit_profile
+- gw/user/mobile/update/init
+- gw/user/mobile/update/verify
+- hc_loader.json
+- home/backend_requested
+- home_loader.json
+- http://example.com/some/info?color=red
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/aapt
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf
+- http://www.w3.org/1999/xhtml
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://.facebook.com
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://accounts.eks.zdev.net/
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://accounts.google.com/{id}
+- https://accounts.zomato.com/
+- https://admob-gmats.uc.r.appspot.com/
+- https://amazonpay.amazon.in/v3/sdk/metric-events
+- https://aomedia.org/emsg/ID3
+- https://apac.account.amazon.com
+- https://api-sandbox.amazon.co.jp
+- https://api.amazon.co.jp
+- https://api.amazon.co.uk
+- https://api.amazon.com
+- https://api.amazon.in
+- https://api.edition.in/
+- https://api.edition.in/gw/consumer/dining/experiences/slots
+- https://api.edition.in/gw/consumer/dining/restaurant/info
+- https://api.edition.in/gw/consumer/dining/restaurant/menus
+- https://api.edition.in/gw/consumer/dining/restaurant/photos
+- https://api.edition.in/gw/consumer/lists/external-link/add-entities
+- https://api.edition.in/gw/consumer/lists/external-link/get-assets
+- https://api.edition.in/gw/consumer/lists/external-link/get-entities
+- https://api.edition.in/gw/consumer/stories/get
+- https://api.eks.zdev.net/
+- https://api.nugget.com/unified-support/api/v1/
+- https://api.sandbox.amazon.co.uk
+- https://api.sandbox.amazon.com
+- https://api.zomato.com/
+- https://api.zomato.com/dining-gw/consumer/experiences/slots
+- https://api.zomato.com/dining-gw/consumer/goout/360-view/get
+- https://api.zomato.com/dining-gw/consumer/goout/restaurant/menus
+- https://api.zomato.com/dining-gw/consumer/search/page/maps
+- https://api.zomato.com/dining-gw/consumer/tr/slots
+- https://api.zomato.com/gw/blinkit/auth/get-access-token
+- https://api.zomato.com/gw/dining/bill-payment/order/details
+- https://api.zomato.com/gw/dining/cart
+- https://api.zomato.com/gw/dining/checkout
+- https://api.zomato.com/gw/dining/district/d_token_for_z
+- https://api.zomato.com/gw/dining/order/details
+- https://api.zomato.com/gw/goout/restaurant/info
+- https://api.zomato.com/gw/mcp/save-page-context
+- https://api.zomato.com/gw/menu/v1/item_details
+- https://api.zomato.com/gw/nps/v1/rating
+- https://api.zomato.com/gw/nps/v1/survey
+- https://api.zomato.com/gw/zomaland/cart
+- https://api.zomato.com/gw/zomaland/payment-status
+- https://api.zomato.com/gw/zomaland/purchase
+- https://api.zomato.com/unified-support/api/v1/
+- https://api.zomato.com/v2/
+- https://app-measurement.com/a
+- https://b.zmtcdn.com/data/edition_assets/17794325468922.png
+- https://b.zmtcdn.com/data/file_assets/2f820e208ff8ce447be9988a409a5afe1695827429.json
+- https://b.zmtcdn.com/data/file_assets/34d73c8f9a40e4a87a0941a2ef39fed71695827304.json
+- https://b.zmtcdn.com/data/file_assets/49d715d30a9053e44a704093f4c91c7d1712749078.json
+- https://b.zmtcdn.com/data/file_assets/6cf6a06e661121948eb7e042f511727c1695827404.json
+- https://b.zmtcdn.com/data/file_assets/7e30092980a9c12f56183b382a3533781695188583.json
+- https://b.zmtcdn.com/data/file_assets/7f6142c321e0f797a9d2102c187065be1695215763.json
+- https://b.zmtcdn.com/data/file_assets/85bc5a737aea3a459a8d6c43783f50381695827416.json
+- https://b.zmtcdn.com/data/file_assets/8b2ce82a70cc8d2669a71c6704c2119c1695827380.json
+- https://b.zmtcdn.com/data/file_assets/90e1ddbc9e4687def46e5a70620501041695827442.json
+- https://b.zmtcdn.com/data/file_assets/920a44e8287a9dc512b09c3cdef0a8651695827456.json
+- https://b.zmtcdn.com/data/file_assets/a128b168fcfbe2540a6a1d754e8052df1695647579.json
+- https://b.zmtcdn.com/data/file_assets/a3b72338b6caad56b5d44c1d58296db71695827351.json
+- https://b.zmtcdn.com/data/file_assets/a4190ad0096edf2e2431d5d6cc15173b1695827316.json
+- https://b.zmtcdn.com/data/file_assets/b443daf6a6b38e9f8d7849cca1798f2f1696168337.json
+- https://b.zmtcdn.com/data/file_assets/b79604f4be6a1792e380eb4534480f8f1695827366.json
+- https://b.zmtcdn.com/data/file_assets/bb1a5b05c9bd3a87e4ed342186182ebe1695827329.json
+- https://b.zmtcdn.com/data/file_assets/c1a06effa48830a19bd155f6ce1269871695187580.json
+- https://b.zmtcdn.com/data/file_assets/c6cc95510cc0aa2c847192a127b9ab191695827392.json
+- https://b.zmtcdn.com/data/file_assets/cc81da446f50d34dfae5ad8deb0dfd051636711883.json
+- https://b.zmtcdn.com/data/file_assets/d8e682885a4dbe7e62f38817b03e02c01695215850.json
+- https://b.zmtcdn.com/data/file_assets/eb0dd5d538251cff5fe8b08aac5c472a1695827292.json
+- https://b.zmtcdn.com/data/file_assets/ed97e3762760e7571ccfd25f44a443301695187655.json
+- https://b.zmtcdn.com/data/o2_assets/080738bfeb4b43deda6c27f68673a4a31695633546.png
+- https://b.zmtcdn.com/data/o2_assets/08c69b31d19417d1f726570adb3671d51696179050.png
+- https://b.zmtcdn.com/data/o2_assets/0d5eea42eb3164d54e534780aa44aa281695016726.png
+- https://b.zmtcdn.com/data/o2_assets/0ea1208314e629138b7ea1ebbd75af921695539911.png
+- https://b.zmtcdn.com/data/o2_assets/0ff51b1bd54802cd612373e4fde263791696179075.png
+- https://b.zmtcdn.com/data/o2_assets/0ff5cd09ba1f58ec5b48646d8be80cc21695120994.png
+- https://b.zmtcdn.com/data/o2_assets/14bd00077d4dee879ca9845fd4fdb9cc1695190215.png
+- https://b.zmtcdn.com/data/o2_assets/24d1d01be4494716951fc7b3c12b24921695633470.png
+- https://b.zmtcdn.com/data/o2_assets/265fd8657f96735931c946bc5bba12661696251949.png
+- https://b.zmtcdn.com/data/o2_assets/289665ca4600ca82c40891792871dd121695633480.png
+- https://b.zmtcdn.com/data/o2_assets/36df90842ab0722f92d428d622b9db351695623903.png
+- https://b.zmtcdn.com/data/o2_assets/3ec7d2b7c666978072321d8cef9a45c71695189793.png
+- https://b.zmtcdn.com/data/o2_assets/4b25d430300a6f72acc2bece7705dd131695190019.png
+- https://b.zmtcdn.com/data/o2_assets/5731f914b4aca0c9bc1fd075d5fee3071695190114.png
+- https://b.zmtcdn.com/data/o2_assets/59f153e6fe9f084d15a691a3f347fed71695749992.png
+- https://b.zmtcdn.com/data/o2_assets/5b73bbe7181e3f9501a5c6c59f90f1a11695633508.png
+- https://b.zmtcdn.com/data/o2_assets/5b9f05e55421b8e0060c20477e2c54221695189806.png
+- https://b.zmtcdn.com/data/o2_assets/5f7924815f9c84a2257bcde8cc2a63b71695629368.png
+- https://b.zmtcdn.com/data/o2_assets/6430f6a45c168b8c1f3113ac924a681e1695189920.png
+- https://b.zmtcdn.com/data/o2_assets/695305c3c5e1c41c4c9f7fabdadeff901696165193.png
+- https://b.zmtcdn.com/data/o2_assets/6b93aebce77c25ca84ad5eaed049250e1695631659.png
+- https://b.zmtcdn.com/data/o2_assets/6d6a0e07a327805af5348a5eb70f0e2c1695189931.png
+- https://b.zmtcdn.com/data/o2_assets/7ae080a6ce3822ff64a4ed92e01ec7a31695639235.png
+- https://b.zmtcdn.com/data/o2_assets/7b64c2b91d846184f5798dce32ae436b1695633565.png
+- https://b.zmtcdn.com/data/o2_assets/85d68e775da4cd94ac573f36c95d01881742989828.png
+- https://b.zmtcdn.com/data/o2_assets/88c2f3ee4458bfbeea28635a59dd32121695190007.png
+- https://b.zmtcdn.com/data/o2_assets/980cae61f7de7731a9a9b1519dbf5e2c1695378884.png
+- https://b.zmtcdn.com/data/o2_assets/a7d1eb3516563162918abad3da672afd1695190291.png
+- https://b.zmtcdn.com/data/o2_assets/a9e8c254c627ac9982f5981314df3d5b1695750026.png
+- https://b.zmtcdn.com/data/o2_assets/aa4d00cc0e95ad7fd00602ed9c8bc2ac1695639250.png
+- https://b.zmtcdn.com/data/o2_assets/ae15295332b838a39a1b14fcc07f560f1695378737.png
+- https://b.zmtcdn.com/data/o2_assets/bd195c67819eb19b5c177ec9702e4b651695190279.png
+- https://b.zmtcdn.com/data/o2_assets/bd2f19b0278c25fcb4fd1da31911aaa91695190134.png
+- https://b.zmtcdn.com/data/o2_assets/bf99e6fae7b5fd1cb9805c6c437b5bfb1710851775.png
+- https://b.zmtcdn.com/data/o2_assets/cooking2.json
+- https://b.zmtcdn.com/data/o2_assets/d29976e440ed832a681ba5e4a5232a2b1695629403.png
+- https://b.zmtcdn.com/data/o2_assets/d2a1a9c44c2148a9ccc3dab05670c6bb1695189995.png
+- https://b.zmtcdn.com/data/o2_assets/d5d7f634f23cc64060ff1c7ff32494011695189949.png
+- https://b.zmtcdn.com/data/o2_assets/d91d85a77ac76cd432ba2b3ed48621341695190234.png
+- https://b.zmtcdn.com/data/o2_assets/e03d79c2644e8c1870c4d998cbefb0f01695450755.png
+- https://b.zmtcdn.com/data/o2_assets/e61420876ee2103914ebbddc950fc87d1695190123.png
+- https://b.zmtcdn.com/data/o2_assets/f8db477a20231ed806be060975a2b88b1695190224.png
+- https://b.zmtcdn.com/data/o2_assets/fa6c11ee5ce73dad8b401f84f48d272d1695633530.png
+- https://b.zmtcdn.com/data/o2_assets/ffde9512f29d79ca525379235c502fd11695190300.png
+- https://cert1.zomato.com/
+- https://cert2.zomato.com/
+- https://cert3.zomato.com/
+- https://chat-backend-v2.eks.zdev.net/unified-support/api/v1/
+- https://developer.apple.com/streaming/emsg-id3
+- https://eu.account.amazon.com
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://fcmregistrations.googleapis.com/v1/projects/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net,https://pubads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://jumbo.zomato.com/
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://lwa.amazon.in
+- https://maps.google.com/maps?daddr=%f,%f&dirflg=%s
+- https://mediation.goog/mads/static/sdk/native/sdk-core-v40.html
+- https://na.account.amazon.com
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://play.google.com/store
+- https://privacy-sandbox.appsflyersdk.com/api/trigger
+- https://s3-alpha-sig.figma.com/img/e516/6a90/2ce9bf5bafcd915a100eba69d4c4c645?Expires=1558310400&Signature=aqQZWJ2PZnsiKczPdz6s3vytJpsLvGUFTtoKcxSvH5CPLm-YAzxqQEWvM-JzjlYyaxHk2G0xSLCy2k7PF2CQtclwMKB4UkgLFokSkxbdxFiVQM0SgbyukWRpGlp3fnzQhwcGrJYTgtnBfsZ7DRJyO2E7PDvqQc9adERmfmIBcc8WJIGsocQXTBMehSDnBYNjJjFp6tpQ4lW6~hvIkzQNqe0cC02pqbruRZW6Z9R11S9yL6nnFjtWIGb2XcduQkbSLh0-hBsMjCvTwIFNMgof327wf3b0ZC4RtbO7-~bOJlVHEunt3lo6ktMP4GD3FPCM2Ae9qbm68xwHkwaXtm5B6Q__&Key-Pair-Id=APKAINTVSUGEWH5XD5UA
+- https://stream.zomato.com/gw/v1/mcp-agent/stream-message
+- https://winecellar.zomato.com/
+- https://www.ecatering.irctc.co.in\
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/datastore
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/monitoring
+- https://www.youtube.com/iframe_api
+- https://www.zomato.com
+- https://www.zomato.com/
+- https://www.zomato.com/os-lite?meta=
+- https://zpay.zomato.com
+- https://zpay.zomato.com/
+- instructions/upload_files
+- likephoto.json
+- likereview.json
+- log_exception.json?
+- login/email
+- login/google
+- login/migrate
+- login/onetap
+- login/phone
+- me/permissions
+- menu/search_config
+- message/rfc822
+- messages/123456
+- oauth/access_token
+- oauth/authorize
+- oauth2/auth
+- order/add_cooking_instructions.json
+- order/add_delivery_instructions.json
+- order/address/get_user_address.json
+- order/address/get_user_addresses_with_subzones
+- order/address/remove_user_address.json
+- order/address/upload_user_address.json
+- order/crystal/status
+- order/gamification_rewards
+- order/get_delivery_suggestions
+- order/get_payments_status
+- order/get_payments_status.json
+- order/get_rider_chat_payload_token
+- order/gift
+- order/map_contact
+- order/mark_order_delivered.json
+- order/mark_order_tamper_proof
+- order/number_verification/check_phone_verification.json
+- order/number_verification/verify_phone.json
+- order/otof_claim
+- order/promo
+- order/promo/additional_info
+- order/rating/reset_rating.json
+- order/reorder.json
+- overrides.txt
+- photocomments.json?
+- pod/payment
+- post/actions
+- post/info
+- post/like/get_all
+- privacy-sandbox/register-app-conversion
+- projects/123
+- push_received.json
+- rating/landing_page
+- readallnotifications.json?
+- red/calculate_cart
+- red/cancel_membership
+- red/cancel_membership_page
+- red/cancellation_status_page
+- red/check_activation_code
+- red/faqs.json
+- red/homepageV15
+- red/purchase_getstatus
+- red/purchase_init
+- red/purchase_widget_handler
+- red/submit_membership_cancellation_feedback
+- red/thankyou.json
+- red/voucher_info
+- registration/login
+- replytomanagementcomment.json?
+- restaurant_suggestions_v2.json
+- review/translate
+- reviewcomments.json
+- reviewmanagementcomments.json
+- reviewsuggestions.json
+- scratchcard/all
+- search/res_tags.json
+- search/reviews.json
+- shelves/SHELF_ID/books
+- shelves/SHELF_ID/books/BOOK_ID
+- siblingTestFile.txt
+- signup.json
+- start.json
+- suggestedusers.json?
+- support/get_payload_token
+- support/get_ticketing_payload_token
+- support/get_token
+- tabbed/home
+- tabbed/location_geodata
+- tabbed/location_search.json
+- tabbed/prompt_action
+- tabbed/user_locations/fetch_user_locations
+- tabbed/user_locations/remove_user_location
+- tabbed/user_locations/save_user_location
+- token/refresh
+- translation/feedback
+- user/appConfigV2
+- user/bot/fetch-page
+- user/details
+- user/getOrCreateIssue
+- user/messages
+- user/phonebook/add_contacts
+- user/phonebook/delete_contacts
+- user/phonebook/get_all_contacts
+- user/pollmessages
+- user/pubsubconfig
+- user/user_permission_screen.json
+- user/users/callback/closeRequest
+- user/users/callback/getOrCreateConversation
+- user/users/callback/requestCallAgain
+- user/users/deferredAppConfig
+- user/users/form
+- user/users/getOrCreateIssue
+- user/users/getOrCreateMessagingConversation
+- user/users/getPayloadToken
+- user/users/location
+- user/users/pollmessages
+- user/users/raiseTicket
+- user/users/receipts
+- user_cover_photo/get
+- user_cover_photo/set
+- user_login/create_user
+- user_login/initiate
+- user_login/link
+- user_login/send_login_mail
+- user_login/verify
+- user_login/verify_email
+- user_login/verify_otp
+- user_mobile/hide_tour
+- user_mobile/initiate
+- user_mobile/verify
+- usersearch.json
+- usersearch.json?
+- usersearch.json?q=
+- v1/cards/tokenize
+- v1/get_search_results
+- v1/get_search_results_v2
+- v2/cashless/restaurant
+- v2/order/get_payments_status.json
+- v2/order/mqtt_polling
+- v2/order/post_order_cart
+- v2/sdk/complete_payment
+- v2/sdk/make_payment
+- v2/sdk/verify_payment_status
+- v2/ztip/payment.json
+- watch/binge
+- watch/home
+- watch/playlist
+- z-web-bridge.js
+- zia/chatbot
+- zomarks/add_collection.json
+- zomarks/create_bookmark
+- zomarks/delete_all_inside_collection.json
+- zomarks/delete_bookmark
+- zomarks/delete_bookmark.json
+- zomarks/delete_collection.json
+- zomarks/manage_restaurant_collections.json
+- zomarks/my_collection.json
+- zomarks/remove_restaurant_from_collections
+- zomarks/save_collection_modal.json
+- zomato_backup_prefs.xml
+- zpl/faq-page
+- zpl/rewards
+- zqr/fetch_qr_data
+- zqr/scan_view
+- /hG
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Zomato/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

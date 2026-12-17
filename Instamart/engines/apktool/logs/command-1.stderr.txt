@@ -1,0 +1,16 @@
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080773, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f07042c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f07042c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080837, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f07043d, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f08038c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f070439, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080773, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080773, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080773, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080837, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080792, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f08038c, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080ae0, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080ae0, type=ref}
+W: Unresolved resource reference: ResReference{pkg=ResPackage{id=0x7f, name=in.swiggy.android.instamart}, id=0x7f080ae0, type=ref}

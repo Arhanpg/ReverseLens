@@ -1,0 +1,42 @@
+{
+  "activities": [
+    "androidx.activity.ComponentActivity",
+    "androidx.compose.ui.tooling.PreviewActivity",
+    "com.example.pexpo.MainActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes2.dex",
+      "size_bytes": 37544
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 221644
+    },
+    {
+      "name": "classes4.dex",
+      "size_bytes": 12139236
+    },
+    {
+      "name": "classes.dex",
+      "size_bytes": 44353300
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.example.pexpo",
+  "permissions": [
+    "com.example.pexpo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "services": [],
+  "version_code": "1",
+  "version_name": "1.0"
+}

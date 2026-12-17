@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T07:48:08Z",
+  "cpu_time_ms": 1613,
+  "duration_ms": 1831,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "JainSamavasaranaPoc-apkid-53a1e5a2",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "bc0839bbb01b992e532045b24bf3ffc57fb86f74a8110754e8d7f4eac8736381",
+  "observation_count": 0,
+  "output_bytes": 3065,
+  "output_file_count": 6,
+  "peak_rss_bytes": 102502400,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 3065,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "67d06898d58edfd026bf258d702baaa1d595fa33d8b8f84eb00f82c9b0e9f6a6",
+      "size_bytes": 443
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "ad3715373077d9550a2f31f0405fbf1769dc82400e75dbf3567480cdb389752c",
+      "size_bytes": 604
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "7cbbc3171465dab6f5b0341dbf50537eff595e2b2d2ec4dd9baf6adbc6e246a5",
+      "size_bytes": 2658
+    },
+    {
+      "path": "raw/matches/var/tmp/reverselens_batch_scratch/JainSamavasaranaPoc/input/JainSamavasaranaPoc.apk",
+      "sha256": "cdfc4301ce183478498c9d6d6fce2d267630d63af03dc52eca6f2e5b9e02dd4d",
+      "size_bytes": 2016
+    }
+  ],
+  "retained_bytes": 5723,
+  "run_id": "run-f296e7c533b5",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

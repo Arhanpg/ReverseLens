@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/NetMirror/input/NetMirror.
+                     = apk                                                      
+                  -o = /tmp/reverselens_batch_scratch/NetMirror/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.023 I: [DECOMPILE] Loading ...
+00.208 I: [DECOMPILE] Decompiling to xml ...
+00.577 I: [DECOMPILE] Initializing android framework ...
+00.578 I: [DECOMPILE] Loading android framework for version: 34
+00.659 I: [DECOMPILE] Initialized framework: android-34 (14)
+00.710 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.720 I: [DECOMPILE] Validating resource names ...
+00.779 I: [DECOMPILE] All resource names are valid
+00.780 I: [DECOMPILE] Decode: archive-info.json
+00.787 I: [DECOMPILE] Decode: uncompressed-files.json
+00.820 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.918 I: [DECOMPILE] public.xml: app.netmirror.netmirror -> package_1
+00.955 I: [DECOMPILE] Res files: resources
+02.384 I: [DECOMPILE] Dex files: 4
+04.508 I: [DECOMPILE] Baksmali: v035<6711> classes.dex
+15.783 I: [DECOMPILE] Baksmali: v035<231> classes2.dex
+15.975 I: [DECOMPILE] Baksmali: v035<2> classes3.dex
+15.982 I: [DECOMPILE] Baksmali: v035<13> classes4.dex
+15.997 I: [DECOMPILE] Extracting root files ...
+16.026 I: [DECOMPILE] Dumping signatures ...
+16.027 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/NetMirror/engines/apkeditor/raw/apkeditor/decoded

@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Telegram/input/Telegram.ap
+                     = k                                                        
+                  -o = /tmp/reverselens_batch_scratch/Telegram/engines/apkeditor
+                     = /raw/apkeditor/decoded                                   
+ ______________________________________________________________________________ 
+00.024 I: [DECOMPILE] Loading ...
+00.248 I: [DECOMPILE] Decompiling to xml ...
+00.546 I: [DECOMPILE] Initializing android framework ...
+00.546 I: [DECOMPILE] Loading android framework for version: 36
+00.675 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.703 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.719 I: [DECOMPILE] Validating resource names ...
+00.781 I: [DECOMPILE] All resource names are valid
+00.781 I: [DECOMPILE] Decode: archive-info.json
+00.789 I: [DECOMPILE] Decode: uncompressed-files.json
+00.816 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.927 I: [DECOMPILE] public.xml: org.telegram.messenger -> package_1
+00.949 I: [DECOMPILE] Res files: resources
+03.540 I: [DECOMPILE] Dex files: 4
+06.427 I: [DECOMPILE] Baksmali: v035<11463> classes.dex
+28.446 I: [DECOMPILE] Baksmali: v035<8390> classes2.dex
+59.929 I: [DECOMPILE] Baksmali: v035<1938> classes3.dex
+01:03.776 I: [DECOMPILE] Baksmali: v035<585> classes4.dex
+01:04.314 I: [DECOMPILE] Extracting root files ...
+01:04.483 I: [DECOMPILE] Dumping signatures ...
+01:04.484 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Telegram/engines/apkeditor/raw/apkeditor/decoded

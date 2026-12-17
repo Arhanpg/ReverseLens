@@ -1,0 +1,562 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 10786 (0%)
+INFO  - progress: 1459 of 10786 (13%)
+INFO  - progress: 2223 of 10786 (20%)
+INFO  - progress: 2230 of 10786 (20%)
+INFO  - progress: 2261 of 10786 (20%)
+INFO  - progress: 2311 of 10786 (21%)
+INFO  - progress: 2465 of 10786 (22%)
+INFO  - progress: 2908 of 10786 (26%)
+INFO  - progress: 3184 of 10786 (29%)
+INFO  - progress: 3425 of 10786 (31%)
+INFO  - progress: 3599 of 10786 (33%)
+INFO  - progress: 3878 of 10786 (35%)
+INFO  - progress: 4110 of 10786 (38%)
+INFO  - progress: 4352 of 10786 (40%)
+INFO  - progress: 4505 of 10786 (41%)
+INFO  - progress: 4659 of 10786 (43%)
+INFO  - progress: 4862 of 10786 (45%)
+INFO  - progress: 4992 of 10786 (46%)
+INFO  - progress: 5173 of 10786 (47%)
+INFO  - progress: 5441 of 10786 (50%)
+INFO  - progress: 5617 of 10786 (52%)
+INFO  - progress: 5750 of 10786 (53%)
+INFO  - progress: 5913 of 10786 (54%)
+INFO  - progress: 6050 of 10786 (56%)
+INFO  - progress: 6171 of 10786 (57%)
+INFO  - progress: 6271 of 10786 (58%)
+INFO  - progress: 6371 of 10786 (59%)
+INFO  - progress: 6463 of 10786 (59%)
+INFO  - progress: 6560 of 10786 (60%)
+INFO  - progress: 6616 of 10786 (61%)
+INFO  - progress: 6789 of 10786 (62%)
+INFO  - progress: 6964 of 10786 (64%)
+INFO  - progress: 7101 of 10786 (65%)
+INFO  - progress: 7274 of 10786 (67%)
+INFO  - progress: 7479 of 10786 (69%)
+INFO  - progress: 7521 of 10786 (69%)
+INFO  - progress: 7632 of 10786 (70%)
+INFO  - progress: 7736 of 10786 (71%)
+INFO  - progress: 7823 of 10786 (72%)
+INFO  - progress: 7928 of 10786 (73%)
+INFO  - progress: 8043 of 10786 (74%)
+INFO  - progress: 8198 of 10786 (76%)
+INFO  - progress: 8312 of 10786 (77%)
+INFO  - progress: 8455 of 10786 (78%)
+INFO  - progress: 8553 of 10786 (79%)
+INFO  - progress: 8703 of 10786 (80%)
+INFO  - progress: 8829 of 10786 (81%)
+INFO  - progress: 9066 of 10786 (84%)
+INFO  - progress: 9221 of 10786 (85%)
+INFO  - progress: 9353 of 10786 (86%)
+INFO  - progress: 9485 of 10786 (87%)
+INFO  - progress: 9578 of 10786 (88%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9611 of 10786 (89%)
+INFO  - progress: 9731 of 10786 (90%)
+INFO  - progress: 9976 of 10786 (92%)
+INFO  - progress: 10043 of 10786 (93%)
+INFO  - progress: 10150 of 10786 (94%)
+INFO  - progress: 10307 of 10786 (95%)
+INFO  - progress: 10496 of 10786 (97%)
+INFO  - progress: 10601 of 10786 (98%)
+INFO  - progress: 10644 of 10786 (98%)
+INFO  - progress: 10682 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10698 of 10786 (99%)
+INFO  - progress: 10761 of 10786 (99%)
+INFO  - progress: 10783 of 10786 (99%)
+INFO  - progress: 10784 of 10786 (99%)
+INFO  - progress: 10784 of 10786 (99%)
+INFO  - progress: 10784 of 10786 (99%)
+INFO  - progress: 10784 of 10786 (99%)
+INFO  - progress: 10784 of 10786 (99%)
+                                                             
+ERROR - finished with errors, count: 118
+[94m
+** Scanning against 'com.msil.suzukiconnect_generation_2'
+[0m[92m
+[Generic_API_Key]
+[0m- apiKey", "(Ljava/lang/String;)Ljava/lang/String;", "id", "key", "restAPIKey", "mapSDKKey", "instanaSDKKey", "instanaReportingURL", "atlasClientId", "atlasClientSecret", "atlasGrantType", "()Ljava/lang/String;", "masterKeyAlias", "prefName", "domain", "pin", "naviMapsPackage", "termsAndConditionUrl", "faqUrl", "gen1ApplicationId", "clientID", "clientSecret", "parkingPaymentUrl", "subscriptionPaymentUrl", MapplsLMSConstants.URL.EVENT, "beingTraced", "()Z", "getFridaHostName", "getFridaMemoryCommand", "getSuspiciousFridaStrings", "getFridaBinaries", "getFridaPorts", "getFridaProcessCommand", "getTestKeys", "getEnvPathString", "getProbablyAnEmulatorStrings", MapplsLMSConstants.URL.EVENT, "getRootedDeviceCheckProcessArray"
+[92m
+[Generic_Secret]
+[0m- Secret", "atlasGrantType", "()Ljava/lang/String;", "masterKeyAlias", "prefName", "domain", "pin", "naviMapsPackage", "termsAndConditionUrl", "faqUrl", "gen1ApplicationId", "clientID", "clientSecret", "parkingPaymentUrl", "subscriptionPaymentUrl", MapplsLMSConstants.URL.EVENT, "beingTraced", "()Z", "getFridaHostName", "getFridaMemoryCommand", "getSuspiciousFridaStrings", "getFridaBinaries", "getFridaPorts", "getFridaProcessCommand", "getTestKeys", "getEnvPathString", "getProbablyAnEmulatorStrings", MapplsLMSConstants.URL.EVENT, "getRootedDeviceCheckProcessArray"
+[92m
+[Google_API_Key]
+[0m- AIzaSyDtX5HlM552v9mkUUXDVZzLfqzHAf7p6Is
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.1.1
+- c.cdn77.org
+- eastus2.azurestaticapps.net
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- review_client=2.0.2
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=16.0.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=18.0.0
+- version=18.0.10
+- version=18.2.0
+- version=18.3.0
+- version=18.5.0
+- version=18.9.0
+- version=2.0.2
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=21.3.0
+- version=21.6.0
+- version=23.0.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- /...
+- /Any
+- /Native Method
+- /Unit
+- /alexa_portal/enableSkill
+- /api/accountDelete/acc_delete
+- /api/accountDelete/acc_status
+- /api/climate_control/updateCustAgreement
+- /api/contact_us
+- /api/dashboard
+- /api/guestuser/generatesecotp
+- /api/guestuser/validatesecondary
+- /api/immobilizer/initiateRequest
+- /api/login/forgotpassword
+- /api/login/resetpassword
+- /api/login/setpassword/
+- /api/login/validateotp
+- /api/logout
+- /api/mpin/resetmPin
+- /api/mpin/sendotp
+- /api/mpin/validateotp
+- /api/parking/favorites
+- /api/parking/getBookingReceipt
+- /api/parking/getBookings
+- /api/parking/getFavorites
+- /api/parking/getInvoiceDetails
+- /api/parking/getParkLoc
+- /api/parking/getParkingDetailsV2
+- /api/parking/initiatePayment
+- /api/parking/prepay_request
+- /api/parking/supportEmail
+- /api/parking/updateParkedview
+- /api/profile/alertHistory
+- /api/profile/cancelEmailVerification
+- /api/profile/deleteEmergencyUser
+- /api/profile/deleteTripImage
+- /api/profile/deleteimage
+- /api/profile/editProfileDetails
+- /api/profile/getInfotainment
+- /api/profile/getProfileDetails
+- /api/profile/inviteEmergencyUser
+- /api/profile/invite_secondary_user
+- /api/profile/remove_secondary_user
+- /api/profile/resendemail
+- /api/profile/setremotePIN
+- /api/profile/setsecremotePIN
+- /api/profile/updateAppGuideView
+- /api/profile/updateEmergencyUser
+- /api/profile/uploadTripImg
+- /api/profile/uploadimage
+- /api/profile/validatempin
+- /api/profile/validateprimary
+- /api/profile/vehicleList
+- /api/profile/videoTutorials
+- /api/services
+- /api/services/getKnowYourApp
+- /api/services/updateView/knowyourapp
+- /api/services/updateView/{action}
+- /api/smartwatch/authorize
+- /api/smartwatch/mobile/logout
+- /api/subscription/getPlanDetails
+- /api/subscription/getTransactionStatus
+- /api/subscription/initiatePayment
+- /api/subscription/resubscribe_dashboard
+- /api/subscription/resubscribe_file
+- /api/trip/labelTrip
+- /api/trip/tripHistory
+- /api/trip/tripHistoryDownload
+- /api/trip/tripdetails
+- /api/updateDeviceToken
+- /api/v2/alexa_portal/delinkAlexa
+- /api/v2/alexa_portal/enableSkill
+- /api/v2/alexa_portal/getAlexaStatus
+- /api/v2/appstore/datacontrol
+- /api/v2/batteryPrognostic/updateView
+- /api/v2/climate_control_schedule/getAll
+- /api/v2/dataBooster/getPlans
+- /api/v2/dataBooster/transactionHistory
+- /api/v2/digitalOnboard/connectVehicle
+- /api/v2/digitalOnboard/validateVehicle
+- /api/v2/fuelExpense/add
+- /api/v2/fuelExpense/delete
+- /api/v2/fuelExpense/edit
+- /api/v2/fuelExpense/list
+- /api/v2/leaderboard/getLeaderBoardData
+- /api/v2/leaderboard/getStateList
+- /api/v2/leaderboard/mapVehicleState
+- /api/v2/profile/getAlertCategoryDetails
+- /api/v2/profile/getAlertSettings
+- /api/v2/profile/getVehicleDetails
+- /api/v2/profile/updateAlertSettings
+- /api/v2/profile/update_secondary_user
+- /api/v2/profile/validate_invited_contact
+- /api/v2/sendToCar/saveTrips
+- /api/v2/sendtocar/deleteTrip
+- /api/v2/sendtocar/getTrip
+- /api/v2/tripPlanning/deleteTrip
+- /api/v2/tripPlanning/getTrip
+- /api/v2/tripPlanning/saveTrip
+- /api/v2/wallpaper/downloadWallpaperImages
+- /api/v2/wallpaper/setDefaultWallpaper
+- /api/v2/wallpaper/uploadWallpaper
+- /cmdline
+- /data/adb/modules/riru-core
+- /data/adb/modules/riru_edxposed
+- /data/adb/modules/riru_lsposed
+- /data/adb/modules/shamiko
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /data/user/0/com.msil.suzukiconnect_generation_2/files/dynamicImage/
+- /engage/
+- /enterprise/api/newsletter/redirection
+- /fixed
+- /groups/
+- /hr
+- /index.html
+- /installations
+- /installations/
+- /jvm/functions/Function
+- /jvm/internal/
+- /parking/handleCancelPayment
+- /proc/
+- /proc/self/fd
+- /proc/self/fd/
+- /raw/
+- /sbin/magisk
+- /subscriptions/handleCancelPayment
+- /system
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /system/xbin/which
+- /topics/
+- /vector_tile/
+- /view?usp=drivesdk
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- Atlantic/South_Georgia
+- Australia/Darwin
+- EV/HEV-READY
+- M/d/yy
+- Paytm/Wallets
+- activity_choser_model_history.xml
+- advancedmaps/v1/rev_geocode
+- advancedmaps/v2/distance
+- advancedmaps/v2/route
+- advancedmaps/v2/traffic_flow/adjacent
+- android/support/v4/media/session/a
+- androidx/lifecycle/p0
+- androidx/work/f
+- androidx/work/impl/constraints/k
+- androidx/work/impl/workers/a
+- api/advance/vectorMaps/public
+- api/auth/otp/accountsetup
+- api/auth/otp/request
+- api/auth/otp/validate
+- api/bff/projects/devices/search
+- api/bff/projects/whoami
+- api/climate_control/getACDetailsV1
+- api/climate_control_schedule/create
+- api/climate_control_schedule/delete
+- api/climate_control_schedule/edit
+- api/climate_control_schedule/getAll
+- api/dashboard/disableTrackEvent
+- api/dashboard/disableTracking
+- api/dashboard/getSVTDetailsNew
+- api/dashboard/vehicleHealthStatus
+- api/feedback/addFeedback
+- api/feedback/categories
+- api/feedback/search/json
+- api/geofence/creategeofence
+- api/geofence/updategeofence
+- api/geofence/viewgeofence
+- api/locshare/delslurl
+- api/locshare/drivingHistUrls
+- api/locshare/slreq
+- api/locshare/urls
+- api/login/signup
+- api/oauth/login/signin
+- api/parking/submitFeedback
+- api/places/along_route
+- api/places/geo-location
+- api/places/geocode
+- api/places/nearby/json
+- api/places/revgeocode-nearby/json
+- api/places/search/json
+- api/places/textsearch/json
+- api/profile/checkCVIStatus
+- api/profile/fuelLocInfo
+- api/remote-charge/getAllSchedules
+- api/security/oauth/token
+- api/security/sdk/public
+- api/services/updateView/alexa
+- api/services/updateView/alexasettings
+- api/services/updateView/digionboarding
+- api/sso/login/viaOtp
+- api/trip/driverInsights
+- api/trip/drivingBehaviour
+- api/trip/mergeTrips
+- api/users/authenticate
+- api/v2/climate_control/getACDetails
+- api/v2/climate_control_schedule/create
+- api/v2/climate_control_schedule/delete
+- api/v2/climate_control_schedule/edit
+- api/v2/digitalOnboard/activationDashboard
+- api/v2/digitalOnboard/enrolment_retrigger
+- api/v2/ev/charging_history
+- api/v2/remoteCharge/chargeDetails
+- api/v2/sendToCar/saveTrips
+- api/valet/create_delete_valet
+- api/valet/viewvalet
+- api/validateUserSession
+- api/vehicle/getImages
+- apis/O2O/action/fuelPrice
+- apis/O2O/action/report
+- apis/O2O/action/report/nearby
+- apis/O2O/action/report/route
+- apis/O2O/action/reportCatMaster
+- apis/O2O/action/route/costEstimation
+- apis/O2O/ev/add-via-points
+- apis/bridge/currentWeatherCondition
+- collections/Iterable
+- collections/Mutable
+- collections/MutableIterable
+- com/bumptech/glide/d
+- com/bumptech/glide/e
+- com/bumptech/glide/load/engine/cache/b
+- com/mappls/sdk/maps/camera/a
+- com/mappls/sdk/maps/x
+- com/msil/suzukiconnect_generation_2/network/e
+- com/msil/suzukiconnect_generation_2/ui_modules/alertnotification/ui/alert/j
+- com/msil/suzukiconnect_generation_2/ui_modules/alertnotification/ui/alert/l
+- com/msil/suzukiconnect_generation_2/ui_modules/base/j
+- com/msil/suzukiconnect_generation_2/ui_modules/fueldiary/i
+- com/msil/suzukiconnect_generation_2/ui_modules/locationtracking/tracking/h
+- com/msil/suzukiconnect_generation_2/ui_modules/locationtracking/tripplanning/common/ui/o
+- com/msil/suzukiconnect_generation_2/ui_modules/profile/ui/editprofile/ui/edit/e
+- com/msil/suzukiconnect_generation_2/ui_modules/services/bookinghistorylistscreen/b
+- config/app/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- dd/MM/yy
+- dd/MM/yyyy
+- dexopt/baseline.prof
+- error/NonExistentClass
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- getStyles/json
+- go/gmscore-restrictedinheritance
+- hr/day
+- http://maps.google.com/maps?daddr=
+- http://maps.google.com/maps?q=loc:
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- https://about.mappls.com/
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://anchor.mappls.com/
+- https://apis.mappls.com/
+- https://apis.mappls.com/advancedmaps/vapi/
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://apps.mappls.com/feedback/
+- https://atlas.mappls.com/
+- https://backend.mappls.com/
+- https://daar.mappls.com/
+- https://docs.google.com/gview?embedded=true&url=
+- https://drive.google.com/a/getmyparking.com/file/d/
+- https://explore.mappls.com/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://firebaseinstallations.googleapis.com/v1/
+- https://geoanalytics.mappls.com/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://img.youtube.com/vi/
+- https://intouch.mappls.com/
+- https://maps.google.com/maps?daddr=%f,%f
+- https://maps.google.com/maps?q=
+- https://mgis-api.mappls.com/
+- https://mgis.mappls.com/
+- https://outpost.mappls.com/
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://sdkconfig.mappls.com/
+- https://sdkconfig.mappls.com/SSL/config_prod_1.0.0.json
+- https://traffic.mappls.com/
+- https://www.google.com
+- https://www.google.com/maps/dir/?api=1&origin=
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.mappls.com/feedback/
+- https://www.mappls.com/map-feedback/
+- https://www.marutisuzuki.com
+- https://www.marutisuzuki.com/corporate/technology/suzuki-connect/subscribe
+- https://www.marutisuzuki.com/genuine-accessories?utm_source=Sconnect&utm_medium=app&utm_campaign=test
+- https://www.marutisuzuki.com/service/book-service-appointment
+- https://www.marutisuzukitruevalue.com/sell-cars
+- https://www.youtube.com/embed/
+- https://youtu.be/
+- java/lang/
+- java/lang/Object
+- java/lang/Void
+- java/lang/annotation/Annotation
+- java/util/
+- java/util/Collection
+- java/util/List
+- java/util/concurrent/atomic/
+- java/util/function/
+- km/unit
+- lms/s2a2bvrrr
+- lms/s2a2bvrrr/engage/
+- lms/s2a2bvrrr/groups/
+- lms/s2a2bvrrr?flag=f1
+- login/signup
+- manifest.json
+- okhttp3/internal/platform/android/g
+- overrides.txt
+- parking/handlePaymentResponse
+- privacy-sandbox/register-app-conversion
+- reflect/KFunction
+- remote/api/remoteapi/ac_control/gen2/performRemoteOps
+- remote/api/remoteapi/remote_charge/createSchdule
+- remote/api/remoteapi/remote_charge/updateSchedule
+- remote/api/remoteapi/tracking_start
+- remote/api/v2/remoteapi/charge_control/charge_on
+- remote/api/v2/remoteapi/climate_control/ac_ops
+- share_history.xml
+- subscriptions/handlePaymentResponse
+- v1/TransitPlanner
+- /hG
+[92m
+[Mailto]
+[0m- care@getmyparking.com
+- contact@maruti.co.in
+- support.mobility@maruti.co.in
+- support@myparkplus.com
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Suzuki_Connect/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

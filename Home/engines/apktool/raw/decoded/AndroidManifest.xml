@@ -1,0 +1,1289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="DEV" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.google.android.apps.chromecast.app" platformBuildVersionCode="37" platformBuildVersionName="DEV">
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"/>
+    <uses-feature android:name="android.hardware.npu" android:required="false"/>
+    <permission android:name="com.google.android.apps.chromecast.app.permission.DISCOVER_DEVICES" android:protectionLevel="signature"/>
+    <permission android:name="com.google.android.apps.chromecast.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.google.android.apps.chromecast.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="com.google.android.apps.nest.DOCK_MANAGER_SERVICE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="com.google.android.apps.nest.CAST_AUTH_SERVICE"/>
+    <uses-permission android:name="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="com.google.android.permission.ACCESS_SECURED"/>
+    <uses-permission android:name="com.google.android.apps.smartdisplay.core.permission.SET_DEVICE_NAME"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="true"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-permission android:name="com.google.android.apps.aicore.service.BIND_SERVICE"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <package android:name="com.google.android.apps.smartdisplay.core"/>
+        <package android:name="com.google.android.googlequicksearchbox"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <package android:name="com.google.android.apps.internal.betterbug"/>
+        <package android:name="com.google.android.apps.tachyon"/>
+        <package android:name="com.sling"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <package android:name="com.android.chrome"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <package android:name="com.google.android.apps.chrome"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <package android:name="androidx.core.uwb.backend"/>
+        <intent>
+            <action android:name="androidx.window.extensions.layout.EngagementModeService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:host="www.example.com" android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+    </queries>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:fullBackupContent="@xml/backup_rules" android:fullBackupOnly="false" android:icon="@mipmap/product_logo_google_home_launcher_color_48" android:label="@string/app_name" android:name="com.google.android.apps.chromecast.app.HomeApplication" android:networkSecurityConfig="@xml/network_security_config" android:restoreAnyVersion="false" android:roundIcon="@mipmap/product_logo_google_home_round_launcher_color_48" android:supportsRtl="true" android:theme="@style/AppTheme.SolidStatusBar" android:windowSoftInputMode="adjustPan">
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyDAg4ny6lmd4KjOLVrL51U5VGZfvnlwtXM"/>
+        <meta-data android:name="android.max_aspect" android:value="2.1"/>
+        <meta-data android:name="com.google.firebase.ml.vision.DEPENDENCIES" android:value="barcode"/>
+        <meta-data android:name="google_analytics_adid_collection_enabled" android:value="false"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.gms.metadata.ModuleDependencies">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data android:name="vision.barcode:1:preferred" android:value=""/>
+            <meta-data android:name="home:1:required" android:value=""/>
+        </service>
+        <provider android:authorities="com.google.android.apps.chromecast.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider"/>
+        <provider android:authorities="com.google.android.apps.chromecast.app.camerafileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.google.android.apps.chromecast.app.setup.common.CameraFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.google.android.apps.chromecast.app.webpclipfileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.google.android.libraries.home.notifications.fable.WebPClipFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.google.android.apps.chromecast.app.camerapreviewprovider" android:enabled="true" android:exported="true" android:name="com.google.android.libraries.home.notifications.fable.CameraPreviewProvider"/>
+        <provider android:authorities="com.google.android.apps.chromecast.app.askhome.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME" android:value="com.google.android.apps.chromecast.app.learn.LearnCastOptionsProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.chromecast.app" android:resource="@raw/com_google_android_apps_chromecast_app_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.chromecast.app" android:resource="@raw/com_google_android_apps_chromecast_app_registration_info_release"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.chromecast.shared" android:resource="@raw/com_google_android_apps_chromecast_shared_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.chromecast.shared" android:resource="@raw/com_google_android_apps_chromecast_shared_registration_info_gha_android_release"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.auth_account_client" android:resource="@raw/com_google_android_gms_auth_account_client_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.auth_account_client" android:resource="@raw/com_google_android_gms_auth_account_client_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.clearcut_client" android:resource="@raw/com_google_android_gms_clearcut_client_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.clearcut_client" android:resource="@raw/com_google_android_gms_clearcut_client_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.consentverifier" android:resource="@raw/com_google_android_libraries_consentverifier_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.consentverifier" android:resource="@raw/com_google_android_libraries_consentverifier_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.droidguardclient" android:resource="@raw/com_google_android_gms_droidguardclient_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.droidguardclient" android:resource="@raw/com_google_android_gms_droidguardclient_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.fido" android:resource="@raw/com_google_android_gms_fido_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.icing.mdd" android:resource="@raw/com_google_android_gms_icing_mdd_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.mdns" android:resource="@raw/com_google_android_gms_mdns_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.mdns" android:resource="@raw/com_google_android_gms_mdns_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.measurement" android:resource="@raw/com_google_android_gms_measurement_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.nearby" android:resource="@raw/com_google_android_gms_nearby_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.setupservices" android:resource="@raw/com_google_android_gms_setupservices_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.smartdevice" android:resource="@raw/com_google_android_gms_smartdevice_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.ulr" android:resource="@raw/com_google_android_gms_ulr_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.usagereporting" android:resource="@raw/com_google_android_gms_usagereporting_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.notifications.platform" android:resource="@raw/com_google_android_libraries_notifications_platform_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.notifications.platform" android:resource="@raw/com_google_android_libraries_notifications_platform_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.chromecast.app.user" android:resource="@raw/com_google_android_apps_chromecast_app_user_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.chromecast.app.user" android:resource="@raw/com_google_android_apps_chromecast_app_user_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.mdi.sync" android:resource="@raw/com_google_android_libraries_mdi_sync_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.mdi.sync" android:resource="@raw/com_google_android_libraries_mdi_sync_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.onegoogle" android:resource="@raw/com_google_android_libraries_onegoogle_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.android.billingclient" android:resource="@raw/com_android_billingclient_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.android.billingclient" android:resource="@raw/com_android_billingclient_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.performance.primes" android:resource="@raw/com_google_android_libraries_performance_primes_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.performance.primes" android:resource="@raw/com_google_android_libraries_performance_primes_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.subscriptions" android:resource="@raw/com_google_android_libraries_subscriptions_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@raw/com_google_android_libraries_subscriptions_android_libraries_user_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@raw/com_google_android_libraries_subscriptions_android_libraries_user_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.surveys" android:resource="@raw/com_google_android_libraries_surveys_registration_info"/>
+        </service>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.chromecast.app" android:resource="@xml/com_google_android_apps_chromecast_app_phenotype_release"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.chromecast.shared" android:resource="@xml/com_google_android_apps_chromecast_shared_phenotype_gha_android_release"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.auth_account_client" android:resource="@xml/com_google_android_gms_auth_account_client_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.clearcut_client" android:resource="@xml/com_google_android_gms_clearcut_client_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.consentverifier" android:resource="@xml/com_google_android_libraries_consentverifier_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.droidguardclient" android:resource="@xml/com_google_android_gms_droidguardclient_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.icing.mdd" android:resource="@xml/com_google_android_gms_icing_mdd_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.mdns" android:resource="@xml/com_google_android_gms_mdns_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.notifications.platform" android:resource="@xml/com_google_android_libraries_notifications_platform_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.chromecast.app.user" android:resource="@xml/com_google_android_apps_chromecast_app_user_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.mdi.sync" android:resource="@xml/com_google_android_libraries_mdi_sync_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.onegoogle" android:resource="@xml/com_google_android_libraries_onegoogle_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.android.billingclient" android:resource="@xml/com_android_billingclient_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.performance.primes" android:resource="@xml/com_google_android_libraries_performance_primes_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.subscriptions" android:resource="@xml/com_google_android_libraries_subscriptions_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@xml/com_google_android_libraries_subscriptions_android_libraries_user_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.surveys" android:resource="@xml/com_google_android_libraries_surveys_phenotype"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.activitysecurity.BouncerActivity" android:showWhenLocked="true"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.address.HomeAddressActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.address.HomeAddressWidgetActivity"/>
+        <activity android:exported="false" android:label="@string/device_setup_title" android:name="com.google.android.apps.chromecast.app.agsa.AgsaTrampolineActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.agsa.InterstitialActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.apps.chromecast.app.appwidget.actionexecutionsheet.ActionExecutionSheetActivity" android:theme="@style/TransparentDialogTheme"/>
+        <receiver android:exported="false" android:name="com.google.android.apps.chromecast.app.appwidget.enabler.WidgetEnablerReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="@bool/is_favorites_widget_enabled" android:exported="false" android:label="@string/widget_home_title" android:name="com.google.android.apps.chromecast.app.appwidget.favorites.FavoritesWidgetReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/favorites_widget_info"/>
+        </receiver>
+        <activity android:enabled="true" android:exported="false" android:launchMode="singleInstance" android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.apps.chromecast.app.appwidget.feedbackdialog.FeedbackDialogActivity" android:theme="@style/TransparentDialogTheme"/>
+        <receiver android:enabled="false" android:exported="false" android:label="@string/home_summary_widget_title" android:name="com.google.android.apps.chromecast.app.appwidget.homesummary.HomeSummaryWidgetReceiver">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.appwidget.action.APPWIDGET_DELETED"/>
+                <action android:name="android.appwidget.action.APPWIDGET_ENABLED"/>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/home_summary_widget_info"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:label="Widget Pin Broadcast Receiver" android:name="com.google.android.apps.chromecast.app.appwidget.pinner.WidgetPinBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.WIDGET_PINNED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.appwidget.setup.AppWidgetSetupActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.automation.AutomationActivity" android:theme="@style/AppTheme.SolidStatusBar"/>
+        <activity android:exported="true" android:name="com.google.android.apps.chromecast.app.deeplink.DeeplinkActivity" android:theme="@style/GHASplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="automations" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="automations" android:pathPrefix="/help-me-create" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="device" android:pathPrefix="/remotecontrol" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="controller" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="sensor" android:pathPrefix="/temperature-dashboard" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="devices" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="structures" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="invite-to-structure" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/non-payer" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/hanging-subscriptions" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/3p-hanging-subscriptions" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/event-video-history" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/play-iap" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/play-iap-management" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/play-iap-catalog" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/avail-next-best-offer" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="nest-aware" android:pathPrefix="/3p-setup" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="signup" android:pathPrefix="/nest-aware" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/nest-aware" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/hanging-sub-intro" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/homeroutines/haw" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/homeroutines/haw-mini" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/device" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/nest-aware/hanging-subscription-apply" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/duo_account" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/ha_linking" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/interconnect" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/gal" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/smartring" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="fsi" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="atriumFileViewer" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="appdownload" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="digital-wellbeing" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="settings" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="homeview" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="feed" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="feed" android:pathPrefix="/feedback" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="history" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="camera_immersive" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="camera_event" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/primary-network-settings" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/station-list" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/family-wifi" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/migration" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.google.android.apps.chromecast.app" android:pathPrefix="/unifiedSettings" android:scheme="http"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="creategroup" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="createvideogroup" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.DEVICES"/>
+                <action android:name="com.google.android.apps.chromecast.app.CREATE_GROUP"/>
+                <action android:name="com.google.android.apps.chromecast.app.DEVICE_SETTINGS"/>
+                <action android:name="com.google.android.apps.chromecast.app.BACKDROP_SETTINGS"/>
+                <action android:name="com.google.android.apps.chromecast.app.DEVICE_SETUP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.wifisetupapp.UNLINKED_DEVICE_SETUP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="sharesheet" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="partner" android:pathPrefix="/invite" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="partner" android:pathPrefix="/invite/review" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="webview" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/garageDoorCameraPlacementGuide" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="favorites" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="safety" android:pathPrefix="/alarm" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="smokeco" android:pathPrefix="/category" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="settings" android:pathPrefix="/nestprotect/migration" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="settings" android:pathPrefix="/tahiti/migration" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/share-password" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="permissions" android:pathPrefix="/criticalNotifications" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="controller" android:pathPrefix="/ghp" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/discovery" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/choobe" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="enrollment" android:pathPrefix="/facematch" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="presence" android:pathPrefix="/a-survey" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="homebrief" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/captions" android:scheme="googlehome"/>
+                <data android:host="setup" android:pathPrefix="/camera-captions-info" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="askhome" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="assistant" android:pathPrefix="/voice" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="assistant" android:pathPrefix="/voice/setup" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="homeagent" android:pathPrefix="/memory" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="homeagent" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/test-network-speed" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wifi" android:pathPrefix="/prioritize-device" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="com.google.android.apps.chromecast.app.DiscoveryActivity" android:targetActivity="com.google.android.apps.chromecast.app.deeplink.DeeplinkActivity">
+            <meta-data android:name="activityAliasIdentifier" android:value="DiscoveryActivity"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="chromecast.com" android:scheme="comgooglecast"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.DEVICE_NOTIFICATION"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="madeby.google.com"/>
+                <data android:path="/get-app/watch"/>
+                <data android:path="/get-app/watch/"/>
+                <data android:path="/get-app/discover"/>
+                <data android:path="/get-app/discover/"/>
+                <data android:path="/home-app"/>
+                <data android:path="/home-app/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="home.google.com"/>
+                <data android:path="/get-app/watch"/>
+                <data android:path="/get-app/watch/"/>
+                <data android:path="/get-app/discover"/>
+                <data android:path="/get-app/discover/"/>
+                <data android:path="/home-app"/>
+                <data android:path="/home-app/linked-app-settings"/>
+                <data android:path="/home-app/device-settings"/>
+                <data android:path="/home-app/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="home.google.com"/>
+                <data android:host="dogfood.home.google.com"/>
+                <data android:pathPattern="/home/.*/cameras/list/.*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="camera" android:pathPrefix="/migration" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="camera" android:pathPrefix="/nest_hub_max_setup" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="g.co"/>
+                <data android:path="/home/app/"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="email-prefs" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="false" android:name="com.google.android.apps.chromecast.app.deeplink.InternalDeeplinkActivity" android:targetActivity="com.google.android.apps.chromecast.app.deeplink.DeeplinkActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="assistantkit" android:scheme="googlehome"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="setup" android:pathPrefix="/discovery/matter" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="false" android:name="com.google.android.apps.chromecast.app.deeplink.InternalDoorbellDeeplinkActivity" android:targetActivity="com.google.android.apps.chromecast.app.deeplink.DeeplinkActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="doorbell_event" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.google.android.apps.chromecast.app.deeplink.ExternalDoorbellDeeplinkActivity" android:targetActivity="com.google.android.apps.chromecast.app.deeplink.DeeplinkActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="doorbell_event" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.automation.execution.AutomationExecutionActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.automation.timer.TimerQuickActionActivity" android:theme="@style/GoogleMaterialTheme"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.automation.webview.AutomationWebViewActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.camerazilla.eventfilter.CamerazillaEventFilterActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.camerazilla.CamerazillaActivity" android:showWhenLocked="true" android:theme="@style/CamerazillaTheme"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.camera.event.CameraEventDetailsActivity" android:theme="@style/CameraEventDetailsTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.event.CameraEventRedirectActivity" android:theme="@style/CameraEventDetailsTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.familiarfaces.FamiliarFacesActivity" android:theme="@style/FamiliarFacesTheme"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.camera.familiarfaces.FamiliarFacesDetailActivity" android:theme="@style/FamiliarFacesTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.familiarfaces.FamiliarFacesNamingActivity" android:theme="@style/FamiliarFacesTheme" android:windowSoftInputMode="stateAlwaysVisible"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.camera.legacycamera.newman.ChooseDeviceActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.ConciergeMainActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.g1purchase.GoogleOneInAppPurchaseFlowActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.hangingsubs.ApplyHangingSubsActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.iap.management.ManageSubscriptionActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.iap.migration.MigrateSubscriptionActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.iap.purchase.PurchaseSubscriptionActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.iap.trial.FreeTrialActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Translucent"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.setup.modules.sdm.ResourcePickerActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.concierge.flows.setup.modules.wwga.WWGAActivity"/>
+        <activity android:exported="false" android:label="@string/drawer_item_offers" android:name="com.google.android.apps.chromecast.app.contentdiscovery.offers.OffersActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.deeplink.SetupProxyActivity" android:theme="@style/AppTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:label="@string/device_setup_title" android:name="com.google.android.apps.chromecast.app.devicebootstrap.BootstrapSetupHostActivity"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/device_setup_title" android:name="com.google.android.apps.chromecast.app.devicebootstrap.flux.BootstrapSetupFluxActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.devices.groups.bellflower.flux.MultichannelVideoGroupFluxFlowActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.devices.groups.create.CreateGroupFlowActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:label="@string/drawer_item_emergency_call" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.emergency.EmergencyCallActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.energy.schedules.ThermostatScheduleActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.energy.settings.rewiring.ThermostatRewiringActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.familytools.FamilyToolsHostActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.familytools.FamilyToolsSettingsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.feedback.FeedFeedbackActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.SoundSensingDetailActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.swap.ui.FeedActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.thermostat.ThermostatSevereAlertDetailsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.thermostat.ThermostatFoundSavingsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feed.thermostat.ThermostatSeasonalSavingsActivity"/>
+        <provider android:authorities="com.google.android.apps.chromecast.app.feedback.betterbug.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.google.android.apps.chromecast.app.feedback.betterbug.BetterBugFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/betterbug_file_provider_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.feedback.FeedbackActivity" android:theme="@style/AppTheme.SolidStatusBar"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:label="@string/menu_discover_help" android:name="com.google.android.apps.chromecast.app.feedback.HelpActivity" android:uiOptions="splitActionBarWhenNarrow">
+            <meta-data android:name="android.support.UI_OPTIONS" android:value="splitActionBarWhenNarrow"/>
+        </activity>
+        <provider android:authorities="com.google.android.apps.chromecast.app.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:label="@string/first_launch_activity_label" android:name="com.google.android.apps.chromecast.app.firstlaunch.FirstLaunchWizardActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.gdi.GalLauncherActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Translucent"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.google.android.apps.chromecast.app.gf.debug.WifiPresenceForegroundService"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.gf.healthcheck.GeofenceHealthCheckActivity"/>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.gf.maintenance.GeofenceSystemChangeBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.location.PROVIDERS_CHANGED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_DATA_CLEARED"/>
+                <data android:scheme="package" android:sspPrefix="com.google.android.gms"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.gf.repository.GeofenceTransitionBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.gf.GF_TRANSITION"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:label="@string/presence_settings_title" android:name="com.google.android.apps.chromecast.app.gf.settings.view.PresenceSettingsActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.history.insightfulhome.InsightfulHomeActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.history.insightfulhome.EventDescriptionOptInActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.history.HomeHistoryActivity" android:theme="@style/HomeHistoryTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.home.wizardcomponents.CreateHomeWizardActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.home.wizardcomponents.DeviceHomeSelectorWizardActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.home.wizardcomponents.AddressMismatchWizardActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.homeagent.askhome.AskHomeActivity" android:theme="@style/AskHomeTransparentTheme" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homeagent.gia.GiaVoiceActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.homeagent.memory.MemoryActivity" android:theme="@style/GoogleMaterialTheme" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homeagent.optin.OptInActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.colocation.FinishAssistantSetupActivity"/>
+        <service android:exported="true" android:name="com.google.android.apps.chromecast.app.homemanagement.containers.dashboard.surfaceidservice.SurfaceIdEndpointService">
+            <intent-filter>
+                <action android:name="grpc.io.action.BIND"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.group.CreateGroupActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.group.GroupDeviceSelectorActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.homeview.devices.DevicesRoomActivity"/>
+        <activity android:exported="false" android:label="@string/managers_title" android:name="com.google.android.apps.chromecast.app.homemanagement.managers.ManagersActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.managers.ConfirmManagerActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.RequestInviteFlowActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.room.RoomDeviceSelectorActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.room.BatchRoomAssignmentActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.settings.placement.DevicePlacementSettingsHostActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.settings.HomeSettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.settings.DeleteStructureActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.settings.DeviceTypeSelectorActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.userroles.invite.InviteUserActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.userroles.UserRolesActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.userroles.AccessSummaryActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.userroles.ViewPeopleActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.homemanagement.userroles.ViewPersonAccessDescriptionActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.learn.LearnMediaBrowserActivity" android:taskAffinity=".learn" android:theme="@style/Theme.LearnBrowserTheme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.learn.LearnMediaPlayerActivity" android:taskAffinity=".learn" android:theme="@style/Theme.LearnPlayerTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.learn.LearnTutorialCompleteActivity" android:noHistory="true" android:taskAffinity=".learn"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.learn.LearnNetworkErrorActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.license.LicenseActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.main.MainActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:autoVerify="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.mediaapps.OAuthHandoffActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Translucent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="chromecast.auth.com" android:pathPattern="/done" android:scheme="comgooglecast"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="offers" android:pathPattern="/end" android:scheme="comgooglecast"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.nest.accountmerge.NestAccountMigrationActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.nest.setup.NestPairingActivity"/>
+        <activity android:exported="false" android:label="@string/device_setup_title" android:name="com.google.android.apps.chromecast.app.orchestration.LinkedUsersActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.cast.PostSetupWizardActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.choobe.flux.CameraSetupFluxActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.eilish.getstartedwithvoice.GetStartedWithVoiceActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.gae.duo.CallsStandaloneWizardActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.gae.learn.GAELearnFlowActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:label="@string/edit_home_address_top_bar_title" android:name="com.google.android.apps.chromecast.app.postsetup.gae.locations.HomeAddressEditActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.gae.locations.AddressMismatchStandaloneWizardActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:label="@string/device_setup_title" android:name="com.google.android.apps.chromecast.app.postsetup.gae.GAEWizardActivity" android:theme="@style/GAESnackbarStyle" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.gae.DeviceAlreadyOnAccountActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.gae.userguide.DigitalUserGuideActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.mediaservices.gal.GALFlowActivity" android:theme="@style/TransparentTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.mediaservices.OobeMediaActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.nestlinking.NestLinkingSetupHostActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.structure.ManagerOnboardingHostActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.postsetup.videomonitoring.VideoMonitoringSetupActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.accesspoint.AccessPointControllerActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.atv.AtvRemoteControlActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.generic.hollyhock.GenericControllerActivity" android:showWhenLocked="true" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.locks.walletintegration.WalletOnboardingActivity" android:theme="@style/Theme.GoogleMaterial3.DayNight.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wallet" android:pathPrefix="/homekey" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.locks.walletintegration.UwbManagementActivity" android:theme="@style/Theme.GoogleMaterial3.DayNight.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="wallet" android:pathPrefix="/uwb_management" android:scheme="googlehome"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/media_screen_title" android:name="com.google.android.apps.chromecast.app.remotecontrol.media.MediaActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.RemoteControlActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.CastControlSpringboardActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.HomeAutomationControllerActivity" android:showWhenLocked="true" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.GroupVolumeControlActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.EqualizerSettingsActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.remotecontrol.safety.LockProximityUnlockActivity" android:noHistory="true" android:taskAffinity=""/>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.remotecontrol.safety.LockProximityReceiver" android:permission="android.permission.BLUETOOTH|android.permission.BLUETOOTH_ADMIN">
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.remotecontrol.safety.action.BLE_SCANNED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.remotecontrol.smokeco.alarmcard.AlarmCardActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.remotecontrol.smokeco.permissions.SmokeCoPermissionsActivity" android:theme="@style/TransparentDialogActivityTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.room.roompicker.ThirdPartyRoomPickerActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.room.wizardcomponents.StandaloneRoomWizardActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.routines.RoutinesImmersiveActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.assistant.web.AssistantSettingsWebViewActivity"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.settings.camera.zones.CameraZonesActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.camera.zones.CameraZonesCreateEditActivity" android:theme="@style/CameraZonesTheme"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.settings.device.CloudDeviceSettingsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.fdr.FDRActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.homecontrol.HomeControlActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.partner.PartnerSettingsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.privacycenter.PrivacyCenterActivity" android:theme="@style/AppTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.settings.structure.homewifi.HomeWifiNetworkPickerActivity" android:theme="@style/TransparentActivityTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.structure.homewifi.HomeWifiAddCurrentNetworkActivity" android:theme="@style/TransparentActivityTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.structure.SettingsDeeplinkActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.settings.thread.ThreadConnectivitySettingsActivity"/>
+        <activity android:exported="false" android:label="@string/settings_bt_header" android:name="com.google.android.apps.chromecast.app.setup.bluetooth.BluetoothManagementActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.categorypicker.FluxCategoryPickerActivity" android:theme="@style/AppTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:label="@string/default_media_page_title" android:name="com.google.android.apps.chromecast.app.setup.defaultoutput.ui.DefaultOutputActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.defaultoutputdevice.summary.DefaultSpeakerOutputSelectionActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.defaultoutputdevice.summary.DefaultTvOutputSelectionActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.discovery.coordinator.DiscoverySetupActivity"/>
+        <activity android:enabled="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.android.apps.chromecast.app.setup.discovery.packages.matter.proxy.MatterSetupProxyActivity" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.google.android.gms.home.matter.ACTION_COMMISSION_DEVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.discovery.packages.thirdpartyspeaker.ThirdPartySpeakerSetupActivity" android:theme="@style/Theme.ThirdPartySpeaker.Translucent"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.setup.flux.components.common.homeawaytasks.HawRoutineActionsTabsActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.setup.flux.components.common.nestedpreferencetask.NestedPreferenceActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.flux.concierge.resellerhangingsubwrapper.ResellerHangingSubWrapperActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.interconnect.InterconnectSetupHandlerActivity"/>
+        <activity android:exported="false" android:label="@string/device_setup_talkback_title" android:name="com.google.android.apps.chromecast.app.setup.DeviceSetupActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:label="@string/device_settings_title" android:name="com.google.android.apps.chromecast.app.setup.DeviceSettingsActivity" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="false" android:label="@string/gae_wizard_invalid_name_rename_field" android:name="com.google.android.apps.chromecast.app.setup.EditDeviceNameActivity"/>
+        <activity android:exported="false" android:label="@string/settings_notification_sounds_header" android:name="com.google.android.apps.chromecast.app.setup.NotificationSoundsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.QrScanSetupActivity" flag="androidtv_s_qr_oobe_enabled"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.DeviceSetupConfirmationActivity"/>
+        <activity android:exported="false" android:label="@string/nm_title" android:name="com.google.android.apps.chromecast.app.setup.nightmode.NightModeManagementActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.partneraccountlinking.PartnerAccountLinkingActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.setup.thirdpartyconcierge.ThirdPartyConciergeActivity" android:theme="@style/ConciergeTheme"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.smartring.SmartRingSetupActivity"/>
+        <activity android:exported="false" android:label="@string/sp_introduction_title" android:name="com.google.android.apps.chromecast.app.stereopairing.creation.StereoPairCreationActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.store.StoreSubscriptionWebViewActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.google.android.apps.chromecast.app.structuremode.haw.onboarding.HawOnboardingActivity"/>
+        <receiver android:exported="false" android:name="com.google.android.apps.chromecast.app.subscriptions.BackgroundSubscriptionBootCompletedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:enabled="true" android:exported="true" android:name="com.google.android.apps.chromecast.app.systemcontrol.panel.GoogleHomePanelActivity" android:permission="android.permission.BIND_CONTROLS" android:resizeableActivity="true" android:showWhenLocked="true" android:taskAffinity="" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <service android:exported="true" android:name="com.google.android.apps.chromecast.app.systemcontrol.HomeControlService" android:permission="android.permission.BIND_CONTROLS">
+            <intent-filter>
+                <action android:name="android.service.controls.ControlsProviderService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.controls.META_DATA_PANEL_ACTIVITY" android:value="com.google.android.apps.chromecast.app/.systemcontrol.panel.GoogleHomePanelActivity"/>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.apps.chromecast.app.systemcontrol.IsolatedHomeControlService" android:permission="android.permission.BIND_CONTROLS" android:process=":systemcontrol">
+            <intent-filter>
+                <action android:name="android.service.controls.ControlsProviderService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.controls.META_DATA_PANEL_ACTIVITY" android:value="com.google.android.apps.chromecast.app/.systemcontrol.panel.GoogleHomePanelActivity"/>
+        </service>
+        <receiver android:directBootAware="false" android:exported="false" android:name="com.google.android.apps.chromecast.app.systemcontrol.AppUpgradeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="true" android:name="com.google.android.apps.chromecast.app.titan.dock.activity.FirstDockActivity" android:permission="com.google.android.settings.setup.dock.RUN_DOCK_SETUP" android:theme="@style/AppTheme">
+            <intent-filter>
+                <action android:name="com.android.settings.action.FIRST_DOCK_GHA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.titan.dock.activity.FirstDockFluxActivity"/>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.titan.dock.event.DockEventReceiver" android:permission="com.google.android.gms.permission.INTERNAL_BROADCAST">
+            <intent-filter>
+                <action android:name="com.google.broadcast.AGS_DOCK_LISTENER"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.tos.TosActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.twilight.setup.TwilightStandaloneWizardActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.twilight.setup.GAETwilightSchedulingActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.twilight.setup.GAETwilightSleepTrackingOptInActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.twilight.setup.GAETwilightSleepSuggestionsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.twilight.setup.GAETwilightDisturbanceOptInActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.userpreference.UserPreferenceActivity"/>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.util.phenotype.PhenotypeBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.gms.phenotype.UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.google.android.apps.chromecast.app.web.WebViewActivity"/>
+        <receiver android:exported="true" android:name="com.google.android.apps.chromecast.app.whc.wifi.WifiChangedImplicitBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.apps.chromecast.app.whc.wifi.action.WIFI_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.widget.genericerror.GenericErrorActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.widget.handoff.ResultBroadcastHandoffActivity" android:theme="@style/Theme.AppCompat.NoActionBar.Translucent"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.FamilyWifiActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.FamilyWifiSetupActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.schedules.EditBlockingScheduleActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.schedules.CreateBlockingScheduleActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.stationset.EditStationSetActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.familywifi.stationset.CreateStationSetActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.guestnetwork.WifiImmersiveGuestNetworkActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.immersive.HhWifiImmersiveActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.migrationflow.MigrationFlowActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.network.NetworkDetailsV3Activity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.network.meshtest.MeshTestActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.network.wanspeedtest.WanSpeedTestActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.networkcheck.NetworkCheckHostActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.networksettings.WifiImmersivePrimaryNetworkActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.networksettings.privacy.PrivacySettingsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.networksettings.ShowPasswordActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.setup.castap.CastAccessPointSetupActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.setup.WifiSetupActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.stations.enhanced.StationDetailsActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.stations.hh.HhStationListHostActivity" android:theme="@style/DynamicColorValue"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.stations.hhdetails.HhStationDetailsHostActivity" android:theme="@style/DynamicColorValue"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.stations.PrioritizeStationActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.support.SupportCodeActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.thirdparty.meshconnectiontest.ThirdPartyMeshConnectionTestActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.thirdparty.network.ThirdPartyNetworkDetailsActivity" android:theme="@style/GoogleMaterialTheme.SolidStatusBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.thirdparty.networksettings.ThirdPartyWifiNetworkSettingsActivity" android:theme="@style/GoogleMaterialTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.thirdparty.networksettings.ThirdPartyGuestNetworkActivity" android:theme="@style/GoogleMaterialTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.thirdparty.wanspeedtest.ThirdPartyWanSpeedTestActivity"/>
+        <activity android:exported="false" android:name="com.google.android.apps.chromecast.app.wifi.w426.Wifi426Activity"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <service android:exported="true" android:name="com.google.android.gms.nearby.exposurenotification.WakeUpService" android:permission="com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK"/>
+        <service android:description="@string/generate_payment_credentials_service_desc" android:exported="true" android:name="com.google.android.gms.tapandpay.issuer.GeneratePaymentCredentialsService" android:permission="com.google.android.gms.permission.SEND_ANDROID_PAY_DATA">
+            <intent-filter>
+                <action android:name="com.google.android.gms.tapandpay.issuer.GENERATE_PAYMENT_CREDENTIALS"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.google.android.libraries.accountlinking.activity.AccountLinkingActivity" android:theme="@style/GAL">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="galredirect" android:scheme="comgooglecast"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="oauth-redirect.googleusercontent.com"/>
+                <data android:pathPrefix="/a/com.google.android.apps.chromecast.app"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.google.android.libraries.appdoctor.AppDoctorReceiver" android:permission="com.google.android.gms.permission.INTERNAL_BROADCAST">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="false" android:enabled="false" android:exported="false" android:name="com.google.android.libraries.directboot.DirectBootHelperService" android:process=""/>
+        <activity android:exported="false" android:name="com.google.android.libraries.families.FamilyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.home.auth.AuthRecoveryActivity"/>
+        <service android:exported="false" android:name="com.google.android.libraries.home.fcm.CastFcmListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.google.android.libraries.internal.growth.growthkit.internal.debug.TestingToolsBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.ADD_PROMO"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.ADD_PREVIEW_PROMO"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.SYNC"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.CLEAR_COUNTERS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.FETCH_PROMOTIONS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.FETCH_EVAL_RESULTS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.GET_REGISTRATION_STATE"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.google.android.apps.chromecast.app.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.libraries.nest.flux.coordinator.FluxActivity"/>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.entrypoints.blockstatechanged.BlockStateChangedReceiver">
+            <intent-filter>
+                <action android:name="android.app.action.APP_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_GROUP_BLOCK_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.scheduled.ScheduledTaskService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver">
+            <intent-filter>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.localechanged.LocaleChangedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.push.PushReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter android:priority="99">
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.restart.RestartReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.timezonechanged.TimezoneChangedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.update.UpdateReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.libraries.notifications.platform.executor.impl.GnpExecutorApiService"/>
+        <provider android:authorities="com.google.android.apps.chromecast.app.chime_sdk_file_provider" android:exported="false" android:grantUriPermissions="true" android:name="com.google.android.libraries.notifications.platform.media.GnpFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/chime_sdk_image_cache"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.libraries.onegoogle.accountmanagement.AddAccountActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="false" android:name="com.google.android.libraries.performance.primes.transmitter.LifeboatReceiver" android:process=":primes_lifeboat"/>
+        <receiver android:directBootAware="false" android:exported="true" android:name="com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver" android:process="">
+            <intent-filter>
+                <action android:name="android.accounts.action.ACCOUNT_REMOVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver" android:permission="com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.gms.phenotype.UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.BasicPlaceAutocompleteActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.PlaceAutocompleteActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.places.widget.internal.placedetails.photoviewer.PlacesLightboxActivity" android:windowSoftInputMode="adjustResize"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="9.2.1"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="true" android:label="@string/preferences_license_title" android:name="com.google.android.libraries.social.licenses.LicenseMenuActivity" android:theme="@style/Theme.Social.Licenses"/>
+        <activity android:exported="false" android:label="@string/preferences_license_title" android:name="com.google.android.libraries.social.licenses.LicenseActivity" android:theme="@style/Theme.Social.Licenses"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.android.libraries.surveys.internal.view.SurveyActivity" android:process="@string/survey_activity_process_name" android:theme="@style/SurveysTransparentActivity" android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="distractionOptimized" android:value="true"/>
+        </activity>
+        <service android:enabled="false" android:exported="false" android:name="android.net.http.MetaDataHolder">
+            <meta-data android:name="android.net.http.EnableTelemetry" android:value="true"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:exported="true" android:name="androidx.activity.ComponentActivity" android:theme="@android:style/Theme.Material.Light.NoActionBar"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionTrampolineActivity" android:theme="@android:style/Theme.NoDisplay"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="androidx.glance.appwidget.MyPackageReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="androidx.glance.appwidget.GlanceRemoteViewsService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <provider android:authorities="com.google.android.apps.chromecast.app.lifecycle-process" android:exported="false" android:multiprocess="true" android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.build.data.PropertiesServiceHolder" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.build.data.Properties"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.build.data.properties" android:resource="@raw/build_data"/>
+        </service>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="4"/>
+    </application>
+</manifest>

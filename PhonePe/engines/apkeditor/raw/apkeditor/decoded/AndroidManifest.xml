@@ -1,0 +1,2058 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="26111302"
+          android:versionName="26.11.13.0"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.phonepe.app"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+  </queries>
+  <uses-sdk android:minSdkVersion="32"
+            android:targetSdkVersion="36" />
+  <queries>
+    <package android:name="com.whatsapp" />
+    <package android:name="com.twitter.android" />
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.facebook.orca" />
+    <package android:name="com.android.phone" />
+    <package android:name="com.google.android.gms" />
+    <package android:name="com.pincode.shop" />
+    <package android:name="com.phonepe.stockbroking" />
+    <package android:name="com.noshufou.android.su" />
+    <package android:name="com.noshufou.android.su.elite" />
+    <package android:name="eu.chainfire.supersu" />
+    <package android:name="com.koushikdutta.superuser" />
+    <package android:name="com.thirdparty.superuser" />
+    <package android:name="com.yellowes.su" />
+    <package android:name="stericson.busybox" />
+    <package android:name="com.topjohnwu.magisk" />
+    <package android:name="com.koushikdutta.rommanager" />
+    <package android:name="com.koushikdutta.rommanager.license" />
+    <package android:name="com.dimonvideo.luckypatcher" />
+    <package android:name="com.chelpus.lackypatch" />
+    <package android:name="com.ramdroid.appquarantine" />
+    <package android:name="com.ramdroid.appquarantinepro" />
+    <package android:name="com.android.vending.billing.InAppBillingService.COIN" />
+    <package android:name="com.chelpus.luckypatcher" />
+    <package android:name="com.devadvance.rootcloak" />
+    <package android:name="com.devadvance.rootcloakplus" />
+    <package android:name="de.robv.android.xposed.installer" />
+    <package android:name="com.saurik.substrate" />
+    <package android:name="com.zachspong.temprootremovejb" />
+    <package android:name="com.amphoras.hidemyroot" />
+    <package android:name="com.amphoras.hidemyrootadfree" />
+    <package android:name="com.formyhm.hiderootPremium" />
+    <package android:name="com.formyhm.hideroot" />
+    <package android:name="org.projectvoodoo.otarootkeeper" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="*/*"
+            android:scheme="*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+      <data android:scheme="tel"
+            android:host="*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO" />
+      <data android:scheme="mailto"
+            android:host="*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.CLOSE_SYSTEM_DIALOGS" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.PICK" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.OPEN_DOCUMENT" />
+    </intent>
+    <package android:name="com.indus.appstore" />
+    <package android:name="com.phonepe.app.business" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="upi"
+            android:host="pay" />
+    </intent>
+    <package android:name="in.gov.uidai.facerd.nonprod" />
+    <package android:name="in.gov.uidai.facerd" />
+    <intent>
+      <action android:name="com.phonepe.accounts.sso.PP_ACCOUNT_DETAILS" />
+    </intent>
+    <intent>
+      <action android:name="com.phonepe.login.sso.PP_SSO_EXECUTE" />
+    </intent>
+    <intent>
+      <action android:name="android.service.credentials.CredentialProviderService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.GET_CONTENT" />
+      <category android:name="android.intent.category.OPENABLE" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO" />
+      <data android:scheme="mailto" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="text/plain" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.CREATE_DOCUMENT" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:host="mandate"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="upi"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="juspay"
+            android:host="pay"
+            android:pathPattern=".*" />
+    </intent>
+    <intent>
+      <data android:scheme="credpay"
+            android:host="checkout"
+            android:pathPattern=".*" />
+    </intent>
+    <package android:name="com.tatadigital.tcp.dev" />
+    <package android:name="com.tatadigital.tcp" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="application/uri" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO" />
+      <data android:scheme="smsto"
+            android:host="*" />
+    </intent>
+    <package android:name="me.weishu.kernelsu" />
+    <package android:name="me.bmax.apatch" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT" />
+      <data android:mimeType="vnd.android.cursor.dir/event" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="sms" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+      <data android:path="tel:" />
+    </intent>
+    <package android:name="com.android.vending" />
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER" />
+    </intent>
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.samsung.android.mapsagent" />
+    <package android:name="com.xiaomi.mipicks" />
+    <package android:name="com.microsoft.foundrylocal.app" />
+  </queries>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+  <uses-permission android:name="android.permission.RECEIVE_SMS" />
+  <uses-permission android:name="android.permission.SEND_SMS" />
+  <uses-permission android:name="android.permission.READ_SMS" />
+  <uses-permission android:name="android.permission.READ_PROFILE" />
+  <uses-permission android:name="android.permission.READ_CONTACTS" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.Manifest.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.Manifest.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+  <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+  <uses-permission android:name="android.webkit.resource.VIDEO_CAPTURE" />
+  <uses-permission android:name="android.webkit.resource.AUDIO_CAPTURE" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="true" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.nfc"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.microphone" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <permission android:name="com.phonepe.app.permission.C2D_MESSAGE"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.phonepe.app.permission.C2D_MESSAGE" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <permission android:name="com.phonepe.app.permission.SYNC_COMPLETE"
+              android:protectionLevel="normal" />
+  <uses-permission android:name="com.phonepe.app.permission.SYNC_COMPLETE" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+  <uses-permission android:name="android.permission.READ_PHONE_NUMBERS"
+                   android:minSdkVersion="30" />
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS" />
+  <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+  <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+  <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+  <uses-feature android:name="android.hardware.bluetooth_le"
+                android:required="false" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+  <uses-feature android:glEsVersion="0x00020000"
+                android:required="true" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO" />
+  <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.REORDER_TASKS" />
+  <permission android:name="com.phonepe.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.phonepe.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <application android:theme="@style/PhonePeTheme"
+               android:label="@string/app_name"
+               android:icon="@mipmap/ic_launcher"
+               android:name="com.phonepe.app.PhonePeApplication"
+               android:debuggable="false"
+               android:allowBackup="false"
+               android:hardwareAccelerated="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="false"
+               android:fullBackupContent="@xml/appsflyer_backup_rules"
+               android:usesCleartextTraffic="false"
+               android:resizeableActivity="false"
+               android:roundIcon="@mipmap/ic_launcher_round"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:dataExtractionRules="@xml/appsflyer_data_extraction_rules"
+               android:enableOnBackInvokedCallback="false">
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+              android:value="true" />
+    <meta-data android:name="android.supports_size_changes"
+               android:value="true" />
+    <meta-data android:name="android.splashscreen.exception_opt_out"
+               android:value="true" />
+    <meta-data android:name="firebase_performance_collection_enabled"
+               android:value="false" />
+    <meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="@string/google_maps_key" />
+    <meta-data android:name="firebase_performance_logcat_enabled"
+               android:value="false" />
+    <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+               android:value="false" />
+    <meta-data android:name="com.facebook.sdk.AutoInitEnabled"
+               android:value="false" />
+    <meta-data android:name="firebase_performance_collection_deactivated"
+               android:value="false" />
+    <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing"
+               android:value="true" />
+    <meta-data android:name="com.phonepe.imageLoader.glideModule.CustomOkHttpGlideModule"
+               android:value="GlideModule" />
+    <meta-data android:name="dashBuildTrack"
+               android:value="RELEASE" />
+    <meta-data android:name="dashTestingEnabled"
+               android:value="false" />
+    <meta-data android:name="enableLegacyLaunch"
+               android:value="true" />
+    <receiver android:name="com.appsflyer.MultipleInstallBroadcastReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="androidx.core.content.FileProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/provider_paths" />
+    </provider>
+    <provider android:name="com.phonepe.perf.provider.DashProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.dash-provider"
+              android:initOrder="600" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.androidx-startup"
+              android:initOrder="400">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.phonepe.app.boot.PhonePeStartupInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="okhttp3.internal.platform.PlatformInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.russhwolf.settings.SettingsInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.phonepe.chimeraknshared.utils.KApplicationContextInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <activity android:theme="@style/Theme.Transparent.App"
+              android:label="@string/app_name"
+              android:name="com.phonepe.app.ui.activity.Navigator_OldMainActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.authv3.views.Navigator_OnboardingActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/LoginPVActivityTheme"
+              android:name="com.phonepe.app.login.pvsdk.LoginPVActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.login.ui.Navigator_LoginNavigationActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.fragment.onboarding.annotated.Navigator_AnnotatedFeedbackActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.wevviewnew.feature1.ui.view.activity.Navigator_WebViewActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ccd.CCDWebViewActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.v4.nativeapps.wevviewnew.feature1.ui.view.activity.Navigator_DialogWebViewActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.wallet.common.ui.view.activity.Navigator_WalletActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent.Base"
+              android:name="com.phonepe.app.appBuildUpdate.ui.AppBuildExpiryActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.kyc.minkyc.ui.view.activity.Navigator_KycActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.react.app.Navigator_PhonePeReactPopActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/BaseShadowTheme.Theme.Transparent.Kyc"
+              android:name="com.phonepe.app.v4.nativeapps.insurance.ui.activity.Navigator_InsuranceWebViewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.stores.storediscovery.ui.view.activity.Navigator_StoreDiscoveryActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.stores.storediscovery.ui.view.activity.Navigator_StoreDetailsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.myprofile.Navigator_MyAccountsDetailsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.NoActionBar"
+              android:name="com.phonepe.app.yatra.activity.Navigator_YatraHostActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.generalwebviewnew.feature1.ui.view.activity.Navigator_GenericWebViewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.ui.fragment.onboarding.upi.Navigator_UpiOnboardingActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.v4.nativeapps.upi.onboarding.ui.Navigator_UPIOnboardingActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.fragment.onboarding.Navigator_AnnotatedAccountPinActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardDetailActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <service android:name="com.phonepe.onboarding.sms.MobileVerificationService" />
+    <service android:name="com.phonepe.onboarding.mobileverification.service.MobileVerificationServiceV2" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:theme="@style/Theme.TxnDetails"
+              android:name="com.phonepe.app.v4.nativeapps.transaction.detail.ui.Navigator_TransactionDetailsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.transaction.downloads.ui.Navigator_TransactionDownloadsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.rechargeandbillpayment.ui.activity.Navigator_PlanPickerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_PaymentActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_GeneralActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_GenericNoLockActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_SelectAccountActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_CallMeBackActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.contacts.reminders.activity.Navigator_PaymentReminderActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.gold.elss.ui.activity.Navigator_DigiGoldActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_LockActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.phonepe.app.crm.lockscreen.ui.Navigator_LockScreenNotificationActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleInstance"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboard|keyboardHidden|navigation|orientation" />
+    <activity android:theme="@style/Theme.GetCredential"
+              android:name="org.npci.upi.security.pinactivitycomponent.GetCredential"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateAlwaysHidden"
+              android:autoRemoveFromRecents="true">
+      <intent-filter>
+        <action android:name="org.npci.upi.security.pinactivitycomponent.GetCredential" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.contacts.common.ui.view.activity.Navigator_ContactPaymentUseCaseActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_ManageContactsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.wevviewnew.feature1.ui.view.activity.Navigator_SupportWebViewActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.giftcard.ui.view.activity.Navigator_GiftCardActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.baap.openAccount.Navigator_OpenAccountActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.baap.Navigator_SetUpiPinActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent.LightNavigation"
+              android:name="com.phonepe.app.ui.activity.Navigator_DeepLinkHandlerActivity"
+              android:exported="true"
+              android:screenOrientation="unspecified"
+              android:relinquishTaskIdentity="true">
+      <intent-filter android:priority="1000">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="phonepe" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="bbps"
+              android:host="pay" />
+        <data android:scheme="bharatconnect"
+              android:host="pay" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="ppe" />
+        <data android:host="pay" />
+        <data android:host="mandate" />
+        <data android:host="linkinstruments" />
+        <data android:host="loginwithppe" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="www.phonepe.com"
+              android:pathPrefix="/applink" />
+        <data android:scheme="https"
+              android:host="www.phonepe.com"
+              android:pathPrefix="/earn" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https"
+              android:host="ppe.onelink.me"
+              android:pathPrefix="/rPjp" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:name="com.phonepe.app.ui.activity.UpiMetaIntentRegistrationActivity"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.phonepe.app.ui.activity.Navigator_DeepLinkHandlerActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="upimeta"
+              android:host="link" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.phonepe.app.ui.activity.IntentRegistrationActivity"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.phonepe.app.ui.activity.Navigator_DeepLinkHandlerActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="upi"
+              android:host="pay" />
+        <data android:scheme="upiGlobal"
+              android:host="pay" />
+        <data android:scheme="upiglobal"
+              android:host="pay" />
+        <data android:scheme="upi"
+              android:host="mandate" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.phonepe.app.ui.activity.ActionSendIntentHandler"
+                    android:enabled="false"
+                    android:exported="true"
+                    android:targetActivity="com.phonepe.app.ui.activity.Navigator_DeepLinkHandlerActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="image/*" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="image/*" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@style/AppCompatAlertDialog"
+              android:name="com.phonepe.app.ui.activity.Navigator_TransparentActivity"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.ui.activity.Navigator_TransparentNonDialogActivity" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.inappupdate.common.view.Navigator_AppUpdateActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent.App"
+              android:name="com.phonepe.app.v4.nativeapps.sherlock.ui.view.activity.Navigator_SherlockActivity" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <receiver android:label="@string/phonepe_string"
+              android:name="com.phonepe.app.appLaunchPad.widgets.ui.multiChoice.MultiChoicePaymentHomeWidget"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/multi_choice_payment_home_widget_info" />
+    </receiver>
+    <receiver android:label="@string/scan_any_qr"
+              android:name="com.phonepe.app.appLaunchPad.widgets.ui.scanAndPay.ScanAndPayHomeWidget"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/scan_and_pay_home_widget_info" />
+    </receiver>
+    <receiver android:label="@string/tap_and_pay"
+              android:name="com.phonepe.app.appLaunchPad.widgets.ui.tapAndPay.TapAndPayHomeWidget"
+              android:enabled="false"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/tap_and_pay_home_widget_info" />
+    </receiver>
+    <receiver android:name="com.phonepe.app.pushnotifications.sync.notification.SyncCompleteReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter android:priority="-999">
+        <action android:name="com.phonepe.app.sync_complete" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.phonepe.app.pushnotifications.NotificationsSettingsChangeReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.app.action.APP_BLOCK_STATE_CHANGED" />
+        <action android:name="android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.phonepe.app.v4.nativeapps.microapps.react.ui.services.MicroAppService"
+             android:exported="false" />
+    <service android:name="com.phonepe.app.pushnotifications.sync.notification.TransactionNotificationService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.phonepe.app.pushnotifications.sync.notification.DeclineMoneyRequestService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.gms.analytics.CampaignTrackingReceiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon"
+               android:resource="@0x7f08060b" />
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color"
+               android:resource="@color/colorBrandPrimary" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.microapps.react.ui.activities.Navigator_MicroAppActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.microapps.react.ui.activities.Navigator_MicroAppResolverActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.TransparentDark"
+              android:name="com.phonepe.app.v4.nativeapps.microapps.react.ui.activities.Navigator_WebMicroAppActivity"
+              android:configChanges="orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.TransparentDark"
+              android:name="com.phonepe.app.v4.nativeapps.microapps.react.ui.activities.Navigator_SingleSignOnMicroAppActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.app.ui.activity.ProfilePicViewerActivity"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.fragment.service.TransactionRedirectionWebView"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.basephonepemodule.view.video.play.ui.VideoPlayerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.mutualfund.elss.ui.view.activity.Navigator_MutualFundsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.fragment.onboarding.multipsp_migration.Navigator_MigrationActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.mutualfund.liquidfunds.ui.view.activity.Navigator_BaseLFActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.reminders.preference.ui.view.activity.Navigator_ReminderPreferenceActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.AppCompat.TranslucentDark"
+              android:name="com.phonepe.app.external.sdksupport.ui.Navigator_PaymentLiteActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardSendGiftActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_SwitchHomeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_FinancialServicesActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_LoanL1Activity"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ui.activity.Navigator_SampleWidgetXLoaderActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.offers.categorydetail.Navigator_OfferCategoryDetailActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.offers.home.Navigator_OffersHomeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.TransparentDialog"
+              android:name="com.phonepe.app.ui.activity.Navigator_PhonePeVideoDetailsActivity"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/Theme.TransparentDialog"
+              android:name="com.phonepe.app.ui.activity.Navigator_FullScreenVideoDialogActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.TransparentDialog"
+              android:name="com.phonepe.app.ui.activity.Navigator_FullScreenVideoDialogActivityLandscape"
+              android:screenOrientation="landscape" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.upi.checkbalance.ui.view.activity.Navigator_CheckBalanceActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.stores.storediscoveryia.ui.view.activity.Navigator_StoresActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.stores.storediscoveryia.ui.view.activity.Navigator_StoreDetailActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardSwapActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardChoiceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardPreferenceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <receiver android:name="com.phonepe.app.pushnotifications.core.NotificationDismissBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.phonepe.app.ui.activity.AppSelectorBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.phonepe.app.pushnotifications.core.activity.NotificationClickActivity"
+              android:noHistory="true" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_RewardArchiveActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.v4.nativeapps.mutualfund.questionnaire.ui.view.activity.Navigator_QuestionnaireActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent.Kyc"
+              android:name="com.phonepe.app.ui.activity.Navigator_FeatureNotSupportedActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateAlwaysHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.legacyModule.earn.Navigator_EarnConsumerAppActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/PVBaseTheme"
+              android:name="com.phonepe.app.v4.nativeapps.userProfile.dataPreferences.views.pv.Navigator_FPPANCollectionPVActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <service android:name="com.phonepe.app.dg.CTSyncJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.ScratchCardV3Activity" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.ScratchCardComposeActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.rewards.offers.rewards.ui.view.activity.Navigator_OffersGrantActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.p2p.reminders.activity.Navigator_PaymentReminderActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/PVBaseTheme"
+              android:name="com.phonepe.insurance.kyc.activity.InsurancePhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.ui.activity.Navigator_BaseInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.internationaltravel.activity.Navigator_InternationalTravelInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.domestic.activity.Navigator_DomesticInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.sachet.activity.Navigator_SachetInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.motor.activity.Navigator_MotorInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.motor.activity.Navigator_SelfInspectionCameraActivity"
+              android:screenOrientation="landscape"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.life.activity.Navigator_LifeInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.termLife.activity.Navigator_TermLifeInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.health.activity.Navigator_HealthInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.cancellation.Navigator_InsuranceCancellationConfirmationActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/InsuranceActivityTheme"
+              android:name="com.phonepe.insurance.shop.Navigator_ShopInsuranceActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.view.activity.Navigator_LendingHomeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.view.activity.PersonalLoansActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.view.activity.KmpPersonalLoansActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent.LightNavigation"
+              android:name="com.phonepe.lending.view.activity.LenderRedirectActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.quickloan.activity.Navigator_QuickLoanActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/LendingKycPvActivityTheme"
+              android:name="com.phonepe.lending.view.activity.LendingKycPhonepeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/PvActivityTheme"
+              android:name="com.phonepe.lending.view.activity.LendingBasicDetailsPhonepeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/LendingKycPvActivityTheme"
+              android:name="com.phonepe.lending.view.activity.bdv2.BasicDetailsV2Activity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.view.activity.clnative.CLNativeFlowActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.ccd.Navigator_CreditDistributionActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/PvActivityTheme"
+              android:name="com.phonepe.ccd.pv.ui.CCDPhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.d2c.views.activities.Navigator_DirectToCreditActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.d2c.videoExplainer.activities.Navigator_VideoExplainerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/DirectToCreditPVActivityTheme"
+              android:name="com.phonepe.d2c.pv.activity.DirectToCreditPhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.SecureLending"
+              android:name="com.phonepe.secured.lending.views.activity.Navigator_SecuredLendingActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/SecuredLendingPVActivityTheme"
+              android:name="com.phonepe.secured.lending.pv.activity.SLPhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.chat.chatframework.ui.view.activity.Navigator_ChatActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.app.chat.chatframework.ui.view.activity.TxnBackgroundZoomInActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.chat.chatframework.ui.view.activity.Navigator_P2PMainActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.chat.groups.ui.view.activity.Navigator_GroupActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.chat.groups.ui.view.activity.Navigator_SelectGroupsActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.chat.chatcomponent.memberprofile.Navigator_ChatProfileActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.chat.featureonboarding.ui.activity.Navigator_FeatureOnboardingActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.chat.share.ui.view.activity.Navigator_P2PShareActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <receiver android:name="com.phonepe.app.chat.broadcastreceiver.P2PChatBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.phonepe.app.chat.P2P_CHAT_MARK_AS_READ_ACTION" />
+        <action android:name="com.phonepe.app.chat.P2P_CHAT_QUICK_REPLY_ACTION" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.phonepe.app.chat.broadcastreceiver.P2MSChatBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.ledger.presentation.view.activity.Navigator_LedgerAppActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent.App"
+              android:label="test micro app"
+              android:name="com.phonepe.transaction.confirmation.ui.view.activity.TxnConfirmationHostActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.transaction.search.txns.ui.Navigator_TxnSearchActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.transaction.history.ui.view.Navigator_TransactionListActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.transaction.statement.ui.activities.Navigator_TransactionStatementActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.transaction.statement.ui.activities.Navigator_TransactionStatementComposeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.TransparentActivity.BottomSheet"
+              android:name="com.phonepe.transaction.genericbot.activity.TxnHistoryBottomSheetActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.TransparentActivity.BottomSheet"
+              android:name="com.phonepe.transaction.history.mapper.ui.TxnHistoryMapperBottomSheetHostActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.TransparentActivity.BottomSheet"
+              android:name="com.phonepe.transaction.history.filter.compose.ui.activity.TxnFilterBottomSheetHostActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.TransparentActivity.BottomSheet"
+              android:name="com.phonepe.transaction.history.aggregates.compose.activity.TxnAggregatesActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.billpay.common.ui.activity.Navigator_BillProviderActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.mutualfund.base.activity.Navigator_MutualFundActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/PVBaseTheme"
+              android:name="com.phonepe.mutualfund.pv.activity.Navigator_PhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.giftcard.ui.view.activity.Navigator_GiftCardActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.account.transfer.common.ui.view.activity.Navigator_AccountTransferActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/PVBaseTheme"
+              android:name="com.phonepe.nexus.account.transfer.phonepeverified.ui.view.activity.AccountTransferPhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.gold.v2.ui.activity.Navigator_DigiMetalActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.gold.ui.view.activity.Navigator_GoldActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.nexus.mybills.view.ui.Navigator_AccountWizardTransparentActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.mybills.view.ui.Navigator_MyBillsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.edge.Navigator_NexusEdgeActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.recharge.ui.view.activity.Navigator_RechargeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.nexus.base.ui.view.activity.Navigator_NexusCoreActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.contact.picker.ui.view.activity.Navigator_P2PContactPickerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.contact.picker.ui.view.activity.Navigator_P2PContactPaymentUseCaseActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.contact.picker.ui.view.activity.Navigator_ContactAddVpaActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.contact.picker.ui.view.activity.Navigator_AddBeneficiaryBankActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.contact.picker.ui.view.activity.Navigator_TransparentDummyActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent.QR"
+              android:name="com.phonepe.app.offlinepayments.ui.activity.Navigator_QrCodeScannerWrapperActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.profile.ui.activity.Navigator_ProfileActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:usesCleartextTraffic="false" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.developmentTools.ui.DevelopmentToolsActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.developmentTools.search.ui.SearchActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.developmentTools.ui.activity.FeatureFlagActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.phonepe.developmentTools.ui.activity.NexusEdgeTestScreen"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.phonepe.developmentTools.ui.activity.LiquidUIDevModeActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.phonepe.developmentTools.ui.activity.InappWidgetTestScreen"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.developmentTools.ui.activity.DevBiometricAuthActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.phonepe.developmentTools.ui.activity.AppLoadedCountActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="com.phonepe.developmentTools.ui.activity.ConsentDevActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.developmentTools.ui.activity.PvSdkManualInitActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <service android:name="com.phonepe.developmentTools.ui.TestForegroundService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.assist.ui.Navigator_AssistActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/SplashTheme"
+              android:label="@string/app_name"
+              android:name="com.phonepe.app.launch.core.main.ui.MainActivity"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="http" />
+        <data android:scheme="https" />
+        <data android:host="zm7fs.app.goo.gl" />
+      </intent-filter>
+    </activity>
+    <activity-alias android:label="@string/app_name"
+                    android:name="com.phonepe.app.ui.activity.Navigator_MainActivity"
+                    android:exported="true"
+                    android:configChanges="keyboardHidden|orientation|screenSize"
+                    android:targetActivity="com.phonepe.app.launch.core.main.ui.MainActivity" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.card.destination.ui.Navigator_CCDestinationActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.prepayment.instrument.externalwallet.activity.Navigator_WalletActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.prepayment.instrument.wallet.activity.Navigator_PhonePeWalletActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.app.prepayment.instrument.wallet.activity.Navigator_WalletTransparentActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/WalletPVActivityTheme"
+              android:name="com.phonepe.app.prepayment.instrument.wallet.walletPvKYC.WalletPhonePeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.payment.checkoutPage.ui.view.activity.Navigator_CheckoutPaymentActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.checkBalance.ui.activity.Navigator_CheckBalanceActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.payment.checkoutPage.ui.view.activity.Navigator_NonTransparentCheckoutActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.autopay.ui.activity.Navigator_AutoPaySetupActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.autopay.ui.activity.Navigator_AutoPayActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.autopay.ui.activity.Navigator_AutoPayDeeplinkHandlerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.upilite.ui.Navigator_UPILiteActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.devicetokenization.ui.activity.Navigator_DeviceTokenizationActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.confirmationscreen.ui.Navigator_PaymentConfirmationActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.paymentrequestconfirmation.ui.Navigator_PaymentRequestConfirmationActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.payment.international.ui.view.activity.Navigator_ManageInternationalActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.myqr.v2.ui.view.Navigator_MyQRComposeActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.payment.profileInstrument.ui.activity.Navigator_PaymentProfileInstrumentActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.payment.account.accountDetail.ui.activity.Navigator_BankAccountDetailsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.upiCentralMapper.ui.activity.Navigator_CentralUpiNumberMapperActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.paymentsHome.ui.Navigator_PaymentsHomeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.app.upicircle.management.ui.management.Navigator_UpiCircleManagementActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.tappay.ui.Navigator_CardsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.upicircle.management.ui.tracking.Navigator_UpiCircleTrackingActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize|uiMode" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.upiAddressSettings.ui.activity.Navigator_VpaPspListActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.Activity.Checkout"
+              android:name="com.phonepe.app.creditemi.ui.activity.Navigator_CreditEmiActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.nearby.ui.NearByActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.upibiometric.ui.Navigator_UPIBiometricActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <service android:name="com.phonepe.app.nearby.receiver.service.BLEAdvertiseService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="connectedDevice" />
+    <service android:name="com.phonepe.app.tappay.services.CardsTapPayService"
+             android:permission="android.permission.BIND_NFC_SERVICE"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="android.nfc.cardemulation.action.HOST_APDU_SERVICE" />
+      </intent-filter>
+      <meta-data android:name="android.nfc.cardemulation.host_apdu_service"
+                 android:resource="@xml/cards_tap_pay_apdu_service" />
+    </service>
+    <activity android:theme="@style/AppTheme.NoActionBar"
+              android:name="com.phonepe.app.tappay.ui.CardsTapPayConfirmationActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:theme="@style/BasePhonePe.Theme.Base"
+              android:name="com.phonepe.referral.ui.Navigator_ReferralMainActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.projectearn.home.Navigator_EarnHomeActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lending.base.flows.transaction.view.activity.TransactionActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.phonepe.lending.base.flows.redirectionlenders.ui.activity.LendersRedirectionActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.WebView"
+              android:name="com.phonepe.lending.base.flows.webview.ui.activity.Navigator_FunnelTrackingWebViewActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.WebView"
+              android:name="com.phonepe.webview.sdk.wrapper.ui.activity.Navigator_WebViewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.lamf.view.activity.Navigator_LAMFHomeActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/LAMFPvActivityTheme"
+              android:name="com.phonepe.lamf.view.activity.LAMFBasicDetailsPhonepeVerifiedActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.AppCompat.TranslucentDark"
+              android:name="com.phonepe.onlinemerchants.ui.mIntent.MIntentPaymentActivity"
+              android:exported="true">
+      <intent-filter android:label="@string/phone_pe_text">
+        <action android:name="org.chromium.intent.action.PAY" />
+      </intent-filter>
+      <meta-data android:name="org.chromium.default_payment_method_name"
+                 android:value="https://mercury.phonepe.com/transact/pay" />
+      <meta-data android:name="org.chromium.payment_method_names"
+                 android:resource="@array/method_names" />
+    </activity>
+    <service android:name="com.phonepe.onlinemerchants.webpayment.MIntentIsReadyToPayServiceImpl"
+             android:enabled="true"
+             android:exported="true"
+             android:description="@string/phone_pe_text">
+      <intent-filter>
+        <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+      </intent-filter>
+    </service>
+    <service android:name="com.phonepe.app.external.sdksupport.MerchantService"
+             android:enabled="true"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.phonepe.app.remote.service.MERCHANTSERVICE" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.onlinemerchants.ui.Navigator_OnlineMerchantActivity"
+              android:exported="false"
+              android:screenOrientation="unspecified" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.upionboarding.view.activity.Navigator_MPSPHandlerActivity"
+              android:exported="false"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Translucent"
+              android:name="com.phonepe.upionboarding.view.activity.Navigator_UpiOnboardingActivity"
+              android:screenOrientation="unspecified"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.userservices.paskeys.ui.manage.Navigator_ManagePasskeyActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:usesCleartextTraffic="false" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.userservices.profile.Navigator_UserServicesBaseActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:usesCleartextTraffic="false" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.sm.catalyst.activity.Navigator_SmCatalystActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/PVBaseTheme"
+              android:name="com.phonepe.pv.app.activity.TestActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.app.phonepeappstore.ui.activity.Navigator_PhonepeAppStoreActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.LockScreen"
+              android:name="com.phonepe.screenlock.ui.activity.PhonePeLockActivity"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboard|keyboardHidden|locale|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="stateHidden"
+              android:autoRemoveFromRecents="true" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.feedback.ui.view.FeedbackActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.feedback.ui.view.FeedbackDiscoveryActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme.Dialog"
+              android:name="com.phonepe.uiframework.core.activity.ImageViewerActivity"
+              android:excludeFromRecents="true" />
+    <receiver android:name="com.phonepe.usecases.edge.receiver.SMSBroadcastReceiver"
+              android:permission="android.permission.BROADCAST_SMS"
+              android:enabled="false"
+              android:exported="true">
+      <intent-filter android:priority="2147483647">
+        <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.Transparent.Base.HurdleUI"
+              android:name="com.phonepe.hurdleui.view.BaseHurdleActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@style/AppTheme"
+              android:name="housekeeping.HurdleHouseKeepingActivity" />
+    <service android:name="com.phonepe.payment.checkout.pg.PgPaymentService"
+             android:exported="false" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
+              android:name="com.phonepe.payment.justpay.ui.PaymentWebView"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.payment.justpay.ui.RedirectionWebView"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:label="Processing your payment"
+              android:name="com.phonepe.payment.justpay.ui.JuspayOtpPaymentActivity"
+              android:windowSoftInputMode="adjustResize"
+              android:hardwareAccelerated="true" />
+    <service android:name="com.phonepe.dynamis.PlayModuleDownloadService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <receiver android:name="com.phonepe.ncore.syncmanager.source.broadcastreceiver.SyncSignalReceiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.phonepe.ncore.syncmanager.source.alarmmanager.SyncAlarmReceiver"
+              android:enabled="true" />
+    <activity android:theme="@style/Theme.Transparent.Activity"
+              android:name="com.phonepe.voicekit.voice.ui.VoicePermissionActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:noHistory="true" />
+    <service android:name="com.phonepe.gravity.upload.service.FileUploadService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <provider android:name="com.phonepe.phonepecore.provider.PhonePeContentProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.core.provider"
+              android:grantUriPermissions="true" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
+              android:name="com.phonepe.pv.core.ui.activity.SignatureCaptureActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
+              android:name="com.phonepe.pv.core.ui.activity.MediaViewerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.pv.core.ui.activity.RedirectionWebViewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.pv.core.ui.activity.PVWebViewActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.pv.core.ui.activity.ImageCaptureActivity"
+              android:screenOrientation="portrait" />
+    <service android:name="com.google.android.gms.metadata.ModuleDependencies"
+             android:enabled="false"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+      </intent-filter>
+      <meta-data android:name="photopicker_activity:0:required"
+                 android:value="" />
+    </service>
+    <activity android:theme="@style/Theme.LoginOrchestrator"
+              android:name="com.phonepe.loginprovider.loginorchestrator.LoginOrchestratorActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/Theme.Login"
+              android:name="com.phonepe.login.internal.ui.views.LoginActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <service android:name="com.phonepe.login.internal.sso.execute.PPSsoExecuteService"
+             android:enabled="true"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.phonepe.login.sso.PP_SSO_EXECUTE" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/Theme.Login_Transparent"
+              android:name="com.phonepe.account.internal.passkeys.ui.PasskeyActivity" />
+    <service android:name="com.phonepe.account.internal.sso.execute.PPSsoAccountDetailsService"
+             android:enabled="true"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.phonepe.accounts.sso.PP_ACCOUNT_DETAILS" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/Theme.Design.Light.NoActionBar"
+              android:name="com.phonepe.appandroid.eventbrowser.library.ui.EventBrowserActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar.NoFullScreen"
+              android:name="com.phonepe.eazyotp.ui.view.activity.EazyOtpPaymentActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <service android:name="com.phonepe.crm.core.datasource.fcm.PhonePeFirebaseMessagingService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <meta-data android:name="io.sentry.auto-init"
+               android:value="false" />
+    <service android:name="com.phonepe.search.data.sync.DataSyncService"
+             android:enabled="true"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.phonepe.ads.swipe_up_ads.view.dummy.ActivityB" />
+    <activity android:theme="@style/Theme.Adsdk"
+              android:label="@string/title_activity_activity"
+              android:name="com.phonepe.ads.swipe_up_ads.view.dummy.ActivityA"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.InterstitialAdTransparent"
+              android:label="@string/title_activity_interstitial_ad"
+              android:name="com.phonepe.ads.interstitial.ads.view.InterstitialAdActivity"
+              android:exported="false" />
+    <provider android:name="com.canhub.cropper.CropFileProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.cropper.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/cropper_library_file_paths" />
+    </provider>
+    <activity android:name="com.canhub.cropper.CropImageActivity"
+              android:exported="true" />
+    <activity android:theme="@style/PhonePeVideoActivityTheme"
+              android:name="com.phonepe.ads.nativevideobanner.pages.AdsVideoFullScreenActivity"
+              android:exported="false" />
+    <activity android:theme="@style/PhonePeVideoActivityTheme"
+              android:name="com.phonepe.ads.nativevideobanner.pages.AdsVideoPopupActivity"
+              android:exported="false"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/Chucker.Theme"
+              android:label="@string/chucker_name"
+              android:name="com.chuckerteam.chucker.internal.ui.MainActivity"
+              android:taskAffinity="com.chuckerteam.chucker.task"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Chucker.Theme"
+              android:name="com.chuckerteam.chucker.internal.ui.transaction.TransactionActivity"
+              android:parentActivityName="com.chuckerteam.chucker.internal.ui.MainActivity" />
+    <activity android:theme="@style/Chucker.Theme"
+              android:name="com.chuckerteam.chucker.internal.ui.throwable.ThrowableActivity"
+              android:parentActivityName="com.chuckerteam.chucker.internal.ui.MainActivity" />
+    <service android:name="com.chuckerteam.chucker.internal.support.ClearDatabaseService"
+             android:exported="false" />
+    <provider android:name="com.chuckerteam.chucker.internal.support.ChuckerFileProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.com.chuckerteam.chucker.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/chucker_provider_paths" />
+    </provider>
+    <activity android:name="in.juspay.hypersdk.core.CustomtabActivity"
+              android:exported="false"
+              android:launchMode="singleTask" />
+    <activity android:name="in.juspay.hypersdk.core.CustomtabResult"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="juspay"
+              android:host="com.phonepe.app" />
+      </intent-filter>
+    </activity>
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.IdentityCredentialApiHiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/Theme.AppCompat.Dialog.Alert"
+              android:label="@string/fingerprint_dialog_activity_label"
+              android:name="androidx.biometric.internal.ui.FingerprintDialogActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.GoogleMobileAds"
+              android:name="com.google.android.libraries.ads.mobile.sdk.common.AdActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/Theme.HsdpServiceTransparent"
+              android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="false">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <activity android:name="androidx.compose.ui.tooling.PreviewActivity"
+              android:exported="true" />
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="com.google.android.gms.analytics.AnalyticsReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.analytics.AnalyticsService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.analytics.AnalyticsJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="false">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="false">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="true"
+             android:exported="false" />
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundDialogTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <provider android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/file_provider_paths" />
+    </provider>
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/ActivityTheme"
+              android:name="org.npci.upi.security.pinactivitycomponent.UserAuthInfoActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="one.upswing.sdk.ui.UpswingActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode"
+              android:windowSoftInputMode="adjustResize" />
+    <meta-data android:name="com.facebook.soloader.enabled"
+               android:value="false" />
+    <provider android:name="com.microsoft.foundrylocal.adapter.IpcSdkInitProvider"
+              android:exported="false"
+              android:authorities="com.phonepe.app.foundrylocal-ipc-init"
+              android:initOrder="100" />
+    <service android:name="com.microsoft.foundrylocal.services.DownloadForegroundService"
+             android:exported="false"
+             android:stopWithTask="false"
+             android:foregroundServiceType="dataSync" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="4" />
+  </application>
+  <permission android:name="com.phonepe.app.deveventspermission"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.phonepe.app.deveventspermission" />
+</manifest>

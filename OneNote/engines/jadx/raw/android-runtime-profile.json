@@ -1,0 +1,57 @@
+{
+  "abis": [
+    "arm64-v8a"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 7,
+  "evidence": [
+    "DEX files:7"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/lib7zofficeassetdecoder.so",
+    "lib/arm64-v8a/libOcsClient.so",
+    "lib/arm64-v8a/libandroidx.graphics.path.so",
+    "lib/arm64-v8a/libappcodemarkerandroid.so",
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libcpprestsdk.so",
+    "lib/arm64-v8a/libcrypto.so",
+    "lib/arm64-v8a/libcsiandroid.so",
+    "lib/arm64-v8a/libcsisoap.so",
+    "lib/arm64-v8a/libdwritecore.so",
+    "lib/arm64-v8a/libdwriteshim.so",
+    "lib/arm64-v8a/libgdi.so",
+    "lib/arm64-v8a/libhockey_exception_handler.so",
+    "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "lib/arm64-v8a/liblicensebridge.so",
+    "lib/arm64-v8a/libmodernonandroid.so",
+    "lib/arm64-v8a/libmso20android.so",
+    "lib/arm64-v8a/libmso30android.so",
+    "lib/arm64-v8a/libmso40uiandroid.so",
+    "lib/arm64-v8a/libmso50android.so",
+    "lib/arm64-v8a/libmso98android.so",
+    "lib/arm64-v8a/libmsoandroid.so",
+    "lib/arm64-v8a/libmsxml.so",
+    "lib/arm64-v8a/libofficevoicesdk.so",
+    "lib/arm64-v8a/libofficevoicetranscriptionsdk.so",
+    "lib/arm64-v8a/libonecopilotmobilesdk.so",
+    "lib/arm64-v8a/libpixsdk.OfficeLensProductivity.so",
+    "lib/arm64-v8a/libplat.so",
+    "lib/arm64-v8a/librichedit.so",
+    "lib/arm64-v8a/libskiaoffice.so",
+    "lib/arm64-v8a/libssl.so",
+    "lib/arm64-v8a/libstg.so",
+    "lib/arm64-v8a/libsurface_util_jni.so",
+    "lib/arm64-v8a/libtextinputdriver.so",
+    "lib/arm64-v8a/libwic.so",
+    "lib/arm64-v8a/libxmllite.so"
+  ],
+  "native_library_count": 36,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": []
+}

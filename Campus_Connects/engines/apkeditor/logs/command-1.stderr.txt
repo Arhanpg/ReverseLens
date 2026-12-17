@@ -1,0 +1,34 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = "/tmp/reverselens_batch_scratch/Campus_Connects/input/Cam
+                     = pus Connects.apk"                                        
+                  -o = /tmp/reverselens_batch_scratch/Campus_Connects/engines/ap
+                     = keditor/raw/apkeditor/decoded                            
+ ______________________________________________________________________________ 
+00.020 I: [DECOMPILE] Loading ...
+00.185 I: [DECOMPILE] Decompiling to xml ...
+00.598 I: [DECOMPILE] Initializing android framework ...
+00.599 I: [DECOMPILE] Loading android framework for version: 34
+00.716 I: [DECOMPILE] Initialized framework: android-34 (14)
+00.749 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.762 I: [DECOMPILE] Validating resource names ...
+00.794 I: [DECOMPILE] All resource names are valid
+00.794 I: [DECOMPILE] Decode: archive-info.json
+00.800 I: [DECOMPILE] Decode: uncompressed-files.json
+00.828 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.896 I: [DECOMPILE] public.xml: com.example.gmail -> package_1
+00.913 I: [DECOMPILE] Res files: resources
+01.490 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+01.730 I: [DECOMPILE] Dex files: 6
+04.245 I: [DECOMPILE] Baksmali: v037<9650> classes.dex
+19.607 I: [DECOMPILE] Baksmali: v037<320> classes2.dex
+19.822 I: [DECOMPILE] Baksmali: v037<143> classes3.dex
+20.010 I: [DECOMPILE] Baksmali: v037<4> classes4.dex
+20.668 I: [DECOMPILE] Baksmali: v037<7935> classes5.dex
+29.700 I: [DECOMPILE] Baksmali: v037<7034> classes6.dex
+37.450 I: [DECOMPILE] Extracting root files ...
+37.559 I: [DECOMPILE] Dumping signatures ...
+37.559 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Campus_Connects/engines/apkeditor/raw/apkeditor/decoded

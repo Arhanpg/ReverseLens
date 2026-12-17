@@ -1,0 +1,9 @@
+Exception scanning /tmp/reverselens_batch_scratch/Zomato/input/Zomato.apk: Traceback (most recent call last):
+  File "/opt/venv/lib/python3.14/site-packages/apkid/apkid.py", line 138, in scan_file
+    results: Dict[str, List[yara.Match]] = self.scan_file_obj(f, file_path)
+                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.14/site-packages/apkid/apkid.py", line 154, in scan_file_obj
+    matches: List[yara.Matches] = self.rules.match(data=file.read(), timeout=self.options.timeout)
+                                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+yara.TimeoutError: scanning timed out
+

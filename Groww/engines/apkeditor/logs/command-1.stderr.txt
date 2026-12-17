@@ -1,0 +1,38 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Groww/input/Groww.apk     
+                  -o = /tmp/reverselens_batch_scratch/Groww/engines/apkeditor/ra
+                     = w/apkeditor/decoded                                      
+ ______________________________________________________________________________ 
+00.036 I: [DECOMPILE] Loading ...
+00.487 I: [DECOMPILE] Decompiling to xml ...
+01.036 I: [DECOMPILE] Initializing android framework ...
+01.037 I: [DECOMPILE] Loading android framework for version: 36
+01.159 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.225 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.247 I: [DECOMPILE] Validating resource names ...
+01.445 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1, removed specs
+01.446 I: [DECOMPILE] Decode: archive-info.json
+01.453 I: [DECOMPILE] Decode: uncompressed-files.json
+01.496 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.652 I: [DECOMPILE] public.xml: com.nextbillion.groww -> package_1
+01.779 I: [DECOMPILE] Res files: resources
+06.478 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+06.478 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+06.479 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+06.824 I: [DECOMPILE] Dex files: 9
+07.878 I: [DECOMPILE] Baksmali: v037<5558> classes.dex
+17.328 I: [DECOMPILE] Baksmali: v037<148> classes2.dex
+18.345 I: [DECOMPILE] Baksmali: v037<9118> classes3.dex
+31.313 I: [DECOMPILE] Baksmali: v037<11770> classes4.dex
+42.907 I: [DECOMPILE] Baksmali: v037<9758> classes5.dex
+01:00.350 I: [DECOMPILE] Baksmali: v037<10294> classes6.dex
+01:18.923 I: [DECOMPILE] Baksmali: v037<10049> classes7.dex
+01:37.164 I: [DECOMPILE] Baksmali: v037<8388> classes8.dex
+01:52.611 I: [DECOMPILE] Baksmali: v037<2585> classes9.dex
+01:55.327 I: [DECOMPILE] Extracting root files ...
+01:55.497 I: [DECOMPILE] Dumping signatures ...
+01:55.498 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Groww/engines/apkeditor/raw/apkeditor/decoded

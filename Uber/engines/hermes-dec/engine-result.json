@@ -1,0 +1,47 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 2,
+  "completed_at": "2026-12-17T12:17:09Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "hermes-dec",
+  "engine_version": "0.1.8",
+  "execution_id": "Uber-hermes-dec-7b42fc40",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "7b7ccdf9365414f2df3ac5c4e8d0fcd8619eb83cbd184ff7b28cdc25d1f7b597",
+  "observation_count": 0,
+  "output_bytes": 332,
+  "output_file_count": 2,
+  "peak_rss_bytes": 0,
+  "raw_artifact_count": 2,
+  "raw_output_bytes": 332,
+  "retained_artifact_count": 2,
+  "retained_artifacts": [
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "4c8428abcbae0cf142a716c5419f7494d8162cd17b26b7a3f575604872b57895",
+      "size_bytes": 330
+    }
+  ],
+  "retained_bytes": 332,
+  "run_id": "run-81a50463e08f",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "warnings": [
+    "No Hermes HBC bundle magic was found in the APK."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes3.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes7.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes8.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes5.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes6.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes2.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes10.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "Build.TAGS check",
+          "SIM operator check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes11.dex",
+      "matches": {
+        "anti_vm": [
+          "possible Build.SERIAL check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes12.dex",
+      "matches": {
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes9.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/ClearScan/input/ClearScan.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

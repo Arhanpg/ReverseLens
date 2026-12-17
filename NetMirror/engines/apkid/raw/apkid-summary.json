@@ -1,0 +1,43 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/NetMirror/input/NetMirror.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/NetMirror/input/NetMirror.apk!classes3.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/NetMirror/input/NetMirror.apk!classes2.dex",
+      "matches": {
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/NetMirror/input/NetMirror.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

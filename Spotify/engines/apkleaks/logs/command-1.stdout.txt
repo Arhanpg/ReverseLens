@@ -1,0 +1,1651 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 80228 (0%)
+INFO  - progress: 1317 of 80228 (1%)
+INFO  - progress: 2751 of 80228 (3%)
+INFO  - progress: 4013 of 80228 (5%)
+INFO  - progress: 4013 of 80228 (5%)
+INFO  - progress: 4020 of 80228 (5%)
+INFO  - progress: 4050 of 80228 (5%)
+INFO  - progress: 4070 of 80228 (5%)
+INFO  - progress: 4134 of 80228 (5%)
+INFO  - progress: 4258 of 80228 (5%)
+INFO  - progress: 4415 of 80228 (5%)
+INFO  - progress: 4544 of 80228 (5%)
+INFO  - progress: 4788 of 80228 (5%)
+INFO  - progress: 6311 of 80228 (7%)
+INFO  - progress: 8041 of 80228 (10%)
+INFO  - progress: 9196 of 80228 (11%)
+INFO  - progress: 10537 of 80228 (13%)
+INFO  - progress: 11952 of 80228 (14%)
+INFO  - progress: 13768 of 80228 (17%)
+INFO  - progress: 14398 of 80228 (17%)
+INFO  - progress: 14541 of 80228 (18%)
+INFO  - progress: 14868 of 80228 (18%)
+INFO  - progress: 15326 of 80228 (19%)
+INFO  - progress: 15839 of 80228 (19%)
+INFO  - progress: 15970 of 80228 (19%)
+INFO  - progress: 16317 of 80228 (20%)
+INFO  - progress: 16700 of 80228 (20%)
+INFO  - progress: 16941 of 80228 (21%)
+INFO  - progress: 17173 of 80228 (21%)
+INFO  - progress: 17434 of 80228 (21%)
+INFO  - progress: 17558 of 80228 (21%)
+INFO  - progress: 17626 of 80228 (21%)
+INFO  - progress: 17748 of 80228 (22%)
+INFO  - progress: 17914 of 80228 (22%)
+INFO  - progress: 18046 of 80228 (22%)
+INFO  - progress: 18073 of 80228 (22%)
+INFO  - progress: 18126 of 80228 (22%)
+INFO  - progress: 18172 of 80228 (22%)
+INFO  - progress: 18557 of 80228 (23%)
+INFO  - progress: 18899 of 80228 (23%)
+INFO  - progress: 19141 of 80228 (23%)
+INFO  - progress: 19519 of 80228 (24%)
+INFO  - progress: 19621 of 80228 (24%)
+INFO  - progress: 19902 of 80228 (24%)
+INFO  - progress: 20089 of 80228 (25%)
+INFO  - progress: 20380 of 80228 (25%)
+INFO  - progress: 20625 of 80228 (25%)
+INFO  - progress: 20997 of 80228 (26%)
+INFO  - progress: 21500 of 80228 (26%)
+INFO  - progress: 21753 of 80228 (27%)
+INFO  - progress: 22188 of 80228 (27%)
+INFO  - progress: 22470 of 80228 (28%)
+INFO  - progress: 22960 of 80228 (28%)
+INFO  - progress: 23462 of 80228 (29%)
+INFO  - progress: 23748 of 80228 (29%)
+INFO  - progress: 23993 of 80228 (29%)
+INFO  - progress: 24280 of 80228 (30%)
+INFO  - progress: 24591 of 80228 (30%)
+INFO  - progress: 25002 of 80228 (31%)
+INFO  - progress: 25291 of 80228 (31%)
+INFO  - progress: 25836 of 80228 (32%)
+INFO  - progress: 26049 of 80228 (32%)
+INFO  - progress: 26259 of 80228 (32%)
+INFO  - progress: 26498 of 80228 (33%)
+INFO  - progress: 26786 of 80228 (33%)
+INFO  - progress: 27137 of 80228 (33%)
+INFO  - progress: 27304 of 80228 (34%)
+INFO  - progress: 27478 of 80228 (34%)
+INFO  - progress: 27696 of 80228 (34%)
+INFO  - progress: 27846 of 80228 (34%)
+INFO  - progress: 28054 of 80228 (34%)
+INFO  - progress: 28447 of 80228 (35%)
+INFO  - progress: 28674 of 80228 (35%)
+INFO  - progress: 28728 of 80228 (35%)
+INFO  - progress: 28837 of 80228 (35%)
+INFO  - progress: 29021 of 80228 (36%)
+INFO  - progress: 29416 of 80228 (36%)
+INFO  - progress: 29464 of 80228 (36%)
+INFO  - progress: 29725 of 80228 (37%)
+INFO  - progress: 29918 of 80228 (37%)
+INFO  - progress: 30473 of 80228 (37%)
+INFO  - progress: 30842 of 80228 (38%)
+INFO  - progress: 31053 of 80228 (38%)
+INFO  - progress: 31235 of 80228 (38%)
+INFO  - progress: 31491 of 80228 (39%)
+INFO  - progress: 31623 of 80228 (39%)
+INFO  - progress: 31789 of 80228 (39%)
+INFO  - progress: 32062 of 80228 (39%)
+INFO  - progress: 32230 of 80228 (40%)
+INFO  - progress: 32362 of 80228 (40%)
+INFO  - progress: 32579 of 80228 (40%)
+INFO  - progress: 32722 of 80228 (40%)
+INFO  - progress: 32834 of 80228 (40%)
+INFO  - progress: 33118 of 80228 (41%)
+INFO  - progress: 33381 of 80228 (41%)
+INFO  - progress: 33591 of 80228 (41%)
+INFO  - progress: 33768 of 80228 (42%)
+INFO  - progress: 34024 of 80228 (42%)
+INFO  - progress: 34179 of 80228 (42%)
+INFO  - progress: 34343 of 80228 (42%)
+INFO  - progress: 34478 of 80228 (42%)
+INFO  - progress: 34651 of 80228 (43%)
+INFO  - progress: 34822 of 80228 (43%)
+INFO  - progress: 35009 of 80228 (43%)
+INFO  - progress: 35337 of 80228 (44%)
+INFO  - progress: 35691 of 80228 (44%)
+INFO  - progress: 36166 of 80228 (45%)
+INFO  - progress: 36444 of 80228 (45%)
+INFO  - progress: 36723 of 80228 (45%)
+INFO  - progress: 36912 of 80228 (46%)
+INFO  - progress: 37112 of 80228 (46%)
+INFO  - progress: 37348 of 80228 (46%)
+INFO  - progress: 37481 of 80228 (46%)
+INFO  - progress: 37577 of 80228 (46%)
+INFO  - progress: 37840 of 80228 (47%)
+INFO  - progress: 38157 of 80228 (47%)
+INFO  - progress: 38408 of 80228 (47%)
+INFO  - progress: 38619 of 80228 (48%)
+INFO  - progress: 38871 of 80228 (48%)
+INFO  - progress: 39148 of 80228 (48%)
+INFO  - progress: 39374 of 80228 (49%)
+INFO  - progress: 39573 of 80228 (49%)
+INFO  - progress: 39969 of 80228 (49%)
+INFO  - progress: 40175 of 80228 (50%)
+INFO  - progress: 40472 of 80228 (50%)
+INFO  - progress: 40708 of 80228 (50%)
+INFO  - progress: 40960 of 80228 (51%)
+INFO  - progress: 41040 of 80228 (51%)
+INFO  - progress: 41403 of 80228 (51%)
+INFO  - progress: 41731 of 80228 (52%)
+INFO  - progress: 42028 of 80228 (52%)
+INFO  - progress: 42153 of 80228 (52%)
+INFO  - progress: 42562 of 80228 (53%)
+INFO  - progress: 42777 of 80228 (53%)
+INFO  - progress: 43204 of 80228 (53%)
+INFO  - progress: 43279 of 80228 (53%)
+INFO  - progress: 43515 of 80228 (54%)
+INFO  - progress: 43683 of 80228 (54%)
+INFO  - progress: 43953 of 80228 (54%)
+[94m
+** Scanning against 'com.spotify.music'
+[0m[92m
+[Authorization_Basic]
+[0m- basic =
+- basic auth
+[92m
+[Firebase]
+[0m- pushka-notifications.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyDHC8Sz4yd65VzBjYBgI8bZ5bpFSr4h92g
+- AIzaSyDqQSJmMHjaXI_aFg7GWB-U2y1hk_qbFcc
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 1046568431490-ij1gi5shcp2gtorls09frkc56d4mjbe2.apps.googleusercontent.com
+- 494597445014-tfb24qacapieae13b1k4efe7p14b737q.apps.googleusercontent.com
+[92m
+[HackerOne_CTF_Flag]
+[0m- h1{font-size:22px;padding:0;margin:0;color:#222}h2{font-size:20px;padding:0;margin:30px 0 0;color:#222}h3{font-size:18px}h4{font-size:16px}p{margin:14px 0 14px 0}.license,.license h1,.license h2,.license h3,.license h4,.license h5,.license h6,.license li,.license p,.license pre,.license code{font-family:helvetica,arial,sans-serif;font-size:10px;line-height:1.3;color:#555}a{text-decoration:none}a:active,a:link{color:#08c}a:visited{color:#406e8d}a:active:hover,a:link:hover,a:visited:hover{background-color:#e0f2c2;color:#518300;border-color:#999}h2 a,h3 a,h4 a{color:#222!important}hr{border:none;border-top:1px solid #ddd;height:1px}ul.toc{list-style:none;padding:0;padding-left:10px}ul.toc li{padding-left:0}ul{list-style:square;margin:14px 0}li{padding:0 0 4px}
+[92m
+[IP_Address]
+[0m- 1.0.0.9
+- 4.19.0.9
+- 6.71.0.2
+- 9.2.8.2
+[92m
+[JSON_Web_Token]
+[0m- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- billing_client=8.3.0
+- c.cdn77.org
+- common_client=18.11.0
+- crossdeviceprompt_client=0.0.1
+- eastus2.azurestaticapps.net
+- googleid_client=1.1.1
+- image_client=1.0.0-beta1
+- integrity_client=1.4.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- recaptcha_client=18.9.3
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=0.0.1
+- version=1.0.0-beta1
+- version=1.1.1
+- version=1.4.0
+- version=1.5.1
+- version=16.0.0
+- version=16.1.0
+- version=16.3.0
+- version=17.0.0
+- version=17.0.2
+- version=17.3.0
+- version=18.0.1
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.11.0
+- version=18.12.0
+- version=18.3.1
+- version=18.4.1
+- version=18.9.3
+- version=19.0.1
+- version=19.1.0
+- version=2.0.0-alpha09
+- version=2.0.3
+- version=20.0.1
+- version=21.0.0
+- version=21.1.1
+- version=21.3.0
+- version=23.0.0
+- version=8.3.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- ./push
+- ./vtec
+- /.*/account/dependent-consent/link-child/.*
+- /.*/account/dependent-consent/link-teen/.*
+- /.*/account/managed-accounts/child/.*/requests
+- /.*/account/managed-accounts/child/.*/requests/
+- /.*/account/parental-consent
+- /.*/account/parental-consent/
+- /.*/account/parental-consent/change-to-managed-account.*
+- /.*/account/parental-consent/create-managed-account.*
+- /.*/account/parental-consent/link-account/.*
+- /.*/wrapped
+- /.*/wrapped-share
+- /.*/wrapped-share/.*
+- /.*/wrapped/
+- /...
+- /../ppt/.*
+- //ALLOW_IPV6
+- /?.*
+- /CBC/PKCS5Padding
+- /De=
+- /Lis=
+- /Msg=
+- /aaa/t
+- /account/dependent-consent/link-child/
+- /account/dependent-consent/link-teen/
+- /account/managed-accounts/child/.*/requests
+- /account/managed-accounts/child/.*/requests/
+- /account/parental-consent
+- /account/parental-consent/
+- /account/parental-consent/change-to-managed-account
+- /account/parental-consent/create-managed-account
+- /account/parental-consent/link-account/
+- /add_to_queue_request
+- /agent/fullchat
+- /ai-playlist/create
+- /album
+- /alexa-auth
+- /android_asset/
+- /api/payment-sdk/android/
+- /app/browse
+- /app/concerts
+- /appOpen/v1/getAd
+- /app_android/
+- /artist
+- /auto_login_request
+- /autologin
+- /avatar
+- /base64
+- /birthdays
+- /blend/ci
+- /blend/invitation
+- /blend/taste-match
+- /browse
+- /cached-files
+- /capi/
+- /charts
+- /chat-invite
+- /checkout/unified-checkout/........-....-....-....-............
+- /checkout/unified-checkout/........-....-....-....-............/
+- /checkout/unified-checkout/........-....-....-....-............/logged-in
+- /checkout/unified-checkout/........-....-....-....-............/logged-in/
+- /clip
+- /cloudbridge_settings
+- /cmdline
+- /collection
+- /concert
+- /config
+- /connect-device-picker
+- /connect-transfer
+- /cultural-moment
+- /curate_audiobook_request
+- /daily-mix-hub
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /deeplink
+- /dialog/
+- /encircled
+- /episode
+- /experience
+- /fast-track
+- /follow
+- /genre
+- /gradient
+- /hifi/onboarding
+- /highlights-and-stats-sharing/v2/share_highlight
+- /highlights-and-stats-sharing/v2/share_stats
+- /home
+- /hub
+- /id
+- /identity/v3/user/username/{username}
+- /image_
+- /inapp-authorize
+- /index.html
+- /internal/audio/media/
+- /internal/premium-page-qr-preview-tool
+- /internal/puffin-intro
+- /internal/puffin-pigeon-onboarding
+- /intl-
+- /issuereporter/issue
+- /issuereporter/jira_post
+- /jam
+- /kallax
+- /kids-mode-playback-coordinator/v1/account-link
+- /kids-mode-playback-coordinator/v1/prepare
+- /library-user-customization/api/v1/copies
+- /library-user-customization/api/v1/episodes
+- /library-user-customization/api/v1/episodes/{episode_id}/readiness
+- /library-user-customization/api/v1/images
+- /library-user-customization/api/v1/quota
+- /listening-activity
+- /listeningstats
+- /listeningstats/instanceshare
+- /lock-state/get-locks
+- /login/ott/music
+- /made-for-you
+- /merchhub
+- /multi-user-plan-verification/code/onboarding
+- /multi-user-plan-verification/code/start
+- /multi-user-plan-verification/code/verify
+- /music-video-prerelease
+- /nemo/unboxing
+- /new
+- /newepisodenotifications/v1/optin
+- /newepisodenotifications/v1/optin/settings
+- /offline-backup
+- /on-demand-sharing-insights/smart-sorting/
+- /org/commonmark/internal/util/entities.txt
+- /pair
+- /payment-iap/subscription/1/cancel
+- /placeholder
+- /play_uri_request
+- /playlist
+- /playlist-format
+- /podcast-chapter
+- /ppt/.*
+- /preferences
+- /prerelease
+- /presents
+- /privacy_sandbox/mobile/register/trigger
+- /proc/
+- /proc/self/fd
+- /proc/self/oom_score_adj
+- /proc/self/stat
+- /profile-privacy/v2/read-settings
+- /profile-privacy/v2/store-settings
+- /pull_playback_request
+- /qrcode
+- /quiz/music
+- /r/android/music/login
+- /r/android/music/request-magiclink
+- /r/android/music/signup
+- /radio
+- /redirect/get-premium/
+- /referrals-service/spotify.referrals.v1.ReferralsConfigurationGrpc/GetAccountSettingsReferralsRow
+- /referrals-service/spotify.referrals.v1.ReferralsConfigurationGrpc/GetContextualEntrypointCopyForJam
+- /referrals-service/spotify.referrals.v1.ReferralsEntrypointEngagementGrpc/StoreEngagement
+- /remote-config/build-type
+- /remote-config/device-is-tablet
+- /remote-config/rc-client-version
+- /requestToken
+- /room
+- /running
+- /s/
+- /save-to-spotify/api/v1/episodes/{episode_id}
+- /save-to-spotify/api/v1/shows/{show_id}
+- /save-to-spotify/api/v1/shows/{show_id}/playback-control
+- /search
+- /seek_to_request
+- /send_signal_request
+- /settings/hifi
+- /settings/kids-family-exclude
+- /settings/notifications
+- /share-preview-service/cardconfig/v1
+- /share-preview-service/chat/v1/set
+- /share-restrictions-proxy/v1/restrictions/episode-clips/{episode_uri}/check-share-eligibility
+- /shareables/sticker/playlist-with-tracks/{link}
+- /shareables/sticker/themed/{link}
+- /shared_prefs/
+- /shared_prefs/cSPrefs.back
+- /shared_prefs/cSPrefs.xml
+- /show
+- /site
+- /sitemodal
+- /socialsession
+- /special
+- /spotify-membership-core/v1/subscription-upsell-email
+- /spotify.familyverify.v1.MupVerificationMobileViewService/AcknowledgeQrCodeVerificationStartNotification
+- /spotify.familyverify.v1.MupVerificationMobileViewService/GetQrCodeVerificationOnboarding
+- /spotify.familyverify.v1.MupVerificationMobileViewService/StartQrCodeVerificationFlow
+- /spotify.familyverify.v1.MupVerificationMobileViewService/TriggerQrCodeVerificationStartNotification
+- /spotify.familyverify.v1.MupVerificationMobileViewService/VerifyQrCode
+- /spotify.graduation.v1.DownloadService/GetDownloads
+- /spotify.graduation.v1.DownloadService/SubmitRequest
+- /spotify.highlightsandstatsview.v2.HighlightsAndStatsViewService/HighlightsList
+- /spotify.highlightsandstatsview.v2.HighlightsAndStatsViewService/StatsDetailsInterval
+- /spotify.highlightsandstatsview.v2.HighlightsAndStatsViewService/SummaryInterval
+- /spotify.kidsgraduation.v1.SelfManagedAccountService/SelfDeleteChild
+- /spotify.sharepreviewservice.v2.proto.SharePreviewServiceV2/SetLinkPreview
+- /spotify.unboxingfeatureflows.api.v1.UnboxingFeatureFlowsService/GetFeatureFlow
+- /spotify.unboxinghub.api.v1.UnboxingService/GetMainHubPage
+- /spotify.unboxinghub.api.v1.UnboxingService/UnboxFeature
+- /station
+- /storage/emulated/0
+- /subscription-view-service/v1/getpage
+- /sys/devices/system/cpu/
+- /system/app/Superuser.apk
+- /system/etc/fonts.xml
+- /system/etc/system_fallback.xml
+- /system/etc/system_fonts.xml
+- /system/fonts/
+- /taste-profile
+- /time
+- /tokenenabled
+- /track
+- /transition
+- /upcoming-releases
+- /user
+- /user-prompts/spotify.user_prompts.v1.UserPromptsService/CreatePrompt
+- /user-prompts/spotify.user_prompts.v1.UserPromptsService/GetStatus
+- /user_info_request
+- /v2/natural-language/resolve-intent
+- /v2/prompt-suggestions
+- /watch-feed
+- /widevine-license/v1/video/license
+- /workout_coaching
+- /workout_mode
+- /wrapped
+- /wrapped-share
+- /wrapped/
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- America/Ciudad_Juarez
+- Atlantic/South_Georgia
+- Australia/Darwin
+- CGiPgSorCUyTbWu/8h89FUJv2jv9YuYG54BUEgMB
+- DWCPizoyE02Vb26y8hI/DFx53Cf2cuwL/YZBFxkK
+- GH2AjC4gAlaSf3mg4BswBkh/2iHkdv0G55BAEBUQhe0k
+- M/d/yy
+- META-INF/MANIFEST.MF
+- NA/NA/NA
+- Pop/Funk
+- RSA/ECB/PKCS1PADDING
+- Rive/Artboard
+- Rive/Audio
+- Rive/CanvasSession
+- Rive/File
+- Rive/FontHelper
+- Rive/Frame/Advance/Animations
+- Rive/Frame/Advance/PollViewModelChanges
+- Rive/Frame/Advance/ProcessInputs
+- Rive/Frame/Advance/StateMachines
+- Rive/Frame/Present/DrawBitmap
+- Rive/Layout/AdvanceStateMachines
+- Rive/Layout/ResetArtboardSize
+- Rive/Layout/ResizeArtboard
+- Rive/PointerInput
+- Rive/RCPointer
+- Rive/RenderBuffer/CopyInto
+- Rive/RenderBuffer/Render
+- Rive/RenderBuffer/Software/ConvertRgbaToArgb
+- Rive/RenderBuffer/Software/DrawToBuffer
+- Rive/RenderBuffer/Software/SetPixels
+- Rive/RenderBuffer/ToBitmap
+- Rive/RenderContextGL
+- Rive/RenderContextVulkan
+- Rive/StateMachine
+- Rive/Surface
+- RiveL/CDNAssetLoader
+- RiveL/Renderer
+- RiveL/RendererMetrics
+- RiveL/RiveAnimationView
+- RiveL/RiveArtboardRenderer
+- RiveL/RiveFileController
+- RiveL/RiveTextureView
+- SM-A715F/DSM
+- Town/City
+- aaa/con
+- aaa/con/t
+- account-management/all-plans
+- account-management/aom
+- account-management/available-plans
+- account-management/billing
+- account-management/cancel
+- account-management/close
+- account-management/plan-overview
+- account-management/your-addons
+- account-management/your-premium
+- account-switching-service/v1/get-add-account-page
+- ads/split-video-browser
+- age-access-gate/v1/age-gate-content
+- age-assurance/request-parental-consent
+- age-assurance/share-parental-consent
+- age-assurance/underage/blocking
+- age-assurance/underage/blocking/host
+- age-assurance/web/collect
+- age-signal/age-access-gate
+- age-signal/blocked
+- age-signal/signup/ask-parent
+- age-signal/signup/confirm-age
+- age-signal/signup/managed-account
+- age-signals/app-store-age-range/blocking
+- ai-playlist/create
+- aidj/mic-permission
+- album-pre-releases/v1/prerelease
+- alexa-personalcontent/connect
+- allboarding/contentpicker
+- allboarding/contextualaudio
+- allboarding/search
+- app/app_rater
+- app/appprotocol
+- app/browse
+- app/browse/new_releases
+- app/concerts
+- app/concerts/concert-group
+- app/notification_inbox
+- app/radio
+- app/share-flow
+- app/smartdevicelink
+- app/tinkerbell
+- app/upsell
+- artist/artist-list
+- artist/catalog
+- artist/concerts
+- assisted-curation/search
+- assisted-curation/search/artist-entity
+- assisted-curation/search/sheet
+- assisted-curation/v1/search/entity/uri
+- assisted-curation/v1/search/uri
+- better-sound-tempo/v1/user/headphones
+- blend-invitation/v1/generate
+- blend-invitation/v1/leave
+- blend/entity
+- blend/invitation
+- bluejay/brief-preset-picker
+- bluejay/confirm
+- bluejay/connector-apps
+- bluejay/create
+- bluejay/location-picker
+- bluejay/question-picker
+- bluejay/show-generation-list-sheet
+- bluejay/skip-forward
+- bluejay/voice-picker
+- browse/featured
+- browsita/v1/browse
+- byom-recommendations/v1/recommendations
+- byom/volume-controls
+- campaigns-service/v1/campaigns/wrapped/consumer/eligible
+- campaigns-service/v1/campaigns/wrapped/consumer/retrieve
+- campaigns-service/v1/campaigns/wrapped/consumer/share
+- campaigns-service/v1/campaigns/wrapped/consumer/widget
+- cars/waze
+- casita/v1-beta/page-layout
+- casita/v1-beta/slot-content
+- casita/v1/feeds
+- celebrity-blends/v1/leave
+- charts/root
+- chat/content-picker
+- chat/contribution-media-gallery
+- chat/details
+- chat/edit-group-details
+- chat/members
+- chat/receipts
+- chat/settings
+- chat/trusted-circle
+- checkout/choice
+- checkout/country-picker
+- checkout/light
+- checkout/web-view
+- child-led-signup/parental-consent-education
+- child-led-signup/request-parental-consent
+- child-led-signup/share-parental-consent
+- clientsettings/api/v1/
+- collection/albums
+- collection/artists
+- collection/artists/artist
+- collection/audiobooks
+- collection/downloads
+- collection/events
+- collection/filters-settings
+- collection/listen-later-episodes
+- collection/mainsearch
+- collection/nft-made-for-you
+- collection/offline-episodes
+- collection/offlined-episodes
+- collection/playlists
+- collection/podcasts
+- collection/podcasts/downloads
+- collection/podcasts/episodes
+- collection/podcasts/episodes/listenlater
+- collection/podcasts/following
+- collection/podcasts/offline
+- collection/podcasts/unfinished
+- collection/podcasts/unplayed
+- collection/pro-onboarding
+- collection/radio
+- collection/search
+- collection/shows
+- collection/songs
+- collection/tracks
+- collection/unplayed-episodes
+- collection/videos
+- collection/videos/unplayed
+- collection/your-episodes
+- collection/your-episodes/settings
+- collection/your-episodes/settings/auto-download
+- collection/your-episodes/settings/auto-download-limit
+- collection/your-episodes/settings/remove-played
+- collection/your-episodes/settings/remove-unplayed
+- collection/yourepisodes/settings/autodownload
+- com/google/android/libraries/communications/sdk/sync/ipc/BroadcastStateUpdateResponseObserver
+- com/google/android/libraries/communications/sdk/sync/ipc/ConnectMeetingResponseObserver
+- com/google/android/libraries/communications/sdk/sync/ipc/ResponseObserver
+- com/google/android/meet/addons/internal/AddonSessionBuilderImpl
+- com/google/android/meet/addons/internal/ClientConfigInfo
+- com/google/android/meet/addons/internal/CoXClientFactory
+- com/google/android/meet/addons/internal/CoXClientImpl
+- com/google/android/meet/addons/internal/ExceptionUtils
+- com/google/android/meet/addons/internal/sessiondetection/MeetingStatusUtils
+- com/google/android/meet/addons/internal/state/DesiredPositionTracker
+- companion-catalyst/spotify/v1/outcomes
+- concerts/campaign
+- concerts/concert
+- concerts/entity
+- concerts/gallery
+- concerts/location-search
+- concerts/multievent-bottomsheet
+- concerts/playlists-bottomsheet
+- concerts/reserved-onboarding
+- concerts/search
+- concerts/venue
+- config/about
+- config/account
+- config/ads
+- config/app-icon
+- config/car
+- config/contentpreferences
+- config/datasaver
+- config/devices
+- config/employee-tools
+- config/language
+- config/language/app
+- config/language/music
+- config/language/talk
+- config/language/talk/all
+- config/localfiles
+- config/playback
+- config/quality
+- config/social
+- config/storage
+- config/videoquality
+- connect/context-menu
+- connect/contextmenu
+- connect/devicepicker
+- content://android.media.tv/watch_next_program
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.spotify.music.partnerai/v1/prompt-suggestions
+- context-menu/audio-settings
+- context-menu/dj-commentary-settings
+- context-menu/dj-feedback
+- context-menu/dj-language-settings
+- context-menu/remote-downloads
+- context-menu/show-scannable-code
+- context-menu/video-settings
+- context-menu/view-artists
+- contextmenu/album
+- contextmenu/djcommentarysettings
+- contextmenu/djlanguagesettings
+- contextmenu/notinterestedfollowup
+- contextmenu/track
+- contribution/notes-onboarding
+- cover-art/snake
+- cyoa/home
+- datastories/wrapped
+- datastories/wrapped/native
+- device-proxy/spotify/v1/navigation/commands
+- device-proxy/spotify/v1/navigation/supported-commands
+- dexopt/baseline.prof
+- dialog/diskalmostfull
+- dialog/requestpermissions/showrationale
+- download/education
+- drawable/override_ic_site_settings
+- edit/profile
+- edit/profile/bio
+- edit/profile/privacy-settings
+- edit/profile/pronouns
+- edit/profile/social-handle
+- enhanced/collection/tracks
+- entity-history/v1/list-history-entries
+- entity-history/v1/restore-to-entry
+- episode/permissions/claimdialog
+- episode/preview/player
+- episode/preview/playlist
+- episodechapters/contents
+- eventsender/itgc
+- external-integration-browse/v1/get-browse-content
+- external-integration-browse/v1/get-browse-root
+- external-integration-recs/v2/personalized-recommendations
+- fan-events/redemption
+- fandomcollectibles/stories
+- fast-track/page-1
+- files/splitcompat/
+- flutter_assets/NOTICES.Z
+- fraud-data-collection-api/android/v1/event
+- gabo-receiver-service/public/v3/events
+- gabo-receiver-service/v3/events
+- games-service/music-guesser/v1/games/daily/intro
+- gander/v2/GetNotifications
+- gander/v2/GetUserHasUnreadNotification
+- gander/v2/ResetLatestCursor
+- gander/v2/UpdateNotificationState
+- gatedcontent/bottomsheet
+- gif-proxy/v1/popular
+- gif-proxy/v1/search
+- goldenpath/aiagent
+- goldenpath/airport/top-list
+- goldenpath/gow/top-tracks
+- goldenpath/joshuakelly
+- graduation/approved
+- graduation/education
+- graduation/forced
+- graduation/initiate
+- graduation/postponed
+- graduation/rejected
+- graduation/requested
+- graduation/supervision
+- graduation/teen/education
+- graduation/terms
+- graduation/view-request
+- hackweek/co2calculator
+- home/drilldown
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://apache.org/xml/features/nonvalidating/load-external-dtd
+- http://crbug.com/483041824 Replaced by onResult.
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://open.spotify.com/
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://spotify.com/
+- http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://.facebook.com
+- https://accounts.spotify.com/login/ott/music
+- https://accounts.spotify.com/login/ott/music#username=
+- https://accounts.spotify.com/login/ott/v2
+- https://age-assurance.spotify.com/collect/start
+- https://aomedia.org/emsg/ID3
+- https://betamax.akamaized.net/cmaf/live/2003445/{eventid}/master.m3u8
+- https://c.spotify.com
+- https://checkout.spotifycdn.com/static/images/product-images/recurring_premium.png
+- https://contentreporting.spotify.com/mobile/content-policy
+- https://default.url
+- https://developer.apple.com/streaming/emsg-id3
+- https://developers.google.com/protocol-buffers/
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://fast.com/
+- https://github.com/FasterXML/jackson-annotations
+- https://github.com/JetBrains/java-annotations
+- https://github.com/JetBrains/kotlin
+- https://github.com/KeepSafe/ReLinker
+- https://github.com/cashapp/molecule
+- https://github.com/coil-kt/coil/tree/main/coil-android
+- https://github.com/facebook/facebook-android-sdk/tree/main/facebook-bolts
+- https://github.com/firebase/firebase-android-sdk/tree/master/firebase-annotations
+- https://github.com/google/error-prone
+- https://github.com/google/flexbox-layout
+- https://github.com/google/fonts/raw/main/ofl/lora/Lora%5Bwght%5D.ttf
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://github.com/google/j2objc
+- https://github.com/google/snappy
+- https://github.com/jakartaee/inject
+- https://github.com/javaee/javax.annotation
+- https://github.com/javax-inject/javax-inject
+- https://github.com/libexpat/libexpat
+- https://github.com/lieff/minimp3
+- https://github.com/qos-ch/slf4j/tree/master/slf4j-api
+- https://github.com/reactive-streams/reactive-streams-jvm
+- https://github.com/spotbugs/spotbugs
+- https://github.com/xiph/ogg
+- https://github.com/xiph/vorbis
+- https://github.com/zxing/zxing
+- https://help.ably.io/error/
+- https://i.scdn.co/image/ab6761610000e5eb1a9824a587cc162d8b98fa6f
+- https://image-cdn.spotifycdn.com/image/
+- https://internet-up.ably-realtime.com/is-the-internet-up.txt
+- https://learning-public-assets-cdn.spotifycdn.com/quiz/quotes.png
+- https://message-editor.scdn.co/1e43b2cb-b1fa-4f1c-a118-9afa3d42057d
+- https://misc.scdn.co/liked-songs/liked-songs-300.png
+- https://misc.scdn.co/your-episodes/SE-300.png
+- https://misc.spotifycdn.com/your-episodes/SE-300.png
+- https://mosaic.scdn.co/
+- https://nftonboarding-images.scdn.co/ao/sub-feed-img-us.png
+- https://nftonboarding-images.scdn.co/delayed-to.png
+- https://nftonboarding-images.scdn.co/po/podcast-onboarding-sub-feed.png
+- https://oops.i.dont.exist/image.jpg
+- https://open.spotify.com
+- https://open.spotify.com/
+- https://open.spotifycdn.com/cdn/images/producer.2d43e170.png
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://partner-account-linking-cdn.spotifycdn.com/alexa-link-128.png
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://r.spotify.com/
+- https://sb.scorecardresearch.com/p2
+- https://segment-data-us-east.zqtk.net/
+- https://segment-data-us-east.zqtk.net/%s?url=%s&c2=%s&c12=%s&ns_ap_bi=%s&ns_ap_sv=%s&ns_ap_an=%s&ns_ap_ver=%s&ns_ap_pn=android
+- https://source.android.com/
+- https://spclient.wg.spotify.com/fandom-collectibles-sharing/share/{collectible_id}
+- https://sponsored-recommendations.spotify.com/
+- https://spotify-tap.spotifycdn.com/onboarding/generic/Earbuds_Spotify_Tap.json
+- https://spotify-tap.spotifycdn.com/onboarding/generic/Headphones_Spotify_Tap.json
+- https://spotify-tap.spotifycdn.com/onboarding/generic/Speaker_Spotify_Tap.json
+- https://spotify.com/account
+- https://spotify.link/content_linking?~campaign=
+- https://storage.googleapis.com
+- https://support.spotify.com/article/ai-persona-badge/
+- https://support.spotify.com/article/blend/\
+- https://support.spotify.com/article/managed-accounts-for-premium-family/
+- https://support.spotify.com/article/managed-accounts-for-premium-family/plain/
+- https://support.spotify.com/article/managed-accounts/plain/
+- https://support.spotify.com/article/platform-rules/\
+- https://support.spotify.com/article/prompted-playlists/
+- https://support.spotify.com/article/verified-by-spotify/
+- https://vignette.wikia.nocookie.net/dragons/images/4/42/Smaug.jpg
+- https://wa.me/status
+- https://waze.com/ul
+- https://wear.spotifycdn.com/phone_download_upsell.webp
+- https://www.amazon.com/gp/mas/dl/android?p=
+- https://www.example.com/
+- https://www.google.com/maps
+- https://www.recaptcha.net/recaptcha/api3/mcf
+- https://www.recaptcha.net/recaptcha/api3/mlg
+- https://www.recaptcha.net/recaptcha/api3/moa
+- https://www.recaptcha.net/recaptcha/api3/mri
+- https://www.recaptcha.net/recaptcha/api3/mrr
+- https://www.recaptcha.net/recaptcha/api3/mrs
+- https://www.spotify.com/
+- https://www.spotify.com/.well-known/assetlinks.json\
+- https://www.spotify.com/404
+- https://www.spotify.com/about-us
+- https://www.spotify.com/account/dependent-consent
+- https://www.spotify.com/account/parental-consent
+- https://www.spotify.com/account/privacy/#tailored-ads
+- https://www.spotify.com/account/profile
+- https://www.spotify.com/account/profile-mobile
+- https://www.spotify.com/api/payment-sdk/android/v3/proceed/redirect/
+- https://www.spotify.com/id-id/legal/end-user-agreement/plain
+- https://www.spotify.com/legal/end-user-agreement/plain
+- https://www.spotify.com/legal/managed-account-parent-guardian-privacy-policy/plain/
+- https://www.spotify.com/legal/privacy-policy
+- https://www.spotify.com/legal/privacy-policy\
+- https://www.spotify.com/opensource/
+- https://www.spotify.com/platform-rules/plain
+- https://www.spotify.com/redirect/generic/?redirect_key=android_premium&utm_source=spotify&utm_medium=android_client
+- https://www.spotify.com/safetyandprivacy/parental-guide/plain/
+- https://www.spotify.com/wrapped-share/
+- hub/browse
+- internal/accountswitching/addaccount
+- internal/accountswitching/addaccounttypeselection
+- internal/activate_premium_trial
+- internal/ad-standalone-overlay
+- internal/ad-thumbs-feedback
+- internal/adaptive-authentication/startpage
+- internal/ads/app-open
+- internal/ads/interrupting-video-ad
+- internal/ads/mic-permissions
+- internal/ads/reference
+- internal/ads/sensitive-ad-categories
+- internal/ads/upsell/extend-on-demand-cap
+- internal/age-signal/access-gate
+- internal/ai-disclosure
+- internal/ai-usage-limits
+- internal/aidj/interactivity-container
+- internal/aidj/mic-permission
+- internal/aligned-curation-first-save
+- internal/allboarding/carousel
+- internal/allboarding/push-opt-in
+- internal/allboarding/search
+- internal/allboarding/send
+- internal/allowlisting/bottomsheet
+- internal/artist-attribution
+- internal/artist-list
+- internal/audiobook/hyde
+- internal/audiobook/hyde/playbackgate
+- internal/audiobook/lhr
+- internal/blend/social-prompting/prompt
+- internal/bluejay
+- internal/bluetooth-permission-sheet
+- internal/browsita
+- internal/byom-content-picker
+- internal/change-pin
+- internal/chat-ai-disclaimer
+- internal/churn-lock-state
+- internal/collection/albums
+- internal/collection/artists
+- internal/collection/offlined-episodes
+- internal/collection/playlists
+- internal/collection/podcasts/offline
+- internal/collection/podcasts/unplayed
+- internal/collection/pro-onboarding/ios
+- internal/collection/radio
+- internal/collection/shows
+- internal/collection/tracks
+- internal/collection/unplayed-episodes
+- internal/collection/videos
+- internal/collection/videos/unplayed
+- internal/comments/notification-opt-in
+- internal/comments/reaction-sheet
+- internal/comments/reactions
+- internal/comments/terms
+- internal/concert-friends-sheet
+- internal/concerts/webview
+- internal/consideration-page
+- internal/content-report
+- internal/content-story-sources
+- internal/contextual-shuffle/upsell/play-linear
+- internal/contextual-shuffle/upsell/play-modes
+- internal/contextual-shuffle/upsell/smart-shuffle
+- internal/contribution-notes-management/create
+- internal/contribution-notes-management/edit
+- internal/contribution-notes-management/picker
+- internal/contribution-notes-report/picker
+- internal/creativework
+- internal/cultural-moment/upsell
+- internal/data-saver-learn-more
+- internal/data-saver-opt-in
+- internal/desktop-launcher-qr-sheet
+- internal/devices
+- internal/discoveryfeed
+- internal/dna-host
+- internal/download-center
+- internal/download-over-cellular-dialog
+- internal/dsl-selection
+- internal/dummy
+- internal/email/edit
+- internal/enhanced-share-card
+- internal/equalizer
+- internal/evo
+- internal/fast-track/page-1
+- internal/fast-track/page-2
+- internal/fast-track/page-3
+- internal/filter-and-sort
+- internal/format_list_chart/toplist
+- internal/format_list_personalized_sets/toplist
+- internal/funkis
+- internal/gaia
+- internal/gaia-onboarding-disabled
+- internal/gaia-onboarding-popup
+- internal/gaia-onboarding-popup-educational
+- internal/gaia-picker
+- internal/gaia-picker-device-menu
+- internal/gaia-popup
+- internal/home
+- internal/home-dac
+- internal/home/friendsactivity
+- internal/iap/upsell
+- internal/in-app-sharing-sender
+- internal/in-app-userfeedback
+- internal/in-app-userfeedback/journey
+- internal/jam-ads-disclaimer
+- internal/jam-ads-disclaimer-sheet
+- internal/jam-cancel-join-request-sheet
+- internal/jam-free-user-shuffle-upsell
+- internal/jam-free-user-skip-upsell
+- internal/jam-guest-controls-sheet
+- internal/jam-invite-sheet
+- internal/jam-invites-learn-more-sheet
+- internal/jam-manage-participants-sheet
+- internal/jam-participant-settings-sheet
+- internal/jam-pending-requests-sheet
+- internal/jam-permission-upgrade-sheet
+- internal/join-jam-sheet
+- internal/kallax/input-sheet
+- internal/kallax/share-disclosure-info
+- internal/kid-account-creation/age-verification
+- internal/kid-account-creation/birthday
+- internal/kid-account-creation/coppa
+- internal/kid-account-creation/education
+- internal/kid-account-creation/legal-consent
+- internal/kid-account-creation/name
+- internal/kid-account-creation/parental-control
+- internal/kid-account-creation/pin
+- internal/kid-account-creation/submit
+- internal/kid-account-creation/user-info
+- internal/kid-account-creation/welcome
+- internal/kid-account-selection
+- internal/kid-account-transition/age-verification
+- internal/kid-account-transition/birthday
+- internal/kid-account-transition/coppa
+- internal/kid-account-transition/name
+- internal/kid-account-transition/parental-control
+- internal/kid-account-transition/pin
+- internal/kid-account-transition/submit
+- internal/kid-account-transition/user-info
+- internal/kid-account-transition/welcome
+- internal/kids-avatar-picker
+- internal/language-aware-onboarding
+- internal/library-user-customization
+- internal/licenses
+- internal/local_files_import
+- internal/local_files_import/albums
+- internal/local_files_import/artists
+- internal/local_files_import/folders
+- internal/local_files_import/songs
+- internal/lock-state
+- internal/login/challenge/otp
+- internal/login/graduation-signup-flow
+- internal/login/intent-login
+- internal/login/intent-signup
+- internal/login/reset-password
+- internal/lyrics/fullscreen
+- internal/lyrics/languagepicker
+- internal/lyrics/report
+- internal/magpie
+- internal/magpie/assistance
+- internal/magpie/cap
+- internal/magpie/error
+- internal/magpie/notifications
+- internal/magpie/ucp-cap
+- internal/magpie/update-cadence
+- internal/magpie/update-generation-mode
+- internal/magpie/update-privacy
+- internal/main-site/account/parental-consent
+- internal/main-site/account/parental-consent/change-to-managed-account
+- internal/main-site/account/parental-consent/create-managed-account
+- internal/main-site/wrapped
+- internal/marquee
+- internal/martini
+- internal/martini-history
+- internal/membership-confirmation
+- internal/membership-upsell-sheet
+- internal/mo/precached-playlist
+- internal/mo/precached-playlists
+- internal/multiplayer/itgc
+- internal/music-resolution
+- internal/music-video-download-education
+- internal/mutual-follow-send-message
+- internal/my-allowlisting-requests
+- internal/not-interested-followup
+- internal/notes-sharing-reminder
+- internal/notification
+- internal/notset
+- internal/now-playing-empty-state
+- internal/now-playing/contents
+- internal/now-playing/queue-peek
+- internal/offline-ready
+- internal/offline/playablecache
+- internal/on-demand-trial/opt-in-upsell/download
+- internal/on-demand-trial/opt-in-upsell/pick-track
+- internal/on-demand-trial/opt-in-upsell/queue-reorder
+- internal/on-demand-trial/opt-in-upsell/scrub
+- internal/on-demand-trial/opt-in-upsell/skip-next
+- internal/on-demand-trial/opt-in-upsell/skip-prev
+- internal/on-demand-trial/opt-in-upsell/unshuffle
+- internal/on-demand-trial/plan-overview
+- internal/parental-consent-education
+- internal/parental-control/add-child-account-nudge
+- internal/parental-control/login-email-instructions
+- internal/parental-control/managed-accounts-request-settings
+- internal/parental-control/parent-details
+- internal/permissions-bluetooth-info-bottom-sheet
+- internal/permissions-bluetooth-request-bottom-sheet
+- internal/permissions-bluetooth-request-full-screen
+- internal/permissions-location-request
+- internal/personal-podcast/onboarding
+- internal/pin-gate
+- internal/plan-member-invite
+- internal/playback-timeout
+- internal/playlist-euterpe
+- internal/pm-bottomsheet-dialog
+- internal/podcast-follow-feed
+- internal/podcast-onboarding
+- internal/podcast-playback-speed
+- internal/podcast/speed
+- internal/podcasts-follow
+- internal/preferences
+- internal/preferences/push_notification
+- internal/preferences/storage
+- internal/premium-destination/preview
+- internal/premium-offer/flavor-page
+- internal/premium-page-qr-preview-tool
+- internal/profile-completion-sheet
+- internal/promptable-section-input
+- internal/prompted-playlist/clone
+- internal/puffin-intro
+- internal/puffin-onboarding
+- internal/puffin-pigeon-onboarding
+- internal/puffin-setup-autodetect
+- internal/puffin-setup-manual-select
+- internal/puffin-setup-manual-select-unwrapped
+- internal/puffin-setup-unsupported
+- internal/puffin-wired-management
+- internal/push_notification
+- internal/queue/upsell
+- internal/quiz/sources
+- internal/radio
+- internal/recent-shares
+- internal/recents
+- internal/reflection
+- internal/reinvent-free/back-skip-upsell/prev-track
+- internal/reinvent-free/back-skip-upsell/restart-track
+- internal/reinvent-free/download-upsell
+- internal/reinvent-free/fma-upsell/audio-quality
+- internal/reinvent-free/fma-upsell/downloads
+- internal/reinvent-free/fma-upsell/music-video
+- internal/reinvent-free/fma-upsell/queue-reorder
+- internal/reinvent-free/fma-upsell/shuffle
+- internal/reinvent-free/fma-upsell/skip-next
+- internal/reinvent-free/fma-upsell/track-select
+- internal/reinvent-free/fma-upsell/track-select-search
+- internal/reinvent-free/seekbar-upsell
+- internal/reinvent-free/skip-limit-upsell
+- internal/reinvent-free/time-cap-upsell
+- internal/remote-downloads/onboarding/education
+- internal/report-concert-issue
+- internal/sandbox
+- internal/scannable-onboarding
+- internal/service
+- internal/settings/voice-assistants-settings
+- internal/shuffletoggleupsell
+- internal/sleep-timer
+- internal/sleep-timer-nudge
+- internal/smart-shuffle/learn-more
+- internal/snooze-recommendation
+- internal/social-radar-debug
+- internal/songdna/about
+- internal/songdna/search
+- internal/songdna/unavailable
+- internal/split-video-ad-browser
+- internal/start-jam-with-user
+- internal/startpage
+- internal/sts/edit
+- internal/taste-onboarding
+- internal/taste-onboarding-update
+- internal/taste/artist
+- internal/taste/genre
+- internal/taste/mixing
+- internal/tasteprofile
+- internal/techu/ally
+- internal/top-podcasts-page-v2
+- internal/transcript/languagepicker
+- internal/trending-near-you/location-search
+- internal/ubi-debug-monitor
+- internal/ubi/test
+- internal/unboxing/hub
+- internal/unboxing/main-hub
+- internal/unresolved-profile
+- internal/upsells-demo
+- internal/upsells-sheet
+- internal/user/edit/privacy-settings
+- internal/users-nearby
+- internal/video-ad-overlay
+- internal/wear/download-upsell
+- internal/yav
+- internal/your-library/messaging
+- internal/yoursound
+- intro/permissions
+- intro/tos/dialog
+- intro/tos/text
+- invite/confirmation
+- invite/have-invite
+- invite/request-invite
+- invite/start
+- jam/manage-participants
+- jam/manage-requests
+- jam/manageparticipantssheet
+- jam/play
+- kid-account-creation/age-verification
+- kid-account-creation/coppa
+- kid-account-creation/legal-consent
+- kid-account-creation/parental-control
+- kid-account-creation/pin
+- kid-account-creation/submit
+- kid-account-creation/user-info
+- kid-account-creation/welcome
+- kid-account-transition/consent
+- kid-parental-blocking/artist
+- kids-sessions/me/v1/parental-consent-sessions
+- kids-sessions/v1/parental-consent-sessions
+- kids/graduation/education
+- kids/graduation/postponed
+- kids/graduation/supervision
+- kids/graduation/teen/access
+- kids/graduation/teen/education
+- kids/graduation/terms
+- kids/transition/consent
+- language-onboarding/v1/languages
+- language-onboarding/v1/user/languages
+- lexicon-formatlist-provider/v1/dj/available-personas
+- lexicon-formatlist-provider/v2/dj/available-personas
+- library-import/review
+- library-import/v1/match-review
+- library-import/v1/transfer-results-banner
+- library-user-customization/import
+- library/snooze-recommendation
+- licensor_restricted/track
+- list-harmonizer/v1/harmonize
+- list-harmonizer/v1/harmonize/save
+- listening-activity/audiencesetting
+- listening-activity/onboarding
+- listening-activity/settings
+- listening-stats/details
+- listeningstats/details
+- listeningstats/highlight-details
+- listeningstats/summary
+- live-audio/entity
+- local-files/sorting
+- local/logout
+- local/setIdentity
+- login/apple
+- login/countrypicker
+- login/dialog/offline-error
+- login/dialog/passkey-login-failed
+- login/dialog/passkey-not-found
+- login/disable_offline_mode
+- login/facebook
+- login/google
+- login/login
+- login/magic-link-do-request
+- login/magic-link-sent-confirmation
+- login/naver
+- login/otp
+- login/phonenumber
+- login/prelaunch-interest
+- login/pses-configuration-retry
+- login/split-signup-age
+- login/split-signup-display-name
+- login/split-signup-email
+- login/split-signup-gender
+- login/split-signup-password
+- login/welcome
+- login/welcome/add-account
+- lossless/settings-sheet/quality
+- lyrics/artist-vocals-bottom-sheet
+- lyrics/fullscreen
+- lyrics/fullscreen/vocalremoval
+- magpie/assistance
+- magpie/cadence
+- magpie/field-editor
+- magpie/generation-mode
+- magpie/notifications
+- magpie/privacy
+- magpie/prompt
+- magpie/ucp-actions
+- managed-account-linking/child-accept-invite
+- managed-account-linking/child-accept-invite-details
+- managed-account-linking/invite-options
+- managed-account-linking/invite-parent
+- managed-account-linking/learn-more
+- managed-account-linking/parent-accept-invite
+- managed-account-linking/share-dependent-invite
+- managed-account-linking/share-invite-link
+- managed-account-linking/share-parental-consent
+- managed-account-linking/teen-accept-invite
+- managed-account-linking/teen-education
+- managed-account/invite-parent
+- marketing-formats/test
+- marketing-formats/test-backend
+- martini/chat
+- mcp-connector-auth/apps
+- messaging/bottomsheet
+- messaging/fullscreen
+- messaging/html-fullscreen
+- messaging/html-modal
+- messaging/modal
+- messaging/webview
+- metadata.json
+- mft/context_switch
+- mft/disallow_restart_play
+- mft/inject_filler_tracks
+- mft/inject_random_tracks
+- mft/inject_track_on_start_play
+- mobile_client/authentication
+- modalbrowser/close
+- most-played/v1/chart
+- multi-user-plan-verification/code/onboarding
+- multi-user-plan-verification/code/start
+- my_secret_shared_pref_data.xml
+- nebula/v1/configuration/attributes
+- nemo/consideration
+- new/playlist
+- now-playing/lyrics
+- now-playing/playback-timeout
+- now-playing/queue
+- now-playing/up-next
+- nowplaying/nowplayingsidebar
+- nowplaying/playback-settings
+- nowplaying/video-disabled-info
+- nowplaying/video-settings
+- nowplaying/video-settings/audio-language
+- nowplaying/video-settings/subtitles
+- nowplaying/video-settings/video-quality
+- nowplaying/videosettings
+- nux/login-signup
+- oauth/access_token
+- oauth/authorize
+- on-demand-trial/opt-in-upsell
+- org/slf4j/impl/StaticLoggerBinder
+- page-match/onboarding
+- pam-view-service/v1/InviteMembersView
+- parental-control/account-details
+- parental-control/account-details/profile-visibility-settings
+- parental-control/account-details/video-settings
+- parental-control/child-email-collection
+- parental-control/child-login-options
+- parental-control/login-current-device
+- parental-control/login-different-device
+- parental-control/make-allowlisting-request
+- parental-control/manage-approved-content
+- parental-control/manage-approved-content/search
+- parental-control/manage-blocked-content
+- parental-control/manage-blocked-content/search
+- parental-control/manage-content
+- parental-control/managed-accounts-request-settings
+- parental-control/my-allowlisting-requests
+- parental-control/parent-details
+- parental-control/remove-parent
+- parental-control/remove-teen
+- parental-control/review-allowlisting-requests
+- parental-control/social-access-message
+- parental-control/teen-social-access-message
+- parental-control/update-birthday
+- parental-control/update-name
+- partner-client-integrations/v2/categories
+- partner-client-integrations/v2/categories/voice-assistants
+- passkeys/v1/authenticate/finish
+- passkeys/v1/authenticate/start
+- passkeys/v1/register/finish
+- passkeys/v1/register/start
+- performance/baselineprofile
+- permissions/location/request
+- personal-podcast/create
+- personalized-episodes/v1/content/attachments
+- personalized-episodes/v1/content/location
+- personalized-episodes/v1/content/location/suggest
+- personalized-episodes/v1/content/presets
+- personalized-episodes/v1/content/prompts
+- personalized-episodes/v1/content/trigger-generation
+- personalized-episodes/v1/content/voices
+- personalized-episodes/v1/schedule
+- played_state/resume_point
+- playlist/addtoplaylist
+- playlist/cover-art-snake
+- playlist/create
+- playlist/edit-coverart
+- playlist/edit-items
+- playlist/edit-metadata
+- playlist/editors/picker
+- playlist/folder
+- playlist/history
+- playlist/image-picker
+- playlist/mixing-later-in-playlist
+- playlist/ondemand
+- playlist/overlap-edit-page
+- playlist/participants
+- playlist/permissions/claimdialog
+- playlists/by-you
+- playlists/edit-privacy
+- playlists/edit-profile-visibility
+- podcast-new-episode-notifications/settings
+- podcast/episode
+- podcast/show/loading
+- podcastcharts/regions
+- premium/activation
+- premium/destination
+- premium/overview
+- proactive-platforms/home-screen-card-widget
+- proactive-platforms/miui-npv-widget
+- proactive-platforms/transsion-npv-widget
+- profile/edit
+- profile/edit/social-handle
+- profile/friends
+- profile/privacy-settings
+- pushka-tokens/delete
+- pushka-tokens/register/v3
+- ratings-and-reviews/ratings
+- readalong/languagepicker
+- readalong/share
+- remote-config-resolver/v3/configuration
+- remote-downloads/onboarding
+- remote-downloads/onboarding/education
+- remotedownloads/onboarding
+- remotedownloads/onboarding/education
+- robin/v1/log-push-display-event
+- robin/v1/log-push-received-event
+- robin/v1/log-silent-push-received-event
+- sdk/sharedpackages
+- searchview/v3/autocomplete
+- settings/about
+- settings/account
+- settings/appearance
+- settings/business-information
+- settings/connectivity
+- settings/content-personalization
+- settings/default-save-locations
+- settings/employee-tools
+- settings/infosheet
+- settings/integrations
+- settings/kids-family-exclude
+- settings/notifications
+- settings/notifications/language-preference
+- settings/notifications/language-preference/dialog/error
+- settings/parental-controls
+- settings/playback
+- settings/quality
+- settings/search
+- settings/social
+- settings/voice-chat-character
+- settings/your-library
+- share-sheet/error
+- share/spotify
+- shareformat/about-the-song
+- shareformat/chapter/audio
+- shareformat/chapter/video
+- shareformat/cultural-moments
+- shareformat/entity
+- shareformat/fandom-collectibles
+- shareformat/full-content/audio
+- shareformat/full-content/video
+- shareformat/inappmessaging
+- shareformat/lyrics
+- shareformat/lyrics/sticker
+- shareformat/messaging-actions
+- shareformat/music-video
+- shareformat/playlist-with-tracks
+- shareformat/pro-playlist
+- shareformat/pro-playlist-with-tracks
+- shareformat/prompted-playlist
+- shareformat/prompted-playlist-default
+- shareformat/song-dna
+- shareformat/timestamp/audio
+- shareformat/timestamp/video
+- shareformat/transcript
+- shareformat/vtec
+- shareformat/watch-feed-entity-share
+- shareformat/your-sound-capsule
+- sharing/audio-params-test
+- signup-v1/login
+- signup-v1/signup
+- signup-v1/start
+- signup/birthday
+- signup/displayname
+- signup/gender
+- smart-shuffle-recommendations/card
+- smart-shuffle-recommendations/page
+- smart-shuffle/playmodepicker
+- smart-shuffle/playmodepicker/learnmore
+- smartshuffle/npvrecommendations/fullscreen
+- social-prompting/filter-pills
+- social-prompting/generate
+- social-prompting/suggested-prompts
+- social/invite
+- song-dna/search
+- songdna-feedback/v1/feedback
+- speechless-sharing/v1/retrieve/nudge-data
+- speechless-upload/v1/upload/getChatMediaUploadStatus
+- speechless-upload/v1/upload/initiateUpload
+- speechless-upload/v1/upload/submitChatMediaUpload
+- speechless/v1/chat-insights
+- speechless/v1/push-notification/content
+- speechless/v1/retrieve/addToGroupSuggestions
+- speechless/v1/retrieve/createGroupSuggestions
+- speechless/v1/retrieve/sharelist
+- speed-control/messaging
+- sponsoredplaylist/v1/sponsored
+- spotify-user-profile-service/v0/taste-profile
+- spotify-user-profile-service/v1/notes
+- spotify_preferences.xml
+- start/choosesignup
+- string/update_chrome_toast
+- super-connect-proxy/v1/agent/create-or-get
+- support/logout
+- teen-link/config/age
+- teen-link/link
+- transcript-search-api/v1/search
+- trending-near-you/entity
+- trending-near-you/location-search
+- trial-metadata/get-trial
+- trial_reminder/spotify_free
+- trials-facade/check-eligibility/on-demand
+- trials-facade/start-trial
+- trials-facade/v2/start-trial
+- ubi.action
+- ucp-p4p/prompt-suggestions
+- ucp-p4p/seed-search
+- ucp-p4p/suggested-prompts
+- unboxing/main-hub
+- upsell/activating_trial
+- upsell/capping_reached
+- upsell/choose_extreme_quality
+- upsell/confirm_consumable
+- upsell/content-unavailable
+- upsell/interstitial/end_of_trial
+- upsell/no_offline
+- upsell/no_queue
+- upsell/no_streaming
+- upsell/out_of_skips
+- upsell/out_of_skips_consumables
+- upsell/out_of_skips_plus
+- upsell/premium_in_app_destination
+- upsell/premium_only
+- upsell/reinventfree/time-cap-track-radio
+- upsell/showcase
+- upsell/shuffle-toggle
+- upsell/start_trial
+- upsell/stuck_in_shuffle
+- upsell/trial-ended
+- upsell/trial-started
+- upsell/v1/batch-should-upsell
+- upsell/v1/contextual-upsell
+- url-dispenser/v1/generate-url
+- url-dispenser/v1/match
+- url-dispenser/v1/match-result
+- url-dispenser/v1/unshorten-url
+- user-geo-points/v1/location
+- user-geo-points/v1/location/consent
+- user-geo-points/v1/location/consent/grant
+- user-geo-points/v1/location/consent/revoke
+- user-highlight/v1/user-highlights
+- user-highlight/v1/user-highlights/range-recommendations
+- users-nearby-service/add-user
+- users-nearby-service/checkin
+- users-nearby-service/create-session
+- users-nearby-service/dismiss-users
+- users-nearby-service/resolve-token
+- v1/adCategoryAdPreference
+- v1/adCategoryAdPreferences
+- v1/app-link-settings
+- v1/content-events
+- v1/cpid/latd
+- v1/install
+- v1/open
+- v1/qr-code
+- v1/supported-locales.json
+- v1/url
+- v2/event/custom
+- v2/event/standard
+- v2/experiences/search
+- version-sunsetting/blocking
+- version-sunsetting/non-blocking
+- voting/results
+- voting/root
+- voting/share
+- watch-feed-view/v1/feed
+- watch-feed/artist-videos
+- watch-feed/new-music-friday
+- watch-feed/tab-feed
+- watch-feed/the-drop-weekly
+- watch-feed/wrapped
+- where-to-play/v2/observe
+- where-to-play/v2/recommend
+- wrapped/receipt
+- wrapped/retrieval
+- wrapped/stories
+- wss://audio-recognition.spotify.com/audio-recognition/v1/recognize
+- xr/projected/npv
+- yourlibrary/default-save-location-selection
+- yourlibrary/download-center
+- yourlibrary/filters-settings
+- yourlibrary/messaging
+- yourlibrary/search
+- /hG
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Spotify/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

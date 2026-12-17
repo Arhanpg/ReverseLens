@@ -1,0 +1,65 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T10:55:05Z",
+  "cpu_time_ms": 925,
+  "duration_ms": 1881,
+  "engine_id": "androguard",
+  "engine_version": "4.1.4",
+  "execution_id": "Airtel_Xstream_Play-androguard-6eb15542",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "d172853cdc3c832730014247ed0f06906138c09a5f12d40a3341af9086b1d3ef",
+  "observation_count": 165,
+  "output_bytes": 1079066,
+  "output_file_count": 6,
+  "peak_rss_bytes": 160473088,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 1079066,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "1bb133ce991a524f970e4b81237d3ace04257b4b63faa462d6eb17b1b751e1a3",
+      "size_bytes": 446
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "8df450c7f7e6e6d9464c9fddd42cc225c73a65552d826c502019b3d8ad6cb21c",
+      "size_bytes": 953978
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "c56c095f8478fd69d42834d341ec39ba752a33db4c1190aa9305441f2a52d555",
+      "size_bytes": 98887
+    },
+    {
+      "path": "raw/analysis/androguard-summary.json",
+      "sha256": "821da7690cc99ff482d1fd489fde2c76e7c135cd52ceb31fd4e7e0cf95f3cdf2",
+      "size_bytes": 10409
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f7289dede0205696ec176c8757eaadab1e03847ec1b6169ca71a593c3483a786",
+      "size_bytes": 330
+    }
+  ],
+  "retained_bytes": 1064050,
+  "run_id": "run-aad56f0c75bc",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

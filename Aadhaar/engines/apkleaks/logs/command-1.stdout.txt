@@ -1,0 +1,487 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 13492 (0%)
+INFO  - progress: 1275 of 13492 (9%)
+INFO  - progress: 2253 of 13492 (16%)
+INFO  - progress: 2253 of 13492 (16%)
+INFO  - progress: 2253 of 13492 (16%)
+INFO  - progress: 2271 of 13492 (16%)
+INFO  - progress: 2307 of 13492 (17%)
+INFO  - progress: 2374 of 13492 (17%)
+INFO  - progress: 2413 of 13492 (17%)
+INFO  - progress: 2869 of 13492 (21%)
+INFO  - progress: 3383 of 13492 (25%)
+INFO  - progress: 3675 of 13492 (27%)
+INFO  - progress: 3927 of 13492 (29%)
+INFO  - progress: 4177 of 13492 (30%)
+INFO  - progress: 4383 of 13492 (32%)
+INFO  - progress: 4488 of 13492 (33%)
+INFO  - progress: 4674 of 13492 (34%)
+INFO  - progress: 4869 of 13492 (36%)
+INFO  - progress: 5007 of 13492 (37%)
+INFO  - progress: 5221 of 13492 (38%)
+INFO  - progress: 5370 of 13492 (39%)
+INFO  - progress: 5682 of 13492 (42%)
+INFO  - progress: 5802 of 13492 (43%)
+INFO  - progress: 5946 of 13492 (44%)
+INFO  - progress: 6095 of 13492 (45%)
+INFO  - progress: 6272 of 13492 (46%)
+INFO  - progress: 6380 of 13492 (47%)
+INFO  - progress: 6518 of 13492 (48%)
+INFO  - progress: 6604 of 13492 (48%)
+INFO  - progress: 6676 of 13492 (49%)
+INFO  - progress: 6768 of 13492 (50%)
+INFO  - progress: 6905 of 13492 (51%)
+INFO  - progress: 7023 of 13492 (52%)
+INFO  - progress: 7095 of 13492 (52%)
+INFO  - progress: 7220 of 13492 (53%)
+INFO  - progress: 7291 of 13492 (54%)
+INFO  - progress: 7332 of 13492 (54%)
+INFO  - progress: 7460 of 13492 (55%)
+INFO  - progress: 7580 of 13492 (56%)
+INFO  - progress: 7617 of 13492 (56%)
+INFO  - progress: 7721 of 13492 (57%)
+INFO  - progress: 7856 of 13492 (58%)
+INFO  - progress: 7924 of 13492 (58%)
+INFO  - progress: 8032 of 13492 (59%)
+INFO  - progress: 8082 of 13492 (59%)
+INFO  - progress: 8223 of 13492 (60%)
+INFO  - progress: 8927 of 13492 (66%)
+INFO  - progress: 9210 of 13492 (68%)
+INFO  - progress: 9312 of 13492 (69%)
+INFO  - progress: 9400 of 13492 (69%)
+INFO  - progress: 9474 of 13492 (70%)
+INFO  - progress: 9569 of 13492 (70%)
+INFO  - progress: 9643 of 13492 (71%)
+INFO  - progress: 9752 of 13492 (72%)
+INFO  - progress: 9842 of 13492 (72%)
+INFO  - progress: 9925 of 13492 (73%)
+INFO  - progress: 10049 of 13492 (74%)
+INFO  - progress: 10147 of 13492 (75%)
+INFO  - progress: 10221 of 13492 (75%)
+INFO  - progress: 10489 of 13492 (77%)
+INFO  - progress: 10613 of 13492 (78%)
+INFO  - progress: 10679 of 13492 (79%)
+INFO  - progress: 10794 of 13492 (80%)
+INFO  - progress: 10884 of 13492 (80%)
+INFO  - progress: 10925 of 13492 (80%)
+INFO  - progress: 10974 of 13492 (81%)
+INFO  - progress: 11024 of 13492 (81%)
+INFO  - progress: 11135 of 13492 (82%)
+INFO  - progress: 11207 of 13492 (83%)
+INFO  - progress: 11236 of 13492 (83%)
+INFO  - progress: 11374 of 13492 (84%)
+INFO  - progress: 11674 of 13492 (86%)
+INFO  - progress: 11773 of 13492 (87%)
+INFO  - progress: 11998 of 13492 (88%)
+INFO  - progress: 12142 of 13492 (89%)
+INFO  - progress: 12228 of 13492 (90%)
+INFO  - progress: 12234 of 13492 (90%)
+INFO  - progress: 12251 of 13492 (90%)
+INFO  - progress: 12322 of 13492 (91%)
+INFO  - progress: 12497 of 13492 (92%)
+INFO  - progress: 12565 of 13492 (93%)
+INFO  - progress: 12623 of 13492 (93%)
+INFO  - progress: 12696 of 13492 (94%)
+INFO  - progress: 12932 of 13492 (95%)
+INFO  - progress: 13073 of 13492 (96%)
+INFO  - progress: 13128 of 13492 (97%)
+INFO  - progress: 13293 of 13492 (98%)
+INFO  - progress: 13410 of 13492 (99%)
+INFO  - progress: 13480 of 13492 (99%)
+                                                             
+ERROR - finished with errors, count: 181
+[94m
+** Scanning against 'in.gov.uidai.pehchaan'
+[0m[92m
+[Authorization_Basic]
+[0m- basic Aadhaar
+- basic constraint
+- basic constraints
+- basic constraints.
+- basic information
+- basic typing.
+- basic units
+[92m
+[Authorization_Bearer]
+[0m- bearer of
+[92m
+[Google_API_Key]
+[0m- AIzaSyAZF3hMsu0gBEKMsh6b8lXmkl8DjkbCJ98
+- AIzaSyCF3akluj4uJlfVSaXKFFnYkRt9guNMMqc
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 1.1.1.2
+- 1.22.233.4
+- 10.200.228.1
+- 192.168.1.1
+- 8.8.8.8
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- 1.6.0-alpha02
+- androidGradlePluginVersion=9.2.1
+- camera_client=16.0.0-beta3
+- common_client=18.11.0
+- googleid_client=1.1.0
+- image_client=1.0.0-beta1
+- integrity_client=1.4.0
+- version=1.0.0-beta1
+- version=1.1.0
+- version=1.4.0
+- version=16.0.0
+- version=16.0.0-alpha05
+- version=16.0.0-beta3
+- version=16.1.0
+- version=16.1.7
+- version=16.3.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.3.0
+- version=17.4.0
+- version=18.0.10
+- version=18.1.0
+- version=18.1.3
+- version=18.11.0
+- version=18.3.0
+- version=18.3.1
+- version=18.4.0
+- version=18.9.0
+- version=2.0.4
+- version=20.0.1
+- version=21.0.0
+- version=21.6.0
+- version=23.2.0
+[92m
+[LinkFinder]
+[0m- /...
+- //accesscontextmanager.googleapis.com/accessPolicies/MY_POLICY_ID/accessLevels/MY_LEVEL
+- //compute.googleapis.com/projects/PROJECT_ID/global/networks/NETWORK_ID
+- //iam.googleapis.com/projects/{PROJECT_ID}/serviceAccounts/{ACCOUNT}/keys/{key}
+- //{resource.service}/{resource.name}
+- /AndroidManifest.xml
+- /Documents
+- /Encrypt/OE entry is missing
+- /Encrypt/UE entry is missing
+- /First entry missing in object stream
+- /ListShelves
+- /N entry missing in object stream
+- /Prev loop at offset 
+- /Recipients entry is missing in encryption dictionary
+- /W array is missing in Xref stream
+- /XRefStm offset 
+- /_payment
+- /acg/process
+- /app/credentialRequest
+- /authhistoryprotobuf
+- /butler/v1/settings
+- /cancel?
+- /cancel?platform=android_sdk
+- /data/local/tmp/
+- /data/local/tmp/frida-server
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /engage/
+- /engine.io
+- /first-time-events
+- /flags/
+- /groups/
+- /index.html
+- /installations
+- /installations/
+- /jaxb.properties
+- /merchant/postservice.php?form=2
+- /metadata
+- /paytxn
+- /proc/self/maps
+- /proc/self/status
+- /raw/
+- /razorpay
+- /razorpay/
+- /socket.io
+- /status?
+- /system/app/Superuser.apk
+- /system/lib/libsubstrate.so
+- /system/xbin/su
+- /topics/
+- /track/
+- /upi-response?payuId=
+- /upi/finish
+- /upi/verify
+- /usr/xpg4/bin/df
+- /v1/checkout
+- /v1/checkout/build/
+- /v1/checkout/public
+- /v1/gateway/wallet_amazonpay/callback/ajax
+- /v1/messages/{message_id}
+- /v1/payments/
+- /v1/payments/create/ajax
+- /v1/users/{user_id}/messages/{message_id}
+- /v1/{name=locations/*}
+- /v1/{name=locations}
+- /v1/{name=messages/*}
+- /v1/{name=operations/**}
+- /v1/{name=operations/**}:cancel
+- /v1/{name=operations}
+- /v1/{name=projects/*/locations/*}
+- /v1/{name=projects/*}/locations
+- /v1/{name=users/*}/operations
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- 100/request
+- AES/CBC/NoPadding
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- America/New_York
+- Asia/Kolkata
+- Child/Ward
+- Credential.txt
+- Cura/u00E7ao
+- GeldKarte/ZKA
+- M/d/yy
+- META-INF/MANIFEST.MF
+- META-INF/maven/
+- META-INF/services/
+- NEFT/RTGS
+- OS/400
+- OpenCV/StaticHelper
+- OpenCVManager/Helper
+- RSA/ECB/NOPADDING
+- RSA/ECB/NoPadding
+- RSA/ECB/OAEPPadding
+- RSA/ECB/OAEPWITHSHA-256ANDMGF1PADDING
+- RSA/ECB/PKCS1Padding
+- SM-A715F/DSM
+- UidaiPrefs.xml
+- aadhaar_base64.txt
+- ac-gateway/apicommon
+- ac-gateway/apiuserservice
+- address.json
+- ai4bharat/indicxlit--cpu-fsv2
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- complete/search
+- config/app/
+- content://com.google.android.gms.phenotype/
+- credential-server/credentialpb
+- dd/MM/yyyy
+- dexopt/baseline.prof
+- embedding_model_v002.txt
+- encrypted_prefs.xml
+- fems/sdk/v1/device-details
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- generic/vbox86p
+- http://apache.org/xml/features/disallow-doctype-decl
+- http://apache.org/xml/features/nonvalidating/load-external-dtd
+- http://example.com/some/info?color=red
+- http://java.sun.com/xml/stream/properties/implementation-name
+- http://java.sun.com/xml/stream/properties/report-cdata-event
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://relaxng.org/ns/compatibility/datatypes/1.0
+- http://relaxng.org/ns/structure/0.9
+- http://relaxng.org/ns/structure/1.0
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://www.thaiopensource.com/trex
+- http://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/10/XMLSchema
+- http://www.w3.org/2000/svg
+- http://www.w3.org/2000/xmlns
+- http://www.w3.org/2000/xmlns/
+- http://www.w3.org/2000/xmlns/\
+- http://www.w3.org/2001/XMLSchema
+- http://www.w3.org/2001/XMLSchema-datatypes
+- http://www.w3.org/2001/XMLSchema-instance
+- http://www.w3.org/TR/SVG11/feature#
+- http://www.w3.org/XML/1998/namespace
+- http://www.w3.org/XML/1998/namespace\
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/features/namespace-prefixes
+- http://xml.org/sax/features/namespaces
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://[Service_name][google.api.Service.name]/[API_name][google.protobuf.Api.name]
+- https://[service.name]/
+- https://[service.name]/[google.protobuf.Api.name]
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://accounts.google.com/{id}
+- https://api.mixpanel.com
+- https://api.mixpanel.com/engage/
+- https://api.mixpanel.com/groups/
+- https://api.mixpanel.com/track/
+- https://api.payu.in/
+- https://api.razorpay.com
+- https://api.razorpay.com/v1/checkout/public
+- https://api.razorpay.com/v1/checkout/public?
+- https://api.razorpay.com/v1/checkout/public?platform=android&version=1.7.22&library=checkoutjs
+- https://api.razorpay.com/v1/checkout/public?platform=android&version=1.7.22&library=checkoutjs&build=
+- https://api.razorpay.com/v1/magic/order?
+- https://api.razorpay.com/v1/payments/
+- https://api.razorpay.com/v2/preferences?key_id=
+- https://api.razorpay.com/v2/settings/sdk
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://approvals-api.getsimpl.com/my-ip
+- https://bhuvan-app3.nrsc.gov.in/aadhaar/
+- https://bizcheckouttest.payu.in/merchant/postservice?form=2
+- https://bookappointment.uidai.gov.in/
+- https://butler.razorpay.com/v1/settings
+- https://callback-url.com
+- https://cbjs.payu.in/js/sdk_js/v3/
+- https://cbstatic.payu.in/js/sdk_js/v3/
+- https://cdn.razorpay.com/static
+- https://cdn.razorpay.com/static/magic/
+- https://cdn.razorpay.com/static/otpelf/
+- https://cdn.razorpay.com/static/otpelf2/
+- https://checkout.razorpay.com/app/shopify/v1/payment/
+- https://checkout.razorpay.com/v1/prefetch.json
+- https://clients3.google.com/generate_204
+- https://developers.google.com/workspace/chat/images/quickstart-app-avatar.png
+- https://dhruva-api.bhashini.gov.in/services/inference/pipeline
+- https://example.com
+- https://example.com/
+- https://example.com/calendar
+- https://example.com/feedback
+- https://example.com/share
+- https://fcmregistrations.googleapis.com/v1/projects/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://icp.googleapis.com/v1/identitycredentialprovisioning:sendProvisioningData
+- https://img.youtube.com/vi/wFTc5r4YvUU/hqdefault.jpg
+- https://in.api.clevertap.com/1/upload
+- https://info.payu.in
+- https://info.payu.in/
+- https://info.payu.in/merchant/MobileAnalytics
+- https://info.payu.in/merchant/postservice.php?form=2
+- https://library-example.googleapis.com/google.example.library.v1.LibraryService
+- https://lumberjack-metrics.razorpay.com/v1/frontend-metrics
+- https://lumberjack.razorpay.com/v1/track
+- https://mobiledev.payu.in/merchant/postservice?form=2
+- https://mobiletest.payu.in/merchant/MobileAnalytics
+- https://mvnrepository.com/artifact/com.razorpay/checkout/
+- https://mwsrec.npci.org.in/MWS/Scripts/MerchantScript_v1.0.js
+- https://myaadhaar.uidai.gov.in/
+- https://myaadhaar.uidai.gov.in/retrieve-eid-uid
+- https://myaadhaarstage.uidai.gov.in/static/media/aadhaar_english_logo.9a2d63795a7f7bdd7acb2148585336be.svg
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://payu.herokuapp.com/failure
+- https://payu.herokuapp.com/success
+- https://payu.in/privacy-policy
+- https://pehchaanstage.uidai.gov.in/
+- https://pehchaanstage.uidai.gov.in:443
+- https://play.google.com
+- https://play.google.com/store
+- https://play.google.com/store/apps/
+- https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan\
+- https://pubsub.googleapis.com/
+- https://qdeg.in/5K2qabC
+- https://razorpay.com/docs/payments/payment-gateway/android-integration/standard
+- https://razorpay.com/docs/payments/payment-gateway/android-integration/standard/#list-of-razorpay-android-standard-sdk-versions-last
+- https://sandbox.payu.in/
+- https://secure.payu.in
+- https://secure.payu.in/
+- https://secure.payu.in/_payment
+- https://secure.payu.in/_payment_options
+- https://secure.payu.in/_seamless_payment
+- https://secure.payu.in/paytxn
+- https://sentry.payu.in/api/32/store/
+- https://suggestqueries.google.com/
+- https://swasrec.npci.org.in
+- https://swasrec2.npci.org.in
+- https://test.payu.in
+- https://test.payu.in/
+- https://test.payu.in/_payment
+- https://test.payu.in/_payment_options
+- https://test.payu.in/_seamless_payment
+- https://test.payu.in/images/speed_test/
+- https://test.payu.in/merchant/postservice?form=2
+- https://web-assets.payu.in/sdkAssets/smartcard_list.txt
+- https://web-assets.payu.in/web/images/assets/bankLogo/
+- https://web-assets.payu.in/web/images/assets/upiLogo/
+- https://www.example.com
+- https://www.example.com/image.png
+- https://www.facebook.com/share/1BMK2nbBLv/
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/cloud-platform
+- https://www.googleapis.com/auth/cloud-platform,
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/monitoring
+- https://www.instagram.com/aadhaar_official/
+- https://www.linkedin.com/company/unique-identification-authority-of-india-uidai-/
+- https://www.threads.com/@aadhaar_official
+- https://www.youtube.com/watch?v=wFTc5r4YvUU
+- https://x.com/UIDAI
+- https://your.api.base.url/
+- initialize.js
+- local/anonymous
+- locations/asia-northeast3
+- loyalty-points/ppi/v1/otp/send
+- loyalty-points/ppi/v1/set-reset/mpin
+- loyalty-points/ppi/v1/verifyMpinDeviceIdToken
+- magic.js
+- manifest.json
+- market://details?id=org.opencv.engine
+- messages/123456
+- offers/transactions
+- offers/transactions/validate
+- org/slf4j/impl/StaticLoggerBinder
+- otp/sdk/resend
+- otp/sdk/send
+- otp/sdk/verify
+- otpelf.js
+- overrides.txt
+- payments/create/checkout/json
+- privacy-sandbox/register-app-conversion
+- projects/123
+- projects/123456
+- projects/PROJECT_ID/datasets/DATASET_ID
+- projects/PROJECT_ID/zones/us-central1-a/instances
+- projects/example-project/locations/us-east1
+- projects/project-123
+- recommendation/v1/fetch
+- registration-service/registrationprotobuf
+- sdjwt.txt
+- sdk/calculateEmi
+- sdk/instrumentDetail/consent
+- sdk/transaction
+- sdk/verifyIFSC?ifscCode=
+- smartcard_list.txt
+- static/otpelf2/otpelf.js
+- static/otpelf2/version.json
+- style/PayU_header_TextStyle
+- supported_languages.json
+- v1/track
+- v2/checkoutx/fetchConvenienceFee
+- version.json
+- cart/add.js
+- cart/clear.js
+- http://www.w3.org/XML/1998/namespace
+[92m
+[Mailto]
+[0m- aadhaar-app.support@uidai.net.in
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_batch_scratch/Aadhaar/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

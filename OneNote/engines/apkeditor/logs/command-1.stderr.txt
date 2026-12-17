@@ -1,0 +1,34 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/OneNote/input/OneNote.apk 
+                  -o = /tmp/reverselens_batch_scratch/OneNote/engines/apkeditor/
+                     = raw/apkeditor/decoded                                    
+ ______________________________________________________________________________ 
+00.025 I: [DECOMPILE] Loading ...
+00.341 I: [DECOMPILE] Decompiling to xml ...
+00.974 I: [DECOMPILE] Initializing android framework ...
+00.975 I: [DECOMPILE] Loading android framework for version: 36
+01.122 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.175 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.196 I: [DECOMPILE] Validating resource names ...
+01.358 I: [DECOMPILE] All resource names are valid
+01.358 I: [DECOMPILE] Decode: archive-info.json
+01.365 I: [DECOMPILE] Decode: uncompressed-files.json
+01.392 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.561 I: [DECOMPILE] public.xml: com.microsoft.office.onenote -> package_1
+01.692 I: [DECOMPILE] Res files: resources
+04.655 I: [DECOMPILE] Ignore non bin xml: res/raw/intune_mam_manifest.xml
+05.035 I: [DECOMPILE] Dex files: 7
+06.345 I: [DECOMPILE] Baksmali: v039<10488> classes.dex
+19.190 I: [DECOMPILE] Baksmali: v039<10765> classes2.dex
+30.057 I: [DECOMPILE] Baksmali: v039<12184> classes3.dex
+43.072 I: [DECOMPILE] Baksmali: v039<10961> classes4.dex
+55.248 I: [DECOMPILE] Baksmali: v039<8483> classes5.dex
+01:04.740 I: [DECOMPILE] Baksmali: v039<5813> classes6.dex
+01:12.461 I: [DECOMPILE] Baksmali: v039<9133> classes7.dex
+01:22.319 I: [DECOMPILE] Extracting root files ...
+01:22.937 I: [DECOMPILE] Dumping signatures ...
+01:22.937 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/OneNote/engines/apkeditor/raw/apkeditor/decoded

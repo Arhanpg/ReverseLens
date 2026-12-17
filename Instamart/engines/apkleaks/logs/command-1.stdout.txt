@@ -1,0 +1,1886 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 39133 (0%)
+INFO  - progress: 2802 of 39133 (7%)
+INFO  - progress: 4280 of 39133 (10%)
+INFO  - progress: 5568 of 39133 (14%)
+INFO  - progress: 5593 of 39133 (14%)
+INFO  - progress: 5638 of 39133 (14%)
+INFO  - progress: 5764 of 39133 (14%)
+INFO  - progress: 5808 of 39133 (14%)
+INFO  - progress: 5900 of 39133 (15%)
+INFO  - progress: 6357 of 39133 (16%)
+INFO  - progress: 7373 of 39133 (18%)
+INFO  - progress: 8086 of 39133 (20%)
+INFO  - progress: 8401 of 39133 (21%)
+INFO  - progress: 8918 of 39133 (22%)
+INFO  - progress: 9042 of 39133 (23%)
+INFO  - progress: 9558 of 39133 (24%)
+INFO  - progress: 9908 of 39133 (25%)
+INFO  - progress: 10536 of 39133 (26%)
+INFO  - progress: 11002 of 39133 (28%)
+INFO  - progress: 11288 of 39133 (28%)
+INFO  - progress: 11801 of 39133 (30%)
+INFO  - progress: 12141 of 39133 (31%)
+INFO  - progress: 12475 of 39133 (31%)
+INFO  - progress: 12912 of 39133 (32%)
+INFO  - progress: 13184 of 39133 (33%)
+INFO  - progress: 13499 of 39133 (34%)
+INFO  - progress: 13911 of 39133 (35%)
+INFO  - progress: 14160 of 39133 (36%)
+INFO  - progress: 14496 of 39133 (37%)
+INFO  - progress: 14645 of 39133 (37%)
+INFO  - progress: 14956 of 39133 (38%)
+INFO  - progress: 15363 of 39133 (39%)
+INFO  - progress: 15849 of 39133 (40%)
+INFO  - progress: 16191 of 39133 (41%)
+INFO  - progress: 16725 of 39133 (42%)
+INFO  - progress: 17161 of 39133 (43%)
+INFO  - progress: 17335 of 39133 (44%)
+INFO  - progress: 17585 of 39133 (44%)
+INFO  - progress: 17849 of 39133 (45%)
+INFO  - progress: 18105 of 39133 (46%)
+INFO  - progress: 18318 of 39133 (46%)
+INFO  - progress: 19059 of 39133 (48%)
+INFO  - progress: 19276 of 39133 (49%)
+INFO  - progress: 19590 of 39133 (50%)
+INFO  - progress: 19986 of 39133 (51%)
+INFO  - progress: 20020 of 39133 (51%)
+INFO  - progress: 20496 of 39133 (52%)
+INFO  - progress: 20818 of 39133 (53%)
+INFO  - progress: 21088 of 39133 (53%)
+INFO  - progress: 21426 of 39133 (54%)
+INFO  - progress: 21683 of 39133 (55%)
+INFO  - progress: 21788 of 39133 (55%)
+INFO  - progress: 21999 of 39133 (56%)
+INFO  - progress: 22214 of 39133 (56%)
+INFO  - progress: 22413 of 39133 (57%)
+INFO  - progress: 22590 of 39133 (57%)
+INFO  - progress: 22729 of 39133 (58%)
+INFO  - progress: 22923 of 39133 (58%)
+INFO  - progress: 23074 of 39133 (58%)
+INFO  - progress: 23189 of 39133 (59%)
+INFO  - progress: 23327 of 39133 (59%)
+INFO  - progress: 23706 of 39133 (60%)
+INFO  - progress: 23856 of 39133 (60%)
+INFO  - progress: 24129 of 39133 (61%)
+INFO  - progress: 24415 of 39133 (62%)
+INFO  - progress: 24785 of 39133 (63%)
+INFO  - progress: 24966 of 39133 (63%)
+INFO  - progress: 25153 of 39133 (64%)
+INFO  - progress: 25305 of 39133 (64%)
+INFO  - progress: 25399 of 39133 (64%)
+INFO  - progress: 25580 of 39133 (65%)
+INFO  - progress: 25768 of 39133 (65%)
+INFO  - progress: 25965 of 39133 (66%)
+INFO  - progress: 26243 of 39133 (67%)
+INFO  - progress: 26421 of 39133 (67%)
+INFO  - progress: 26568 of 39133 (67%)
+INFO  - progress: 26684 of 39133 (68%)
+INFO  - progress: 26784 of 39133 (68%)
+INFO  - progress: 26916 of 39133 (68%)
+INFO  - progress: 27067 of 39133 (69%)
+INFO  - progress: 27252 of 39133 (69%)
+INFO  - progress: 27342 of 39133 (69%)
+INFO  - progress: 27465 of 39133 (70%)
+INFO  - progress: 27533 of 39133 (70%)
+INFO  - progress: 27698 of 39133 (70%)
+INFO  - progress: 27947 of 39133 (71%)
+INFO  - progress: 28095 of 39133 (71%)
+INFO  - progress: 28199 of 39133 (72%)
+INFO  - progress: 28344 of 39133 (72%)
+INFO  - progress: 28553 of 39133 (72%)
+INFO  - progress: 28744 of 39133 (73%)
+INFO  - progress: 28939 of 39133 (73%)
+INFO  - progress: 29182 of 39133 (74%)
+INFO  - progress: 29458 of 39133 (75%)
+INFO  - progress: 29644 of 39133 (75%)
+INFO  - progress: 29865 of 39133 (76%)
+INFO  - progress: 29962 of 39133 (76%)
+INFO  - progress: 30166 of 39133 (77%)
+INFO  - progress: 30301 of 39133 (77%)
+INFO  - progress: 30337 of 39133 (77%)
+INFO  - progress: 30520 of 39133 (77%)
+INFO  - progress: 30880 of 39133 (78%)
+INFO  - progress: 31214 of 39133 (79%)
+INFO  - progress: 31504 of 39133 (80%)
+INFO  - progress: 31778 of 39133 (81%)
+INFO  - progress: 32041 of 39133 (81%)
+INFO  - progress: 32303 of 39133 (82%)
+INFO  - progress: 32511 of 39133 (83%)
+INFO  - progress: 32667 of 39133 (83%)
+INFO  - progress: 32861 of 39133 (83%)
+INFO  - progress: 32953 of 39133 (84%)
+INFO  - progress: 32978 of 39133 (84%)
+INFO  - progress: 33153 of 39133 (84%)
+INFO  - progress: 33324 of 39133 (85%)
+INFO  - progress: 33474 of 39133 (85%)
+INFO  - progress: 33605 of 39133 (85%)
+INFO  - progress: 33709 of 39133 (86%)
+INFO  - progress: 33854 of 39133 (86%)
+INFO  - progress: 33958 of 39133 (86%)
+INFO  - progress: 34109 of 39133 (87%)
+INFO  - progress: 34322 of 39133 (87%)
+INFO  - progress: 34500 of 39133 (88%)
+INFO  - progress: 34582 of 39133 (88%)
+INFO  - progress: 34642 of 39133 (88%)
+INFO  - progress: 34680 of 39133 (88%)
+INFO  - progress: 34711 of 39133 (88%)
+INFO  - progress: 34711 of 39133 (88%)
+INFO  - progress: 34747 of 39133 (88%)
+INFO  - progress: 34805 of 39133 (88%)
+INFO  - progress: 34944 of 39133 (89%)
+INFO  - progress: 35058 of 39133 (89%)
+INFO  - progress: 35211 of 39133 (89%)
+INFO  - progress: 35435 of 39133 (90%)
+INFO  - progress: 35473 of 39133 (90%)
+INFO  - progress: 35522 of 39133 (90%)
+INFO  - progress: 35557 of 39133 (90%)
+INFO  - progress: 35597 of 39133 (90%)
+INFO  - progress: 35710 of 39133 (91%)
+INFO  - progress: 35835 of 39133 (91%)
+INFO  - progress: 35919 of 39133 (91%)
+INFO  - progress: 35981 of 39133 (91%)
+INFO  - progress: 36129 of 39133 (92%)
+INFO  - progress: 36191 of 39133 (92%)
+INFO  - progress: 36492 of 39133 (93%)
+INFO  - progress: 36691 of 39133 (93%)
+INFO  - progress: 36818 of 39133 (94%)
+INFO  - progress: 36991 of 39133 (94%)
+INFO  - progress: 37102 of 39133 (94%)
+INFO  - progress: 37174 of 39133 (94%)
+INFO  - progress: 37299 of 39133 (95%)
+INFO  - progress: 37461 of 39133 (95%)
+INFO  - progress: 37520 of 39133 (95%)
+INFO  - progress: 37586 of 39133 (96%)
+INFO  - progress: 37692 of 39133 (96%)
+INFO  - progress: 37745 of 39133 (96%)
+INFO  - progress: 37769 of 39133 (96%)
+INFO  - progress: 37808 of 39133 (96%)
+INFO  - progress: 37875 of 39133 (96%)
+INFO  - progress: 37899 of 39133 (96%)
+INFO  - progress: 37981 of 39133 (97%)
+INFO  - progress: 38071 of 39133 (97%)
+INFO  - progress: 38125 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38148 of 39133 (97%)
+INFO  - progress: 38167 of 39133 (97%)
+INFO  - progress: 38172 of 39133 (97%)
+INFO  - progress: 38172 of 39133 (97%)
+INFO  - progress: 38172 of 39133 (97%)
+INFO  - progress: 38172 of 39133 (97%)
+INFO  - progress: 38173 of 39133 (97%)
+INFO  - progress: 38200 of 39133 (97%)
+INFO  - progress: 38229 of 39133 (97%)
+INFO  - progress: 38229 of 39133 (97%)
+INFO  - progress: 38229 of 39133 (97%)
+INFO  - progress: 38229 of 39133 (97%)
+INFO  - progress: 38229 of 39133 (97%)
+INFO  - progress: 38247 of 39133 (97%)
+INFO  - progress: 38273 of 39133 (97%)
+INFO  - progress: 38281 of 39133 (97%)
+INFO  - progress: 38287 of 39133 (97%)
+INFO  - progress: 38290 of 39133 (97%)
+[94m
+** Scanning against 'in.swiggy.android.instamart'
+[0m[92m
+[Amazon_AWS_S3_Bucket]
+[0m- //s3-ap-southeast-1.amazonaws.com/static.swiggy
+[92m
+[Amazon_AWS_S3_Bucket]
+[0m- de-docs.s3.amazonaws.com
+[92m
+[Authorization_Basic]
+[0m- basic constraint
+- basic constraints
+- basic constraints.
+- basic events
+- basic template
+- basic template.
+- basic whitelist
+[92m
+[Google_API_Key]
+[0m- AIzaSyB9SQBWZG8dQKXon02LEYb4mTp3J3rv2LA
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 0.4.0.1
+- 0.9.1.0
+- 1.0.0.1
+- 1.1.1.1
+- 1.1.1.2
+- 1.1.3.1
+- 1.1.3.2
+- 1.1.3.3
+- 1.1.3.4
+- 1.1.3.5
+- 1.1.3.6
+- 1.1.3.7
+- 1.1.3.8
+- 1.1.3.9
+- 1.2.156.1
+- 1.2.2.1
+- 1.2.2.2
+- 1.2.2.3
+- 1.2.2.4
+- 1.2.2.5
+- 1.2.2.6
+- 1.2.250.1
+- 1.3.1.1
+- 1.3.132.0
+- 1.3.132.1
+- 1.3.133.1
+- 1.3.14.3
+- 1.3.14.7
+- 1.3.36.3
+- 1.3.6.1
+- 1.9.4.1
+- 11.61.1.1
+- 13.154.37.1
+- 172.17.61.0
+- 2.5.1.1
+- 2.5.4.1
+- 2.5.4.2
+- 2.5.4.3
+- 2.5.4.4
+- 2.5.4.6
+- 2.5.4.7
+- 2.5.4.8
+- 2.5.4.9
+- 2.5.8.1
+- 2.51.47.3
+- 3.6.21.2
+- 33.7.66.1
+- 4.2.1.1
+- 4.7.1.1
+- 40.1.101.3
+- 49.1.165.2
+- 49.1.7.1
+- 49.1.7.2
+- 49.1.7.3
+- 49.1.7.4
+- 49.1.7.5
+- 49.1.7.6
+- 49.1.9.1
+- 52.255.22.6
+- 8.8.4.4
+- 8.8.8.8
+- 92.15.22.3
+- 94.154.227.3
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- 1.4.0-beta01
+- 1.azurestaticapps.net
+- 2.azurestaticapps.net
+- 3.azurestaticapps.net
+- 4.azurestaticapps.net
+- 5.azurestaticapps.net
+- 6.azurestaticapps.net
+- 7.azurestaticapps.net
+- androidGradlePluginVersion=9.1.0
+- c.cdn77.org
+- common_client=18.11.0
+- eastus2.azurestaticapps.net
+- eyJhbGciOiJSU0EtU0hBMjU2IiwidmVyIjoiMSJ9.eyJ2ZXIiOiIzIiwiZW5kcG9pbnRzIjp7ImF1dGh6IjoiaHR0cHM6Ly93d3cuYW1hem9uLmNvbS9hcC9vYSIsInRva2VuRXhjaGFuZ2UiOiJodHRwczovL2FwaS5hbWF6b24uY29tL2F1dGgvbzIvdG9rZW4ifSwiY2xpZW50SWQiOiJhbXpuMS5hcHBsaWNhdGlvbi1vYTItY2xpZW50LjBhNDI5YjVmZjc3ZDQyOGY5MWNjZWVhZDU3MjBjOGM2IiwiYXBwRmFtaWx5SWQiOiJhbXpuMS5hcHBsaWNhdGlvbi5iMzJkNTQ3ODRkZGY0MmNhODE2ZWRiNTRkZTFlZmQxMyIsImlzcyI6IkFtYXpvbiIsInR5cGUiOiJBUElLZXkiLCJwa2ciOiJpbi5zd2lnZ3kuYW5kcm9pZC5pbnN0YW1hcnQiLCJhcHBWYXJpYW50SWQiOiJhbXpuMS5hcHBsaWNhdGlvbi1jbGllbnQuODY2ZmZhOGNjZDVkNGYzZmI5MjU5ZWViNDUyZTYxNjQiLCJ0cnVzdFBvb2wiOm51bGwsImFwcHNpZ1NoYTI1NiI6IjQwOjJEOjlDOjlDOjk3OkEwOkE4OkE1OjgyOjFBOjVEOkVFOjUyOjY5OjQxOkYxOjkyOjlBOjcyOkM2OkNGOkFGOkVGOjE1OjNCOjk2OjAyOkM2OkU5OkUxOjU5OjA0IiwiYXBwc2lnIjoiNWQ6MDQ6OWU6NTE6OTI6NTg6MTg6NDY6NTc6YjM6ZmU6NzI6YjQ6YzA6OWE6MmUiLCJhcHBJZCI6ImFtem4xLmFwcGxpY2F0aW9uLWNsaWVudC44NjZmZmE4Y2NkNWQ0ZjNmYjkyNTllZWI0NTJlNjE2NCIsImlkIjoiZDc3OWFkNzQtYWExNS00NWNkLWFmMTAtMjE3OGY4MTUzYmFiIiwiaWF0IjoiMTczMzEyNTYzNjk1NCJ9.ctEVHLarN7RGivtpAImvD59sajYUCXQ+cSJdZi8Sh7RkXcQmH+wQRqMHPuqmYovCnodDKndepSM+DU3ox42Knb4uYPmDv80COXDNnCKYDREQ+OM08M/4r32M8a28wKz8PS9dBfgVaOlT4kczkV4TLNh0uHaZXAp1BI+cam5UBvPpQMjmBZpfjRdajxm3m1Dvdfn8SgsrrptWavFNMp/6VLN1PJguZPlp/zHJdGyppHiQL1dN7H8tyYt8wZC40y+yOx7kOCDHnEXmgu5yF/9V6Uu91oWJdgNy4T4YItQ9keHttxF8l36nilmFdOJzfrb0zbprhKJunM//IWJj2o3Oew==
+- integrity_client=1.4.0
+- k12.ak.us
+- k12.al.us
+- k12.ar.us
+- k12.as.us
+- k12.az.us
+- k12.ca.us
+- k12.co.us
+- k12.ct.us
+- k12.dc.us
+- k12.fl.us
+- k12.ga.us
+- k12.gu.us
+- k12.ia.us
+- k12.id.us
+- k12.il.us
+- k12.in.us
+- k12.ks.us
+- k12.ky.us
+- k12.la.us
+- k12.ma.us
+- k12.md.us
+- k12.me.us
+- k12.mi.us
+- k12.mn.us
+- k12.mo.us
+- k12.ms.us
+- k12.mt.us
+- k12.nc.us
+- k12.ne.us
+- k12.nh.us
+- k12.nj.us
+- k12.nm.us
+- k12.nv.us
+- k12.ny.us
+- k12.oh.us
+- k12.ok.us
+- k12.or.us
+- k12.pa.us
+- k12.pr.us
+- k12.sc.us
+- k12.tn.us
+- k12.tx.us
+- k12.ut.us
+- k12.va.us
+- k12.vi.us
+- k12.vt.us
+- k12.wa.us
+- k12.wi.us
+- k12.wy.us
+- k8s.scw.cloud
+- r.cdn77.net
+- review_client=2.0.1
+- rsc.cdn77.org
+- rsc.contentproxy9.cz
+- s3.amazonaws.com
+- s3.teckids.org
+- sekd1.beebyteapp.io
+- u2.xnbay.com
+- uk0.bigv.io
+- version=1.0.0-beta2
+- version=1.0.0-beta3
+- version=1.4.0
+- version=16.0.0
+- version=16.0.1
+- version=16.1.0
+- version=17.0.0
+- version=17.1.0
+- version=17.2.0
+- version=18.0.1
+- version=18.0.10
+- version=18.1.0
+- version=18.11.0
+- version=18.4.0
+- version=18.7.0
+- version=18.9.0
+- version=19.2.0
+- version=2.0.1
+- version=2.0.4
+- version=2.1.0
+- version=20.0.1
+- version=21.0.1
+- version=21.2.0
+- version=23.2.0
+- version=24.3.0
+- version=3.2.0
+- westus2.azurestaticapps.net
+[92m
+[LinkFinder]
+[0m- -//WcardshillsteamsPhototruthclean.php?saintmetallouismeantproofbriefrow\
+- /..
+- /...
+- /../
+- /./
+- //pagead2.googlesyndication.com/pagead/gen_204
+- /?.*
+- /AIP/Tooltip_AIP2.png
+- /AppsFlyer_6.17.0 
+- /CBC
+- /CCM
+- /CFB
+- /CrashEvent
+- /EAX
+- /File
+- /GCM
+- /GCTR
+- /HMAC
+- /KCCM
+- /KCTR
+- /KGCM
+- /MetricEvent
+- /OCB
+- /OFB
+- /OpenPGPCFB
+- /PGPCFB
+- /PGPCFBwithIV
+- /PrismFiles
+- /PrismFiles/prism_Id.txt
+- /RFC3211Wrap
+- /SIC
+- /activities
+- /ad
+- /address/homepage
+- /address/recommend
+- /afs/ads/i/webview.html
+- /android_asset/
+- /androidevent?app_id=
+- /ap/oa
+- /ap/oacerror
+- /api/v1
+- /api/v1/aggregated-entity/{pageIdentifier}
+- /api/v1/app/screenshots/upload-urls
+- /api/v1/cloned-user/whitelist
+- /api/v1/cross-pollination/update-engagement
+- /api/v1/dash/launch
+- /api/v1/dash/oms/order-job/{orderjob}/status
+- /api/v1/dash/oms/order/{id}/context
+- /api/v1/dash/oms/order/{id}/context/ORDER_JOB
+- /api/v1/dash/oms/order/{orderJobId}/context/ORDER_JOB
+- /api/v1/dash/rating
+- /api/v1/dash/rating/dismiss
+- /api/v1/dash/serviceable/status
+- /api/v1/delete/user
+- /api/v1/delete/user_check
+- /api/v1/dinersone-restaurant
+- /api/v1/disliked
+- /api/v1/favourites
+- /api/v1/food
+- /api/v1/food_bites_page
+- /api/v1/getUserConsent
+- /api/v1/instamart
+- /api/v1/instamart/complimentary_item
+- /api/v1/instamart/contextual_discovery
+- /api/v1/instamart/item-reviews/ITEM_TYPE_SAMPLE
+- /api/v1/instamart/item-reviews/submit
+- /api/v1/instamart/item_list
+- /api/v1/instamart/pass/activate
+- /api/v1/instamart/presearch
+- /api/v1/instamart/product
+- /api/v1/instamart/relay-vendor-order
+- /api/v1/instamart/relay-verification-order
+- /api/v1/instamart/search-config
+- /api/v1/instamart/seo-product
+- /api/v1/instamart/user-preferences/update
+- /api/v1/instamart/{pageID}
+- /api/v1/instamart/{pageId}
+- /api/v1/instaprint/batch-generate-pre-signed-upload-url
+- /api/v1/instaprint/batch-validate-document
+- /api/v1/irctc
+- /api/v1/item_collection/json/{collection_id}
+- /api/v1/item_collection/{collection_id}
+- /api/v1/json/aggregated-entity/{pageIdentifier}
+- /api/v1/json/disliked
+- /api/v1/json/favourites
+- /api/v1/json/food
+- /api/v1/json/food_bites_page
+- /api/v1/json/irctc
+- /api/v1/json/landing-page/{landing}
+- /api/v1/json/layout-section/{sectionId}
+- /api/v1/json/poll-widgets
+- /api/v1/json/shell/toing-app
+- /api/v1/json/unified-entity
+- /api/v1/json/update_frequency_counter
+- /api/v1/json/{pageID}
+- /api/v1/landing-page/{landing}
+- /api/v1/launch-configs
+- /api/v1/layout-section/{sectionId}
+- /api/v1/menu/search
+- /api/v1/menu/search/json
+- /api/v1/offer
+- /api/v1/order/history
+- /api/v1/overlays
+- /api/v1/overlays/poll
+- /api/v1/payment/presentation/client/callback/confirmTransaction
+- /api/v1/poll-widgets
+- /api/v1/pre-select
+- /api/v1/restaurant/brand/{brandId}
+- /api/v1/review
+- /api/v1/review/meta
+- /api/v1/scratch-card/assign
+- /api/v1/scratch-card/unlock
+- /api/v1/shared_cart
+- /api/v1/shared_cart/create
+- /api/v1/shared_cart/join
+- /api/v1/shared_cart/update
+- /api/v1/shell/toing-app
+- /api/v1/timeline/orderjob/{orderJobID}
+- /api/v1/timeline/{timelineUserType}/tracking/{trackingId}
+- /api/v1/tracking/orderjob/{id}
+- /api/v1/update_frequency_counter
+- /api/v1/user/manage_consent
+- /api/v1/user/usersignal
+- /api/v1/userConsent
+- /api/v1/widgets
+- /api/v1/{pageID}
+- /api/v1/{pageID}/json
+- /api/v2/dynamicmenu/{restaurantId}
+- /api/v2/fetchNotification
+- /api/v2/food
+- /api/v2/help/issues
+- /api/v2/home
+- /api/v2/home/json
+- /api/v2/instamart/STORES_MENU
+- /api/v2/instamart/{pageID}
+- /api/v2/item_collection/json/{collection_id}
+- /api/v2/item_collection/{collection_id}
+- /api/v2/json/food
+- /api/v2/json/track/card
+- /api/v2/meal_collection/json/{collection_id}
+- /api/v2/meal_collection/{collection_id}
+- /api/v2/menu/{restaurantId}
+- /api/v2/offer
+- /api/v2/offer/json
+- /api/v2/resolve/menu/{restaurantName}
+- /api/v2/staticmenu
+- /api/v2/staticmenu/{restaurantId}
+- /api/v2/track/card
+- /api/v2/view/clear-cart?cartType=INSTAMART
+- /api/v2/view?cartType=INSTAMART
+- /api/v3/BUSINESS_LINE_DINEOUT/offer
+- /api/v3/BUSINESS_LINE_DINEOUT/offer/json
+- /api/v3/app/shell_login_check
+- /api/v3/collection/restaurant/json/{collectionId}
+- /api/v3/collection/restaurant/{collectionId}
+- /api/v3/help/conversations?conversationStatus=open
+- /api/v3/juspay/get-customer-auth-token
+- /api/v4/help/conversations?conversationStatus=open
+- /api/v4/order/edit
+- /api/v4/restaurant/otheroutlets/{restaurantId}
+- /apis/hermes
+- /apis/merchant-simulator
+- /apis/v2/sdk/config
+- /apis/v2/sdk/event
+- /app/asset-stats
+- /app/package\
+- /assetUrlTemp
+- /auth
+- /auth/o2/token
+- /auth/relyingPartyLogout
+- /baseUri
+- /batch
+- /c/.*
+- /campaign-collection/.*
+- /capi/
+- /category
+- /category-listing.*
+- /category/.*
+- /client/metric/event/gtm
+- /cloudbridge_settings
+- /cmdline
+- /collect
+- /collection-listing.*
+- /daily/orderpl/v1/get
+- /data/local/
+- /data/local/tmp/pre_install.appsflyer
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /directions
+- /engage/
+- /etc/pre_install.appsflyer
+- /etc/resolv.conf
+- /first-time-events
+- /flags/
+- /gift_intrigue.json
+- /go/track?orderId=
+- /groups/
+- /h5ads
+- /help/conversations
+- /help/conversations/
+- /help/conversations?issueType=order&title=I%20have%20payment%20and%20bill%20related%20queries%20for%20this%20order&isBackupNode=false&isLeaf=false&platform=swiggy-android
+- /ik-thumbnail.jpg
+- /in.swiggy.android.instamart
+- /index.html
+- /installations
+- /installations/
+- /instamart
+- /instamart/
+- /instamart/campaign-collection/.*
+- /instamart/cart
+- /instamart/city/.*/c/.*
+- /instamart/city/.*/sc/.*
+- /instamart/item/.*
+- /instamart/loader
+- /instamart/p/.*
+- /instamart/payment
+- /instamart/recipe/.*
+- /instamart/reels
+- /instamart/search?custom_back=true
+- /instamart/track?orderId=
+- /item/.*
+- /login
+- /mappingTemp
+- /maps
+- /maps/api/directions/json
+- /me/
+- /message
+- /message-set
+- /mobile/blobs?
+- /mobile/errors
+- /mobile/errors?protocol_version=1&platform=
+- /mobile/errors?protocol_version=1&platform=native&type=application_exit
+- /mobile/f
+- /mobile/logs
+- /mobile/v3/data
+- /mobile/v5/connect
+- /mobile_crash
+- /moengage/
+- /my-account
+- /my-account/logout-options
+- /my-account/profile
+- /my-account/profile-edit
+- /my-account/refunds
+- /my-account/swiggy-money
+- /network-summary
+- /order-detail?orderId=
+- /otpVerify
+- /p/.*
+- /pay/sdk-response/apps/in.swiggy.android.instamart
+- /payment/presentation/api/juspaywallets/v2/getCustomerAuthToken
+- /payment/presentation/v1/inappupi/update
+- /payment/presentation/v1/refunds/clearNotification
+- /pg/v1/pay
+- /place/autocomplete
+- /privacy_sandbox/mobile/register/trigger
+- /privacy_sandbox/pa/logic
+- /proc/
+- /proc/cpuinfo
+- /proc/net/tcp
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/maps
+- /proc/stat
+- /raw/
+- /recipe/.*
+- /result
+- /sc/.*/.*
+- /scissors.json
+- /search-auto-suggest
+- /search-pre-search
+- /search-result
+- /search.*
+- /static-html/payment-modes
+- /storage/self/primary/Android/data/
+- /stores.*
+- /stores/instamart/p/.*
+- /support
+- /support/dineout-issues?action=details&orderId=
+- /support/dineout-issues?action=help&orderId=
+- /support/gifting-order-details/{gifting_order_id}
+- /support/gifting-order-details/{gifting_order_id}?expandRefund=true
+- /support/issues/dash_order?orderId=
+- /support/issues/handpicked_order?orderId=
+- /support/issues/order?orderId=
+- /support/issues/{order_param}?orderId=
+- /swiggy/image/upload/
+- /sys/devices/system/cpu/
+- /system
+- /system/
+- /system/app/Superuser.apk
+- /system/bin/getprop
+- /system/etc/fonts.xml
+- /system/etc/system_fallback.xml
+- /system/etc/system_fonts.xml
+- /system/fonts/
+- /system/xbin/su
+- /system/xbin/which
+- /temp_
+- /timeline?orderId=
+- /tmp
+- /topics/
+- /track/
+- /track?orderId=
+- /transaction_id
+- /upload/
+- /user/profile
+- /usr/xpg4/bin/df
+- /v1-index_bundle.jsa
+- /v1/accounts/signInWithTID
+- /v1/token/refresh
+- /v3/
+- /v3/availabilitycheck
+- /v3/order/receiver-update-eligible
+- /videos
+- /web_resource_mapping.json
+- /web_resource_url.json
+- /web_resources
+- /webview
+- 4_0_Assets/Delivery_Instructions/deselected.svg
+- 4_0_Assets/Delivery_Instructions/selected.svg
+- AES/CBC/ISO10126Padding
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CTR/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- AndroidManifest.xml
+- Apartment/Society
+- AppLaunch/Cold
+- AppLaunch/Hot
+- Area/Locality
+- Asia/Kolkata
+- Australia/Darwin
+- Collector/connect
+- DESede/CBC/ISO10126Padding
+- External/unknownhost
+- GA/LogCatTransport
+- IM-Assets/StripEdge.png
+- IM-PD-Assets/Smartlist/fullpage_bg.png
+- InstamartAssets/Android_shadowlayer3.png
+- InstamartAssets/IM_Global_Search_Cart_Icon.png
+- InstamartAssets/Prescription.png
+- InstamartAssets/Somethingwentwrong.png
+- InstamartAssets/scooter.png
+- M/d/yy
+- META-INF/MANIFEST.MF
+- MRO/Placeholder_crouton.png
+- Memory/Used
+- Menu_Top_Picks/dls_ck_b1g1.png
+- Menu_Top_Picks/dls_ck_b2g1.png
+- Menu_Top_Picks/dls_ck_bestseller.png
+- Mobile/Activity/
+- Mobile/Activity/Background/Name/
+- Mobile/Activity/Name/
+- Mobile/Activity/Summary/Name/
+- Mobile/App/
+- Mobile/App/Install
+- Mobile/App/UUID/Created
+- Mobile/App/UUID/Overridden
+- Mobile/App/UUID/Recovered
+- Mobile/App/UUID/Truncated
+- Mobile/App/Upgrade
+- Mobile/Summary/
+- Output/Bytes
+- Pop/Funk
+- RSA/ECB/OAEPWithMD5AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-1AndMGF1Padding
+- RSA/ECB/OAEPWithSHA-256AndMGF1Padding
+- RSA/ECB/OAEPWithSHA1AndMGF1Padding
+- RSA/ECB/OAEPwithSHA-256andMGF1Padding
+- RSA/ECB/PKCS1Padding
+- Rive/Artboard
+- Rive/Audio
+- Rive/EGLPBufferSurface
+- Rive/EGLSurface
+- Rive/File
+- Rive/Font
+- Rive/Image
+- Rive/RCPointer
+- Rive/RenderContextGL
+- Rive/RenderTarget
+- Rive/StateMachine
+- Rive/UI/Draw
+- Rive/UI/SM
+- Rive/UniquePointer
+- Rive/VMI
+- Rive/Worker
+- SHA-512/224
+- SHA-512/256
+- SHA256withRSA/PSS
+- SHA512withRSA/PSS
+- SM-A715F/DSM
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- Session/Duration
+- Session/Start
+- Supportability/AgentHealth/
+- Supportability/AgentHealth/ApplicationExitInfo/
+- Supportability/AgentHealth/ApplicationExitInfo/FailedUpload
+- Supportability/AgentHealth/ApplicationExitInfo/UploadTime
+- Supportability/AgentHealth/ApplicationExitInfo/dropped
+- Supportability/AgentHealth/ApplicationExitInfo/importance/
+- Supportability/AgentHealth/ApplicationExitInfo/reason/
+- Supportability/AgentHealth/ApplicationExitInfo/remoteConfiguration/
+- Supportability/AgentHealth/ApplicationExitInfo/remoteConfiguration/disabled
+- Supportability/AgentHealth/ApplicationExitInfo/remoteConfiguration/enabled
+- Supportability/AgentHealth/ApplicationExitInfo/skipped
+- Supportability/AgentHealth/ApplicationExitInfo/status/
+- Supportability/AgentHealth/ApplicationExitInfo/unsupportedOS/
+- Supportability/AgentHealth/ApplicationExitInfo/visited
+- Supportability/AgentHealth/Background/
+- Supportability/AgentHealth/Background/Crash/Count
+- Supportability/AgentHealth/Background/Event/Count
+- Supportability/AgentHealth/Background/HandledException/Count
+- Supportability/AgentHealth/BigActivityTracesDropped
+- Supportability/AgentHealth/Collector/
+- Supportability/AgentHealth/Collector/Connect
+- Supportability/AgentHealth/Collector/Connection/Errors
+- Supportability/AgentHealth/Collector/Harvest
+- Supportability/AgentHealth/Collector/Harvest/Background
+- Supportability/AgentHealth/Collector/Harvest/Connect/Error/
+- Supportability/AgentHealth/Collector/Harvest/Error/
+- Supportability/AgentHealth/Collector/Harvest/Error/Background/
+- Supportability/AgentHealth/Collector/Harvest/Error/UNKNOWN
+- Supportability/AgentHealth/Collector/Harvest/OfflineStorage/
+- Supportability/AgentHealth/Collector/ResponseErrorCodes/
+- Supportability/AgentHealth/Configuration/Updated
+- Supportability/AgentHealth/Crash/
+- Supportability/AgentHealth/Crash/Corrupted
+- Supportability/AgentHealth/Crash/FailedUpload
+- Supportability/AgentHealth/Crash/InvalidBuildId
+- Supportability/AgentHealth/Crash/Offline/Rejected
+- Supportability/AgentHealth/Crash/Removed/Evicted
+- Supportability/AgentHealth/Crash/Removed/Rejected
+- Supportability/AgentHealth/Crash/Removed/Stale
+- Supportability/AgentHealth/Crash/Size/Uncompressed
+- Supportability/AgentHealth/Crash/UncaughtExceptionHandler/Recursion
+- Supportability/AgentHealth/Crash/UploadThrottled
+- Supportability/AgentHealth/Crash/UploadTime
+- Supportability/AgentHealth/Crash/UploadTimeOut
+- Supportability/AgentHealth/DataToken/
+- Supportability/AgentHealth/DataToken/Invalid
+- Supportability/AgentHealth/EventPersistence/ManifestMissing
+- Supportability/AgentHealth/EventPersistence/Reattributed
+- Supportability/AgentHealth/HEx/
+- Supportability/AgentHealth/HEx/FailedUpload
+- Supportability/AgentHealth/HEx/UploadThrottled
+- Supportability/AgentHealth/HEx/UploadTime
+- Supportability/AgentHealth/HEx/UploadTimeOut
+- Supportability/AgentHealth/HarvestOnMainThread
+- Supportability/AgentHealth/HealthyActivityTraces
+- Supportability/AgentHealth/IgnoredTraces
+- Supportability/AgentHealth/JSError/
+- Supportability/AgentHealth/JSError/Corrupted
+- Supportability/AgentHealth/JSError/FailedUpload
+- Supportability/AgentHealth/JSError/Removed/Evicted
+- Supportability/AgentHealth/JSError/UploadThrottled
+- Supportability/AgentHealth/JSError/UploadTime
+- Supportability/AgentHealth/JSError/UploadTimeOut
+- Supportability/AgentHealth/LogReporting/
+- Supportability/AgentHealth/LogReporting/Expired
+- Supportability/AgentHealth/LogReporting/FailedUpload
+- Supportability/AgentHealth/LogReporting/Init
+- Supportability/AgentHealth/LogReporting/Removed/Rejected
+- Supportability/AgentHealth/LogReporting/Sampled/
+- Supportability/AgentHealth/LogReporting/SamplingOverride
+- Supportability/AgentHealth/LogReporting/Size/Uncompressed
+- Supportability/AgentHealth/LogReporting/UploadRejected
+- Supportability/AgentHealth/LogReporting/UploadThrottled
+- Supportability/AgentHealth/LogReporting/UploadTime
+- Supportability/AgentHealth/LogReporting/UploadTimeOut
+- Supportability/AgentHealth/Network/Request/ResponseTime/InvalidDuration
+- Supportability/AgentHealth/OfflineStorage/
+- Supportability/AgentHealth/OfflineStorage/Crash/Count
+- Supportability/AgentHealth/OfflineStorage/Event/Count
+- Supportability/AgentHealth/OfflineStorage/HandledException/Count
+- Supportability/AgentHealth/OfflineStorage/SessionReplay/Count
+- Supportability/AgentHealth/Payload/Corrupted
+- Supportability/AgentHealth/Payload/Offline/Rejected
+- Supportability/AgentHealth/Payload/Removed/Evicted
+- Supportability/AgentHealth/Payload/Removed/Stale
+- Supportability/AgentHealth/Session/InvalidDuration
+- Supportability/AgentHealth/Session/Start/Count/ValueOverflow
+- Supportability/AgentHealth/SessionContext/Corrupted
+- Supportability/AgentHealth/SessionContext/Missing
+- Supportability/AgentHealth/SessionContext/Removed/Evicted
+- Supportability/AgentHealth/SessionReplay/
+- Supportability/AgentHealth/SessionReplay/FailedUpload
+- Supportability/AgentHealth/SessionReplay/Init
+- Supportability/AgentHealth/SessionReplay/Mode/
+- Supportability/AgentHealth/SessionReplay/ModeTransition/
+- Supportability/AgentHealth/SessionReplay/Offline/Corrupted
+- Supportability/AgentHealth/SessionReplay/Offline/Evicted
+- Supportability/AgentHealth/SessionReplay/Offline/Flushed
+- Supportability/AgentHealth/SessionReplay/Offline/Persisted
+- Supportability/AgentHealth/SessionReplay/Offline/Rejected
+- Supportability/AgentHealth/SessionReplay/Offline/StaleDropped
+- Supportability/AgentHealth/SessionReplay/Recover/Corrupt
+- Supportability/AgentHealth/SessionReplay/Recover/Skipped
+- Supportability/AgentHealth/SessionReplay/Recover/Stale
+- Supportability/AgentHealth/SessionReplay/Recovered
+- Supportability/AgentHealth/SessionReplay/Sampled/
+- Supportability/AgentHealth/SessionReplay/Size/Compressed
+- Supportability/AgentHealth/SessionReplay/Size/Uncompressed
+- Supportability/AgentHealth/SessionReplay/UploadRejected
+- Supportability/AgentHealth/SessionReplay/UploadThrottled
+- Supportability/AgentHealth/SessionReplay/UploadTime
+- Supportability/AgentHealth/SessionReplay/UploadTimeOut
+- Supportability/AgentHealth/SessionReplay/UrlTooLarge
+- Supportability/AgentHealth/TransactionsDropped
+- Supportability/AgentHealth/UnhealthyActivityTraces
+- Supportability/Events/
+- Supportability/Events/Added
+- Supportability/Events/Evicted
+- Supportability/Events/Overflow
+- Supportability/Events/Queue/Size/Exceeded
+- Supportability/Events/Queue/Time/Exceeded
+- Supportability/Events/Recorded
+- Supportability/Events/Size/Uncompressed
+- Supportability/Events/Store/Corrupted
+- Supportability/Events/Store/Removed/Evicted
+- Supportability/Mobile/Android/
+- Supportability/Mobile/Android/API/setMaxEventBufferTime
+- Supportability/Mobile/Android/API/setMaxEventPoolSize
+- Supportability/Mobile/Android/Config/SessionReplay
+- Supportability/Mobile/Android/Config/SessionReplay/Enabled
+- Supportability/Mobile/Android/Config/SessionReplay/ErrorSamplingRate/Value
+- Supportability/Mobile/Android/Config/SessionReplay/SamplingRate/Value
+- Supportability/Mobile/Android/HybridPlatform/KMP
+- Supportability/Mobile/Android/JetPackCompose
+- Supportability/Mobile/Android/NDK/
+- Supportability/Mobile/Android/NDK/Init
+- Supportability/Mobile/Android/NDK/Reports/ANR
+- Supportability/Mobile/Android/NDK/Reports/Flush
+- Supportability/Mobile/Android/NDK/Reports/NativeCrash
+- Supportability/Mobile/Android/NDK/Reports/NativeException
+- Supportability/Mobile/Android/NDK/RootedDevice
+- Supportability/Mobile/Android/NDK/Start
+- Supportability/Mobile/Android/NDK/Stop
+- Supportability/Mobile/Android/WebSocket/
+- Supportability/Mobile/Android/WebSocket/Close
+- Supportability/Mobile/Android/WebSocket/Closing
+- Supportability/Mobile/Android/WebSocket/FailedConnection
+- Supportability/Mobile/Android/WebSocket/MessageReceived
+- Supportability/Mobile/Android/WebSocket/Open
+- Supportability/Mobile/Android/WebView/
+- Supportability/Mobile/Android/WebView/LoadUrl
+- Supportability/Mobile/Android/WebView/PageFinished
+- Supportability/Mobile/Android/WebView/PostUrl
+- Supportability/TraceContext/Create/Exception/
+- Supportability/TraceContext/Create/Success
+- Toing/Lotties/map_anim.json
+- Toing/Lotties/pin_point_map.json
+- V3/DEBIT
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- XMLSignatureInput/Element/
+- XMLSignatureInput/NodeSet/
+- XMLSignatureInput/OctetStream/
+- XMLSignatureInput/OctetStream//
+- XMSSMT_SHA2_20/2_256
+- XMSSMT_SHA2_20/2_512
+- XMSSMT_SHA2_20/4_256
+- XMSSMT_SHA2_20/4_512
+- XMSSMT_SHA2_40/2_256
+- XMSSMT_SHA2_40/2_512
+- XMSSMT_SHA2_40/4_256
+- XMSSMT_SHA2_40/4_512
+- XMSSMT_SHA2_40/8_256
+- XMSSMT_SHA2_40/8_512
+- XMSSMT_SHA2_60/12_256
+- XMSSMT_SHA2_60/12_512
+- XMSSMT_SHA2_60/3_256
+- XMSSMT_SHA2_60/3_512
+- XMSSMT_SHA2_60/6_256
+- XMSSMT_SHA2_60/6_512
+- XMSSMT_SHAKE_20/2_256
+- XMSSMT_SHAKE_20/2_512
+- XMSSMT_SHAKE_20/4_256
+- XMSSMT_SHAKE_20/4_512
+- XMSSMT_SHAKE_40/2_256
+- XMSSMT_SHAKE_40/2_512
+- XMSSMT_SHAKE_40/4_256
+- XMSSMT_SHAKE_40/4_512
+- XMSSMT_SHAKE_40/8_256
+- XMSSMT_SHAKE_40/8_512
+- XMSSMT_SHAKE_60/12_256
+- XMSSMT_SHAKE_60/12_512
+- XMSSMT_SHAKE_60/3_256
+- XMSSMT_SHAKE_60/3_512
+- XMSSMT_SHAKE_60/6_256
+- XMSSMT_SHAKE_60/6_512
+- Zoom.json
+- addresses/defaulting/v1/all?clientId=android-consumer-app
+- addresses/event/v1
+- addresses/v1/all?client_id=android-consumer-app
+- addresses/v1/nearby-eligible
+- analytics/transactional/device/add/
+- android/static-assets/images/3xratio.png
+- android/static-assets/images/address/address_change_background.png
+- android/static-assets/images/address/address_confirmation_dialog_v3_dark.png
+- android/static-assets/images/address/circle_add_address_v2.png
+- android/static-assets/images/address/circle_empty_search_v2.png
+- android/static-assets/images/address/circle_logged_out_v2.png
+- android/static-assets/images/address/circle_offline_v3.png
+- android/static-assets/images/address/im_header_address_v3.png
+- android/static-assets/images/decx_v4_shadow.png
+- android/static-assets/images/reply_btn_v2.png
+- android/static-assets/images/scratch-card/scratch-better-luck-blue.png
+- android/static-assets/images/scratch-card/scratch-better-luck-white.png
+- android/static-assets/images/scratch-card/scratch-bg-overlay-inside-v1.png
+- android/static-assets/images/scratch-card/scratch-bg-overlay-inside-v2-3.png
+- android/static-assets/images/scratch-card/scratch-bg-overlay-v2-4.png
+- android/static-assets/images/scratch-card/wrapper-scratch-card-v2.png
+- android/static-assets/webp/cuisine_empty_state.webp
+- androidx/activity/k
+- androidx/activity/result/j
+- androidx/lifecycle/viewmodel/compose/ViewModelKt
+- androidx/lifecycle/viewmodel/compose/ViewModelKt__ViewModelKt
+- androidx/lifecycle/viewmodel/navigation3/ViewModelStoreNavEntryDecoratorKt
+- androidx/lifecycle/viewmodel/navigation3/ViewModelStoreNavEntryDecoratorKt__ViewModelStoreNavEntryDecoratorKt
+- androidx/transition/h
+- androidx/transition/p
+- androidx/work/f
+- apartment/society
+- api/fraudnabuse/v1/entity
+- api/fraudnabuse/v1/fact/device-session/fingerprint
+- api/paylater/paytm/v1/isLinked
+- api/search/suggest/v1
+- api/v1/account/orders
+- api/v1/ai-search/
+- api/v1/app/login/call_verification_status
+- api/v1/cards/juspay
+- api/v1/config/preLaunch
+- api/v1/config/settings
+- api/v1/cricket/match-status
+- api/v1/dash/oms/order/history
+- api/v1/events/event-status
+- api/v1/getdecxconversation
+- api/v1/instamart/auto_suggest
+- api/v1/instamart/print_preview
+- api/v1/instamart/user/gift-cards
+- api/v1/json/account/orders
+- api/v1/json/ai-search/
+- api/v1/json/layout-section/CROSS_SELL
+- api/v1/json/layout-section/PRE_SEARCH
+- api/v1/json/unified-entity
+- api/v1/landing-page/POST_SIGNUP
+- api/v1/launch-configs
+- api/v1/layout-section/CROSS_SELL
+- api/v1/layout-section/PRE_SEARCH
+- api/v1/location_based_features
+- api/v1/order/getSingleOrder
+- api/v1/profiling/attributes
+- api/v1/ratings/order
+- api/v1/referral/intrigue
+- api/v1/referral/reveal
+- api/v1/referral/validity
+- api/v1/referrer/check
+- api/v1/referrer/contact
+- api/v1/referrer/landing
+- api/v1/review/dismiss
+- api/v1/reward
+- api/v1/track/card
+- api/v1/unified-entity
+- api/v1/user/dislike
+- api/v1/user/favorite
+- api/v1/user/mobile/otpverify
+- api/v1/user/paytmwallet/check_balance
+- api/v1/user/paytmwallet/sso_token
+- api/v1/user/profile
+- api/v2/app/call_otp
+- api/v2/app/login/verify
+- api/v2/app/login_check
+- api/v2/app/request_call_verification
+- api/v2/app/signup
+- api/v2/app/sms_otp
+- api/v2/app/whatsapp_otp
+- api/v2/cart/client/check_totals
+- api/v2/cart/client/flush
+- api/v2/cart/client/update
+- api/v2/help/conversations
+- api/v2/help/issues/order
+- api/v2/launch
+- api/v2/order/confirm
+- api/v2/pop/address/add
+- api/v2/ratings/create
+- api/v2/referrer/landing
+- api/v2/view/INSTAMART?pageType=INSTAMART_CART
+- api/v2/view/INSTAMART?pageType=INSTAMART_HOME
+- api/v3/app/login/call_verification_status
+- api/v3/app/login/verify
+- api/v3/app/request_call_verification
+- api/v3/app/signup
+- api/v3/app/sms_otp
+- api/v3/app/whatsapp_otp
+- api/v3/help/conversations
+- api/v3/json/search/dish-add
+- api/v3/search/dish-add
+- api/v3/user/profile
+- api/v4/user/profile
+- api_key.txt
+- app/model_asset
+- app/package
+- app/package/
+- app/release_config.json
+- app/resources
+- app/state.json
+- arrow/core/a
+- asset_metadata.json
+- back_to_top/ChevronUpStroke.png
+- base.html
+- bytes/second
+- campaign-collection/mxn
+- coil3/network/g
+- coil3/svg/internal/a
+- com/afollestad/materialdialogs/k
+- com/bumptech/glide/d
+- com/bumptech/glide/e
+- com/bumptech/glide/f
+- com/bureau/base/f
+- com/facebook/appevents/c
+- com/facebook/appevents/cloudbridge/a
+- com/facebook/appevents/cloudbridge/b
+- com/facebook/appevents/cloudbridge/d
+- com/facebook/appevents/cloudbridge/g
+- com/facebook/appevents/cloudbridge/m
+- com/facebook/appevents/f
+- com/facebook/appevents/ml/g
+- com/facebook/internal/h
+- com/facebook/internal/w
+- com/facebook/internal/y
+- com/fingerprintjs/android/fingerprint/b
+- com/google/android/exoplayer2/trackselection/b
+- com/google/android/exoplayer2/util/h
+- com/google/android/exoplayer2/util/i
+- com/google/android/gms/ads/y
+- com/google/android/gms/maps/internal/d
+- com/google/android/gms/measurement/internal/w
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/android/play/core/appupdate/b
+- com/google/android/play/core/splitinstall/i
+- com/google/android/play/core/splitinstall/l
+- com/google/common/util/concurrent/q
+- com/google/common/util/concurrent/r
+- com/google/firebase/sessions//
+- com/google/maps/android/compose/a
+- com/mixpanel/android/sessionreplay/sensitive_views/a
+- com/moengage/core/a
+- com/moengage/core/internal/data/reports/g
+- com/moengage/core/internal/model/data/w
+- com/moengage/core/internal/model/initialisation/a
+- com/moengage/core/internal/model/storage/a
+- com/moengage/core/model/data/a
+- com/moengage/core/model/e
+- com/moengage/pushbase/b
+- com/oplus/flashbacksdk/a
+- com/oplus/flashbacksdk/b
+- com/oplus/flashbacksdk/c
+- com/oplus/flashbacksdk/d
+- com/oplus/flashbacksdk/e
+- com/oplus/flashbacksdk/f
+- com/oplus/flashbacksdk/g
+- com/oplus/flashbacksdk/h
+- com/payu/crashlogger/e
+- com/squareup/okhttp/OkHttpClient
+- com/squareup/okhttp/OkUrlFactory
+- com/squareup/wire/internal/Internal
+- com/squareup/wire/internal/Internal__InternalJvmKt
+- com/swiggy/android/dw/schema/model/v2/a1
+- com/swiggy/android/dw/schema/properties/b2
+- com/swiggy/android/dw/schema/properties/o6
+- com/swiggy/locationplatform/centraladdressservice/v1/v
+- com/swiggy/pos/service/grpc/v1/q0
+- com/swiggy/pos/service/grpc/v1/s0
+- com/swiggy/pos/service/grpc/v1/z
+- config.json
+- config/app/
+- content/unknown
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.lite.provider.InstallReferrerProvider/
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.huawei.appmarket.commondata/item/5
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.samsung.android.mapsagent.providers.apptracking/info
+- content://org.npci.upi.security.pinactivitycomponent.clservices/execute
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getChallenge
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getCredential
+- content://org.npci.upi.security.pinactivitycomponent.clservices/getCredentialIntent
+- content://org.npci.upi.security.pinactivitycomponent.clservices/registerApp
+- dd/MM/yyyy
+- defaultArcusConfig.json
+- default_config.json
+- dexopt/baseline.prof
+- dineout/new_home/do_live_it_up3.png
+- emoji_db.json
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter_assets/NOTICES.Z
+- genie/onboarding
+- group_order/group_order_pmm_menu.png
+- hide_signal_feedback.html
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://javax.xml.XMLConstants/feature/secure-processing
+- http://juspay.in
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/aapt
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://uri.etsi.org/01903/v1.1.1#
+- http://www.google-analytics.com
+- http://www.ietf.org/internet-drafts/draft-eastlake-xmldsig-uri-02.txt
+- http://www.nue.et-inf.uni-siegen.de/~geuer-pollmann/#xpathFilter
+- http://www.w3.org/1999/XSL/Transform
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/09/xmldsig#
+- http://www.w3.org/2000/09/xmldsig#Manifest
+- http://www.w3.org/2000/09/xmldsig#base64
+- http://www.w3.org/2000/09/xmldsig#dsa-sha1
+- http://www.w3.org/2000/09/xmldsig#enveloped-signature
+- http://www.w3.org/2000/09/xmldsig#hmac-sha1
+- http://www.w3.org/2000/09/xmldsig#rsa-sha1
+- http://www.w3.org/2000/09/xmldsig#sha1
+- http://www.w3.org/2000/svg
+- http://www.w3.org/2000/xmlns/
+- http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha1
+- http://www.w3.org/2001/04/xmldsig-more#hmac-md5
+- http://www.w3.org/2001/04/xmldsig-more#hmac-ripemd160
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha256
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha384
+- http://www.w3.org/2001/04/xmldsig-more#hmac-sha512
+- http://www.w3.org/2001/04/xmldsig-more#md5
+- http://www.w3.org/2001/04/xmldsig-more#rsa-md5
+- http://www.w3.org/2001/04/xmldsig-more#rsa-ripemd160
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha384
+- http://www.w3.org/2001/04/xmldsig-more#rsa-sha512
+- http://www.w3.org/2001/04/xmldsig-more#sha384
+- http://www.w3.org/2001/04/xmlenc#
+- http://www.w3.org/2001/04/xmlenc#aes128-cbc
+- http://www.w3.org/2001/04/xmlenc#aes192-cbc
+- http://www.w3.org/2001/04/xmlenc#aes256-cbc
+- http://www.w3.org/2001/04/xmlenc#dh
+- http://www.w3.org/2001/04/xmlenc#kw-aes128
+- http://www.w3.org/2001/04/xmlenc#kw-aes192
+- http://www.w3.org/2001/04/xmlenc#kw-aes256
+- http://www.w3.org/2001/04/xmlenc#kw-tripledes
+- http://www.w3.org/2001/04/xmlenc#ripemd160
+- http://www.w3.org/2001/04/xmlenc#rsa-1_5
+- http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p
+- http://www.w3.org/2001/04/xmlenc#sha256
+- http://www.w3.org/2001/04/xmlenc#sha512
+- http://www.w3.org/2001/04/xmlenc#tripledes-cbc
+- http://www.w3.org/2001/10/xml-exc-c14n#
+- http://www.w3.org/2001/10/xml-exc-c14n#WithComments
+- http://www.w3.org/2001/XMLSchema
+- http://www.w3.org/2001/XMLSchema-datatypes
+- http://www.w3.org/2001/XMLSchema-instance
+- http://www.w3.org/2001/XMLSchema.dtd
+- http://www.w3.org/2002/04/xmldsig-filter2
+- http://www.w3.org/2002/06/xmldsig-filter2
+- http://www.w3.org/2006/12/xml-c14n11
+- http://www.w3.org/2006/12/xml-c14n11#WithComments
+- http://www.w3.org/Signature/Drafts/xmldsig-core/xmldsig-core-schema.rng
+- http://www.w3.org/TR/1999/REC-xpath-19991116
+- http://www.w3.org/TR/1999/REC-xslt-19991116
+- http://www.w3.org/TR/2001/REC-xml-c14n-20010315
+- http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments
+- http://www.w3.org/TR/2001/WD-xptr-20010108
+- http://www.w3.org/TR/SVG11/feature#
+- http://www.w3.org/XML/1998/namespace
+- http://www.w3.org/ns/ttml#parameter
+- http://www.xmlsecurity.org/NS/#configuration
+- http://www.xmlsecurity.org/experimental#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://%sassets.juspay.in/hyper/bundles/app/in.juspay.hyperos/%s/v1-boot_loader.zip
+- https://%sassets.juspay.in/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://%spayments.as1.juspay.io/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://%spayments.eu1.juspay.io/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://%spayments.juspay.io/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://.facebook.com
+- https://accosa-ivs.s3.ap-south-1.amazonaws.com/accosa-ivs/v1/emv/visa/images/visa_logo.jpg
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://acssimuat.payubiz.in/termUrl/DecoupledResponse
+- https://admob-gmats.uc.r.appspot.com/
+- https://amazonpay.amazon.in/v3/sdk/metric-events
+- https://analytics.swiggy.com
+- https://aomedia.org/emsg/ID3
+- https://apac.account.amazon.com
+- https://api-in.mixpanel.com
+- https://api-js.mixpanel.com/record
+- https://api-ns1.juspay.in
+- https://api-ns3.juspay.in
+- https://api-sandbox.amazon.co.jp
+- https://api.amazon.co.jp
+- https://api.amazon.co.uk
+- https://api.amazon.com
+- https://api.amazon.in
+- https://api.juspay.in
+- https://api.mixpanel.com
+- https://api.mixpanel.com/engage/
+- https://api.mixpanel.com/groups/
+- https://api.mixpanel.com/settings
+- https://api.mixpanel.com/track
+- https://api.mixpanel.com/track/
+- https://api.sandbox.amazon.co.uk
+- https://api.sandbox.amazon.com
+- https://api.whatsapp.com/send?phone=+91
+- https://apitest.payu.in/merchant/postservice.php?form=2
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://app.swiggy.com
+- https://arcus-uswest.amazon.com
+- https://assets.juspay.in
+- https://assets.juspay.in/a.html
+- https://assets.juspay.in/hyper/bundles/acs/in.juspay.godel/1.4.9/v1-acs.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.dotp/7.18.0/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.ec/7.82.4/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.godel/1.14.0/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.hyperupi/2.7.91-release-01122026.2/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/in.juspay.inappupi/2.5.8/android/v1-index_bundle.zip
+- https://assets.juspay.in/hyper/bundles/app/tracker/2.2.4/v1-tracker.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.dotp/common/2.0.55/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.ec/common/1.10.0/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.godel/1.7.2/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/config/in.juspay.inappupi/common/2.0.167/v1-config.zip
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/swiggy/android/release/manifest.json
+- https://assets.juspay.in/hyper/bundles/in.juspay.merchants/swiggy/android/release/sdk_config.json
+- https://assets.juspay.in/hyper/bundles/release/in.juspay.godel/android/1.0rc2/common/1.0.1/v1-boot_loader.zip
+- https://assets.juspay.in/hyper/configs/in.juspay.merchants/swiggy/android/release/unified_config.json
+- https://assets.juspay.in/hyper/configs/swiggy/in.juspay.hyperupi/1.44.2/v1-configuration.zip
+- https://assets.juspay.in/hyper/configs/swiggy/in.juspay.hyperupi/1.44.2/v1-strings.zip
+- https://assets.juspay.in/hyper/configs/swiggy/in.juspay.hyperupi/2.0.3/configuration/v1-icons.zip
+- https://assets.juspay.in/hyper/images/common/ic_back_arrow.png
+- https://assets.juspay.in/juspay/hyper-os/in.juspay.hyperos/release/2.0rc1/2.12.15/v1-boot_loader.zip
+- https://assets.juspay.in/juspay/payments/2.0/release/v1-config.zip
+- https://b67f7794189c.edge.sdk.awswaf.com/b67f7794189c/344426cad026/
+- https://b67f7794189c.edge.sdk.awswaf.com/b67f7794189c/7b9f3ea016ba/
+- https://b67f7794189c.edge.sdk.awswaf.com/b67f7794189c/81993554fef1/
+- https://bfp.prd.bureau.id/
+- https://cbjs.payu.in/js/sdk_js/v3/
+- https://chkout.swiggy.com
+- https://collection-comparison-fixture.invalid/
+- https://csi.gstatic.com/csi
+- https://dash.swiggy.com
+- https://de-docs.s3.amazonaws.com/de-images/
+- https://de-docs.s3.amazonaws.com/photographs/
+- https://debug.logs.juspay.net/godel/analytics
+- https://developer.apple.com/streaming/emsg-id3
+- https://dia.bureau.id
+- https://dineout-media-assets.swiggy.com/dineout/json/events/entity_tile.json
+- https://disc.swiggy.com
+- https://disc.swiggy.com/api/v2/launch
+- https://disc.swiggy.com/connect
+- https://disc.swiggy.com/connect\
+- https://disc.swiggy.comapi/v2/launch
+- https://en.wikipedia.org/
+- https://eu.account.amazon.com
+- https://example.com/reward_icon.png
+- https://facebook.com
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://firebaseinstallations.googleapis.com/v1/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/
+- https://firebaseremoteconfig.googleapis.com/v1/projects/%s/namespaces/%s:fetch
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/
+- https://firebaseremoteconfigrealtime.googleapis.com/v1/projects/%s/namespaces/%s:streamFetchInvalidations
+- https://fulfillment-middleware.swiggy.com
+- https://fundingchoicesmessages.google.com/a/consent
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/sdk-core-v40-loader.html
+- https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://in.api.clevertap.com/1/upload
+- https://info.payu.in/merchant/MobileAnalytics
+- https://info.payu.in/merchant/postservice.php?form=2
+- https://insanelygood.swiggy.com/insanelygood
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/Item%20Pass/saver_pass_loader.lottie
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/Print-Store/Success_Lottie.json
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/Switch/Final%20%20Lottie/switch_item_add.lottie
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/cart-crouton-2-0/free_del_black.lottie
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/cart-crouton-2-0/free_del_unlocked.lottie
+- https://instamart-media-assets.swiggy.com/IM-PD-Assets/cart-crouton-2-0/max_saver_unlocked.lottie
+- https://instamart-media-assets.swiggy.com/IM-app-launcher/explainer_lottie_launcher_compressed.json
+- https://instamart-media-assets.swiggy.com/IM-app-launcher/explainer_lottie_launcher_compressed.json\
+- https://instamart-media-assets.swiggy.com/InstamartAssets/Habit_Formation/HF%20onboarding.json
+- https://instamart-media-assets.swiggy.com/InstamartAssets/Habit_Formation/HF%20onboarding.json\
+- https://instamart-media-assets.swiggy.com/LPG%20assets/Frame.png
+- https://instamart-media-assets.swiggy.com/instamart-print-store/printer-loader.json
+- https://instamart-media-assets.swiggy.com/instamart-print-store/printer-loader.json\
+- https://instamart-media-assets.swiggy.com/kirti/PathwayOnboardingBell.wav
+- https://instamart-media-assets.swiggy.com/kirti/pathwayOnboardingMain.lottie
+- https://instamart-media-assets.swiggy.com/swiggy/image/upload/InstamartAssets/Gradient%205.1.json\
+- https://instamart-media-assets.swiggy.com/swiggy/image/upload/c_fit,fl_lossy,f_webp,q_auto:eco,w_
+- https://instamart.in/instamart-terms-of-use
+- https://instamart.in/privacy-policy
+- https://instamax.swiggy.com
+- https://logs.juspay.in/godel/analytics
+- https://logs.juspay.io/godel/analytics
+- https://lwa.amazon.in
+- https://maps.googleapis.com
+- https://maps.swiggy.com/
+- https://maps.swiggy.com/connect
+- https://media-assets.swiggy.com
+- https://media-assets.swiggy.com/AIP/LeaveCart.png
+- https://media-assets.swiggy.com/AIP/LeaveCart.png\
+- https://media-assets.swiggy.com/Food_EO/BLCK_EO_mov_unlocked_new-5.lottie
+- https://media-assets.swiggy.com/Food_EO/ONE_EO_mov_unlocked_new-5.lottie
+- https://media-assets.swiggy.com/InstaFarm/Insta%20Farm%20(5).lottie
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%201.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%202.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%203.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%204.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%205.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/Error%20State%206.png
+- https://media-assets.swiggy.com/Irctc_Food%20on%20Train/OCR/irctc%20ticket%20scanner.lottie
+- https://media-assets.swiggy.com/MERCHANDISING_BANNERS/IMAGES/MERCH/2026/5/21/2c091644-5ce1-4dd3-8440-24422cd681d5_Widget.jpeg
+- https://media-assets.swiggy.com/TSv4/test/ftue_lottie_scratch_card_fix.lottie\
+- https://media-assets.swiggy.com/android/static-assets/hcms/remoterive/
+- https://media-assets.swiggy.com/android/static-assets/images/chat_bg_illustration.png
+- https://media-assets.swiggy.com/android/static-assets/images/dechaticon.png
+- https://media-assets.swiggy.com/android/static-assets/images/edit_declined_illustation.png
+- https://media-assets.swiggy.com/android/static-assets/images/im_multichat_decx_v2.png
+- https://media-assets.swiggy.com/android/static-assets/images/multichat_decx_v2.png
+- https://media-assets.swiggy.com/android/static-assets/images/order_info_tooltip_icon.png
+- https://media-assets.swiggy.com/android/static-assets/images/sampling_error_illus.png
+- https://media-assets.swiggy.com/android/static-assets/images/sampling_refresh_loading.png
+- https://media-assets.swiggy.com/android/static-assets/others/delGuyDefaultPreloader.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/lottie-migration/listening_food.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/lottie-migration/listening_pop.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/lottie-migration/success_food.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/lottie-migration/success_pop.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/pink_scratch_card_ftue.lottie
+- https://media-assets.swiggy.com/android/static-assets/others/pink_scratch_card_ftue_v2.lottie\
+- https://media-assets.swiggy.com/android/static-assets/others/search_loader_optimised.lottie
+- https://media-assets.swiggy.com/assets-aggregator/main_v3.json
+- https://media-assets.swiggy.com/assets-aggregator/main_v3.json\
+- https://media-assets.swiggy.com/express%20sla%20v1.09.json\
+- https://media-assets.swiggy.com/scratch-cards-3p/Confetti.lottie
+- https://media-assets.swiggy.com/shivangi/New%20TS%20with%20DND/location%20icon.png
+- https://media-assets.swiggy.com/ss%20lottie/Cart.lottie
+- https://media-assets.swiggy.com/swiggy/image/upload/
+- https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_276/super_logo.png
+- https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_960,c_scale/supl__1.png
+- https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_960,c_scale/supl__2.png
+- https://media-assets.swiggy.com/swiggy/image/upload/loader_optimized.json\
+- https://media-assets.swiggy.com/swiggy/image/upload/test/group_order/onboarding_illustration.png
+- https://media-assets.swiggy.com/swiggy/image/upload/test/group_order/onboarding_illustration.png\
+- https://media-assets.swiggy.com/swiggy/raw/upload/InstamartAssets/Swiggy%20One/One_animation_badge.json
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-app.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-manifest.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment-add-new-card.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment-add-new-upi.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment-enter-cvv.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment-failed.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment-timer.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-payment.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-swiggyPay.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-swiggySuper.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/raw/upload/static-assets/production_ci_pwa/js/es2015-vendor.1b901990eea488b0.js
+- https://media-assets.swiggy.com/swiggy/video/upload/v1685089112/Footage_Final_Shorter_xskkev.mp4\
+- https://mobiletest.payu.in/merchant/MobileAnalytics
+- https://na.account.amazon.com
+- https://netsafe\\.hdfcbank\\.com/ACSWeb/authJsp/authImprovedHopsTxnPage\\.jsp.*
+- https://newrelic.com
+- https://olamoney.com
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://payments-staging.swiggy.com
+- https://payments.%sjuspay.io/hyper/bundles/in.juspay.merchants/%s/android/%s/release-config-v2.json?toss=%s
+- https://payments.juspay.in
+- https://payments.sandbox.juspay.in
+- https://payments.swiggy.com
+- https://payments.swiggy.com/?flow=cart
+- https://payments.swiggy.com/?flow=dineoutcart&state=BILL_PAYMENT_CART
+- https://payments.swiggy.com/?flow=dineoutcart&state=TABLE_RESERVATION_CART
+- https://payments.swiggy.com/?flow=dineoutcart&state=TABLE_RESERVATION_CART\
+- https://payments.swiggy.com/?flow=payment
+- https://payments.swiggy.com/?state=ADD_NEW_CARD
+- https://payments.swiggy.com/?state=MANAGE_CARD
+- https://payments.swiggy.com/dineout/success
+- https://payments.swiggy.com/static-html/mro-cart-main-app/?state=MRO_FOOD_CART
+- https://payments.swiggy.com/static-html/quick-checkout-main-app-cart/?state=QUICK_CHECKOUT
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://play.google.com/store/apps/details?id=in.swiggy.android
+- https://play.google.com/store/apps/details?id=in.swiggy.android.instamart
+- https://pos.swiggy.com
+- https://privacy-sandbox.appsflyersdk.com/api/trigger
+- https://profile.swiggy.com/api/v1/catering/irctc/journey
+- https://profile.swiggy.comapi/v2/app/sms_otp
+- https://profile.swiggy.comapi/v3/app/sms_otp
+- https://profile.swiggy.comapi/v3/app/whatsapp_otp
+- https://promos.swiggy.com/de-vaccinated-faqs/v4/index.html
+- https://public.releases.juspay.in
+- https://public.releases.juspay.in/wapi
+- https://s3-ap-southeast-1.amazonaws.com
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/dash-front/js/app.es6.7841cb4b3d1be215.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/dash-front/js/manifest.es6.7841cb4b3d1be215.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/dash-front/js/misc.es6.7841cb4b3d1be215.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/dash-front/js/vendors.es6.7841cb4b3d1be215.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/app.961b45606ecbcd5e526.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpChatEngine.76f769d9f31b0c52e62.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpChatLib.90e1a531fb785f3852a.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpConversations.1a1ad9cb518598eb937.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpFreshChat.60fe22722c040884fca.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpSelfServe.d094f4346e9e38b8215.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/helpcenter.697299288ed9ae05400.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/manifest.c52fe865fce09b6467a.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/js/vendor.b032e4bf89df30f701f.js
+- https://s3-ap-southeast-1.amazonaws.com/static.swiggy/production_pwa_helpcenter/libs/raven.js
+- https://saga.beta.yesbank.upi.juspay.in/godel/analytics
+- https://saga.yesbank.upi.juspay.in/godel/analytics
+- https://sandbox.assets.juspay.in
+- https://sandbox.assets.juspay.in/godel/analytics
+- https://sandbox.assets.juspay.in/hyper/bundles/in.juspay.merchants/
+- https://sandbox.juspay.in
+- https://sandbox\\.juspay\\.in/v2/pay/start/.*
+- https://secure.payu.in/AuthorizeTransaction.php
+- https://secure.payu.in/_payment
+- https://secure.payu.in/decoupled/AuthData
+- https://securegw\\.paytm\\.in/instaproxy/direct/payment/payonbank/v2.*
+- https://securegw\\.paytm\\.in/instaproxy/directbank/.*
+- https://securegw\\.paytm\\.in/theia/v1/directBankCardPayment.*
+- https://securegw\\.paytm\\.in/theia/v1/transactionStatus.*
+- https://sentry.payu.in/api/32/store/
+- https://spns.swiggy.com/
+- https://ssl.google-analytics.com
+- https://stores.swiggy.com
+- https://stores.swiggy.com/connect
+- https://stores.swiggy.com/connect\
+- https://stores.swiggy.com/health-check
+- https://stores.swiggy.com/instamart/search?custom_back=true&globalSearch=true
+- https://swiggy.onelink.me/888564224/dcbusu4j
+- https://t.o-s.io/aclick?device_id=
+- https://test.payu.in/AuthorizeTransaction.php
+- https://test.payu.in/_payment
+- https://test.payu.in/decoupled/AuthData
+- https://toing-media-assets.swiggy.com/Toing%20Vs%20Other%20apps/aniamtion/for-s23%20(1).lottie\
+- https://toing-media-assets.swiggy.com/android/static-assets/images/toing_mulitchat_decx_v2.png
+- https://webviews.swiggy.com/portal-static-page/irctc_address_change/?ctaType=
+- https://webviews.swiggy.com/portal-static-page/privacy_policy_international
+- https://webviews.swiggy.com/swiggy-money/
+- https://webviews.swiggy.com/swiggy-money/ledger/index.html
+- https://wibmo.s3.ap-southeast-1.amazonaws.com/3DSS-Android/mastercard.png
+- https://www.dineout.co.in/
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- https://www.reload.in/recharge/
+- https://www.swiggy.com
+- https://www.swiggy.com/
+- https://www.swiggy.com/instamart
+- https://www.swiggy.com/mapi/help/resources
+- https://www.swiggy.com/rate/{orderId}
+- https://www.swiggy.com/restaurants
+- https://www.swiggy.com/stores/instamart/campaign-collection/mxn?layoutId=13001&customerPage=STORES_MxN_15&custom_back=true&from_share=true
+- https://www.swiggy.com/swiggy-dineout
+- https://www.swiggy.com/swiggy-super
+- https://www.swiggy.com/swiggy-super/?v2=true&makePayment=
+- https://www.swiggy.com/terms-and-conditions\
+- https://www.swiggy.com\
+- im_default_config.json
+- impression-lottie/loader-api-fail
+- in/swiggy/address/formV2/data/i
+- in/swiggy/address/v5/analytics/d
+- in/swiggy/address/v5/analytics/i
+- in/swiggy/android/addresskit/models/d
+- in/swiggy/android/addresskit/models/f
+- in/swiggy/android/addresskit/models/g
+- in/swiggy/android/addresskit/models/h
+- in/swiggy/android/addresskit/models/j
+- in/swiggy/android/addresskit/models/k
+- in/swiggy/android/addresskit/models/l
+- in/swiggy/android/addresskit/models/m
+- in/swiggy/android/addresskit/models/n
+- in/swiggy/android/apputils/models/e
+- in/swiggy/android/apputils/web/a
+- in/swiggy/android/atlas/h
+- in/swiggy/android/commonapp_kit/deeplink/a
+- in/swiggy/android/commonsui/ui/fragment/c
+- in/swiggy/android/commonsui/ui/fragment/e
+- in/swiggy/android/commonsui/view/storyView/model/a
+- in/swiggy/android/compose/screen/host/b2
+- in/swiggy/android/compose/screen/host/d2
+- in/swiggy/android/compose/screen/host/f2
+- in/swiggy/android/compose/screen/host/h2
+- in/swiggy/android/compose/screen/host/i1
+- in/swiggy/android/compose/screen/host/j2
+- in/swiggy/android/compose/screen/host/k1
+- in/swiggy/android/compose/screen/host/l2
+- in/swiggy/android/compose/screen/host/m1
+- in/swiggy/android/compose/screen/host/o1
+- in/swiggy/android/compose/screen/host/q0
+- in/swiggy/android/compose/screen/host/q1
+- in/swiggy/android/compose/screen/host/t0
+- in/swiggy/android/compose/screen/host/v0
+- in/swiggy/android/compose/screen/host/w1
+- in/swiggy/android/compose/screen/host/x0
+- in/swiggy/android/compose/screen/host/z0
+- in/swiggy/android/dash/tracking/map/h
+- in/swiggy/android/dash/view/a
+- in/swiggy/android/deeplinks/processor/a
+- in/swiggy/android/deeplinks/processor/d
+- in/swiggy/android/deeplinks/processor/g
+- in/swiggy/android/deeplinks/processor/h
+- in/swiggy/android/deeplinks/processor/i
+- in/swiggy/android/deeplinks/processor/j
+- in/swiggy/android/deeplinks/processor/k
+- in/swiggy/android/deeplinks/processor/l
+- in/swiggy/android/deeplinks/processor/m
+- in/swiggy/android/deeplinks/resolver/a
+- in/swiggy/android/deeplinks/resolver/b
+- in/swiggy/android/deeplinks/resolver/c
+- in/swiggy/android/deeplinks/resolver/d
+- in/swiggy/android/discovery/services/a0
+- in/swiggy/android/dish/model/a
+- in/swiggy/android/dish/model/d
+- in/swiggy/android/dls/addbutton/u
+- in/swiggy/android/dls/button/g
+- in/swiggy/android/dls/cardcontainer/b
+- in/swiggy/android/dls/haptics/a
+- in/swiggy/android/dls/icon/a
+- in/swiggy/android/dls/icon/b
+- in/swiggy/android/dls/textview/l
+- in/swiggy/android/dls/textview/s
+- in/swiggy/android/dls/textview/t
+- in/swiggy/android/dls/textview/v
+- in/swiggy/android/dls/textview/x
+- in/swiggy/android/dls/theme/a
+- in/swiggy/android/feature/collection/w0
+- in/swiggy/android/feature/collection/x
+- in/swiggy/android/feature/featureFlags/impl/b
+- in/swiggy/android/feature/featureFlags/impl/c
+- in/swiggy/android/feature/featureFlags/storage/impl/a
+- in/swiggy/android/feature/fingerprint/apiintegrity/a
+- in/swiggy/android/feature/fingerprint/apiintegrity/d
+- in/swiggy/android/feature/fingerprint/apiintegrity/g
+- in/swiggy/android/feature/fingerprint/apiintegrity/j
+- in/swiggy/android/feature/fingerprint/apiintegrity/m
+- in/swiggy/android/feature/offers/newsortfilter/viewmodel/a
+- in/swiggy/android/feature/ozone/b
+- in/swiggy/android/feature/search/a
+- in/swiggy/android/foodcartcommons/services/d
+- in/swiggy/android/fragments/e
+- in/swiggy/android/fragments/f
+- in/swiggy/android/fragments/i
+- in/swiggy/android/imCart/crouton/k
+- in/swiggy/android/imCart/data/network/utils/b
+- in/swiggy/android/imCart/data/network/utils/c
+- in/swiggy/android/imOverlay/deeplink/a
+- in/swiggy/android/imPdp/deeplink/a
+- in/swiggy/android/imshoppinglist/shoppingListV2/listing/data/b
+- in/swiggy/android/instamart/config/s
+- in/swiggy/android/instamart/store/a
+- in/swiggy/android/instamart/store/g
+- in/swiggy/android/instamart/store/k
+- in/swiggy/android/instamart/utils/a
+- in/swiggy/android/instamart_base/offer/a
+- in/swiggy/android/instamart_base/store/data/a
+- in/swiggy/android/instamart_base/store/data/c
+- in/swiggy/android/instamart_base/store/data/f
+- in/swiggy/android/instamart_base/store/data/i
+- in/swiggy/android/instamart_base/store/data/l
+- in/swiggy/android/instamart_widgets/di/a
+- in/swiggy/android/instamart_widgets/di/b
+- in/swiggy/android/instamartcommons/imReels/fragment/f
+- in/swiggy/android/menucommons/utils/a
+- in/swiggy/android/mndutils/datamodel/a
+- in/swiggy/android/mndutils/datamodel/c
+- in/swiggy/android/mndutils/datamodel/h
+- in/swiggy/android/mndutils/model/a
+- in/swiggy/android/mvvm/services/f
+- in/swiggy/android/mxn/bindingadapters/p
+- in/swiggy/android/mxn/grid/nativemxn/e
+- in/swiggy/android/network/interceptors/l
+- in/swiggy/android/network/interceptors/u
+- in/swiggy/android/notificationkit/iconshortcuts/a
+- in/swiggy/android/notificationkit/processors/b
+- in/swiggy/android/nux/constants/a
+- in/swiggy/android/nux/fragments/b
+- in/swiggy/android/nux/loginlimit/i
+- in/swiggy/android/perfkit/perfprofiling/constants/a
+- in/swiggy/android/perfkit/perfprofiling/constants/b
+- in/swiggy/android/perfkit/perfprofiling/network/d
+- in/swiggy/android/perfmetrics/startup/a
+- in/swiggy/android/pnrscan_kit/o
+- in/swiggy/android/repositories/saveablecontexts/e
+- in/swiggy/android/screenshotcapture/kit/g
+- in/swiggy/android/screenshotcapture/kit/u
+- in/swiggy/android/searchsuggestion/commons/enums/a
+- in/swiggy/android/searchsuggestion/utils/a
+- in/swiggy/android/searchutils/a
+- in/swiggy/android/splashrevamped/fragment/b
+- in/swiggy/android/swiggylynx/plugin/swiggylynxcoreplugin/socialshare/custom/b
+- in/swiggy/android/swiggylynx/ui/b
+- in/swiggy/android/swiggylynx/ui/fragment/h
+- in/swiggy/android/swiggylynx/ui/h
+- in/swiggy/android/swiggylynx/ui/o
+- in/swiggy/android/track/activities/a
+- in/swiggy/android/track/compose/kit/a
+- in/swiggy/android/track/compose/kit/a0
+- in/swiggy/android/track/compose/kit/c
+- in/swiggy/android/track/compose/kit/c0
+- in/swiggy/android/track/compose/kit/c1
+- in/swiggy/android/track/compose/kit/e0
+- in/swiggy/android/track/compose/kit/g
+- in/swiggy/android/track/compose/kit/g0
+- in/swiggy/android/track/compose/kit/h1
+- in/swiggy/android/track/compose/kit/i
+- in/swiggy/android/track/compose/kit/i0
+- in/swiggy/android/track/compose/kit/k0
+- in/swiggy/android/track/compose/kit/m0
+- in/swiggy/android/track/compose/kit/m1
+- in/swiggy/android/track/compose/kit/o0
+- in/swiggy/android/track/compose/kit/o1
+- in/swiggy/android/track/compose/kit/q
+- in/swiggy/android/track/compose/kit/q0
+- in/swiggy/android/track/compose/kit/s
+- in/swiggy/android/track/compose/kit/s0
+- in/swiggy/android/track/compose/kit/s2
+- in/swiggy/android/track/compose/kit/u
+- in/swiggy/android/track/compose/kit/u0
+- in/swiggy/android/track/compose/kit/w
+- in/swiggy/android/track/compose/kit/y
+- in/swiggy/android/track/v4/repository/f
+- in/swiggy/android/utils/toolargetool/d
+- in/swiggy/android/widget/clustercard/di/a
+- in/swiggy/android/widget/grid/rxcards/view/di/a
+- in/swiggy/android/widget/instamart/grid/di/a
+- in/swiggy/android/widget/instamart/item/component/a0
+- in/swiggy/android/widget/instamart/item/component/w
+- in/swiggy/android/widget/instamart/item/kit/marker/c
+- in/swiggy/android/widget/list/label/di/a
+- in/swiggy/android/widget/multisizemxn/item/q
+- in/swiggy/android/widget/multisizemxn/view/a
+- in/swiggy/android/widget/rxcards/viewmodels/rdg/k
+- in/swiggy/android/widget/rxcards/viewmodels/rig/j
+- in/swiggy/android/widget/rxcards/viewmodels/rig/o
+- in/swiggy/android/widget/rxcards/viewmodels/rig/r
+- in/swiggy/dls/common_component_kit/view/dotIndicator/a
+- in/swiggy/dls/componentkit/icon/a
+- in/swiggy/dls/componentkit/menuitem/c
+- in/swiggy/dls/componentkit/view/pageIndicator/c
+- in/swiggy/dls/im/componentkit/croutons/cart/b0
+- in/swiggy/dls/im/componentkit/items/coloredChips/a
+- in/swiggy/koordinates/compass/reverseGeocode/api/data/d
+- in/swiggy/localsearch/text/synonyms/a
+- instamart/campaign-collection/listing
+- instamart/campaign-collection/mxn-subpage
+- instamart/category
+- instamart/category-listing
+- instamart/category_listing_filter
+- instamart/collection-listing-subpage
+- instamart/contextual_discovery_listing
+- instamart/contextual_discovery_listing/halfcard
+- instamart/ep/recently-browsed
+- instamart/ep/ymal
+- instamart/giftCustomize
+- instamart/info_presentation
+- instamart/item-pass-selection-page
+- instamart/item-pass-store
+- instamart/item-pass-store-page
+- instamart/multivariant
+- instamart/personalised_discovery
+- instamart/personalised_mxn
+- instamart/reels
+- instamart/reorder
+- instamart/search
+- instamart/view_similar
+- instamart/wishlist
+- instamart/wishlist-collection-subpage
+- instamart_nux.json
+- integration/send_report_add_call
+- interceptheader.html
+- io/ktor/http/c0
+- io/ktor/util/date/e
+- io/ktor/util/date/f
+- java/net/URL
+- labels.txt
+- lib/arm64-v8a/libflutter.so
+- local_testing_config.xml
+- login_progressbar_lottie/scissors.json
+- manifest.json
+- mark/reset
+- market://details?id=in.swiggy.android.instamart
+- me/permissions
+- message/pn-response
+- message/text
+- mnd/rx/disable_rx.svg
+- my-account/settings
+- newrelic/applicationExitInfo
+- newrelic/logReporting
+- newrelic/sessionReplay/
+- npci_otp_rules.json
+- oauth/access_token
+- okhttp3/OkHttpClient
+- okhttp3/OkUrlFactory
+- org/apache/xml/security/resource/xmlsecurity
+- org/jetbrains/compose/resources/b
+- org/jetbrains/compose/resources/r
+- org/slf4j/helpers/g
+- overrides.txt
+- payment/presentation/api/v1/upi/delete
+- pkg.json
+- pref_moe.xml
+- pref_moe_common.xml
+- pref_moe_encrypted.xml
+- privacy-sandbox/register-app-conversion
+- push.json
+- rc_version.txt
+- release_config.json
+- resource/config.xml
+- resources.json
+- sdk_config.json
+- search/ORDERED_
+- search_result_flash/Dish.json
+- search_result_flash/Restaurant.json
+- signed-url/download
+- signed-url/upload/address-images
+- signed-url/upload/voice-directions
+- swiggy-super/confirm?
+- swiggy-super/plan-selection
+- swiggy://webviewV2?payment_plugin=true&pushScreen=true&webview_url=https%3A%2F%2Fsia.swiggy.com%2F%3Frxid%3Drestaurant_id=1276653
+- swiggy://webviewV2?pushScreen=true&isIrctcPnrFlow=true&webview_url=https%3A%2F%2Fwebviews.swiggy.com%2Fportal-static-page%2Firctc_pnr_search%2F%3Fcustom_back%3Dtrue%26source%3Dorganic%26widgetId%3Daccount_section%26medium%3Dappaccount
+- temp/push.json
+- user/upcoming-bookings
+- user/v1/transactions/refunds/ack
+- user/v1/transactions/refunds/active/count
+- v1/accounts/signInWithTID
+- v1/deviceService/config
+- v1/deviceService/deviceData/android
+- v1/sdk/track/click
+- v1/sdk_logging/android
+- v1/tag/search
+- v1/token/refresh
+- v1689156739/curation_stories/placeHolder2
+- v2/sdk/device
+- v2/sdk/report
+- v3/dlm/issue/update
+- v3/order/address-update-eligible
+- v3/sdkconfig/android/
+- /hG
+- data/log4j.xml
+- http://relaxng.org/ns/structure/1.0
+- http://www.oasis-open.org/committees/relax-ng/compatibility.html#id
+- http://www.w3.org/2000/09/xmldsig#
+- http://www.w3.org/2001/04/xmlenc#
+- http://www.w3.org/2001/XMLSchema
+- http://www.w3.org/2001/XMLSchema-datatypes
+- http://www.w3.org/2001/XMLSchema-instance
+- http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd
+- http://www.xmlsecurity.org/NS/#configuration
+[92m
+[Mailto]
+[0m- app-feedback@swiggy.in
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Instamart/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

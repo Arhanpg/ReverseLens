@@ -1,0 +1,33 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/JioMart/input/JioMart.apk 
+                  -o = /tmp/reverselens_batch_scratch/JioMart/engines/apkeditor/
+                     = raw/apkeditor/decoded                                    
+ ______________________________________________________________________________ 
+00.023 I: [DECOMPILE] Loading ...
+00.243 I: [DECOMPILE] Decompiling to xml ...
+00.674 I: [DECOMPILE] Initializing android framework ...
+00.674 I: [DECOMPILE] Loading android framework for version: 36
+00.789 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.816 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.877 I: [DECOMPILE] Validating resource names ...
+00.991 I: [DECOMPILE] All resource names are valid
+00.992 I: [DECOMPILE] Decode: archive-info.json
+01.000 I: [DECOMPILE] Decode: uncompressed-files.json
+01.029 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.139 I: [DECOMPILE] public.xml: com.jpl.jiomart -> package_1
+01.179 I: [DECOMPILE] Res files: resources
+02.691 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+02.692 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+02.693 I: [DECOMPILE] Ignore non bin xml: res/raw/places_keep.xml
+02.896 I: [DECOMPILE] Dex files: 3
+02.896 I: [DECOMPILE] Loading full dex files ...
+06.077 I: [DECOMPILE] Baksmali: v037<9463> classes.dex
+21.490 I: [DECOMPILE] Baksmali: v037<10219> classes2.dex
+33.680 I: [DECOMPILE] Baksmali: v037<5523> classes3.dex
+43.662 I: [DECOMPILE] Extracting root files ...
+43.833 I: [DECOMPILE] Dumping signatures ...
+43.834 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/JioMart/engines/apkeditor/raw/apkeditor/decoded

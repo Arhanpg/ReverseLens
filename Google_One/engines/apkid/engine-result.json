@@ -1,0 +1,72 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T07:38:02Z",
+  "cpu_time_ms": 3739,
+  "duration_ms": 3948,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "Google_One-apkid-7d3a8bf9",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "d111b63d697007c36df3bab7d2c14dfc6bae6ebe110c0a557b16727e5f7d09ea",
+  "observation_count": 0,
+  "output_bytes": 2209,
+  "output_file_count": 6,
+  "peak_rss_bytes": 302608384,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 2209,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "a3595c20188848fed7849576703ab3f9c49489babbbdca78038bfafff9a624cc",
+      "size_bytes": 443
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "a12384ef0bba913d679eef3fe3f7cc168cfd606c4ce087e03908a605450df4d1",
+      "size_bytes": 417
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "62ebf7129d09d61477afce55d0c9b09c081549e6b16dcb8aea9854b96288217b",
+      "size_bytes": 1945
+    },
+    {
+      "path": "raw/matches/var/tmp/reverselens_batch_scratch/Google_One/input/Google One.apk",
+      "sha256": "1f51d3ff09e668f49dd3bb56ef608891dbbab9cbe0de5a3b2bcff8e3d1f61ded",
+      "size_bytes": 1347
+    }
+  ],
+  "retained_bytes": 4154,
+  "run_id": "run-5545d4622b22",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

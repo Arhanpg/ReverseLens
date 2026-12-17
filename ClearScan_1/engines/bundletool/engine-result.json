@@ -1,0 +1,22 @@
+{
+  "adapter_version": "0.2.0",
+  "completed_at": "2026-12-17T08:37:12Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "bundletool",
+  "engine_version": "1.18.3",
+  "execution_id": "96fd9c1e-0146-4363-b81b-50388f25c9a1",
+  "exit_code": 0,
+  "input_sha256": "2b8ca313079135096937f2344dc96cc35a3ab17f63edfc5dd905dd85c3f85498",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-9f2535757157",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "warnings": [
+    "No compatibility rule is defined for this engine.",
+    "bundletool supports AAB and APKS inputs, not standalone APK files."
+  ]
+}

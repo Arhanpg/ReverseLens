@@ -1,0 +1,42 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/WhatsApp/input/WhatsAp
+                     = p.apk                                                    
+                  -o = /var/tmp/reverselens_batch_scratch/WhatsApp/engines/apked
+                     = itor/raw/apkeditor/decoded                               
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.468 I: [DECOMPILE] Decompiling to xml ...
+02.346 I: [DECOMPILE] Initializing android framework ...
+02.346 I: [DECOMPILE] Loading android framework for version: 37
+02.439 I: [DECOMPILE] Initialized framework: android-36 (16)
+02.702 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+02.733 I: [DECOMPILE] Validating resource names ...
+03.920 I: [DECOMPILE] Spec names validated, duplicates = 45305, bad = 0, removed specs
+03.921 I: [DECOMPILE] Decode: archive-info.json
+03.929 I: [DECOMPILE] Decode: uncompressed-files.json
+03.954 I: [DECOMPILE] Decoding: AndroidManifest.xml
+04.285 I: [DECOMPILE] public.xml: com.whatsapp -> package_1
+04.498 I: [DECOMPILE] Res files: resources
+13.130 I: [DECOMPILE] Dex files: 15
+14.402 I: [DECOMPILE] Baksmali: v035<6640> classes.dex
+36.195 I: [DECOMPILE] Baksmali: v035<986> classes2.dex
+37.835 I: [DECOMPILE] Baksmali: v035<5985> classes3.dex
+47.572 I: [DECOMPILE] Baksmali: v035<7805> classes4.dex
+59.832 I: [DECOMPILE] Baksmali: v035<6984> classes5.dex
+01:11.941 I: [DECOMPILE] Baksmali: v035<8519> classes6.dex
+01:25.873 I: [DECOMPILE] Baksmali: v035<11530> classes7.dex
+01:41.629 I: [DECOMPILE] Baksmali: v035<8497> classes8.dex
+01:56.348 I: [DECOMPILE] Baksmali: v035<10399> classes9.dex
+02:13.538 I: [DECOMPILE] Baksmali: v035<9373> classes10.dex
+02:28.781 I: [DECOMPILE] Baksmali: v035<10404> classes11.dex
+02:48.467 I: [DECOMPILE] Baksmali: v035<10530> classes12.dex
+03:04.221 I: [DECOMPILE] Baksmali: v035<9683> classes13.dex
+03:22.166 I: [DECOMPILE] Baksmali: v035<12933> classes14.dex
+03:49.688 I: [DECOMPILE] Baksmali: v035<9291> classes15.dex
+04:01.905 I: [DECOMPILE] Extracting root files ...
+04:02.441 I: [DECOMPILE] Dumping signatures ...
+04:02.444 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/WhatsApp/engines/apkeditor/raw/apkeditor/decoded

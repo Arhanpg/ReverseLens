@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="DEV" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.google.android.apps.subscriptions.red" platformBuildVersionCode="37" platformBuildVersionName="DEV">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:maxSdkVersion="22" android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:maxSdkVersion="22" android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission-sdk-23 android:name="android.permission.POST_NOTIFICATIONS"/>
+    <queries>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.google.android.apps.docs"/>
+        <package android:name="com.google.android.apps.messaging"/>
+        <package android:name="com.google.android.apps.nbu.files"/>
+        <package android:name="com.google.android.apps.photos"/>
+        <package android:name="com.google.android.gm"/>
+        <package android:name="com.google.android.gms"/>
+        <intent>
+            <action android:name="android.settings.SYSTEM_UPDATE_SETTINGS"/>
+        </intent>
+        <package android:name="com.google.android.apps.chrome"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <package android:name="com.google.android.apps.bard"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.window.extensions.layout.EngagementModeService"/>
+        </intent>
+    </queries>
+    <permission android:name="com.google.android.apps.subscriptions.red.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <application android:allowCrossUidActivitySwitchFromBelow="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/backup_rules" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules_legacy" android:gwpAsanMode="always" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.google.android.apps.subscriptions.red.Red_Application" android:networkSecurityConfig="@xml/network_security_config" android:resizeableActivity="true" android:supportsRtl="true" android:taskAffinity="" android:usesCleartextTraffic="false">
+        <activity android:exported="false" android:name="com.google.apps.tiktok.account.ui.onegoogle.expresssignin.selector.ExpressSignInActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.auth_account_client" android:resource="@raw/com_google_android_gms_auth_account_client_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.auth_account_client" android:resource="@raw/com_google_android_gms_auth_account_client_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.backup" android:resource="@raw/com_google_android_gms_backup_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.clearcut_client" android:resource="@raw/com_google_android_gms_clearcut_client_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.clearcut_client" android:resource="@raw/com_google_android_gms_clearcut_client_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.consentverifier" android:resource="@raw/com_google_android_libraries_consentverifier_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.consentverifier" android:resource="@raw/com_google_android_libraries_consentverifier_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.droidguardclient" android:resource="@raw/com_google_android_gms_droidguardclient_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.droidguardclient" android:resource="@raw/com_google_android_gms_droidguardclient_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.measurement" android:resource="@raw/com_google_android_gms_measurement_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.setupservices" android:resource="@raw/com_google_android_gms_setupservices_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.usagereporting" android:resource="@raw/com_google_android_gms_usagereporting_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.notifications.platform" android:resource="@raw/com_google_android_libraries_notifications_platform_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.notifications.platform" android:resource="@raw/com_google_android_libraries_notifications_platform_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.mdi.sync" android:resource="@raw/com_google_android_libraries_mdi_sync_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.mdi.sync" android:resource="@raw/com_google_android_libraries_mdi_sync_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.onegoogle" android:resource="@raw/com_google_android_libraries_onegoogle_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.android.billingclient" android:resource="@raw/com_android_billingclient_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.android.billingclient" android:resource="@raw/com_android_billingclient_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.performance.primes" android:resource="@raw/com_google_android_libraries_performance_primes_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.performance.primes" android:resource="@raw/com_google_android_libraries_performance_primes_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.subscriptions.red.device" android:resource="@raw/com_google_android_apps_subscriptions_red_device_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.subscriptions.red.device" android:resource="@raw/com_google_android_apps_subscriptions_red_device_registration_info_release"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.subscriptions.red.onboarding" android:resource="@raw/com_google_android_apps_subscriptions_red_onboarding_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.subscriptions.red.uiuser" android:resource="@raw/com_google_android_apps_subscriptions_red_uiuser_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.apps.subscriptions.red.user" android:resource="@raw/com_google_android_apps_subscriptions_red_user_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.apps.subscriptions.red.user" android:resource="@raw/com_google_android_apps_subscriptions_red_user_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.subscriptions" android:resource="@raw/com_google_android_libraries_subscriptions_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@raw/com_google_android_libraries_subscriptions_android_libraries_user_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@raw/com_google_android_libraries_subscriptions_android_libraries_user_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.surveys" android:resource="@raw/com_google_android_libraries_surveys_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:tiktok.device" android:resource="@raw/tiktok_device_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:tiktok.device" android:resource="@raw/tiktok_device_registration_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:tiktok.directboot" android:resource="@raw/tiktok_directboot_heterodyne_info"/>
+            <meta-data android:name="com.google.android.gms.phenotype.registration.binarypb:tiktok.directboot" android:resource="@raw/tiktok_directboot_registration_info"/>
+        </service>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.auth_account_client" android:resource="@xml/com_google_android_gms_auth_account_client_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.clearcut_client" android:resource="@xml/com_google_android_gms_clearcut_client_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.consentverifier" android:resource="@xml/com_google_android_libraries_consentverifier_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.droidguardclient" android:resource="@xml/com_google_android_gms_droidguardclient_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.notifications.platform" android:resource="@xml/com_google_android_libraries_notifications_platform_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.mdi.sync" android:resource="@xml/com_google_android_libraries_mdi_sync_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.onegoogle" android:resource="@xml/com_google_android_libraries_onegoogle_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.android.billingclient" android:resource="@xml/com_android_billingclient_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.performance.primes" android:resource="@xml/com_google_android_libraries_performance_primes_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.subscriptions.red.device" android:resource="@xml/com_google_android_apps_subscriptions_red_device_phenotype_release"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.subscriptions.red.uiuser" android:resource="@xml/com_google_android_apps_subscriptions_red_uiuser_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.apps.subscriptions.red.user" android:resource="@xml/com_google_android_apps_subscriptions_red_user_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.subscriptions" android:resource="@xml/com_google_android_libraries_subscriptions_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.subscriptions_android_libraries_user" android:resource="@xml/com_google_android_libraries_subscriptions_android_libraries_user_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.surveys" android:resource="@xml/com_google_android_libraries_surveys_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:tiktok.device" android:resource="@xml/tiktok_device_phenotype"/>
+        <meta-data android:name="com.google.android.gms.phenotype.registration.xml:tiktok.directboot" android:resource="@xml/tiktok_directboot_phenotype"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.account.recoverable.RecoverableAccountActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.account.unicorn.UnicornActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/backup_details_toolbar_title" android:name="com.google.android.apps.subscriptions.red.backup.BackupDetailsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/backup_app_breakdown_info_toolbar_title" android:name="com.google.android.apps.subscriptions.red.backup.AppBreakdownInfoActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.congrats.CongratsPageActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.error.network.NetworkErrorActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <activity android:exported="true" android:name="com.google.android.apps.subscriptions.red.main.MainActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity-alias android:exported="true" android:name="com.google.android.apps.subscriptions.red.LauncherActivity" android:targetActivity="com.google.android.apps.subscriptions.red.main.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.apps.subscriptions.red.partnership.onboarding.flow.PartnerOnboardingActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.partnership.onboarding.flow.fopgated.LaunchRedeemFopgatedOfferPageActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.partnership.onboarding.flow.fopless.RedeemFoplessOfferActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.partnership.onboarding.flow.fopless.LaunchRedeemFoplessOfferPageActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/benefits_history_toolbar_title" android:name="com.google.android.apps.subscriptions.red.perks.history.PerkHistoryActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.perks.redeem.PerkRedeemActivity" android:parentActivityName="com.google.android.apps.subscriptions.red.LauncherActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/app_name" android:name="com.google.android.apps.subscriptions.red.referral.ReferralToolActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.sdk.GoogleOneSdkActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.sdk.TransparentGoogleOneSdkActivity" android:theme="@style/Theme.Red.Translucent.Activity"/>
+        <activity android:exported="false" android:label="@string/backup_settings" android:name="com.google.android.apps.subscriptions.red.settings.backup.BackupSettingsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/settings_manage_message_preferences" android:name="com.google.android.apps.subscriptions.red.settings.directmessaging.DirectMessagingSettingsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/settings_family_toolbar_title" android:name="com.google.android.apps.subscriptions.red.settings.family.FamilyActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/settings_tab_title" android:name="com.google.android.apps.subscriptions.red.settings.nonmember.SettingsNMActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/settings_manage_email_preferences" android:name="com.google.android.apps.subscriptions.red.settings.notifications.NotificationsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/settings_tab_title" android:name="com.google.android.apps.subscriptions.red.settings.SettingsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/membership_plan" android:name="com.google.android.apps.subscriptions.red.settings.storage.nonmember.StorageChangeNMActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/play_pass_with_google_one" android:name="com.google.android.apps.subscriptions.red.settings.storage.playpass.details.PlayPassDetailsActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:label="@string/membership_plan" android:name="com.google.android.apps.subscriptions.red.settings.storage.StorageChangeActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.setup.backup.BackupActivity" android:theme="@style/Theme.Red.Next.Light.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.setup.partner.PartnerOnboardActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="true" android:name="com.google.android.apps.subscriptions.red.setup.SetupWizardActivity" android:permission="android.permission.INVOKE_CARRIER_SETUP" android:theme="@style/Theme.Red.Next.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="com.android.setupwizard.GOOGLE_ONE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.update.RecommendedUpdateActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.update.ImmediateUpdateActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.webview.WebViewActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.apps.subscriptions.red.welcome.WelcomeActivity" android:theme="@style/Theme.Red.Next.DayNight.NoActionBar"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.android.libraries.appdoctor.AppDoctorReceiver" android:permission="com.google.android.gms.permission.INTERNAL_BROADCAST">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="false" android:enabled="false" android:exported="false" android:name="com.google.android.libraries.directboot.DirectBootHelperService" android:process=""/>
+        <activity android:exported="false" android:name="com.google.android.libraries.families.FamilyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.libraries.glide.fife.module.FifeGlideModule" android:value="GlideModule"/>
+        <receiver android:exported="true" android:name="com.google.android.libraries.internal.growth.growthkit.internal.debug.TestingToolsBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.ADD_PROMO"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.ADD_PREVIEW_PROMO"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.SYNC"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.CLEAR_COUNTERS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.FETCH_PROMOTIONS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.FETCH_EVAL_RESULTS"/>
+                <action android:name="com.google.android.libraries.internal.growth.growthkit.GET_REGISTRATION_STATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.entrypoints.blockstatechanged.BlockStateChangedReceiver">
+            <intent-filter>
+                <action android:name="android.app.action.APP_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_GROUP_BLOCK_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.scheduled.ScheduledTaskService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.libraries.notifications.entrypoints.systemtray.SystemTrayActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver">
+            <intent-filter>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.libraries.notifications.platform.entrypoints.firebase.FirebaseMessagingServiceImpl">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.localechanged.LocaleChangedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.push.PushReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter android:priority="99">
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.restart.RestartReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.timezonechanged.TimezoneChangedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.notifications.platform.entrypoints.update.UpdateReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.google.android.apps.subscriptions.red.chime_sdk_file_provider" android:exported="false" android:grantUriPermissions="true" android:name="com.google.android.libraries.notifications.platform.media.GnpFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/chime_sdk_image_cache"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.libraries.onegoogle.accountmanagement.AddAccountActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="false" android:name="com.google.android.libraries.performance.primes.transmitter.LifeboatReceiver" android:process=":primes_lifeboat"/>
+        <receiver android:directBootAware="false" android:exported="true" android:name="com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver" android:process="">
+            <intent-filter>
+                <action android:name="android.accounts.action.ACCOUNT_REMOVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver" android:permission="com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.gms.phenotype.UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="9.2.1"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="true" android:label="@string/preferences_license_title" android:name="com.google.android.libraries.social.licenses.LicenseMenuActivity" android:theme="@style/Theme.Social.Licenses"/>
+        <activity android:exported="false" android:label="@string/preferences_license_title" android:name="com.google.android.libraries.social.licenses.LicenseActivity" android:theme="@style/Theme.Social.Licenses"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.android.libraries.surveys.internal.view.SurveyActivity" android:process="@string/survey_activity_process_name" android:theme="@style/SurveysTransparentActivity" android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="distractionOptimized" android:value="true"/>
+        </activity>
+        <receiver android:exported="true" android:name="com.google.apps.tiktok.account.data.device.DeviceAccountsChangedReceiver_Receiver">
+            <intent-filter>
+                <action android:name="android.accounts.LOGIN_ACCOUNTS_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.apps.tiktok.account.ui.modalselector.SelectAccountActivity" android:theme="@style/Theme.TikTok.DayNight.ModalAccountSelector"/>
+        <service android:exported="false" android:name="com.google.apps.tiktok.concurrent.AndroidFuturesService"/>
+        <service android:exported="false" android:foregroundServiceType="shortService" android:name="com.google.apps.tiktok.concurrent.InternalForegroundService"/>
+        <receiver android:exported="true" android:name="com.google.apps.tiktok.experiments.phenotype.ConfigurationUpdatedReceiver_Receiver" android:permission="com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST">
+            <intent-filter>
+                <action android:name="com.google.android.gms.phenotype.UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.apps.tiktok.media.contrib.cronet.TikTokCronetGlideModule" android:value="GlideModule"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.google.apps.tiktok.nav.gateway.AnimatedGatewayActivity" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="com.google.apps.tiktok.nav.gateway.GatewayActivity" android:taskAffinity="" android:theme="@style/GatewayActivityTheme"/>
+        <activity-alias android:exported="true" android:name="com.google.android.apps.subscriptions.red.deeplink.DeepLink" android:targetActivity="com.google.apps.tiktok.nav.gateway.GatewayActivity">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="one.google.com"/>
+                <data android:pathPrefix="/benefits"/>
+                <data android:pathPrefix="/home"/>
+                <data android:pathPrefix="/redirect"/>
+                <data android:pathPrefix="/changestorageplan"/>
+                <data android:pathPrefix="/storage"/>
+                <data android:pathPrefix="/storage/management"/>
+                <data android:pathPrefix="/referral/send"/>
+                <data android:pathPrefix="/plans"/>
+                <data android:pathPrefix="/dynamic-plans"/>
+                <data android:path="/ai"/>
+                <data android:path="/ai-student"/>
+                <data android:pathPattern="/u/.*/ai-student"/>
+                <data android:pathPrefix="/redeemoffer"/>
+                <data android:pathPrefix="/settings"/>
+                <data android:pathPattern="/onramp/googleone.*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="com.google.android.apps.subscriptions.red.deeplink.ExplicitDeepLink" android:targetActivity="com.google.apps.tiktok.nav.gateway.GatewayActivity">
+            <meta-data android:name="com.google.apps.tiktok.nav.gateway.require_explicit_intent" android:value="true"/>
+        </activity-alias>
+        <service android:enabled="false" android:exported="false" android:name="android.net.http.MetaDataHolder">
+            <meta-data android:name="android.net.http.EnableTelemetry" android:value="true"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.build.data.PropertiesServiceHolder" android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.build.data.Properties"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.build.data.properties" android:resource="@raw/build_data"/>
+        </service>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="4"/>
+    </application>
+</manifest>

@@ -1,0 +1,65 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T13:15:37Z",
+  "cpu_time_ms": 697,
+  "duration_ms": 1319,
+  "engine_id": "androguard",
+  "engine_version": "4.1.4",
+  "execution_id": "ClearScan-androguard-a5f495c5",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "f4fb2140b1ba9dfb520e4eed6d1fd24835f41781f34398d8c3ca1babf9f35beb",
+  "observation_count": 59,
+  "output_bytes": 310510,
+  "output_file_count": 6,
+  "peak_rss_bytes": 95739904,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 310510,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "deae6367230e17d267eefbeb91a4ba53056052db04bba381673b97a2abf44ad8",
+      "size_bytes": 445
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "4ac63f5fc594316a26c9c670dd915c79131e68cd384f3ea515acfeda548f4ad1",
+      "size_bytes": 265994
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "d957e122603f25a8dad3affc70b128b54d7f9064c7fdfc4ad17c72374c68407f",
+      "size_bytes": 33845
+    },
+    {
+      "path": "raw/analysis/androguard-summary.json",
+      "sha256": "ae816b61d43c9c8432581620bd7a8b33824e4f911bcc52648efe2b07fe9207b6",
+      "size_bytes": 4049
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "5d3e0dfa95aff83682dccd905f0420bfc7a7867d8afb6c461cdc5394673bfe16",
+      "size_bytes": 807
+    }
+  ],
+  "retained_bytes": 305140,
+  "run_id": "run-438ef431bb56",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

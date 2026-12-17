@@ -1,0 +1,67 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-17T07:38:05Z",
+  "cpu_time_ms": 889,
+  "duration_ms": 1213,
+  "engine_id": "androguard",
+  "engine_version": "4.1.4",
+  "execution_id": "Google_One-androguard-9654d3d0",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228864000,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "d111b63d697007c36df3bab7d2c14dfc6bae6ebe110c0a557b16727e5f7d09ea",
+  "observation_count": 102,
+  "output_bytes": 753049,
+  "output_file_count": 6,
+  "peak_rss_bytes": 82239488,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 753049,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "42f87702e8c10612a609b6158a8d1e7f2d73d8579f5a1b38dc4b75c0157dcfa6",
+      "size_bytes": 445
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "48c15dab74a9edb651822f9ef612467c9290361bd1cbc6a8ba2c513470a21ea2",
+      "size_bytes": 671181
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "f42db76c43dd77df035adc7732a82f22eff7f4543a25a331da923f6dbe78759c",
+      "size_bytes": 63702
+    },
+    {
+      "path": "raw/analysis/androguard-summary.json",
+      "sha256": "2000fcc5289db5d3a593bd0e201eaae5a4f52d246b953ce546c4d7a7fb087115",
+      "size_bytes": 8021
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "a12384ef0bba913d679eef3fe3f7cc168cfd606c4ce087e03908a605450df4d1",
+      "size_bytes": 417
+    }
+  ],
+  "retained_bytes": 743766,
+  "run_id": "run-5545d4622b22",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

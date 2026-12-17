@@ -1,0 +1,83 @@
+{
+  "activities": [
+    "com.google.android.apps.authenticator2.addfirstotp.AddFirstOtpActivity",
+    "com.google.android.apps.authenticator2.editotp.EditOtpActivity",
+    "com.google.android.apps.authenticator2.enterkey.EnterKeyActivity",
+    "com.google.android.apps.authenticator2.howitworks.GoogleAccountSyncingIntroductionActivity",
+    "com.google.android.apps.authenticator2.howitworks.HowItWorksActivity",
+    "com.google.android.apps.authenticator2.loginrequirement.LoginRequirementActivity",
+    "com.google.android.apps.authenticator2.main.MainActivity",
+    "com.google.android.apps.authenticator2.migration.MigrationActivity",
+    "com.google.android.apps.authenticator2.settings.SettingsActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.libraries.androidatgoogle.privacy.lock.PrivacyScreenLockActivity",
+    "com.google.android.libraries.androidatgoogle.privacy.settings.PrivacyScreenSettingsActivity",
+    "com.google.android.libraries.onegoogle.accountmanagement.AddAccountActivity",
+    "com.google.android.libraries.social.licenses.LicenseActivity",
+    "com.google.android.libraries.social.licenses.LicenseMenuActivity",
+    "com.google.apps.tiktok.account.ui.onegoogle.expresssignin.selector.ExpressSignInActivity",
+    "com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 93068
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 6121504
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 284336
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.google.android.apps.authenticator2",
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.GET_PACKAGE_SIZE",
+    "android.permission.INTERNET",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES"
+  ],
+  "providers": [
+    "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+    "com.google.mlkit.common.internal.MlKitInitProvider"
+  ],
+  "receivers": [
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.libraries.performance.primes.transmitter.LifeboatReceiver",
+    "com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver",
+    "com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver",
+    "com.google.apps.tiktok.account.data.device.DeviceAccountsChangedReceiver_Receiver",
+    "com.google.apps.tiktok.experiments.phenotype.ConfigurationUpdatedReceiver_Receiver"
+  ],
+  "services": [
+    "android.net.http.MetaDataHolder",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.google.android.apps.authenticator2.osmigrationtargetservice.TargetEndpointService",
+    "com.google.android.build.data.PropertiesServiceHolder",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.libraries.directboot.DirectBootHelperService",
+    "com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService",
+    "com.google.apps.tiktok.concurrent.AndroidFuturesService",
+    "com.google.apps.tiktok.concurrent.InternalForegroundService",
+    "com.google.frameworks.client.data.android.server.tiktok.MainProcessEndpointService",
+    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+  ],
+  "version_code": "7002015",
+  "version_name": "7.2"
+}

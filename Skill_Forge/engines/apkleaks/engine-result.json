@@ -1,0 +1,65 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-15T20:50:18Z",
+  "cpu_time_ms": 640886,
+  "duration_ms": 252659,
+  "engine_id": "apkleaks",
+  "engine_version": "2.6.3",
+  "execution_id": "Skill_Forge-apkleaks-45d57503",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "5c95c0e92cf5a48756571a0f5be7d51a5fc7e816fd0657398e56f935bdc6f409",
+  "observation_count": 5,
+  "output_bytes": 48341,
+  "output_file_count": 6,
+  "peak_rss_bytes": 5979439104,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 48341,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "9b3f6dd632fcc93f3e31c2d8099d25afedf76583b0919dfb71d665481ea8f181",
+      "size_bytes": 457
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "4b8066d79de4c22482d87aee0dc7e0513e94553c40727277ddbd852605457f5b",
+      "size_bytes": 334
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "473b85b81326ee27b80824da579ba7c69f4cc2e86827c4e22741dacb0fa8d412",
+      "size_bytes": 8541
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "a0e390dd45ec43a703236b26ad28837f5885542f7570eb7953c0d2890f8026ca",
+      "size_bytes": 22745
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "080bf6dcfa68ec731e7ada723b1faec16aeb94359df339b2d8a7bd01fad0765b",
+      "size_bytes": 1082
+    },
+    {
+      "path": "raw/apkleaks/results.json",
+      "sha256": "5f4e7d8f94778ecf5a8f6f4823c0a77444fc52c3f901520426a7a7e79d45810c",
+      "size_bytes": 14686
+    }
+  ],
+  "retained_bytes": 47845,
+  "run_id": "run-cb6608a3905e",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

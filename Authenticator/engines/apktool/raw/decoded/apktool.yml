@@ -1,0 +1,43 @@
+version: 3.0.3
+apkFileName: Authenticator.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 32
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 7002015
+  versionName: 7.2
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
+doNotCompress:
+- arsc
+- dex
+- webp
+- META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader
+- META-INF/services/io.grpc.LoadBalancerProvider
+- META-INF/services/io.grpc.NameResolverProvider
+- META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+- META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/empty_asset_generated_by_bazel~
+- assets/phenotype/com_google_android_apps_authenticator_package_metadata.binarypb
+- assets/phenotype/com_google_android_gms_auth_account_client_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_consentverifier_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_performance_primes_package_metadata.binarypb
+- res/raw/build_data.pb
+- res/raw/com_google_android_apps_authenticator_registration_info.binarypb
+- res/raw/com_google_android_gms_auth_account_client_heterodyne_info
+- res/raw/com_google_android_gms_auth_account_client_registration_info.binarypb
+- res/raw/com_google_android_gms_clearcut_client_heterodyne_info
+- res/raw/com_google_android_gms_usagereporting_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_registration_info.binarypb
+- res/raw/com_google_android_libraries_mdi_sync_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_registration_info.binarypb
+- res/raw/tiktok_device_heterodyne_info
+- res/raw/tiktok_directboot_heterodyne_info

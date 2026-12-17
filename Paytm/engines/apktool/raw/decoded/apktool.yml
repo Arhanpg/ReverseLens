@@ -1,0 +1,92 @@
+version: 3.0.3
+apkFileName: Paytm.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 722056
+  versionName: 10.87.6
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- gif
+- jpeg
+- jpg
+- mp3
+- ogg
+- png
+- webp
+- META-INF/services/coil3.util.XGoRyvSg
+- META-INF/services/kotlin.test.AsserterContributor
+- androidsupportmultidexversion.txt
+- assets/0N7CWBPcSymVdAnq
+- assets/4aVJWFn52v244TeK
+- assets/65DPsnFEYju7sxUc
+- assets/8BsbcG0BZMHXEJu9
+- assets/EqSKlHQkdufw8JTs
+- assets/FKNSnmPgEOxL4DX5
+- assets/HA9pNr0SN2DlGQsZ
+- assets/J4JJgRQAqyReK8pO
+- assets/K55vCvkuTKhV3sBQ
+- assets/LxLPzo1vSOM2r1ZU
+- assets/O20ahMYEfCKqSxKN
+- assets/OQGMH8iDzRWmL30H
+- assets/Tveo9rb2apLYavGP
+- assets/VIwhBt6JA2vfWRT1
+- assets/VRyjMrww0SQyd3qd
+- assets/X8unGpqxtjE84fRm
+- assets/YQybc2z0PCbmeK0q
+- assets/Z1hGi7AT2kGvTCRr
+- assets/avsaZwpSiyBXmXB6
+- assets/cl-app.properties
+- assets/cl-util.properties
+- assets/com/appsflyer/internal/1ef4f10b9adfdad9a-
+- assets/com/appsflyer/internal/4c337fab34977e37d-
+- assets/com/appsflyer/internal/85cbdb71e241e9c4b-
+- assets/com/appsflyer/internal/abcc32aa48e1938c-
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fMFLKXuAbC3KyEYp
+- assets/iurVJCZHsecmJO3B
+- assets/mlkit_barcode_models/barcode_ssd_mobilenet_v1_dmp25_quant.tflite
+- assets/mlkit_barcode_models/oned_auto_regressor_mobile.tflite
+- assets/mlkit_barcode_models/oned_feature_extractor_mobile.tflite
+- assets/oJSevRjs9uf90Vbs
+- assets/srs02omI9XM1GiDf
+- assets/tvAkfk6qKXwu7oDN
+- assets/u0U7FT9HHTiMIwbH
+- assets/u1jcyyADR0Up1wP0
+- assets/vZeA4WwnItY3nOM0
+- assets/xR8ODWb47gQ6qO7O
+- debug/resources/jacoco-agent.properties
+- org/eclipse/paho/mqttv5/common/nls/logcat.properties
+- qabuild/resources/jacoco-agent.properties
+- res/raw/border_scanning.lottie
+- res/raw/complete.lottie
+- res/raw/confetti.lottie
+- res/raw/dark_mode_rocket_launcher.lottie
+- res/raw/diwali_border_scan.lottie
+- res/raw/diwali_qr_scatter.lottie
+- res/raw/diwali_qr_scatter_generic.lottie
+- res/raw/error_state.lottie
+- res/raw/flyout_pills_shine.lottie
+- res/raw/home_dark.lottie
+- res/raw/home_white_loader.lottie
+- res/raw/loading_dot.lottie
+- res/raw/mic_listening.lottie
+- res/raw/paytm_loader.lottie
+- res/raw/qr_detected.lottie
+- res/raw/qr_detected_paytm_only.lottie
+- res/raw/qr_scatter_paytm_only.lottie
+- res/raw/qr_scatter_with_zoom_p1.lottie
+- res/raw/qr_scatter_without_zoom_p3.lottie
+- res/raw/reminder_bell_to_tick.lottie
+- res/raw/reminder_button.lottie
+- res/raw/reminder_zero_state_stars.lottie
+- res/raw/scanner_shutter_anim.lottie
+- res/raw/shimmer.lottie

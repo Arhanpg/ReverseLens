@@ -1,0 +1,36 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Discord/input/Discord.
+                     = apk                                                      
+                  -o = /var/tmp/reverselens_batch_scratch/Discord/engines/apkedi
+                     = tor/raw/apkeditor/decoded                                
+ ______________________________________________________________________________ 
+00.020 I: [DECOMPILE] Loading ...
+00.482 I: [DECOMPILE] Decompiling to xml ...
+00.923 I: [DECOMPILE] Initializing android framework ...
+00.924 I: [DECOMPILE] Loading android framework for version: 36
+01.037 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.076 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.116 I: [DECOMPILE] Validating resource names ...
+01.248 I: [DECOMPILE] Spec names validated, duplicates = 0, bad = 1481, removed specs
+01.249 I: [DECOMPILE] Decode: archive-info.json
+01.297 I: [DECOMPILE] Decode: uncompressed-files.json
+01.387 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.534 I: [DECOMPILE] public.xml: com.discord -> package_1
+01.574 I: [DECOMPILE] Res files: resources
+04.092 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+04.126 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+04.127 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+04.166 I: [DECOMPILE] Ignore non bin xml: res/raw/phoenix_fat_client_keep.xml
+04.167 I: [DECOMPILE] Ignore non bin xml: res/raw/phoenix_keep_rn.xml
+04.383 I: [DECOMPILE] Dex files: 4
+06.256 I: [DECOMPILE] Baksmali: v037<10762> classes.dex
+26.036 I: [DECOMPILE] Baksmali: v037<66> classes2.dex
+26.560 I: [DECOMPILE] Baksmali: v037<8934> classes3.dex
+39.936 I: [DECOMPILE] Baksmali: v037<403> classes4.dex
+40.325 I: [DECOMPILE] Extracting root files ...
+42.015 I: [DECOMPILE] Dumping signatures ...
+42.017 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Discord/engines/apkeditor/raw/apkeditor/decoded

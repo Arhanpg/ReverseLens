@@ -1,0 +1,65 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T11:03:26Z",
+  "cpu_time_ms": 1274245,
+  "duration_ms": 500886,
+  "engine_id": "apkleaks",
+  "engine_version": "2.6.3",
+  "execution_id": "Airtel_Xstream_Play-apkleaks-1ad93ff2",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "d172853cdc3c832730014247ed0f06906138c09a5f12d40a3341af9086b1d3ef",
+  "observation_count": 12,
+  "output_bytes": 195811,
+  "output_file_count": 6,
+  "peak_rss_bytes": 6557474816,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 195811,
+  "retained_artifact_count": 6,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "7a9ec28f845bcbd8c24514de7b980f9c72138d00a9ebc6cfc67fc24551e85f99",
+      "size_bytes": 460
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "1222e425fd46ed1294c820cea9211339e923a0c07bb4bea5e06067d707ae5d26",
+      "size_bytes": 358
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "b8b4d6287cf4099f56abc868a17a1a011f822a8cd94472fc46e4534a99a82a96",
+      "size_bytes": 55706
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "3d6f0b4a7c45cb82c1c6822c5dc2c3131c057c4804e44d2540897cbb33a6a7d7",
+      "size_bytes": 31653
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f7289dede0205696ec176c8757eaadab1e03847ec1b6169ca71a593c3483a786",
+      "size_bytes": 330
+    },
+    {
+      "path": "raw/apkleaks/results.json",
+      "sha256": "23d2edfd9b20184267f0573298a0932520245feb9532c81469e69e6c7dc94f07",
+      "size_bytes": 106115
+    }
+  ],
+  "retained_bytes": 194622,
+  "run_id": "run-aad56f0c75bc",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

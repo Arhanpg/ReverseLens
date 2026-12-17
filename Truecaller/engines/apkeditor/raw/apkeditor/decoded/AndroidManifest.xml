@@ -1,0 +1,2702 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="2648007"
+          android:versionName="26.48.7"
+          android:installLocation="internalOnly"
+          android:compileSdkVersion="37"
+          android:compileSdkVersionCodename="17"
+          android:requiredSplitTypes="base__abi,base__density"
+          android:splitTypes=""
+          package="com.truecaller"
+          platformBuildVersionCode="37"
+          platformBuildVersionName="17" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="32"
+            android:targetSdkVersion="37" />
+  <queries>
+    <provider android:authorities="com.truecaller.partner" />
+    <provider android:authorities="com.truecaller.partner.flag" />
+    <intent>
+      <action android:name="com.android.camera.action.CROP" />
+      <data android:mimeType="image/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="vnd.android.cursor.item/*"
+            android:scheme="content"
+            android:host="com.android.contacts" />
+    </intent>
+    <package android:name="se.bankgirot.swish" />
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <package android:name="com.google.android.apps.nbu.paisa.user" />
+    <package android:name="com.phonepe.app" />
+    <package android:name="net.one97.paytm" />
+    <package android:name="in.org.npci.upiapp" />
+    <provider android:authorities="sms" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="geo" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.APP_BROWSER" />
+    </intent>
+    <package android:name="com.whatsapp" />
+    <package android:name="com.whatsapp.w4b" />
+    <package android:name="org.telegram.messenger" />
+    <package android:name="org.telegram.messenger.web" />
+    <package android:name="org.thunderdog.challegram" />
+    <package android:name="com.viber.voip" />
+    <package android:name="com.android.vending" />
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="text/plain" />
+    </intent>
+    <package android:name="com.android.chrome" />
+    <intent>
+      <action android:name="android.intent.action.ACTION_VIEW" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT" />
+      <data android:mimeType="vnd.android.cursor.dir/event" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="sms" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+      <data android:path="tel:" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:mimeType="*/*"
+            android:scheme="*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:mimeType="*/*"
+            android:scheme="upi"
+            android:host="pay" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="rzp.device_token.share" />
+    </intent>
+    <package android:name="com.google.android.apps.maps" />
+    <intent>
+      <action android:name="androidx.browser.customtabs.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="http" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="market" />
+    </intent>
+    <package android:name="com.topjohnwu.magisk" />
+    <package android:name="eu.chainfire.supersu" />
+    <package android:name="com.noshufou.android.su" />
+    <package android:name="com.koushikdutta.superuser" />
+    <package android:name="com.thirdparty.superuser" />
+    <package android:name="com.truecaller" />
+    <package android:name="com.truecaller.debug" />
+    <intent>
+      <action android:name="com.attribution.REFERRAL_PROVIDER" />
+    </intent>
+    <package android:name="com.google.market" />
+    <package android:name="com.amazon.venezia" />
+    <package android:name="com.sec.android.app.samsungapps" />
+    <package android:name="com.xiaomi.market" />
+    <package android:name="com.huawei.appmarket" />
+    <package android:name="com.oppo.market" />
+    <package android:name="com.bbk.appstore" />
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER" />
+    </intent>
+    <package android:name="com.facebook.katana" />
+    <package android:name="com.instagram.android" />
+    <package android:name="com.facebook.lite" />
+    <package android:name="com.samsung.android.mapsagent" />
+    <package android:name="com.appnext.nexdk" />
+    <intent>
+      <action android:name="com.digitalturbine.ignite.cl.IgniteRemoteService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="upi" />
+    </intent>
+    <intent>
+      <action android:name="com.huawei.hms.core.aidlservice" />
+    </intent>
+    <intent>
+      <action android:name="com.huawei.hms.core" />
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.READ_CALL_LOG" />
+  <uses-permission android:name="android.permission.WRITE_CALL_LOG" />
+  <uses-permission android:name="android.permission.CAMERA" />
+  <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+  <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+  <uses-permission android:name="android.permission.CALL_PHONE" />
+  <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+  <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS" />
+  <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+  <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+  <uses-permission android:name="android.permission.READ_CONTACTS" />
+  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+  <uses-permission android:name="android.permission.READ_PROFILE" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"
+                   android:usesPermissionFlags="0x00020000" />
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"
+                   android:usesPermissionFlags="0x00020000" />
+  <uses-permission android:name="android.permission.USE_LOCATION_BUTTON" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="29" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+                   android:maxSdkVersion="32" />
+  <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+  <uses-permission android:name="android.permission.RECEIVE_SMS" />
+  <uses-permission android:name="android.permission.READ_SMS" />
+  <uses-permission android:name="android.permission.SEND_SMS" />
+  <uses-permission android:name="android.permission.WRITE_SMS" />
+  <uses-permission android:name="android.permission.RECEIVE_MMS" />
+  <uses-permission android:name="android.permission.MMS_SEND_OUTBOX_MSG" />
+  <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" />
+  <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+  <permission android:name="com.truecaller.permission.USE_NUMBER_SERVICE"
+              android:protectionLevel="signatureOrSystem" />
+  <uses-permission android:name="com.truecaller.permission.USE_NUMBER_SERVICE" />
+  <permission android:name="com.truecaller.permission.ENHANCED_NOTIFICATION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.truecaller.permission.ENHANCED_NOTIFICATION" />
+  <uses-permission android:name="com.miui.mediaeditor.permission.CROP" />
+  <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+  <uses-feature android:name="android.hardware.camera"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.camera.autofocus"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.wifi"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.telephony"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.bluetooth"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.gps"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.location.network"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.screen.portrait"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.microphone"
+                android:required="false" />
+  <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+  <uses-permission android:name="com.google.android.gms.permission.ACTIVITY_RECOGNITION"
+                   android:maxSdkVersion="28" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+  <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <permission android:name="com.truecaller.permission.SDK_ACTION_HANDLER"
+              android:protectionLevel="signature" />
+  <permission android:name="com.truecaller.permission.sdk.internal.read_account_state"
+              android:protectionLevel="normal" />
+  <uses-permission android:name="com.truecaller.permission.SDK_ACTION_HANDLER" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+  <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" />
+  <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" />
+  <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+  <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" />
+  <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" />
+  <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" />
+  <uses-permission android:name="android.permission.READ_APP_BADGE" />
+  <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+  <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" />
+  <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+  <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+  <permission android:name="com.truecaller.permission.EDIT_PROFILE"
+              android:protectionLevel="signatureOrSystem" />
+  <uses-permission android:name="com.truecaller.permission.EDIT_PROFILE" />
+  <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+  <uses-permission android:name="android.permission.NFC" />
+  <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-feature android:name="android.hardware.nfc"
+                android:required="false" />
+  <uses-feature android:glEsVersion="0x00020000"
+                android:required="true" />
+  <uses-permission android:name="com.truecaller.permission.sdk.internal.read_account_state" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="android.permission.REORDER_TASKS" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.amazon.privacypass.ATTEST" />
+  <permission android:name="com.truecaller.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.truecaller.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+  <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO" />
+  <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA" />
+  <permission android:name="com.truecaller.permission.PROCESS_PUSH_MSG"
+              android:protectionLevel="signature" />
+  <permission android:name="com.truecaller.permission.PUSH_PROVIDER"
+              android:protectionLevel="signature" />
+  <permission android:name="com.truecaller.permission.PUSH_WRITE_PROVIDER"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.truecaller.permission.PROCESS_PUSH_MSG" />
+  <uses-permission android:name="com.truecaller.permission.PUSH_PROVIDER" />
+  <application android:theme="@style/Theme.Truecaller"
+               android:label="@string/AppName"
+               android:icon="@mipmap/ic_launcher"
+               android:name="com.truecaller.TruecallerApp"
+               android:backupAgent="com.truecaller.TruecallerBackupAgent"
+               android:allowBackup="true"
+               android:hardwareAccelerated="true"
+               android:supportsRtl="true"
+               android:requiredAccountType="@string/authenticator_account_type"
+               android:fullBackupOnly="true"
+               android:extractNativeLibs="true"
+               android:fullBackupContent="@xml/backup_rules"
+               android:resizeableActivity="true"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:requestLegacyExternalStorage="true"
+               android:preserveLegacyExternalStorage="true"
+               android:dataExtractionRules="@xml/data_extraction_rules"
+               android:enableOnBackInvokedCallback="false"
+               android:allowCrossUidActivitySwitchFromBelow="false"
+               android:pageSizeCompat="enabled">
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.androidx-startup">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="net.danlew.android.joda.JodaTimeInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <meta-data android:name="firebase_crashlytics_collection_enabled"
+               android:value="true" />
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+              android:value="true" />
+    <meta-data android:name="com.google.android.gms.vision.DEPENDENCIES"
+               android:value="ocr" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <activity android:theme="@style/Theme.Truecaller.Splash"
+              android:name="com.truecaller.ui.TruecallerInit"
+              android:exported="true"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|locale|orientation|screenSize|uiMode"
+              android:windowSoftInputMode="adjustNothing|stateAlwaysHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.LAUNCHER" />
+        <category android:name="android.intent.category.BROWSABLE" />
+      </intent-filter>
+      <meta-data android:name="android.app.shortcuts"
+                 android:resource="@xml/quick_shortcuts_main" />
+    </activity>
+    <activity-alias android:name="com.truecaller.TruecallerInitAlias"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:targetActivity="com.truecaller.ui.TruecallerInit">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:mimeType="vnd.android.cursor.dir/calls" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.android.phone.action.RECENT_CALLS" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="vnd.android.cursor.item/calls" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.sec.android.app.dialertab.calllog.DetailViewActivity" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.sec.android.app.dialertab.calllog.LogsListActivity" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity-alias>
+    <activity-alias android:name="com.truecaller.DialerActivityAlias"
+                    android:enabled="true"
+                    android:exported="true"
+                    android:targetActivity="com.truecaller.ui.TruecallerInit">
+      <intent-filter>
+        <action android:name="com.truecaller.OPEN_DIALER" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.DIAL" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.DIAL" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="voicemail" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.DIAL" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:mimeType="vnd.android.cursor.item/phone" />
+        <data android:mimeType="vnd.android.cursor.item/person" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <action android:name="android.intent.action.DIAL" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="tel" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.CALL_BUTTON" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+      </intent-filter>
+    </activity-alias>
+    <activity android:label="@string/scanner_Scanner"
+              android:name="com.truecaller.scanner.NumberScannerActivity"
+              android:exported="false"
+              android:taskAffinity="com.truecaller.indie"
+              android:excludeFromRecents="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:label="@string/tab_contacts"
+              android:icon="@mipmap/ic_launcher_contacts"
+              android:name="com.truecaller.ui.ContactsActivity"
+              android:exported="true"
+              android:windowSoftInputMode="adjustPan">
+      <intent-filter>
+        <action android:name="com.truecaller.OPEN_CONTACTS" />
+        <action android:name="android.intent.action.CREATE_SHORTCUT" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:label="@string/TabBarMessaging"
+              android:icon="@mipmap/ic_launcher_messages"
+              android:name="com.truecaller.messaging.MessagesActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.CREATE_SHORTCUT" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:label="@string/dialer"
+              android:icon="@mipmap/ic_launcher_dialer"
+              android:name="com.truecaller.ui.DialerShortcutActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.CREATE_SHORTCUT" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.truecaller.whoviewedme.WhoViewedMeActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.whosearchedforme.WhoSearchedForMeActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.premiumsupport.PremiumSupportActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.FullScreenPaywallActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.interstitial.QAEmbeddedButtonsTestingActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.UpgradePathPaywallActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.NonCarrierSupportPaywallActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.NavDrawerPaywallActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.billing.webcheckout.WebCheckoutActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.familysharing.editfamily.FamilySharingActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.incognitomode.IncognitoModeActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.callhero_assistant.AssistantTabActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.premium.premiumusertab.featureinnerscreen.FeatureInnerScreenActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.ui.CallMeBackActivity"
+              android:taskAffinity="com.truecaller.CallMeBackActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Theme.Floating.SlideUp"
+              android:name="com.truecaller.old.ui.activities.DialogActivity"
+              android:taskAffinity="com.truecaller.DialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp"
+              android:name="com.truecaller.premium.ui.PremiumObtainedDialogActivity"
+              android:taskAffinity="com.truecaller.ObtainedPremiumDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.gift.GoldGiftDialogActivity"
+              android:taskAffinity="com.truecaller.GoldGiftDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.ui.dialogs.cancelwebsubscription.CancelWebSubscriptionDialogActivity"
+              android:taskAffinity="com.truecaller.CancelWebSubscriptionDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.giveaway.GiveawayGrantDialogActivity"
+              android:taskAffinity="com.truecaller.GiveawayGrantDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.familysharing.FamilySharingDialogActivity"
+              android:taskAffinity="com.truecaller.AddFamilyMemberDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.familysharing.confirmation.FamilySharingConfirmationDialogActivity"
+              android:taskAffinity="com.truecaller.AddFamilyMemberConfirmationDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.whatsappcallerid.WhatsAppCallerIdPermissionDialogActivity"
+              android:taskAffinity="com.truecaller.WhatsAppCallerIdPermissionDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.ui.DrawOverlayPermissionActivity"
+              android:taskAffinity="com.truecaller.DrawOverlayPermissionActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.deeplink.permission.SystemPermissionRequesterActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp"
+              android:name="com.truecaller.old.ui.activities.DialogBrowserActivity"
+              android:taskAffinity="com.truecaller.DialogBrowserActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:noHistory="true" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.ui.FeedbackDialogActivity"
+              android:taskAffinity="com.truecaller.FeedbackDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp.ExtraWide"
+              android:name="com.truecaller.premium.ui.dialogs.assistant.carrier.CarrierDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/Theme.Floating.SlideUp"
+              android:name="com.truecaller.notifications.enhancing.SourcedContactListActivity"
+              android:launchMode="singleTop" />
+    <activity android:name="com.truecaller.ui.NotificationAccessActivity" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:icon="@mipmap/ic_launcher"
+              android:name="com.truecaller.deeplink.DeepLinkHandlerActivity"
+              android:exported="true"
+              android:taskAffinity=""
+              android:launchMode="singleTask">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="http" />
+        <data android:scheme="https" />
+        <data android:host="truecaller.com" />
+        <data android:host="www.truecaller.com" />
+        <data android:pathPrefix="/d/" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="https" />
+        <data android:host="truecaller.com" />
+        <data android:host="www.truecaller.com" />
+        <data android:path="/scam-checker" />
+        <data android:pathPrefix="/scam-checker/" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="truecaller" />
+        <data android:host="premium" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="truecaller" />
+        <data android:host="offerhub" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="truecaller" />
+        <data android:scheme="truecallersdk" />
+      </intent-filter>
+      <intent-filter android:icon="@mipmap/ic_launcher">
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.messaging.fraud.useronboard.FraudOnboardNotificationActionActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <receiver android:name="com.truecaller.messaging.fraud.useronboard.FraudOnboardNotificationDismissReceiver"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:icon="@mipmap/ic_launcher"
+              android:name="com.truecaller.messaging.sharing.SharingActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:documentLaunchMode="always">
+      <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="text/html" />
+        <data android:mimeType="image/gif" />
+        <data android:mimeType="image/png" />
+        <data android:mimeType="image/jpeg" />
+        <data android:mimeType="image/jpg" />
+        <data android:mimeType="image/heif" />
+        <data android:mimeType="image/bmp" />
+        <data android:mimeType="image/x-ico" />
+        <data android:mimeType="image/webp" />
+        <data android:mimeType="video/3gpp" />
+        <data android:mimeType="video/mp4" />
+        <data android:mimeType="video/mpeg" />
+        <data android:mimeType="audio/mp4" />
+        <data android:mimeType="text/vcard" />
+        <data android:mimeType="text/x-vcard" />
+        <data android:mimeType="text/directory" />
+        <data android:mimeType="text/directory; profile=vcard" />
+        <data android:mimeType="application/vnd.ms-powerpoint" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation" />
+        <data android:mimeType="application/vnd.ms-excel" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" />
+        <data android:mimeType="application/msword" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+        <data android:mimeType="application/pdf" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND_MULTIPLE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="text/html" />
+        <data android:mimeType="image/gif" />
+        <data android:mimeType="image/png" />
+        <data android:mimeType="image/jpeg" />
+        <data android:mimeType="image/jpg" />
+        <data android:mimeType="image/heif" />
+        <data android:mimeType="image/bmp" />
+        <data android:mimeType="image/x-ico" />
+        <data android:mimeType="image/webp" />
+        <data android:mimeType="video/3gpp" />
+        <data android:mimeType="video/mp4" />
+        <data android:mimeType="video/mpeg" />
+        <data android:mimeType="audio/mp4" />
+        <data android:mimeType="application/vnd.ms-powerpoint" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.presentationml.presentation" />
+        <data android:mimeType="application/vnd.ms-excel" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" />
+        <data android:mimeType="application/msword" />
+        <data android:mimeType="application/vnd.openxmlformats-officedocument.wordprocessingml.document" />
+        <data android:mimeType="application/pdf" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SENDTO" />
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="sms" />
+        <data android:scheme="smsto" />
+        <data android:scheme="mms" />
+        <data android:scheme="mmsto" />
+      </intent-filter>
+      <meta-data android:name="android.service.chooser.chooser_target_service"
+                 android:value="com.truecaller.dialer.data.suggested_contacts.SuggestionsChooserTargetService" />
+    </activity>
+    <activity android:name="com.truecaller.search.global.GlobalSearchResultActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:label="@string/search_with_truecaller"
+              android:name="com.truecaller.search.process_text.ProcessTextActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.PROCESS_TEXT" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="text/plain" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.truecaller.messaging.newconversation.NewConversationActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateVisible"
+              android:parentActivityName="com.truecaller.ui.TruecallerInit" />
+    <activity android:name="com.truecaller.premium.familysharing.contactpicker.FamilySharingContactPickerActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateVisible"
+              android:parentActivityName="com.truecaller.ui.TruecallerInit" />
+    <activity android:name="com.truecaller.messaging.conversation.ConversationActivity"
+              android:exported="false"
+              android:screenOrientation="portrait"
+              android:parentActivityName="com.truecaller.ui.TruecallerInit">
+      <intent-filter>
+        <action android:name="com.truecaller.OPEN_CONVERSATION" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/DraftTheme"
+              android:name="com.truecaller.messaging.conversation.draft.DraftActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:name="com.truecaller.messaging.conversation.draft.TextDraftActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysVisible" />
+    <activity android:name="com.truecaller.messaging.groupinfo.GroupInfoActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/MediaViewerTheme"
+              android:name="com.truecaller.messaging.mediaviewer.MediaViewerActivity"
+              android:taskAffinity="com.truecaller.MediaViewerActivity"
+              android:screenOrientation="behind"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:supportsPictureInPicture="true" />
+    <activity android:name="com.truecaller.messaging.mediamanager.MediaManagerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.inboxcleanup.InboxCleanupActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.inboxcleanup.InboxCleanupPreviewActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.conversation.search.SearchConversationActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:label="@string/MessageClassZero"
+              android:name="com.truecaller.messaging.notifications.ClassZeroActivity"
+              android:taskAffinity="com.truecaller.MessagingClassZero"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:name="com.truecaller.notifications.support.NotificationTrampolineActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:name="com.truecaller.service.vbmissedcall.VBMissedCallNotificationTrampolineActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.messaging.insights.InsightsNotificationTrampolineActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:name="com.truecaller.network.softthrottle.SoftThrottleTrampolineActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:name="com.truecaller.notifications.support.FeedbackDialogLauncherActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.messaging.insights.MiuiCopyOtpOverlayActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:name="com.truecaller.filters.blockedevents.BlockDialogActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.filters.blockedlist.BlockedListActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.smspermission.SmsPermissionActivity"
+              android:taskAffinity="com.truecaller.SmsPermission"
+              android:excludeFromRecents="true"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.messaging.defaultsms.DefaultSmsActivity" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.calling.initiate_call.SelectPhoneAccountActivity" />
+    <activity android:name="com.truecaller.feature_toggles.control_panel.FeaturesControlPanelActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.consentrefresh.ConsentRefreshActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Truecaller"
+              android:name="com.truecaller.ads.qa.QaCampaignsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Truecaller"
+              android:name="com.truecaller.ads.qa.QaKeywordsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.Truecaller"
+              android:name="com.truecaller.ads.qa.QaGamAdRequestActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.callerid.window.CallerIdPopupQaActivity" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:name="com.truecaller.callerid.PostCallActivity"
+              android:exported="true"
+              android:taskAffinity="com.truecaller.callerid.PostCallActivity">
+      <intent-filter>
+        <action android:name="android.telecom.action.POST_CALL" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.truecaller.acs.qa.AcsQaActivity" />
+    <activity android:name="com.truecaller.survey.qa.SurveyListQaActivity" />
+    <activity android:name="com.truecaller.survey.qa.SurveyEntryQaActivity" />
+    <activity android:name="com.truecaller.details_view.qa.DetailsViewQaActivity" />
+    <activity android:name="com.truecaller.qa.badges.ui.ContactBadgeQaActivity" />
+    <activity android:name="com.truecaller.ads.rewarded.WhoViewedMeAdActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:noHistory="true" />
+    <activity android:name="com.truecaller.ads.offerhub.OfferHubActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.conversation.archive.ArchiveConversationListActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.conversation.messageDetails.MessageDetailsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.conversation.notifications.ConversationNotificationSettingsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.AppCompat.Transparent"
+              android:name="com.truecaller.qa.QMActivity" />
+    <activity android:name="com.truecaller.messaging.storagemanager.StorageManagerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.securedTab.roadblock.MessagingRoadblockActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.securedTab.passcode.setup.PasscodeSetupActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.securedTab.passcode.EnterPasscodeActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.securedTab.settings.PasscodeLockSettingsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.storagemanager.media.MediaStorageManagerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.storagemanager.langpack.LangPackStorageManagerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.messaginglist.v2.secondary.ConversationSecondaryListActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.businesshome.presentation.ui.customiseSenders.CustomiseSendersActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.businesshome.presentation.ui.FilteredConversationsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.messaginglist.v2.qa.MessageRevampQaActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.qa.messaging.urlfraud.MessageProcessingQaActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.messaging.messaginglist.v2.threelevelspam.MessagingThreeLevelSpamActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.messaging.conversation.fraud.ReportingFlowActivity"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.messaging.conversation.delete.MessagingDeleteFlowActivity"
+              android:launchMode="singleTop" />
+    <receiver android:name="com.truecaller.service.Receiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter android:priority="2147483647">
+        <action android:name="android.intent.action.NEW_OUTGOING_CALL" />
+      </intent-filter>
+      <intent-filter android:priority="2147483647">
+        <action android:name="android.intent.action.PHONE_STATE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.truecaller.intent.action.PHONE_NOTIFICATION_CANCELLED" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.LOCALE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.service.BootReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.service.AlarmReceiver" />
+    <receiver android:name="com.truecaller.util.CallMonitoringReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.PHONE_STATE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.util.RingerModeChangedReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.media.RINGER_MODE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.util.ScreenUnlockedBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.USER_PRESENT" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.filters.sync.AppUpdateReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.truecaller.callerid.callstate.TruecallerCallScreeningService"
+             android:permission="android.permission.BIND_SCREENING_SERVICE"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="android.telecom.CallScreeningService" />
+      </intent-filter>
+    </service>
+    <service android:name="com.truecaller.callerid.CallerIdService"
+             android:configChanges="locale|orientation"
+             android:foregroundServiceType="phoneCall" />
+    <service android:name="com.truecaller.callerid.ghost.GhostCallerIdService"
+             android:exported="false"
+             android:foregroundServiceType="phoneCall" />
+    <service android:name="com.truecaller.service.DialerNumberLookupService"
+             android:permission="com.truecaller.permission.USE_NUMBER_SERVICE"
+             android:enabled="true"
+             android:exported="true" />
+    <service android:name="com.truecaller.notifications.NotificationHandlerService"
+             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService" />
+      </intent-filter>
+    </service>
+    <service android:name="com.truecaller.referral.ReferralNotificationService" />
+    <service android:name="com.truecaller.insights.core.smartnotifications.helper.OTPCopierService" />
+    <receiver android:name="com.truecaller.messaging.transport.sms.SmsReceiver"
+              android:permission="android.permission.BROADCAST_SMS"
+              android:exported="true">
+      <intent-filter android:priority="2147483647">
+        <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.provider.Telephony.SMS_DELIVER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.truecaller.messaging.SmsStatusReceived.SMS_SENT" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="com.truecaller.messaging.SmsStatusReceived.SMS_STATUS" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.provider.action.DEFAULT_SMS_PACKAGE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.messaging.transport.mms.MmsWapPushDeliverReceiver"
+              android:permission="android.permission.BROADCAST_WAP_PUSH"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER" />
+        <action android:name="android.provider.Telephony.WAP_PUSH_RECEIVED" />
+        <data android:mimeType="application/vnd.wap.mms-message" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.messaging.transport.mms.MmsStatusReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.messaging.transport.mms.MmsStatusReceiver.MMS_SENT" />
+        <action android:name="com.truecaller.messaging.transport.mms.MmsStatusReceiver.MMS_DOWNLOAD" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.truecaller.messaging.transport.sms.NoConfirmationSmsSendService"
+             android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.RESPOND_VIA_MESSAGE" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:scheme="sms" />
+        <data android:scheme="smsto" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.truecaller.messaging.notifications.NotificationBroadcastReceiver" />
+    <receiver android:name="com.truecaller.messaging.insights.SmartNotifBroadcastReceiver" />
+    <service android:name="com.truecaller.messaging.transport.SendMessageService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.truecaller.messaging.transport.SendImService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.truecaller.dialer.suggested_contacts.SuggestionsChooserTargetService"
+             android:permission="android.permission.BIND_CHOOSER_TARGET_SERVICE"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.service.chooser.ChooserTargetService" />
+      </intent-filter>
+    </service>
+    <service android:name="com.truecaller.messaging.transport.truehelper.SendTrueHelperService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <service android:name="com.truecaller.messaging.transport.im.ImSubscriptionService"
+             android:exported="false" />
+    <service android:name="com.truecaller.fcm.FcmMessageListenerService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.truecaller.backup.RestoreService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <service android:name="com.truecaller.messaging.urgent.service.UrgentMessageService"
+             android:foregroundServiceType="specialUse" />
+    <provider android:name="com.truecaller.freshchat.FreshChatFileProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.provider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/freshchat_file_provider_paths" />
+    </provider>
+    <provider android:name="com.truecaller.database.tcdb.TruecallerContentProvider"
+              android:exported="false"
+              android:authorities="com.truecaller" />
+    <provider android:name="androidx.core.content.FileProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/fileprovider" />
+    </provider>
+    <provider android:name="com.truecaller.util.TempContentProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.TempContentProvider"
+              android:grantUriPermissions="true" />
+    <provider android:name="com.truecaller.messaging.data.providers.AttachmentProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.attachmentprovider"
+              android:grantUriPermissions="true" />
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.firebasesdkprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <meta-data android:name="android.max_aspect"
+               android:value="3" />
+    <meta-data android:name="CHANNEL"
+               android:value="" />
+    <meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="@string/google_api_key" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <receiver android:name="com.truecaller.calling.notifications.CallingNotificationsBroadcastReceiver" />
+    <activity android:name="com.truecaller.util.background.qa.WorkActionStatusActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/UrgentConversationsTheme"
+              android:name="com.truecaller.messaging.urgent.conversations.UrgentConversationsActivity"
+              android:taskAffinity="com.truecaller.UrgentConversationsActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/UrgentConversationsTheme"
+              android:name="com.truecaller.messaging.urgent.UrgentMessageKeyguardActivity"
+              android:taskAffinity="com.truecaller.UrgentConversationsActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.truecaller.messaging.urgent.DismissKeyguardActivity"
+              android:taskAffinity="com.truecaller.UrgentConversationsActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.qa.platform.QMTracingActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <activity android:name="com.truecaller.qa.user_growth.QMRolePermissionsActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.qa.premium.compose.showcase.PremiumComposeShowcaseActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <activity android:name="com.truecaller.ui.settings.privacy.authorizedApps.ManageAuthorizedAppsActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.search.qa.QaTopSpammersActivity" />
+    <activity android:theme="@style/Theme.Transparent.NoAnim"
+              android:name="com.truecaller.account.verification.whatsapp.WhatsAppOtpReceiverActivity"
+              android:enabled="true"
+              android:exported="true"
+              android:launchMode="standard">
+      <intent-filter>
+        <action android:name="com.whatsapp.otp.OTP_RETRIEVED" />
+      </intent-filter>
+    </activity>
+    <activity android:name="com.truecaller.ui.FeedbackFormActivity" />
+    <activity android:name="com.truecaller.deeplink.DeepLinkTestInventoryActivity"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.analytics.ChosenComponentReceiverViewActionEvent"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.notifications.MissedCallsNotificationActionReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.service.vbmissedcall.VBMissedCallNotificationActionReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.calling.missedcallreminder.MissedCallReminderNotificationReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.notifications.AnalyticsNotificationReceiver" />
+    <receiver android:name="com.truecaller.messaging.notifications.ReactionBroadcastReceiver" />
+    <receiver android:name="com.truecaller.messaging.transport.im.ImUnreadRemindersBroadcastReceiver" />
+    <receiver android:name="com.truecaller.messaging.inboxcleanup.InboxCleanerBroadcastReceiver" />
+    <receiver android:name="com.truecaller.messaging.nudgetosend.MessageToNudgeBroadcastReceiver" />
+    <meta-data android:name="firebase_performance_logcat_enabled"
+               android:value="false" />
+    <meta-data android:name="delivery_metrics_exported_to_big_query_enabled"
+               android:value="true" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="com.truecaller.voicemail.presentation.onboarding.ui.VoicemailOnboardingActivity" />
+    <activity android:name="com.truecaller.voicemail.presentation.deactivate.VoicemailDeactivateActivity" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.voicemail.presentation.deactivate.revamped.DisableVoicemailDialogsActivity"
+              android:exported="false" />
+    <service android:name="com.truecaller.voicemail.presentation.downloadservice.service.VoicemailDownloadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <meta-data android:name="com.google.android.gms.wallet.api.enabled"
+               android:value="true" />
+    <activity android:name="com.truecaller.esim.presentation.ESimActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.truecaller.presence.domain.worker.PresenceSchedulerReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.action.ACTION_UPDATE_PRESENCE_FOR_CURRENT_USER" />
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.truecaller.ghost_call.GhostCallService"
+             android:configChanges="locale|orientation"
+             android:foregroundServiceType="specialUse" />
+    <receiver android:name="com.truecaller.ghost_call.GhostCallBroadcastReceiver" />
+    <activity android:theme="@style/Theme.GhostCall.Transparent"
+              android:name="com.truecaller.ghost_call.GhostCallAlarmPermissionActivity"
+              android:taskAffinity="com.truecaller.GhostCallAlarmPermissionActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:name="com.truecaller.healthcheck.presentation.HealthCheckActivity" />
+    <activity android:name="com.truecaller.settings.impl.ui.SettingsActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.settings.impl.ui.watch.WatchSettingsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.settings.impl.ui.privacy.managecomments.ManageCommentsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.promo_codes.ui.PromoCodeBottomSheetActivity"
+              android:exported="false"
+              android:launchMode="singleTop" />
+    <activity android:name="com.truecaller.usershome.presentaion.ui.screen.UsersHomeActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:label="@string/favorite_contacts_add_contact_toolbar"
+              android:name="com.truecaller.favourite_contacts.add_favourite_contact.AddFavouriteContactActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.contacteditor.impl.ui.ContactEditorActivity"
+              android:taskAffinity="com.truecaller.ui.ContactEditorActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.contacteditor.impl.ui.contactchooser.ContactChooserActivity"
+              android:taskAffinity="com.truecaller.ui.ContactEditorActivity"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.truecaller.familyprotect.domain.status.activity.receiver.UserActivityTransitionBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.familyprotect.domain.ACTION_PROCESS_ACTIVITY_TRANSITIONS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.truecaller.familyprotect.domain.remotereject.member.RemoteRejectMemberService"
+             android:exported="false"
+             android:foregroundServiceType="specialUse" />
+    <service android:name="com.truecaller.familyprotect.domain.remotereject.admin.RemoteRejectAdminService"
+             android:exported="false"
+             android:foregroundServiceType="specialUse" />
+    <receiver android:name="com.truecaller.familyprotect.domain.remotereject.notification.RemoteRejectNotificationButtonReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.familyprotect.domain.notification.FamilyGroupNotificationActionReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.call_and_record.presentation.selectsim.CallAndRecordSelectSimDialogActivity"
+              android:launchMode="singleTop" />
+    <activity android:name="com.truecaller.call_assistant.presentation.onboarding.AssistantOnboardingActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.call_assistant.presentation.disable.AssistantDisableActivity"
+              android:exported="false"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.call_assistant.presentation.disable.dialog.DisableAssistantDialogActivity"
+              android:exported="false" />
+    <service android:name="com.truecaller.call_assistant.presentation.downloadservice.AssistantDownloadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="com.truecaller.call_assistant.core.onboarding.LegacyAssistantOnboardingActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:name="com.truecaller.call_assistant.core.democall.DemoCallActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.call_assistant.core.callchat.ScreenedCallChatActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.call_assistant.core.onboarding.nudge.ActivateAssistantNudgeActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.call_assistant.core.callui.ui.qa.AssistantCallUIQaActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.call_assistant.core.customgreeting.CustomGreetingActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.call_assistant.core.settings.CallAssistantSettingsInnerScreenActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.call_assistant.core.customvoice.CustomVoiceActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustPan" />
+    <activity android:name="com.truecaller.call_assistant.core.callui.ui.AssistantCallUIActivity"
+              android:taskAffinity="com.truecaller.callhero.assistant"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:autoRemoveFromRecents="true"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <activity android:name="com.truecaller.call_assistant.core.callui.v2.ui.AssistantV2CallUIActivity"
+              android:taskAffinity="com.truecaller.callhero.assistant"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+              android:autoRemoveFromRecents="true"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <service android:name="com.truecaller.call_assistant.core.service.AssistantCallUIService"
+             android:exported="false"
+             android:foregroundServiceType="phoneCall" />
+    <receiver android:name="com.truecaller.call_assistant.core.callui.ui.notification.ongoing.NotificationActionReceiver" />
+    <receiver android:name="com.truecaller.call_assistant.core.callrejection.CallAssistantRejectionReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.PHONE_STATE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.call_assistant.core.callrejection.CallAssistantNotificationButtonReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.treucaller.callhero_assistant.button.actions.SCREEN_CALL" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Dialer.Transparent"
+              android:name="com.truecaller.dialer.ui.DialerActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/ThemeX.CallHistoryTap"
+              android:name="com.truecaller.dialer.ui.setting.callhistory.CallHistoryTapSettingsActivity"
+              android:screenOrientation="portrait"
+              android:resizeableActivity="false" />
+    <activity android:name="com.truecaller.calling.speeddial.SpeedDialActivity" />
+    <activity android:name="com.truecaller.dialer.ui.default_dialer.details.DialerPermissionDetailsActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.InCallUi.Transparent"
+              android:name="com.truecaller.incallui.callui.phoneAccount.PhoneAccountsActivity"
+              android:taskAffinity="com.truecaller.incallui.PhoneAccount"
+              android:excludeFromRecents="@bool/excludeFromRecents"
+              android:launchMode="singleTask"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false" />
+    <service android:name="com.truecaller.incallui.service.InCallUIService"
+             android:permission="android.permission.BIND_INCALL_SERVICE"
+             android:enabled="false"
+             android:exported="true"
+             android:foregroundServiceType="phoneCall">
+      <intent-filter>
+        <action android:name="android.telecom.InCallService" />
+      </intent-filter>
+      <meta-data android:name="android.telecom.IN_CALL_SERVICE_UI"
+                 android:value="true" />
+    </service>
+    <service android:name="com.truecaller.incallui.service.InCallUIServiceV2"
+             android:permission="android.permission.BIND_INCALL_SERVICE"
+             android:enabled="@bool/inCallServiceAutoEnabledV2"
+             android:exported="true"
+             android:foregroundServiceType="phoneCall">
+      <intent-filter>
+        <action android:name="android.telecom.InCallService" />
+      </intent-filter>
+      <meta-data android:name="android.telecom.IN_CALL_SERVICE_UI"
+                 android:value="true" />
+    </service>
+    <receiver android:name="com.truecaller.incallui.utils.notification.actionreceiver.NotificationActionReceiver" />
+    <activity android:theme="@style/Theme.PopupAcs"
+              android:name="com.truecaller.neo.acs.ui.popup.NeoPACSActivity"
+              android:taskAffinity="com.truecaller.neo.acs.AfterCallScreen"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="adjustPan"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false" />
+    <activity android:theme="@style/Theme.FullScreenAcs"
+              android:name="com.truecaller.neo.acs.ui.fullscreen.NeoFACSActivity"
+              android:taskAffinity="com.truecaller.neo.acs.AfterCallScreen"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateAlwaysHidden"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <service android:name="com.truecaller.whatsapp_caller_id.internal.callerid.WhatsAppCallerIdService"
+             android:foregroundServiceType="phoneCall" />
+    <activity android:theme="@style/Theme.PopupAcs"
+              android:name="com.truecaller.acs.ui.popup.AfterCallPopupActivity"
+              android:taskAffinity="com.truecaller.acs.AfterCallScreen"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="adjustPan"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false" />
+    <activity android:theme="@style/Theme.FullScreenAcs"
+              android:name="com.truecaller.acs.ui.fullscreen.AfterCallScreenActivity"
+              android:taskAffinity="com.truecaller.incallui.InCallUI"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateAlwaysHidden"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <receiver android:name="com.truecaller.acs.reminder.PacsReminderAlarmReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.acs.reminder.PacsReminderNotificationReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.call_alert.receive_notification.CallAlertDismissBroadcastReceiver"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.call_alert.receive_notification.CallSilenceBroadcastReceiver"
+              android:exported="false" />
+    <activity android:name="com.truecaller.details_view.ui.DetailsViewActivityLegacy"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.details_view.ui.comments.all.AllCommentsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.details_view.ui.businessDetails.viewImage.BizDetailsViewImageActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.callui.presentation.ui.CallUIActivity"
+              android:exported="false"
+              android:taskAffinity="com.truecaller.callui.CallUI"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:windowSoftInputMode="stateAlwaysHidden"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="true"
+              android:supportsPictureInPicture="true"
+              android:showWhenLocked="true"
+              android:turnScreenOn="true" />
+    <activity android:name="com.truecaller.callui.presentation.qa.CallUIQAConfigActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.cloudtelephony.callrecording.ui.details.CallRecordingDetailsActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.cloudtelephony.callrecording.ui.list.CallRecordingListActivity"
+              android:screenOrientation="portrait" />
+    <service android:name="com.truecaller.cloudtelephony.callrecording.ui.downloadservice.CallRecordingDownloadService"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <activity android:name="com.truecaller.detailsview.presentation.ui.screen.DetailsViewActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.contact_call_history.ui.main.ContactCallHistoryActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.rewardprogram.impl.ui.RewardProgramActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.rewardprogram.impl.ui.qa.RewardProgramQaActivity"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.truecaller.rewardprogram.impl.BootBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.rewardprogram.impl.RewardBroadcastReceiver" />
+    <activity android:theme="@style/ThemeX"
+              android:name="com.truecaller.scamfeed.presentation.ui.ScamFeedActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.wizard.WizardActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.wizard.countries.CountyListActivity"
+              android:windowSoftInputMode="adjustResize|stateHidden" />
+    <activity android:name="com.truecaller.wizard.premium.TestInterstitialActivity"
+              android:exported="false" />
+    <receiver android:name="com.truecaller.wizard.verification.otp.whatsapp.WhatsAppOtpCodeReceiver"
+              android:enabled="false"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.whatsapp.otp.OTP_RETRIEVED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.wizard.verification.otp.whatsapp.WhatsAppOtpErrorReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.whatsapp.otp.OTP_ERROR" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.wizard.verification.throttled.ThrottledReminderBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.wizard.verification.throttled.alert" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.wizard.verification.VerificationSmsBroadcastReceiver" />
+    <activity android:theme="@style/TrueCaller.Base.Popup.Light"
+              android:name="com.truecaller.sdk.ConfirmProfileActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:configChanges="orientation|screenSize">
+      <intent-filter>
+        <action android:name="com.truecaller.android.sdk.intent.action.v1.SHARE_PROFILE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TrueCaller.Base.Light"
+              android:name="com.truecaller.sdk.FullScreenConfirmActivity"
+              android:exported="true"
+              android:excludeFromRecents="true">
+      <intent-filter>
+        <action android:name="com.truecaller.android.sdk.intent.action.v2.SHARE_PROFILE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TrueCaller.Base.BottomSheet"
+              android:name="com.truecaller.sdk.BottomSheetConfirmProfileActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:configChanges="orientation|screenSize">
+      <intent-filter>
+        <action android:name="com.truecaller.android.sdk.intent.action.v3.SHARE_PROFILE" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TrueCaller.Base.BottomSheet"
+              android:name="com.truecaller.sdk.oneStepMid.OneStepMidVerifyActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:configChanges="orientation|screenSize">
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TrueCaller.Base.BottomSheet.Light"
+              android:name="com.truecaller.sdk.oAuth.view.consentScreen.BottomSheetOAuthActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize">
+      <intent-filter>
+        <action android:name="com.truecaller.android.sdk.intent.action.v1.oAuth" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/TrueCaller.Base.Popup.Light"
+              android:name="com.truecaller.sdk.oAuth.view.consentScreen.popup.PopupOAuthActivity"
+              android:exported="true"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize">
+      <intent-filter>
+        <action android:name="com.truecaller.android.sdk.intent.action.v2.oAuth" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="com.truecaller.sdk.push.SdkActionReceiver"
+              android:permission="com.truecaller.permission.SDK_ACTION_HANDLER"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.sdk.web_request_reject" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="com.truecaller.sdk.utils.TcInfoContentProvider"
+              android:readPermission="com.truecaller.permission.sdk.internal.read_account_state"
+              android:exported="true"
+              android:authorities="com.truecaller.TcAccountStateProvider;com.truecaller.TcInfoContentProvider" />
+    <activity android:name="com.truecaller.deactivation.impl.ui.AccountDeactivationActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <receiver android:name="com.truecaller.stats.IntentChooserReceiver"
+              android:exported="false" />
+    <activity android:name="com.truecaller.insights.ui.markedimportantpage.view.MarkedImportantPageActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <activity android:name="com.truecaller.insights.ui.notifications.smsid.MessageIdSettingsActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <activity android:name="com.truecaller.insights.ui.qa.view.InsightsQAActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <activity android:name="com.truecaller.insights.ui.qa.view.PdoViewerActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <activity android:theme="@style/Insights.DialogActivity"
+              android:name="com.truecaller.insights.ui.semicard.view.WhatIsSmartSmsActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <activity android:theme="@style/Insights.DialogActivity"
+              android:name="com.truecaller.insights.ui.categorizerupdatedialog.CategorizerUpdateActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|locale|screenSize" />
+    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID"
+               android:value="ca-app-pub-0569205814396397~2205230482" />
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+               android:value="true" />
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+               android:value="true" />
+    <meta-data android:name="crackle_key"
+               android:value="1dbc77fd5" />
+    <activity android:name="com.truecaller.ads.postclickexperience.common.ui.PostClickExperienceActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.ads.microsite.InAppWebViewActivity"
+              android:screenOrientation="portrait"
+              android:configChanges="uiMode"
+              android:windowSoftInputMode="stateHidden" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.ads.postclickexperience.type.htmlpage.HtmlPageActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateHidden"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false" />
+    <activity android:name="com.truecaller.ads.postclickexperience.type.nativevideo.NativeVideoActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="stateHidden"
+              android:autoRemoveFromRecents="true"
+              android:resizeableActivity="false" />
+    <activity android:theme="@style/Theme.AppCompat.NoActionBar"
+              android:name="com.truecaller.ads.ui.CustomNativeVideoAdActivity"
+              android:screenOrientation="fullUser"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.amazon.device.ads.DTBAdActivity" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.ads.interstitial.AdInterstitialActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:noHistory="true" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.ads.interstitial.AdAppOpeningActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:noHistory="true" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.ads.adsrouter.ui.interstitial.AdRouterInterstitialActivity"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask"
+              android:windowSoftInputMode="stateHidden"
+              android:noHistory="true"
+              android:autoRemoveFromRecents="true" />
+    <activity android:name="com.truecaller.ads.adsrouter.ui.offers.AdOffersActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.vast.ShowFullScreenVideo"
+              android:exported="false"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.ShowFullScreenStatic"
+              android:exported="false"
+              android:hardwareAccelerated="true" />
+    <activity android:name="com.truecaller.swish.ui.input.SwishInputActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysVisible" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:name="com.truecaller.swish.deeplink.SwishResultActivity" />
+    <service android:name="com.truecaller.messaging.data.MessagesDataService"
+             android:permission="android.permission.BIND_JOB_SERVICE" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.blockingsurvey.impl.ui.BlockingSurveyActivity"
+              android:launchMode="singleTop" />
+    <receiver android:name="com.truecaller.insights.nudges.receivers.BillNudgesBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.insights.nudge.alarm.type_bill" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.insights.nudges.receivers.TravelNudgesBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.truecaller.insights.nudge.alarm.type_travel" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.insights.nudges.receivers.NudgesBootReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.truecaller.insights.nudges.notification.NudgeNotificationBroadcastReceiver" />
+    <receiver android:name="com.truecaller.insights.reminders.receiver.ReminderBootReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.insights.fraud.FraudBlockingActivity" />
+    <activity android:name="com.truecaller.editprofile.impl.ui.legacy.EditProfileLegacyActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.editprofile.impl.ui.EditProfileActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.editprofile.impl.ui.qa.EditProfileConfigurationQaActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:name="com.truecaller.bizmon.newBusiness.awareness.ui.BusinessAwarenessDetailsActivity"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+    <activity android:name="com.truecaller.bizmon.dynamicCalls.qa.BizDynamicCallsQAActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ThemeX"
+              android:name="com.truecaller.videocallerid.ui.manageincomingvideo.ManageIncomingVideoSettingsActivity" />
+    <activity android:theme="@style/ThemeX.Vid.FullScreenPopupVideo"
+              android:name="com.truecaller.videocallerid.ui.fullscreenpopupvideo.FullScreenPopupVideoActivity"
+              android:windowSoftInputMode="adjustPan"
+              android:resizeableActivity="false" />
+    <activity android:name="com.truecaller.gov_services.ui.main.CallingGovServicesActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.familyprotect.presentation.FamilyGroupMainActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.familyprotect.presentation.qm.UserStatusesQmActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.familyprotect.presentation.permission.FamilyGroupPermissionHandlerActivity"
+              android:exported="false"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.tcpermissions.AccessContactsActivity"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.tcpermissions.TcPermissionsHandlerActivity"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.tcpermissions.RoleRequesterActivity"
+              android:launchMode="singleTask"
+              android:noHistory="true" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.tcpermissions.TcPermissionDialogActivity"
+              android:launchMode="singleTask"
+              android:noHistory="true" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.tcpermissions.NotificationSettingsActivity"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.tcpermissions.ui.RequiredPermissionsActivity"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.tcpermissions.ui.requiredpermissions.RequiredPermissionsActivityV2"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.userverification.impl.ui.UserVerificationActivity"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.userverification.impl.ui.VerificationMethodsActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.profile.ui.linkedin.presentation.LinkedInAuthActivity"
+              android:exported="false"
+              android:configChanges="orientation|screenSize" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.surveys.ui.bottomSheet.BottomSheetSurveyActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.surveys.ui.bottomSheet.FacsBottomSheetSurveyActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.surveys.ui.bottomSheet.RewardProgramBottomSheetSurveyActivity" />
+    <activity android:name="com.truecaller.surveys.ui.reportProfile.ReportProfileSurveyActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.surveys.ui.bottomSheet.FamilyProtectionBottomSheetSurveyActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.blocking.ui.BlockingActivity" />
+    <activity android:theme="@style/Theme.Transparent"
+              android:name="com.truecaller.commentfeedback.presentation.addcomment.AddCommentActivity"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/FUTheme"
+              android:name="com.truecaller.forcedupdate.ui.ForcedUpdateActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.forcedupdate.ui.SimpleForceUpdateActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <activity android:name="com.truecaller.premium.presentation.catalog.innerscreen.CatalogInnerScreenActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.announce_caller_id.settings.AnnounceCallerIdSettingsActivity" />
+    <activity android:name="com.truecaller.contactrequest.tabscontainer.ContactRequestActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/ThemeX.Transparent.NoAnim"
+              android:name="com.truecaller.referral_name_suggestion.presentation.ReferralDialogActivity"
+              android:taskAffinity="com.truecaller.ReferralNameSuggestionActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:name="com.truecaller.ai_voice_detection.ui.discovery.AiVoiceDetectionDiscoveryActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.blockinglevel.presentation.BlockLevelActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.premium.ui.share.PremiumShareActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.premium.ui.choice.BasicChoiceActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.premium.insurance.ui.InsuranceActivity"
+              android:exported="true"
+              android:screenOrientation="portrait"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.premium.ui.banner.qa.BannerUiQaActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.premium.ui.bottomsheet.qa.PremiumBottomSheetQaActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.premium.ui.bottomsheet.presentation.PremiumModalBottomSheetActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX.Transparent.NoAnim"
+              android:name="com.truecaller.afterblockcallpromos.AfterBlockCallPromoActivity"
+              android:taskAffinity="com.truecaller.FeedbackDialogActivity"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop" />
+    <activity android:theme="@style/ThemeX"
+              android:name="com.truecaller.social_media.presentation.view.SocialMediaLinksActivity"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.bizmon_call_kit.qa.EPCallKitQaActivity" />
+    <activity android:name="com.truecaller.call_decline_messages.settings.CallDeclineMessagesSettingsActivity" />
+    <activity android:name="com.truecaller.call_assistant.campaigns.ui.CallAssistantInterstitialActivity" />
+    <activity android:name="com.truecaller.call_assistant.campaigns.qa.CloudTelephonyCampaignsQaActivity" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.premium.uicomponents.catalog.qa.CatalogUiQaActivity"
+              android:exported="false" />
+    <activity android:theme="@style/ThemeX"
+              android:name="com.truecaller.newinitiatives.zipzip.presentation.ui.ZipZipChatActivity"
+              android:windowSoftInputMode="adjustResize" />
+    <activity android:theme="@style/ThemeX"
+              android:name="com.truecaller.newinitiatives.zipzip.presentation.ui.ZipZipExternalWebViewActivity" />
+    <activity android:theme="@style/ThemeX.CallHistoryTapsContainer"
+              android:name="com.truecaller.floatingtoolbar.impl.ui.TabsContainerActivity"
+              android:exported="false"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:windowSoftInputMode="adjustNothing" />
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.namesuggestion.impl.ui.NameSuggestionActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:windowSoftInputMode="adjustResize|stateVisible" />
+    <receiver android:name="com.truecaller.widget_tc.presentation.receiver.TrueCallerWidgetReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider"
+                 android:resource="@xml/truecaller_widget_info" />
+    </receiver>
+    <activity android:name="com.truecaller.imagecropping.presentation.ui.screen.ImageCroppingActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.ratingsandreviews.presentation.RatingsAndReviewsActivity"
+              android:launchMode="singleTop"
+              android:screenOrientation="portrait" />
+    <activity android:name="com.truecaller.compose.ui.components.showcase.ShowcaseUIActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.notificationchannels.tracking.NotificationTrackingActivity"
+              android:exported="false"
+              android:launchMode="singleInstance" />
+    <receiver android:name="com.truecaller.notificationchannels.tracking.NotificationTrackingReceiver"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.clevertap.android.sdk.InAppNotificationActivity"
+              android:configChanges="keyboardHidden" />
+    <service android:name="com.clevertap.android.sdk.pushnotification.CTNotificationIntentService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.clevertap.PUSH_EVENT" />
+      </intent-filter>
+    </service>
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.CTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <meta-data android:name="CLEVERTAP_NOTIFICATION_ICON"
+               android:value="tc_clevertap_notification" />
+    <meta-data android:name="CLEVERTAP_USE_GOOGLE_AD_ID"
+               android:value="0" />
+    <meta-data android:name="CLEVERTAP_DISABLE_APP_LAUNCHED"
+               android:value="1" />
+    <receiver android:name="com.truecaller.tagger.impl.AppUpdateReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <activity android:name="com.truecaller.telecom_operator_data.qa.TelecomOperatorContactEntryActivity"
+              android:screenOrientation="portrait" />
+    <receiver android:name="com.appsflyer.MultipleInstallBroadcastReceiver"
+              android:permission="android.permission.INSTALL_PACKAGES"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/ThemeX.Transparent"
+              android:name="com.truecaller.account.social.GoogleOneTapSignInActivity"
+              android:exported="false" />
+    <activity android:theme="@style/TransparentTheme.Social"
+              android:name="com.truecaller.social_login.google.GoogleLoginActivity"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/TransparentTheme"
+              android:name="com.truecaller.personalsafety.awareness.ui.PersonalSafetyAwarenessActivity" />
+    <service android:name="com.truecaller.common.account.TruecallerAccountAuthenticatorService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="android.accounts.AccountAuthenticator" />
+      </intent-filter>
+      <meta-data android:name="android.accounts.AccountAuthenticator"
+                 android:resource="@xml/authenticator" />
+    </service>
+    <activity android:name="com.truecaller.suspension.ui.SuspensionActivity"
+              android:screenOrientation="portrait" />
+    <service android:name="com.truecaller.wearable.data.services.DataLayerListenerService"
+             android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.gms.wearable.DATA_CHANGED" />
+        <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED" />
+        <action android:name="com.google.android.gms.wearable.REQUEST_RECEIVED" />
+        <action android:name="com.google.android.gms.wearable.CAPABILITY_CHANGED" />
+        <action android:name="com.google.android.gms.wearable.CHANNEL_EVENT" />
+        <data android:scheme="wear"
+              android:host="*" />
+      </intent-filter>
+    </service>
+    <activity android:name="com.truecaller.featuretoggles.qm.QmInventoryActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.remoteconfig.qm.QmConfigInventoryActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.dynamicfeaturesupport.qm.DynamicFeaturePanelActivity"
+              android:exported="false" />
+    <activity android:name="com.truecaller.enterpriseinfo.uicomponents.internal.business_details.FullScreenImageViewerActivity"
+              android:screenOrientation="portrait" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.PaymentSheetActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.PaymentOptionsActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.customersheet.CustomerSheetActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.addresselement.AddressElementActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.addresselement.AutocompleteActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.paymentdatacollection.bacs.BacsMandateConfirmationActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.paymentdatacollection.polling.PollingActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.ui.SepaMandateActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePayLauncherDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.ExternalPaymentMethodProxyActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePayLauncherDefaultTheme"
+              android:name="com.stripe.android.paymentelement.confirmation.cpms.CustomPaymentMethodProxyActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentsheet.paymentdatacollection.cvcrecollection.CvcRecollectionActivity" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:name="com.stripe.android.paymentelement.embedded.sheet.EmbeddedSheetActivity" />
+    <activity android:theme="@style/StripePaymentSheetTapToAddTheme"
+              android:name="com.stripe.android.common.nfcscan.NfcScanningActivity" />
+    <activity android:theme="@style/StripePaymentSheetTapToAddTheme"
+              android:name="com.stripe.android.common.taptoadd.TapToAddActivity" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.attestation.AttestationActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetDefaultTheme"
+              android:label="@string/stripe_link"
+              android:name="com.stripe.android.link.LinkActivity"
+              android:exported="false"
+              android:autoRemoveFromRecents="true" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.link.LinkForegroundActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:autoRemoveFromRecents="true" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.link.LinkRedirectHandlerActivity"
+              android:exported="true"
+              android:launchMode="singleInstance"
+              android:autoRemoveFromRecents="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="link-popup"
+              android:host="complete"
+              android:path="/com.truecaller" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/StripeDefaultTheme"
+              android:name="com.stripe.android.view.PaymentAuthWebViewActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.view.PaymentRelayActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.payments.StripeBrowserLauncherActivity"
+              android:exported="false"
+              android:launchMode="singleTask" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.payments.StripeBrowserProxyReturnActivity"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="stripesdk"
+              android:host="payment_return_url"
+              android:path="/com.truecaller" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/Stripe3dsTransactionTheme"
+              android:name="com.stripe.android.payments.core.authentication.threeds2.Stripe3ds2TransactionActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeGooglePayDefaultTheme"
+              android:name="com.stripe.android.googlepaylauncher.GooglePayLauncherActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeGooglePayDefaultTheme"
+              android:name="com.stripe.android.googlepaylauncher.GooglePayPaymentMethodLauncherActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePayLauncherDefaultTheme"
+              android:name="com.stripe.android.payments.paymentlauncher.PaymentLauncherConfirmationActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.payments.bankaccount.ui.CollectBankAccountActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.challenge.passive.PassiveChallengeActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripeTransparentTheme"
+              android:name="com.stripe.android.challenge.passive.warmer.activity.PassiveChallengeWarmerActivity"
+              android:exported="false" />
+    <activity android:theme="@style/StripePaymentSheetBaseTheme"
+              android:name="com.stripe.android.challenge.confirmation.IntentConfirmationChallengeActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.ChannelListActivity"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.ConversationDetailActivity"
+              android:configChanges="orientation|screenLayout|screenSize"
+              android:windowSoftInputMode="stateHidden"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.DeeplinkInterstitialActivity"
+              android:screenOrientation="portrait"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.PictureAttachmentActivity"
+              android:configChanges="orientation|screenSize"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.CategoryListActivity"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.ArticleListActivity"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.ArticleDetailActivity"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Freshchat.Theme.Transparent"
+              android:name="com.freshchat.consumer.sdk.activity.InterstitialActivity"
+              android:configChanges="orientation|screenSize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.BotFaqDetailsActivity"
+              android:enableOnBackInvokedCallback="false" />
+    <service android:name="com.freshchat.consumer.sdk.service.FreshchatService" />
+    <receiver android:name="com.freshchat.consumer.sdk.receiver.FreshchatReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.LOCALE_CHANGED" />
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.freshchat.consumer.sdk.receiver.FreshchatNetworkChangeReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="com.freshchat.consumer.sdk.provider.FreshchatInitProvider"
+              android:enabled="true"
+              android:exported="false"
+              android:multiprocess="true"
+              android:authorities="com.truecaller.freshchat.initprovider" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.FAQCategoriesActivity"
+              android:configChanges="orientation|screenSize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.FAQListActivity"
+              android:configChanges="orientation|screenSize"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.FAQDetailsActivity"
+              android:configChanges="orientation|screenSize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/Theme.Freshchat.SelectedTheme"
+              android:name="com.freshchat.consumer.sdk.activity.FAQSearchActivity"
+              android:configChanges="orientation|screenSize"
+              android:windowSoftInputMode="adjustResize"
+              android:enableOnBackInvokedCallback="false" />
+    <activity android:theme="@style/CrackleFullscreenTheme"
+              android:name="tech.crackle.core_sdk.ads.CrackleFullScreenActivity"
+              android:exported="false"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+              android:name="com.chartboost.sdk.view.CBImpressionActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true"
+              android:enableOnBackInvokedCallback="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.chartboost.sdk.internal.clickthrough.EmbeddedBrowserActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+              android:name="com.chartboost.sdk.view.FullscreenAdActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true"
+              android:enableOnBackInvokedCallback="true" />
+    <service android:name="com.chartboost.sdk.internal.video.repository.exoplayer.VideoRepositoryDownloadService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.exoplayer.downloadService.action.RESTART" />
+        <category android:name="android.intent.category.DEFAULT" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@style/Stripe3DS2Theme"
+              android:name="com.stripe.android.stripe3ds2.views.ChallengeActivity"
+              android:exported="false"
+              android:configChanges="orientation|screenSize" />
+    <provider android:name="com.clevertap.android.sdk.CleverTapFileProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.clevertap.fileprovider"
+              android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                 android:resource="@xml/clevertap_notification_file_paths" />
+    </provider>
+    <activity android:theme="@style/CTInboxActivityTheme"
+              android:name="com.clevertap.android.sdk.inbox.CTInboxActivity"
+              android:configChanges="keyboardHidden" />
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.fcm.CTFirebaseMessagingReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter android:priority="-1">
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.clevertap.android.sdk.pushnotification.CTLiveUpdateDismissReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.dynamic.DynamicLoadingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.nl.languageid.bundled.internal.ThickLanguageIdRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.nl.translate.NaturalLanguageTranslateRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.nl.languageid.internal.LanguageIdRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <receiver android:name="com.clevertap.android.pushtemplates.PTPushNotificationReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="com.clevertap.android.pushtemplates.PushTemplateReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.GoogleMobileAds"
+              android:name="com.google.android.libraries.ads.mobile.sdk.common.AdActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/Theme.HsdpServiceTransparent"
+              android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.templates.renderer.fullscreen.FullscreenWebviewActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.vast.VastActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.staticrenderer.StaticAdActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.mraid.MraidActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="androidx.camera.core.impl.MetadataHolderService"
+             android:enabled="false"
+             android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                 android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+    </service>
+    <activity android:name="com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity"
+              android:exported="true"
+              android:launchMode="singleTask">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="stripe"
+              android:host="financial-connections-lite"
+              android:pathPrefix="/com.truecaller/auth_redirect" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/StripeBottomSheetActivityTheme"
+              android:name="com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteActivity" />
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.controllers.identityauth.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/CheckoutTheme"
+              android:name="com.razorpay.CheckoutActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenSize">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.razorpay.MagicXActivity"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:name="com.inmobi.ads.rendering.InMobiAdActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.inmobi.ads.rendering.InMobiInAppBrowserActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoDisplay"
+              android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <activity android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline"
+              android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+              android:launchMode="singleInstance"
+              android:noHistory="true" />
+    <receiver android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <receiver android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+              android:enabled="true"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+             android:permission="android.permission.BIND_REMOTEVIEWS"
+             android:exported="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay"
+              android:exported="false"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:hardwareAccelerated="true"
+              android:enableOnBackInvokedCallback="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+               android:value="GlideModule" />
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="9.1.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.FirebaseDynamicLinksKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ml.modeldownloader.FirebaseMlModelDownloaderKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ml.modeldownloader.FirebaseModelDownloaderRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/WhiteBackgroundDialogTheme"
+              android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+              android:exported="true">
+      <intent-filter android:priority="-100">
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <activity android:name="androidx.compose.ui.tooling.PreviewActivity"
+              android:exported="true" />
+    <uses-library android:name="wear-sdk"
+                  android:required="false" />
+    <service android:name="androidx.core.widget.RemoteViewsCompatService"
+             android:permission="android.permission.BIND_REMOTEVIEWS" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.vungle.ads.internal.ui.VungleActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <uses-library android:name="com.amazon.privacypass"
+                  android:required="false" />
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService"
+             android:enabled="false"
+             android:exported="false" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.Play.AgeSignals.Transparent"
+              android:name="com.google.android.play.agesignals.AgeSharingConsentWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.facebook.ads.AudienceNetworkActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <provider android:name="com.facebook.ads.AudienceNetworkContentProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.AudienceNetworkContentProvider" />
+    <service android:name="com.clevertap.android.hms.CTHmsMessageService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.criteo.publisher.CriteoInterstitialActivity"
+              android:configChanges="orientation|screenSize" />
+    <provider android:name="com.squareup.picasso.PicassoProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.com.squareup.picasso" />
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:name="com.ironsource.sdk.controller.ControllerActivity"
+              android:configChanges="orientation|screenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.ironsource.sdk.controller.InterstitialActivity"
+              android:configChanges="orientation|screenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.ironsource.sdk.controller.OpenUrlActivity"
+              android:configChanges="orientation|screenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.unity3d.ironsourceads.internal.services.InlineStoreActivity"
+              android:configChanges="orientation|screenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:name="com.ironsource.mediationsdk.testSuite.TestSuiteActivity"
+              android:exported="false"
+              android:configChanges="orientation|screenSize"
+              android:hardwareAccelerated="true">
+      <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing"
+                 android:value="true" />
+    </activity>
+    <activity android:theme="@style/NoWindow"
+              android:name="com.amazon.aps.ads.activity.ApsInterstitialActivity"
+              android:exported="true"
+              android:configChanges="orientation|screenSize" />
+    <activity android:name="com.amazon.device.ads.DTBInterstitialActivity"
+              android:exported="true"
+              android:configChanges="orientation|screenSize" />
+    <service android:name="com.appnext.core.AdsService"
+             android:multiprocess="true" />
+    <activity android:name="net.pubnative.lite.sdk.consent.UserConsentActivity" />
+    <activity android:name="net.pubnative.lite.sdk.interstitial.activity.MraidInterstitialActivity"
+              android:screenOrientation="behind"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:resizeableActivity="true" />
+    <activity android:name="net.pubnative.lite.sdk.interstitial.activity.VastInterstitialActivity"
+              android:screenOrientation="behind"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:resizeableActivity="true" />
+    <activity android:name="net.pubnative.lite.sdk.rewarded.activity.MraidRewardedActivity"
+              android:screenOrientation="behind"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:resizeableActivity="true" />
+    <activity android:name="net.pubnative.lite.sdk.rewarded.activity.VastRewardedActivity"
+              android:screenOrientation="behind"
+              android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+              android:resizeableActivity="true" />
+    <activity android:name="net.pubnative.lite.sdk.contentinfo.AdFeedbackActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/BrowserActivityTheme"
+              android:name="net.pubnative.lite.sdk.utils.browser.BrowserActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.fyber.inneractive.sdk.activities.InneractiveInternalBrowserActivity"
+              android:screenOrientation="fullUser"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.fyber.inneractive.sdk.activities.InneractiveFullscreenAdActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.fyber.inneractive.sdk.activities.InneractiveRichMediaVideoPlayerActivityCore"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.fyber.inneractive.sdk.activities.InternalStoreWebpageActivity"
+              android:excludeFromRecents="true"
+              android:screenOrientation="sensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.fyber.inneractive.sdk.activities.FyberReportAdActivity"
+              android:screenOrientation="fullUser"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.mbridge.msdk.config.activity.MBRewardVideoActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <activity android:theme="@style/mbridge_transparent_common_activity_style"
+              android:name="com.mbridge.msdk.activity.MBCommonActivity"
+              android:exported="false"
+              android:configChanges="keyboard|orientation" />
+    <activity android:name="com.mbridge.msdk.out.LoadingActivity" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <receiver android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <receiver android:name="com.huawei.hms.support.api.push.PushMsgReceiver"
+              android:permission="com.truecaller.permission.PROCESS_PUSH_MSG"
+              android:exported="true"
+              android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY" />
+        <action android:name="com.huawei.intent.action.PUSH" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.huawei.hms.support.api.push.PushReceiver"
+              android:permission="com.truecaller.permission.PROCESS_PUSH_MSG"
+              android:exported="true"
+              android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.android.push.intent.REGISTRATION" />
+        <action android:name="com.huawei.android.push.intent.RECEIVE" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.huawei.hms.support.api.push.service.HmsMsgService"
+             android:enabled="true"
+             android:exported="true"
+             android:process=":pushservice"
+             android:directBootAware="true">
+      <intent-filter>
+        <action android:name="com.huawei.push.msg.NOTIFY_MSG" />
+        <action android:name="com.huawei.push.msg.PASSBY_MSG" />
+      </intent-filter>
+    </service>
+    <provider android:name="com.huawei.hms.support.api.push.PushProvider"
+              android:readPermission="com.truecaller.permission.PUSH_PROVIDER"
+              android:writePermission="com.truecaller.permission.PUSH_WRITE_PROVIDER"
+              android:exported="true"
+              android:authorities="com.truecaller.huawei.push.provider" />
+    <meta-data android:name="com.huawei.hms.client.service.name:push"
+               android:value="push:6.11.0.300" />
+    <meta-data android:name="com.huawei.hms.min_api_level:push:push"
+               android:value="1" />
+    <activity android:name="com.huawei.hms.support.api.push.TransActivity"
+              android:exported="false" />
+    <activity android:theme="@style/CheckoutTheme"
+              android:name="com.razorpay.DeeplinkActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="razorpay"
+              android:host="com.truecaller" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="com.razorpay.UpiChooserSelectionReceiver"
+              android:exported="false" />
+    <meta-data android:name="aia-compat-api-min-version"
+               android:value="1" />
+    <provider android:name="com.huawei.hms.aaid.InitProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.aaidinitprovider"
+              android:initOrder="500" />
+    <meta-data android:name="com.huawei.hms.client.service.name:opendevice"
+               android:value="opendevice:6.11.0.300" />
+    <meta-data android:name="com.huawei.hms.min_api_level:opendevice:push"
+               android:value="1" />
+    <meta-data android:name="com.huawei.hms.client.service.name:base"
+               android:value="base:6.9.0.300" />
+    <meta-data android:name="com.huawei.hms.min_api_level:base:hmscore"
+               android:value="1" />
+    <meta-data android:name="availableLoaded"
+               android:value="yes" />
+    <activity android:theme="@style/Base_Translucent"
+              android:name="com.huawei.hms.activity.BridgeActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:screenOrientation="behind"
+              android:configChanges="fontScale|layoutDirection|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true">
+      <meta-data android:name="hwc-theme"
+                 android:value="androidhwext:style/Theme.Emui.Translucent" />
+    </activity>
+    <activity android:name="com.huawei.hms.activity.EnableServiceActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <provider android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
+              android:exported="false"
+              android:authorities="com.truecaller.AGCInitializeProvider" />
+    <service android:name="com.huawei.agconnect.core.ServiceDiscovery"
+             android:exported="false" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="3" />
+  </application>
+</manifest>

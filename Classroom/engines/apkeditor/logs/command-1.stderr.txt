@@ -1,0 +1,31 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Classroom/input/Classroom.
+                     = apk                                                      
+                  -o = /tmp/reverselens_batch_scratch/Classroom/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.024 I: [DECOMPILE] Loading ...
+00.206 I: [DECOMPILE] Decompiling to xml ...
+00.500 I: [DECOMPILE] Initializing android framework ...
+00.500 I: [DECOMPILE] Loading android framework for version: 37
+00.610 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.635 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.688 I: [DECOMPILE] Validating resource names ...
+00.784 I: [DECOMPILE] All resource names are valid
+00.784 I: [DECOMPILE] Decode: archive-info.json
+00.790 I: [DECOMPILE] Decode: uncompressed-files.json
+00.804 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.916 I: [DECOMPILE] public.xml: com.google.android.apps.classroom -> package_1
+00.972 I: [DECOMPILE] Res files: resources
+02.178 I: [DECOMPILE] Dex files: 3
+02.178 I: [DECOMPILE] Loading full dex files ...
+03.835 I: [DECOMPILE] Baksmali: v035<143> classes.dex
+04.331 I: [DECOMPILE] Baksmali: v035<10664> classes2.dex
+15.345 I: [DECOMPILE] Baksmali: v035<432> classes3.dex
+15.936 I: [DECOMPILE] Extracting root files ...
+16.068 I: [DECOMPILE] Dumping signatures ...
+16.069 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Classroom/engines/apkeditor/raw/apkeditor/decoded

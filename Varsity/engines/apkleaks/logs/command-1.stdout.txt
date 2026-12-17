@@ -1,0 +1,177 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 2964 (0%)
+INFO  - progress: 304 of 2964 (10%)
+INFO  - progress: 572 of 2964 (19%)
+INFO  - progress: 680 of 2964 (22%)
+INFO  - progress: 745 of 2964 (25%)
+INFO  - progress: 831 of 2964 (28%)
+INFO  - progress: 945 of 2964 (31%)
+INFO  - progress: 1062 of 2964 (35%)
+INFO  - progress: 1165 of 2964 (39%)
+INFO  - progress: 1264 of 2964 (42%)
+INFO  - progress: 1335 of 2964 (45%)
+INFO  - progress: 1475 of 2964 (49%)
+INFO  - progress: 1526 of 2964 (51%)
+INFO  - progress: 1595 of 2964 (53%)
+INFO  - progress: 1725 of 2964 (58%)
+INFO  - progress: 1785 of 2964 (60%)
+INFO  - progress: 1878 of 2964 (63%)
+INFO  - progress: 1940 of 2964 (65%)
+INFO  - progress: 2007 of 2964 (67%)
+INFO  - progress: 2049 of 2964 (69%)
+INFO  - progress: 2138 of 2964 (72%)
+INFO  - progress: 2209 of 2964 (74%)
+INFO  - progress: 2287 of 2964 (77%)
+INFO  - progress: 2460 of 2964 (82%)
+INFO  - progress: 2605 of 2964 (87%)
+INFO  - progress: 2656 of 2964 (89%)
+INFO  - progress: 2710 of 2964 (91%)
+INFO  - progress: 2710 of 2964 (91%)
+INFO  - progress: 2710 of 2964 (91%)
+INFO  - progress: 2710 of 2964 (91%)
+INFO  - progress: 2800 of 2964 (94%)
+INFO  - progress: 2923 of 2964 (98%)
+INFO  - progress: 2962 of 2964 (99%)
+                                                             
+ERROR - finished with errors, count: 25
+[94m
+** Scanning against 'com.zerodha.varsity'
+[0m[92m
+[Firebase]
+[0m- varsityapp-59bd1.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- AIzaSyB0Yiv5BMnIy4PuCZIbwzNMBvz55Q48Am0
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 237759255796-q13v6bvpcgc1vpl2kchur6h6ni6khbrl.apps.googleusercontent.com
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-beta11
+- androidGradlePluginVersion=9.1.0
+- googleid_client=1.2.0
+- review_client=2.0.2
+- version=1.2.0
+- version=16.0.0
+- version=16.0.0-alpha08
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.4.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.4.0
+- version=18.9.0
+- version=2.0.2
+- version=2.0.4
+- version=20.0.1
+- version=21.0.0
+- version=21.6.0
+- version=23.2.0
+[92m
+[LinkFinder]
+[0m- /..
+- /android_asset/
+- /cmdline
+- /data/misc/profiles/cur/0
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /installations
+- /installations/
+- /libapp.so
+- /proc/
+- /proc/self/fd/
+- /raw/
+- /sys/devices/system/cpu/cpu%d/cpufreq/cpuinfo_max_freq
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /topics/
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Australia/Darwin
+- NA/NA/NA
+- Pop/Funk
+- RSA/ECB/OAEPPadding
+- RSA/ECB/PKCS1Padding
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- authorization-error/canceled
+- com/google/android/libraries/phenotype/client/Phlogger
+- com/google/firebase/sessions//
+- config/app/
+- content://com.google.android.gms.phenotype/
+- dexopt/baseline.prof
+- firebaseSessions/sessionConfigsDataStore.data
+- firebaseSessions/sessionDataStore.data
+- flutter/accessibility
+- flutter/backgesture
+- flutter/deferredcomponent
+- flutter/isolate
+- flutter/keyboard
+- flutter/keydata
+- flutter/keyevent
+- flutter/lifecycle
+- flutter/localization
+- flutter/mousecursor
+- flutter/navigation
+- flutter/platform
+- flutter/platform_views
+- flutter/platform_views_2
+- flutter/processtext
+- flutter/restoration
+- flutter/scribe
+- flutter/sensitivecontent
+- flutter/settings
+- flutter/spellcheck
+- flutter/system
+- flutter/textinput
+- flutter_assets/NOTICES.Z
+- http://dashif.org/guidelines/last-segment-number
+- http://dashif.org/guidelines/trickmode
+- http://dashif.org/thumbnail_tile
+- http://ns.adobe.com/xap/1.0/
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res/android
+- http://www.w3.org/ns/ttml#parameter
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://aomedia.org/emsg/ID3
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://developer.apple.com/streaming/emsg-id3
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/
+- https://firebaseinstallations.googleapis.com/v1/
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.google.com/store/apps/details?id=
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games_lite
+- mipmap/ic_launcher
+- overrides.txt
+- privacy-sandbox/register-app-conversion
+[95m
+** Results saved into '[0m[92m/tmp/reverselens_batch_scratch/Varsity/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

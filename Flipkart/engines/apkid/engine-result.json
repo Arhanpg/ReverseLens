@@ -1,0 +1,70 @@
+{
+  "adapter_version": "0.2.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-16T15:00:41Z",
+  "cpu_time_ms": 9028,
+  "duration_ms": 9442,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "Flipkart-apkid-fa116ebd",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228859904,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "e42e976877c2510d8961e106cfc9c09fbf3800ab809aadfc4f8fe628532cc4e0",
+  "observation_count": 0,
+  "output_bytes": 3168,
+  "output_file_count": 6,
+  "peak_rss_bytes": 368263168,
+  "raw_artifact_count": 6,
+  "raw_output_bytes": 3168,
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "420dd29a344e0ff2b1d1894dfe847fcf9122e8114e5481046e23628f234e5ff4",
+      "size_bytes": 444
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "size_bytes": 2
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "985fe78b8f60a708db0813a34d9f2d82b6b6aa44b34014d4d82b78c257ba1095",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "6647f85f3dd159081570b4f186ec0e3e223797def2d21ba2e72f4423b7f8cbfb",
+      "size_bytes": 3556
+    },
+    {
+      "path": "raw/matches/tmp/reverselens_batch_scratch/Flipkart/input/Flipkart.apk",
+      "sha256": "d791d594b11996e1ef68a283fa776b389ebba454dd0cd7ab9eea1532b6ebd821",
+      "size_bytes": 2394
+    }
+  ],
+  "retained_bytes": 6724,
+  "run_id": "run-00c5bb14182d",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "warnings": []
+}

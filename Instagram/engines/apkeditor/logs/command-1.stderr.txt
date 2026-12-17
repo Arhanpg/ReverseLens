@@ -1,0 +1,58 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/Instagram/input/Instagram.
+                     = apk                                                      
+                  -o = /tmp/reverselens_batch_scratch/Instagram/engines/apkedito
+                     = r/raw/apkeditor/decoded                                  
+ ______________________________________________________________________________ 
+00.023 I: [DECOMPILE] Loading ...
+00.515 I: [DECOMPILE] Decompiling to xml ...
+01.529 I: [DECOMPILE] Initializing android framework ...
+01.529 I: [DECOMPILE] Loading android framework for version: 37
+01.638 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.719 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.763 I: [DECOMPILE] Validating resource names ...
+02.118 I: [DECOMPILE] Spec names validated, duplicates = 694, bad = 115, removed specs
+02.119 I: [DECOMPILE] Decode: archive-info.json
+02.127 I: [DECOMPILE] Decode: uncompressed-files.json
+02.164 I: [DECOMPILE] Decoding: AndroidManifest.xml
+02.412 I: [DECOMPILE] public.xml: com.instagram.android -> package_1
+02.533 I: [DECOMPILE] Res files: resources
+07.039 I: [DECOMPILE] Dex files: 31
+08.764 I: [DECOMPILE] Baksmali: v035<9096> classes.dex
+33.832 I: [DECOMPILE] Baksmali: v035<9236> classes2.dex
+01:06.303 I: [DECOMPILE] Baksmali: v035<12887> classes3.dex
+01:19.986 I: [DECOMPILE] Baksmali: v035<10453> classes4.dex
+01:30.944 I: [DECOMPILE] Baksmali: v035<13271> classes5.dex
+01:56.356 I: [DECOMPILE] Baksmali: v035<12711> classes6.dex
+02:15.340 I: [DECOMPILE] Baksmali: v035<10781> classes7.dex
+02:29.102 I: [DECOMPILE] Baksmali: v035<12282> classes8.dex
+02:47.005 I: [DECOMPILE] Baksmali: v035<2472> classes9.dex
+02:48.967 I: [DECOMPILE] Baksmali: v035<4819> classes10.dex
+02:54.765 I: [DECOMPILE] Baksmali: v035<6439> classes11.dex
+03:02.007 I: [DECOMPILE] Baksmali: v035<9095> classes12.dex
+03:12.003 I: [DECOMPILE] Baksmali: v035<5157> classes13.dex
+03:17.674 I: [DECOMPILE] Baksmali: v035<4587> classes14.dex
+03:23.409 I: [DECOMPILE] Baksmali: v035<5775> classes15.dex
+03:32.419 I: [DECOMPILE] Baksmali: v035<10448> classes16.dex
+03:44.130 I: [DECOMPILE] Baksmali: v035<7843> classes17.dex
+03:51.829 I: [DECOMPILE] Baksmali: v035<4992> classes18.dex
+03:57.758 I: [DECOMPILE] Baksmali: v035<8723> classes19.dex
+04:10.979 I: [DECOMPILE] Baksmali: v035<8913> classes20.dex
+04:20.697 I: [DECOMPILE] Baksmali: v035<8450> classes21.dex
+04:30.945 I: [DECOMPILE] Baksmali: v035<7334> classes22.dex
+04:38.405 I: [DECOMPILE] Baksmali: v035<9978> classes23.dex
+04:53.446 I: [DECOMPILE] Baksmali: v035<6205> classes24.dex
+05:00.678 I: [DECOMPILE] Baksmali: v035<4011> classes25.dex
+05:04.188 I: [DECOMPILE] Baksmali: v035<2441> classes26.dex
+05:06.105 I: [DECOMPILE] Baksmali: v035<4856> classes27.dex
+05:09.565 I: [DECOMPILE] Baksmali: v035<5584> classes28.dex
+05:15.909 I: [DECOMPILE] Baksmali: v035<14981> classes29.dex
+05:47.676 I: [DECOMPILE] Baksmali: v035<11376> classes30.dex
+05:57.150 I: [DECOMPILE] Baksmali: v035<9804> classes31.dex
+06:05.304 I: [DECOMPILE] Extracting root files ...
+06:07.399 I: [DECOMPILE] Dumping signatures ...
+06:07.401 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/Instagram/engines/apkeditor/raw/apkeditor/decoded

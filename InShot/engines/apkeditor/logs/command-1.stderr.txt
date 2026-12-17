@@ -1,0 +1,35 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /tmp/reverselens_batch_scratch/InShot/input/InShot.apk   
+                  -o = /tmp/reverselens_batch_scratch/InShot/engines/apkeditor/r
+                     = aw/apkeditor/decoded                                     
+ ______________________________________________________________________________ 
+00.020 I: [DECOMPILE] Loading ...
+00.380 I: [DECOMPILE] Decompiling to xml ...
+01.237 I: [DECOMPILE] Initializing android framework ...
+01.238 I: [DECOMPILE] Loading android framework for version: 36
+01.323 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.481 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.557 I: [DECOMPILE] Validating resource names ...
+01.653 I: [DECOMPILE] All resource names are valid
+01.654 I: [DECOMPILE] Decode: archive-info.json
+01.660 I: [DECOMPILE] Decode: uncompressed-files.json
+01.725 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.863 I: [DECOMPILE] public.xml: com.camerasideas.instashot -> package_1
+01.950 I: [DECOMPILE] Res files: resources
+04.828 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+04.828 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+04.847 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+04.847 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+05.493 I: [DECOMPILE] Dex files: 5
+06.814 I: [DECOMPILE] Baksmali: v038<8409> classes.dex
+18.084 I: [DECOMPILE] Baksmali: v038<12626> classes2.dex
+29.890 I: [DECOMPILE] Baksmali: v038<11461> classes3.dex
+41.727 I: [DECOMPILE] Baksmali: v038<11745> classes4.dex
+54.122 I: [DECOMPILE] Baksmali: v038<11545> classes5.dex
+01:04.479 I: [DECOMPILE] Extracting root files ...
+01:04.759 I: [DECOMPILE] Dumping signatures ...
+01:04.760 I: [DECOMPILE] Saved to: /tmp/reverselens_batch_scratch/InShot/engines/apkeditor/raw/apkeditor/decoded

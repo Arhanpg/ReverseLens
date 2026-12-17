@@ -1,0 +1,230 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.BOARD check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "ro.hardware check",
+          "ro.kernel.qemu check",
+          "possible ro.secure check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Protectt",
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes10.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes11.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible ro.secure check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes12.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "emulator file check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes13.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes2.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "network operator name check",
+          "emulator file check"
+        ],
+        "compiler": [
+          "r8 without marker (suspicious)"
+        ],
+        "protector": [
+          "Google Automatic Integrity (Installer check)",
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes4.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes5.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "possible Build.SERIAL check",
+          "SIM operator check",
+          "network operator name check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "obfuscator": [
+          "unreadable field names"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes6.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Protectt",
+          "Bureau"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes7.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes8.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/tmp/reverselens_batch_scratch/Paytm/input/Paytm.apk!classes9.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "emulator file check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

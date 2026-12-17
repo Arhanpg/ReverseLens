@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.Version1" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:maxSdkVersion="29" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_META_DATA"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="content"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <data android:mimeType="application/octet-stream"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <data android:mimeType="text/x-vcard"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <data android:mimeType="text/vcard"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.EDIT"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+            <category android:name="android.intent.category.OPENABLE"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT_TREE"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.ACTION_VIDEO_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <category android:name="android.intent.category.OPENABLE"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+    </queries>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="application/pdf"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="true"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-feature android:name="android.hardware.screen.portrait"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.NFC_PREFERRED_PAYMENT_INFO"/>
+    <uses-feature android:name="android.hardware.nfc.hce" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera2" android:required="false"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+    <uses-permission android:maxSdkVersion="34" android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <permission android:name="com.Version1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.Version1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_RECORDING"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.google.android.gms.permission.ACTIVITY_RECOGNITION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:autofillHints="false" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="true" android:fullBackupContent="false" android:icon="@mipmap/ic_launcher" android:importantForAutofill="noExcludeDescendants" android:label="@string/app_name" android:name=".MainApplication" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/AppTheme">
+        <meta-data android:name="a" android:value=""/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.gms.metadata.ModuleDependencies">
+            <meta-data android:name="photopicker_activity:0:required" android:value=""/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize" android:exported="true" android:launchMode="singleTask" android:name=".MainActivity" android:screenOrientation="portrait" android:supportsPictureInPicture="false" android:theme="@style/Theme.App.SplashScreen" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="com.Version1"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="pay" android:scheme="upi"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="retmbs.pnb.bank.in" android:pathPrefix="/finacleprod" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.pnbretail.fn.MGSNOTIFICATION">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.moengage.firebase.MoEFireBaseMessagingService" android:priority="-1">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.facebook.react.devsupport.DevSettingsActivity"/>
+        <activity android:exported="false" android:name="io.flutter.embedding.android.FlutterActivity"/>
+        <activity android:exported="false" android:name=".SdkActivity" android:theme="@style/TransparentTheme_CC"/>
+        <activity android:name="com.cheggout.compare.CHEGWebViewActivity" android:screenOrientation="portrait" android:theme="@style/AppNoAction"/>
+        <activity android:name="com.cheggout.compare.contactus.CHEGContactUsActivity" android:screenOrientation="portrait" android:theme="@style/AppNoAction"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.cheggout.compare.CHEGLandingActivity" android:screenOrientation="sensorPortrait" android:theme="@style/AppNoAction" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="org.npci.upi.security.pinactivitycomponent.UserAuthInfoActivity" android:theme="@style/ActivityTheme"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="org.npci.upi.security.pinactivitycomponent.GetCredential" android:screenOrientation="portrait" android:theme="@style/ActivityTheme" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="org.npci.upi.security.pinactivitycomponent.GetCredential"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:name="org.npci.upi.security.pinactivitycomponent.CLRemoteServiceImpl">
+            <intent-filter>
+                <action android:name="org.npci.upi.security.services.CLRemoteService"/>
+            </intent-filter>
+        </service>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.contact.BeneficiaryActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.Creation.MandateActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.history.MandateHistoryActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.mandatedetails.MyMandateDetailsActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.modifymandate.ModifyMandateActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.mymandate.MyMandateActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.pending.PendingMandateActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.summary.MandateSummaryActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:launchMode="singleTop" android:name="com.mgs.upi20_uisdk.mandate.mandatehome.MandateHomeActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.qr.MandateStandAloneTransactActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.contact.ifsc.ContactsActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.upi20_uisdk.mandate.qr.scan.ScanQrActivity" android:screenOrientation="portrait" android:theme="@style/m_ui_sdk_AppTheme_no_actionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:exported="false" android:name="sib.google.zxing.client.android.CaptureActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="com.google.zxing.client.android.SCAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="zxing.appspot.com" android:path="/scan" android:scheme="http"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.google.com" android:path="/m/products/scan" android:scheme="http"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.google.co.uk" android:path="/m/products/scan" android:scheme="http"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="scan" android:path="/" android:scheme="zxing"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/share_name" android:name="sib.google.zxing.client.android.encode.EncodeActivity" android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="com.google.zxing.client.android.ENCODE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/x-vcard"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="false" android:label="@string/sbc_name" android:name="sib.google.zxing.client.android.book.SearchBookContentsActivity" android:screenOrientation="landscape" android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="com.google.zxing.client.android.SEARCH_BOOK_CONTENTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/share_name" android:name="sib.google.zxing.client.android.share.ShareActivity" android:screenOrientation="user" android:stateNotNeeded="true" android:theme="@android:style/Theme.Light">
+            <intent-filter>
+                <action android:name="com.google.zxing.client.android.SHARE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/history_title" android:name="sib.google.zxing.client.android.history.HistoryActivity" android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/bookmark_picker_name" android:name="sib.google.zxing.client.android.share.BookmarkPickerActivity" android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/app_picker_name" android:name="sib.google.zxing.client.android.share.AppPickerActivity" android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="sib.google.zxing.client.android.HelpActivity" android:screenOrientation="user">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="in.barcodescanner.CaptureActivity"/>
+        <activity android:label="@string/preferences_name" android:name="sib.google.zxing.client.android.PreferencesActivity" android:stateNotNeeded="true"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ProfileSharing.ProfileSharingActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.transact.summary.UPISDKTransactionSummaryActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.autopay.CCAutoPayActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.force_closer_details.ForceCloserDetailsActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.force_closer.ForceCloserEmiActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.cc_bill_details.CCBillDetailsActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.pay_to_other.CCPayToOtherActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiconnect.UpiConnectMainActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiconnect.UpiConnectIntroActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiconnect.delegationPayApproval.DelegatePayApprovalAcitivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiconnect.delegateDetails.DelegateDetailsActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiconnect.AddTrustedContactActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.cc_bill_payment.CCBillPaymentActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.cc_select_card.CCSelectCardActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.credit_card.cc_emi.CCEmiActivity" android:theme="@style/upi_sdk_AppTheme">
+            <meta-data android:name="android.app.lib_name" android:value=""/>
+        </activity>
+        <activity android:name="com.mgs.upisdk.module.registration.RegisterationActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.registration.entry.UpiEntryActivity" android:theme="@style/upi_sdk_TransparentOverlayActivity"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.ICDMainActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.DepositRequestStatus.DepositRequestStatusActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.ownAccount.LinkedAccountsList.LinkedAccountsListActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.DepositDetails.DepositDetailsActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.otherAccount.CashDeposit.CashDepositActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.ICD.otherAccount.OthersTabActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.SetUpiPinActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:name="com.mgs.upisdk.module.payrequest.PayRequestActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.spam.SpamListActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.more.ContactUsActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.common.URLLoaderActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.scan.ScanQrActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.AddAccount.AddAccountActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.paytoaccount.paymentamountqr.PaymentAmountActivityQr" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:launchMode="singleTop" android:name="com.mgs.upisdk.module.transact.summary.UPITransactionSummaryActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:launchMode="singleTask" android:name="com.mgs.upisdk.module.TransactionHistory.TransactionHistoryActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.TransactionHistory.TransactionHistoryDetailActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.RaiseDispute.RaiseDisputeActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.mobilemismatch.MobileMismatchActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:launchMode="singleTop" android:name="com.mgs.upisdk.module.dashboard.DashBoardActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.faq.FaqActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.more.TermsActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.paytovpa.PayToVpaActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:name="com.mgs.upisdk.module.dashboard.UtiltyPayActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.paytoifsc.ContactActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <provider android:authorities="com.Version1.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.mgs.upisdk.common.uielements.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/upi_sdk_provider_paths"/>
+        </provider>
+        <activity android:name="com.soundcloud.android.crop.CropImageActivity"/>
+        <activity android:name="com.mgs.upisdk.module.vpaManagement.VpaManagementActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.vpaManagement.AddVpaActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.registration.login.LoginActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme_forlogin" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.registration.login.ForgotPasswordActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.tutorial.TutorialActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.disputes.DisputesDetailsActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.collect.CollectListActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.collect.CollectInitiateActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.dashboard.CollectActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.merchant.MerchantStep1Activity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:launchMode="singleTask" android:name="com.mgs.upisdk.module.merchant.MerchantStep2Activity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:launchMode="singleTask" android:name="com.mgs.upisdk.module.collect.QRSummaryActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.raisecomplaint.RaiseComplaintActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:name="com.mgs.upisdk.module.language.LanguageActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.registration.login.BrandingGuidelinesActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.registration.login.PlayVideoActivity" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.TermsConditionsActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.managelite.UpiLiteAddBalActivityActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.create.UpiLiteCreateAccountActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.UPILiteIntroActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.enable.EnableUpiLiteActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.upiLite.UpiLiteAccountCreationSuccessActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.litetapnpay.TapAndPayRootActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiLite.autopay.SelectDateActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiLite.autopay.LiteMandateDetailsActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiLite.autopay.CreateLiteAutopayActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:exported="false" android:name="com.mgs.upisdk.module.upiLite.autopay.LiteMandateModificationActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedBankSelection.EmbeddedBankSelectionActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.showDevcieDetails.ShowVehicleDetailsEmbedded" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.p2pvoucher.VoucherHowToUseActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.p2pvoucher.VoucherListActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.p2pvoucher.createvoucher.PurchaseVoucherActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.p2pvoucher.myvoucher.MyVoucherActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.p2pvoucher.summary.MyVoucherSummaryActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedRegisterSuccess.EmbeddedRegistrationSuccessActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedScan.EmbeddedScanActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedSetDeviceLimitActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.History.EmbeddedTransactionHistoryActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.ManageLimit.ManageExistingLimitActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedManageDevcie.ManageIotDevicesActivity" android:screenOrientation="portrait" android:theme="@style/upi_sdk_AppTheme"/>
+        <activity android:name="com.mgs.upisdk.module.EmbeddedPayment.EmbeddedQrActivity"/>
+        <activity android:name="com.mgs.sdk.centralmapper.module.createupi.CreateUPIActivity" android:screenOrientation="portrait" android:theme="@style/central_ui_sdk_AppTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.sdk.centralmapper.module.upimodification.UpiModificationActivity" android:screenOrientation="portrait" android:theme="@style/central_ui_sdk_AppTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.mgs.sdk.centralmapper.module.CentralMapperIntroActivity" android:screenOrientation="portrait" android:theme="@style/central_ui_sdk_AppTheme" android:windowSoftInputMode="adjustPan"/>
+        <meta-data android:name="firebase_crashlytics_collection_enabled" android:value="false"/>
+        <provider android:authorities="com.Version1.reactnativefirebasecrashlyticsinitprovider" android:exported="false" android:initOrder="98" android:name="io.invertase.firebase.crashlytics.ReactNativeFirebaseCrashlyticsInitProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.Version1.reactnativefirebaseappinitprovider" android:exported="false" android:initOrder="99" android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"/>
+        <provider android:authorities="com.Version1.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.ReactNativeBlobUtil.Utils.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="com.Version1.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.vinzscam.reactnativefileviewer.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_viewer_provider_paths"/>
+        </provider>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.screenguard.ScreenGuardColorActivity" android:theme="@style/Theme.AppCompat.Translucent" android:windowSoftInputMode="stateAlwaysVisible|adjustResize"/>
+        <provider android:authorities="com.Version1.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <provider android:authorities="com.Version1.ClipboardFileProvider" android:exported="true" android:name="expo.modules.clipboard.ClipboardFileProvider">
+            <meta-data android:name="expo.modules.clipboard.CLIPBOARD_FILE_PROVIDER_PATHS" android:resource="@xml/clipboard_provider_paths"/>
+        </provider>
+        <provider android:authorities="com.Version1.FileSystemFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="expo.modules.filesystem.FileSystemFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_system_provider_paths"/>
+        </provider>
+        <activity android:exported="true" android:name="com.canhub.cropper.CropImageActivity" android:theme="@style/Base.Theme.AppCompat"/>
+        <provider android:authorities="com.Version1.ImagePickerFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="expo.modules.imagepicker.fileprovider.ImagePickerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/image_picker_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:foregroundServiceType="location" android:name="expo.modules.location.services.LocationTaskService"/>
+        <provider android:authorities="com.Version1.SharingFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="expo.modules.sharing.SharingFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/sharing_provider_paths"/>
+        </provider>
+        <meta-data android:name="com.facebook.soloader.enabled" android:value="true"/>
+        <provider android:authorities="com.Version1.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:enableOnBackInvokedCallback="false" android:label="" android:launchMode="singleTask" android:name="hostapp.fisdom.com.fisdomsdk.tfa.TfaActivity" android:screenOrientation="portrait" android:theme="@style/NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:enableOnBackInvokedCallback="false" android:launchMode="singleTop" android:name="hostapp.fisdom.com.fisdomsdk.FisdomSdkStart" android:screenOrientation="portrait" android:theme="@style/NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:label="@string/fisdom_app_name" android:name="hostapp.fisdom.com.fisdomsdk.SignatureActivity" android:screenOrientation="landscape" android:theme="@style/NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:enableOnBackInvokedCallback="false" android:name="hostapp.fisdom.com.fisdomsdk.equity.EquityPaymentActivity" android:screenOrientation="portrait" android:theme="@style/NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <provider android:authorities="com.Version1.hostapp.fisdom.com.fisdomsdk.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="hostapp.fisdom.com.fisdomsdk.utils.GenericFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVRetakeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVDocInstructionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVDocsActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVFaceInstructionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVFaceActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <activity android:configChanges="locale" android:name="co.hyperverge.hypersnapsdk.activities.HVDocReviewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
+        <service android:exported="false" android:name="co.hyperverge.hypersnapsdk.analytics.mixpanel.network.MixPanelIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.Version1.EventContentProvider" android:name="com.rudderstack.android.sdk.core.EventContentProvider"/>
+        <activity android:exported="false" android:name="ai.signzy.mukham.MukhamActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Material.Light.NoActionBar"/>
+        <provider android:authorities="com.Version1.fileProvider.com.crazecoder.openfile" android:exported="false" android:grantUriPermissions="true" android:name="com.crazecoder.openfile.FileProvider" android:requestLegacyExternalStorage="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <activity android:banner="@drawable/moengage_inapp_close" android:exported="false" android:name="com.moengage.inapp.internal.activity.MoEInAppActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <provider android:authorities="com.Version1.cropper.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.canhub.cropper.CropFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/library_file_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="com.moengage.pushbase.internal.activity.PermissionActivity" android:theme="@style/MoEPushPermissionTheme"/>
+        <receiver android:exported="false" android:name="com.moengage.pushbase.internal.MoEPushReceiver"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.moengage.pushbase.activities.PushTracker" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.moengage.pushbase.activities.PushClickDialogTracker" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <service android:exported="false" android:name="com.moengage.pushbase.internal.MoEPushWorker"/>
+        <activity android:exported="true" android:label="@string/moe_debugger_activity_label" android:name="com.moengage.sdk.debugger.MoEDebuggerActivity" android:theme="@style/Theme.AppCompat.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="debugger" android:scheme="moengage"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="a" android:value=""/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.Version1.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="com.Version1.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:exported="false" android:name="io.flutter.plugins.urllauncher.WebViewActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:exported="false" android:name="co.hyperverge.crashguard.services.CrashIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.Version1.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.uniken.rdna.RDNABiometricActivity" android:theme="@style/Theme.UserDialog"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.uniken.rdna.RDNASdkPermissionsActivity" android:theme="@style/Theme.UserDialog"/>
+        <provider android:authorities="com.Version1.transfer1.mc2.provider" android:enabled="true" android:exported="false" android:name="com.uniken.mtd.engine.MCProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.amazonaws.mobileconnectors.s3.transferutility.TransferService"/>
+        <activity android:name="com.uniken.rdna.core.activity.IDVMainHandler" android:theme="@style/TransparentTheme"/>
+        <activity android:name="com.uniken.rdna.core.activity.StatusScreenActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:name="com.uniken.rdna.core.palmbiometricmanager.activity.PalmBiometricActivity"/>
+        <activity android:name="com.uniken.rdna.core.palmbiometricmanager.activity.PalmBiometricStatusScreen"/>
+        <activity android:exported="false" android:name="com.uniken.rdna.selfiecapture.facescansdk.FaceCaptureActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:exported="false" android:name="com.jakewharton.processphoenix.ProcessPhoenix" android:process=":phoenix" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.Version1.now.file_provider" android:exported="false" android:grantUriPermissions="true" android:name="com.shield.log.KLogFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/m_t_d_file_paths"/>
+        </provider>
+        <service android:exported="false" android:name="io.nlopez.smartlocation.activity.providers.ActivityGooglePlayServicesProvider$ActivityRecognitionService"/>
+        <service android:exported="false" android:name="io.nlopez.smartlocation.geofencing.providers.GeofencingGooglePlayServicesProvider$GeofencingService"/>
+        <service android:exported="false" android:name="io.nlopez.smartlocation.geocoding.providers.AndroidGeocodingProvider$AndroidGeocodingService"/>
+        <activity android:exported="false" android:label="@string/moe_core_rich_landing_title" android:name="com.moe.pushlibrary.activities.MoEActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <provider android:authorities="com.Version1.moengage.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.moengage.core.internal.storage.providers.MoEngageFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/moengage_file_path"/>
+        </provider>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
+    </application>
+</manifest>

@@ -1,0 +1,46 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/Amazon/input/Amazon.ap
+                     = k                                                        
+                  -o = /var/tmp/reverselens_batch_scratch/Amazon/engines/apkedit
+                     = or/raw/apkeditor/decoded                                 
+ ______________________________________________________________________________ 
+00.024 I: [DECOMPILE] Loading ...
+00.367 I: [DECOMPILE] Decompiling to xml ...
+00.988 I: [DECOMPILE] Initializing android framework ...
+00.989 I: [DECOMPILE] Loading android framework for version: 36
+01.103 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.158 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.246 I: [DECOMPILE] Validating resource names ...
+01.413 I: [DECOMPILE] All resource names are valid
+01.414 I: [DECOMPILE] Decode: archive-info.json
+01.421 I: [DECOMPILE] Decode: uncompressed-files.json
+01.467 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.667 I: [DECOMPILE] public.xml: in.amazon.mShop.android.shopping -> package_1
+01.757 I: [DECOMPILE] Res files: resources
+05.657 I: [DECOMPILE] Ignore non bin xml: res/raw/feature_settings.xml
+05.658 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+05.714 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+05.714 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_arcore.xml
+05.714 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_storemodes.xml
+07.174 I: [DECOMPILE] Dex files: 14
+09.924 I: [DECOMPILE] Baksmali: v039<10334> classes.dex
+23.202 I: [DECOMPILE] Baksmali: v039<4316> classes2.dex
+29.208 I: [DECOMPILE] Baksmali: v039<4579> classes3.dex
+35.588 I: [DECOMPILE] Baksmali: v039<9934> classes4.dex
+47.687 I: [DECOMPILE] Baksmali: v039<10876> classes5.dex
+59.895 I: [DECOMPILE] Baksmali: v039<1447> classes6.dex
+01:02.053 I: [DECOMPILE] Baksmali: v039<9353> classes7.dex
+01:15.724 I: [DECOMPILE] Baksmali: v039<10615> classes8.dex
+01:30.107 I: [DECOMPILE] Baksmali: v039<1274> classes9.dex
+01:32.107 I: [DECOMPILE] Baksmali: v039<3774> classes10.dex
+01:37.342 I: [DECOMPILE] Baksmali: v039<4507> classes11.dex
+01:43.881 I: [DECOMPILE] Baksmali: v039<4853> classes12.dex
+01:49.903 I: [DECOMPILE] Baksmali: v039<3382> classes13.dex
+01:54.516 I: [DECOMPILE] Baksmali: v039<6652> classes14.dex
+02:03.754 I: [DECOMPILE] Extracting root files ...
+02:05.027 I: [DECOMPILE] Dumping signatures ...
+02:05.030 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/Amazon/engines/apkeditor/raw/apkeditor/decoded
