@@ -166,6 +166,33 @@ services:
     mem_limit: 2g
     cpus: 1.5
 
+  android-analysis:
+    profiles: ["android-analysis"]
+    build:
+      context: .
+      dockerfile: worker/Dockerfile.android-analysis
+    working_dir: /app
+    entrypoint: ["python", "scripts/batch_analyze_apks.py"]
+    user: "${REVERSE_LENS_UID:-1000}:${REVERSE_LENS_GID:-1000}"
+    environment:
+      HOME: /tmp
+      GHIDRA_HOME: /opt/ghidra
+      GHIDRA_JAVA_HOME: /opt/java/openjdk
+      BLUTTER_HOME: /opt/blutter
+      BLUTTER_PYTHON: /opt/venv/bin/python
+      APKEDITOR_JAR: /opt/APKEditor.jar
+      REVERSE_LENS_JADX_THREADS: ${REVERSE_LENS_JADX_THREADS:-2}
+    volumes:
+      - ${REVERSE_LENS_INPUT_DIR:-./input}:/data/input:ro
+      - ${REVERSE_LENS_OUTPUT_DIR:-./outputs-v2}:/data/output
+      - ${REVERSE_LENS_SCRATCH_DIR:-./scratch-v2}:/data/scratch
+      - blutter-cache:/opt/blutter/bin
+    read_only: true
+    tmpfs: ["/tmp:size=2g,nosuid"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    pids_limit: 512
+
   web:
     build: ./frontend
     environment:
@@ -180,6 +207,7 @@ volumes:
   postgres-data:
   redis-data:
   analysis-workspace:
+  blutter-cache:
 
 networks:
   backend:

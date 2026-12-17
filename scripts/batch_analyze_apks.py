@@ -12,6 +12,7 @@ import sys
 import time
 import uuid
 import zipfile
+import tarfile
 from pathlib import Path
 
 WORKER_ROOT = Path(__file__).resolve().parents[1] / "worker"
@@ -22,25 +23,14 @@ from reverselens_worker.android_runtime import classify_android_apk, compatibili
 from reverselens_worker.engine_runner import ADAPTER_VERSION, TOOL_VERSIONS, execute  # noqa: E402
 from reverselens_worker.security import inventory_files, sha256_file  # noqa: E402
 
-INTEGRATED_ENGINES = [
-    "apkid",
-    "androguard",
-    "apkleaks",
-    "apkeditor",
-    "apktool",
-    "jadx",
-    "hermes-dec",
+CORE_APK_ENGINES = [
+    "apkid", "androguard", "apkleaks", "apkeditor", "apktool", "jadx", "hermes-dec",
 ]
-
-UNPROVISIONED_OR_OTHER_ENGINES = [
-    ("bundletool", "incompatible", "bundletool supports AAB and APKS inputs, not standalone APK files."),
-    ("ghidra", "skipped", "Optional Ghidra 12.2 distribution is not provisioned in tooling/ghidra."),
-    ("blutter", "skipped", "Optional Blutter executable is not provisioned in tooling/blutter."),
-    ("exodus-standalone", "skipped", "Optional Exodus Standalone checkout is not provisioned in tooling/exodus-standalone."),
-    ("mobsf", "skipped", "Optional self-hosted MobSF service (MOBSF_URL/MOBSF_API_KEY) is not configured."),
-]
-
-MAX_RETAINED_HERMES_BYTES = 25 * 1024 * 1024
+NATIVE_SPECIALIST_ENGINES = ["ghidra", "blutter"]
+DEFAULT_ENGINES = CORE_APK_ENGINES + NATIVE_SPECIALIST_ENGINES
+OPTIONAL_ENGINES = ["bundletool", "exodus-standalone", "mobsf"]
+ALL_ANDROID_ENGINES = DEFAULT_ENGINES + OPTIONAL_ENGINES
+INTEGRATED_ENGINES = DEFAULT_ENGINES
 
 
 def slugify_apk_name(filename: str) -> str:
@@ -69,96 +59,57 @@ def copy_if_file(src: Path, dst: Path, max_bytes: int | None = None) -> bool:
     return True
 
 
+def _safe_archive_filter(member: tarfile.TarInfo):
+    # Do not preserve symlinks or special files from tool output.
+    if member.issym() or member.islnk() or not (member.isfile() or member.isdir()):
+        return None
+    return member
+
+
 def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine_dir: Path,
-                          result: dict) -> dict:
-    """Copy structured outputs and small raw evidence to final_engine_dir, pruning heavy decompiled trees."""
+                          result: dict, raw_retention: str = "archive") -> dict:
+    """Preserve complete raw output, logs and generated graphs."""
+    if raw_retention not in {"archive", "directory"}:
+        raise ValueError("raw_retention must be archive or directory")
     if final_engine_dir.exists():
         shutil.rmtree(final_engine_dir)
     final_engine_dir.mkdir(parents=True, exist_ok=True)
 
-    logs_src = scratch_engine_dir / "logs"
-    if logs_src.is_dir():
-        shutil.copytree(logs_src, final_engine_dir / "logs", dirs_exist_ok=True)
+    if raw_retention == "archive":
+        archive_path = final_engine_dir / "raw-output.tar.gz"
+        with tarfile.open(archive_path, mode="w:gz", compresslevel=1) as archive:
+            for name in ("raw", "logs", "graphs"):
+                source = scratch_engine_dir / name
+                if source.exists() and not source.is_symlink():
+                    archive.add(source, arcname=name, recursive=True, filter=_safe_archive_filter)
+    else:
+        for name in ("raw", "logs", "graphs"):
+            source = scratch_engine_dir / name
+            if source.is_dir() and not source.is_symlink():
+                shutil.copytree(source, final_engine_dir / name, symlinks=False, dirs_exist_ok=True)
 
-    raw_src = scratch_engine_dir / "raw"
-    raw_dst = final_engine_dir / "raw"
-    raw_dst.mkdir(parents=True, exist_ok=True)
-
-    copy_if_file(raw_src / "android-runtime-profile.json", raw_dst / "android-runtime-profile.json")
-
-    retained_raw_notes: list[str] = []
-    if engine_id == "androguard":
-        copy_if_file(raw_src / "analysis" / "androguard-summary.json",
-                     raw_dst / "analysis" / "androguard-summary.json")
-    elif engine_id == "apkid":
-        # APKiD writes its JSON report to a path that can inherit the input APK
-        # filename. Retain only the structured report, never the scratch input
-        # artifact copied into raw/matches by the tool.
-        matches_src = raw_src / "matches"
-        if matches_src.is_dir():
-            for candidate in sorted(matches_src.rglob("*")):
-                if not candidate.is_file() or candidate.stat().st_size > 30 * 1024 * 1024:
-                    continue
-                try:
-                    parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
-                except (OSError, json.JSONDecodeError):
-                    continue
-                if isinstance(parsed, dict) and isinstance(parsed.get("files"), list):
-                    for file_record in parsed["files"]:
-                        if isinstance(file_record, dict):
-                            raw_name = str(file_record.get("filename") or "")
-                            file_record["filename"] = Path(raw_name.replace("\\\\", "/")).name
-                    write_json(raw_dst / "apkid-summary.json", parsed)
-                    break
-        retained_raw_notes.append(
-            "Pruned APKiD raw/matches scratch file after retaining the structured JSON detection summary."
-        )
-    elif engine_id == "apkleaks":
-        src = raw_src / "apkleaks" / "results.json"
-        if src.is_file() and not copy_if_file(src, raw_dst / "apkleaks" / "results.json", max_bytes=MAX_RETAINED_HERMES_BYTES):
-            retained_raw_notes.append(f"Skipped retaining raw results.json ({src.stat().st_size} bytes > 25 MiB limit).")
-    elif engine_id == "apktool":
-        copy_if_file(raw_src / "decoded" / "AndroidManifest.xml", raw_dst / "decoded" / "AndroidManifest.xml")
-        copy_if_file(raw_src / "decoded" / "apktool.yml", raw_dst / "decoded" / "apktool.yml")
-        retained_raw_notes.append("Pruned raw Smali and decoded res/ assets after normalization.")
-    elif engine_id == "apkeditor":
-        copy_if_file(raw_src / "apkeditor" / "decoded" / "AndroidManifest.xml",
-                     raw_dst / "apkeditor" / "decoded" / "AndroidManifest.xml")
-        retained_raw_notes.append("Pruned raw APKEditor decoded XML resources after normalization.")
-    elif engine_id == "jadx":
-        manifest = raw_src / "decompiled" / "resources" / "AndroidManifest.xml"
-        copy_if_file(manifest, raw_dst / "decompiled" / "resources" / "AndroidManifest.xml")
-        retained_raw_notes.append("Pruned raw JADX decompiled .java and resource trees after normalization.")
-    elif engine_id == "hermes-dec":
-        for fname in ("bundle.hasm", "bundle.pseudo.js"):
-            src = raw_src / "hermes" / fname
-            if src.is_file():
-                if not copy_if_file(src, raw_dst / "hermes" / fname, max_bytes=MAX_RETAINED_HERMES_BYTES):
-                    retained_raw_notes.append(f"Skipped retaining {fname} ({src.stat().st_size} bytes > 25 MiB limit).")
-
-    # Compact normalized-observations.json to conserve limited drive space while keeping all records.
     obs_src = scratch_engine_dir / "normalized-observations.json"
     if obs_src.is_file():
         obs_data = json.loads(obs_src.read_text(encoding="utf-8"))
         write_json(final_engine_dir / "normalized-observations.json", obs_data, compact=True)
 
-    retained_inventory = inventory_files(final_engine_dir)
-    retained_bytes = sum(item["size_bytes"] for item in retained_inventory)
-
-    # Read original engine-result.json and replace bulky raw artifact list with summary + retained list.
-    orig_result = json.loads((scratch_engine_dir / "engine-result.json").read_text(encoding="utf-8"))
-    pruned_result = {
-        k: v for k, v in orig_result.items() if k != "artifacts"
-    }
-    pruned_result["raw_output_bytes"] = orig_result.get("output_bytes", 0)
-    pruned_result["raw_artifact_count"] = orig_result.get("artifact_count", 0)
-    pruned_result["retained_bytes"] = retained_bytes
-    pruned_result["retained_artifact_count"] = len(retained_inventory)
-    pruned_result["retained_artifacts"] = retained_inventory
-    if retained_raw_notes:
-        pruned_result["retention_notes"] = retained_raw_notes
-    write_json(final_engine_dir / "engine-result.json", pruned_result)
-    return pruned_result
+    inventory = inventory_files(final_engine_dir)
+    retained_bytes = sum(item["size_bytes"] for item in inventory)
+    result_path = scratch_engine_dir / "engine-result.json"
+    original = json.loads(result_path.read_text(encoding="utf-8")) if result_path.is_file() else dict(result or {})
+    pruned = {key: value for key, value in original.items() if key != "artifacts"}
+    pruned["raw_output_bytes"] = original.get("output_bytes", 0)
+    pruned["raw_artifact_count"] = original.get("artifact_count", 0)
+    pruned["raw_retention"] = raw_retention
+    pruned["raw_archive"] = "raw-output.tar.gz" if raw_retention == "archive" else None
+    pruned["retained_bytes"] = retained_bytes
+    pruned["retained_artifact_count"] = len(inventory)
+    pruned["retained_artifacts"] = inventory
+    pruned["retention_notes"] = [
+        "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+    ]
+    write_json(final_engine_dir / "engine-result.json", pruned)
+    return pruned
 
 
 def cleanup_temp_leaks() -> None:
@@ -175,19 +126,19 @@ def cleanup_temp_leaks() -> None:
                     pass
 
 
-def record_unprovisioned_engines(final_apk_dir: Path, profile, apk_sha256: str, run_id: str) -> dict[str, dict]:
+def record_unselected_engines(final_apk_dir: Path, selected_engines: list[str],
+                             apk_sha256: str, run_id: str) -> dict[str, dict]:
+    """Record engines omitted by the caller without pretending they were executed."""
     records: dict[str, dict] = {}
-    for engine_id, base_status, base_reason in UNPROVISIONED_OR_OTHER_ENGINES:
+    for engine_id in ALL_ANDROID_ENGINES:
+        if engine_id in selected_engines:
+            continue
         engine_dir = final_apk_dir / "engines" / engine_id
+        if engine_dir.exists():
+            shutil.rmtree(engine_dir)
         engine_dir.mkdir(parents=True, exist_ok=True)
-        compat, compat_reason = compatibility(engine_id, profile)
-        if engine_id in {"ghidra", "blutter"} and not compat:
-            status = "incompatible"
-            warnings = [compat_reason, base_reason]
-        else:
-            status = base_status
-            warnings = [base_reason] if compat else [compat_reason, base_reason]
-        res = {
+        warnings = ["Engine was not selected for this batch run."]
+        result = {
             "schema_version": "1.0.0",
             "execution_id": str(uuid.uuid4()),
             "run_id": run_id,
@@ -195,8 +146,8 @@ def record_unprovisioned_engines(final_apk_dir: Path, profile, apk_sha256: str, 
             "engine_version": TOOL_VERSIONS.get(engine_id, "unknown"),
             "adapter_version": ADAPTER_VERSION,
             "input_sha256": apk_sha256,
-            "status": status,
-            "exit_code": 0,
+            "status": "not_selected",
+            "exit_code": None,
             "duration_ms": 0,
             "cpu_time_ms": 0,
             "peak_rss_bytes": 0,
@@ -206,12 +157,15 @@ def record_unprovisioned_engines(final_apk_dir: Path, profile, apk_sha256: str, 
             "warnings": warnings,
             "completed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         }
-        write_json(engine_dir / "engine-result.json", res)
+        write_json(engine_dir / "engine-result.json", result)
         records[engine_id] = {
-            "status": status,
+            "status": "not_selected",
+            "adapter_version": ADAPTER_VERSION,
+            "engine_version": result["engine_version"],
             "duration_ms": 0,
             "observation_count": 0,
             "raw_output_bytes": 0,
+            "raw_artifact_count": 0,
             "retained_bytes": 0,
             "warnings": warnings,
         }
@@ -227,30 +181,10 @@ def analyze_single_apk(
     engines: list[str],
     delete_apk: bool,
     force: bool,
+    raw_retention: str = "archive",
 ) -> dict:
     final_apk_dir = output_dir / apk_slug
     manifest_path = final_apk_dir / "run-manifest.json"
-    if manifest_path.is_file() and not force:
-        try:
-            existing = json.loads(manifest_path.read_text(encoding="utf-8"))
-            existing_engines = existing.get("engines", {})
-            current_results = (
-                existing.get("completed") is True
-                and existing.get("adapter_version") == ADAPTER_VERSION
-                and all(
-                    existing_engines.get(engine_id, {}).get("adapter_version") == ADAPTER_VERSION
-                    and existing_engines.get(engine_id, {}).get("status") in {"succeeded", "incompatible"}
-                    for engine_id in engines
-                )
-            )
-            if current_results:
-                print(f"[SKIP] {apk_path.name} -> {apk_slug} already completed with adapter {ADAPTER_VERSION}.")
-                if delete_apk and apk_path.is_file():
-                    apk_path.unlink()
-                    print(f"[DEL]  Deleted already-completed APK: {apk_path.name}")
-                return existing
-        except (OSError, json.JSONDecodeError):
-            pass
 
     free_bytes = shutil.disk_usage(output_dir).free
     if free_bytes < 150 * 1024 * 1024:
@@ -286,6 +220,11 @@ def analyze_single_apk(
                     and existing_res.get("adapter_version") == ADAPTER_VERSION
                     and existing_res.get("engine_version") == TOOL_VERSIONS.get(engine_id, "unknown")
                     and existing_res.get("status") in {"succeeded", "incompatible"}
+                    and existing_res.get("raw_retention") == raw_retention
+                    and (
+                        (raw_retention == "archive" and (final_engine_dir / "raw-output.tar.gz").is_file())
+                        or (raw_retention == "directory" and (final_engine_dir / "raw").is_dir())
+                    )
                 ):
                     engine_summaries[engine_id] = {
                         "status": existing_res.get("status"),
@@ -306,6 +245,9 @@ def analyze_single_apk(
             except (OSError, json.JSONDecodeError):
                 pass
 
+        # A failed rerun must not leave an old success archive beside the new failure.
+        if final_engine_dir.exists():
+            shutil.rmtree(final_engine_dir)
         exec_id = f"{apk_slug}-{engine_id}-{uuid.uuid4().hex[:8]}"
         rel_out = f"engines/{engine_id}"
         job = {
@@ -323,10 +265,11 @@ def analyze_single_apk(
             elapsed_ms = int((time.monotonic() - t0) * 1000)
 
             scratch_engine_dir = apk_scratch / rel_out
-            pruned = retain_engine_outputs(engine_id, scratch_engine_dir, final_engine_dir, result)
+            pruned = retain_engine_outputs(engine_id, scratch_engine_dir, final_engine_dir, result, raw_retention)
         except Exception as exc:
             elapsed_ms = int((time.monotonic() - t0) * 1000)
-            pruned = {
+            scratch_engine_dir = apk_scratch / rel_out
+            fallback = {
                 "schema_version": "1.0.0",
                 "execution_id": exec_id,
                 "run_id": run_id,
@@ -338,12 +281,35 @@ def analyze_single_apk(
                 "exit_code": 1,
                 "duration_ms": elapsed_ms,
                 "observation_count": 0,
-                "raw_output_bytes": 0,
-                "raw_artifact_count": 0,
-                "retained_bytes": 0,
+                "output_bytes": 0,
+                "artifact_count": 0,
                 "warnings": [f"Batch runner caught {type(exc).__name__}: {exc}"],
             }
-            write_json(final_engine_dir / "engine-result.json", pruned)
+            if scratch_engine_dir.is_dir():
+                try:
+                    pruned = retain_engine_outputs(
+                        engine_id, scratch_engine_dir, final_engine_dir, fallback, raw_retention
+                    )
+                    pruned["status"] = "failed"
+                    pruned["exit_code"] = 1
+                    pruned.setdefault("warnings", []).extend(fallback["warnings"])
+                    write_json(final_engine_dir / "engine-result.json", pruned)
+                except Exception as retention_exc:
+                    final_engine_dir.mkdir(parents=True, exist_ok=True)
+                    pruned = {
+                        **fallback,
+                        "retained_bytes": 0,
+                        "raw_output_bytes": 0,
+                        "raw_artifact_count": 0,
+                        "warnings": fallback["warnings"] + [
+                            f"Could not retain partial raw output: {type(retention_exc).__name__}: {retention_exc}"
+                        ],
+                    }
+                    write_json(final_engine_dir / "engine-result.json", pruned)
+            else:
+                final_engine_dir.mkdir(parents=True, exist_ok=True)
+                pruned = {**fallback, "retained_bytes": 0, "raw_output_bytes": 0, "raw_artifact_count": 0}
+                write_json(final_engine_dir / "engine-result.json", pruned)
 
         # Immediately prune scratch output of this engine before next engine runs.
         shutil.rmtree(apk_scratch / rel_out, ignore_errors=True)
@@ -371,8 +337,8 @@ def analyze_single_apk(
             f"({elapsed_ms/1000:.1f}s)"
         )
 
-    unprov = record_unprovisioned_engines(final_apk_dir, profile, apk_sha256, run_id)
-    engine_summaries.update(unprov)
+    unselected = record_unselected_engines(final_apk_dir, engines, apk_sha256, run_id)
+    engine_summaries.update(unselected)
 
     shutil.rmtree(apk_scratch, ignore_errors=True)
 
@@ -380,7 +346,9 @@ def analyze_single_apk(
     manifest = {
         "schema_version": "1.0.0",
         "adapter_version": ADAPTER_VERSION,
-        "completed": True,
+        "completed": all(engine_summaries.get(engine_id, {}).get("status") in {"succeeded", "incompatible"} for engine_id in engines),
+        "requested_engines": engines,
+        "raw_retention": raw_retention,
         "run_id": run_id,
         "apk_name": apk_path.name,
         "apk_slug": apk_slug,
@@ -398,9 +366,15 @@ def analyze_single_apk(
     # Refresh aggregate reports incrementally after every APK.
     refresh_reports(output_dir)
 
-    if delete_apk and apk_path.is_file():
+    batch_clean = all(
+        engine_summaries.get(engine_id, {}).get("status") in {"succeeded", "incompatible"}
+        for engine_id in engines
+    )
+    if delete_apk and apk_path.is_file() and batch_clean:
         apk_path.unlink()
         print(f"[DEL]  Deleted source APK: {apk_path.name} (freed {apk_size/(1024*1024):.1f} MiB)")
+    elif delete_apk and apk_path.is_file() and not batch_clean:
+        print(f"[KEEP] Retaining source APK because one or more engines failed/partial: {apk_path.name}")
 
     return manifest
 
@@ -424,7 +398,7 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
     })
 
     csv_path = output_dir / "batch_summary.csv"
-    engine_cols = INTEGRATED_ENGINES + [e[0] for e in UNPROVISIONED_OR_OTHER_ENGINES]
+    engine_cols = ALL_ANDROID_ENGINES
     with csv_path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow([
@@ -432,8 +406,8 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
             "runtime_families", "abis", "dex_count", "native_library_count",
             "total_retained_bytes", "total_duration_ms",
             *[f"{eid}_status" for eid in engine_cols],
-            *[f"{eid}_obs" for eid in INTEGRATED_ENGINES],
-            *[f"{eid}_truncated" for eid in INTEGRATED_ENGINES],
+            *[f"{eid}_obs" for eid in ALL_ANDROID_ENGINES],
+            *[f"{eid}_truncated" for eid in ALL_ANDROID_ENGINES],
         ])
         for m in manifests:
             rp = m.get("runtime_profile", {})
@@ -448,8 +422,8 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
                 m.get("total_retained_bytes", 0),
                 m.get("total_duration_ms", 0),
                 *[eng.get(eid, {}).get("status", "missing") for eid in engine_cols],
-                *[eng.get(eid, {}).get("observation_count", 0) for eid in INTEGRATED_ENGINES],
-                *[eng.get(eid, {}).get("normalization", {}).get("truncated", False) for eid in INTEGRATED_ENGINES],
+                *[eng.get(eid, {}).get("observation_count", 0) for eid in ALL_ANDROID_ENGINES],
+                *[eng.get(eid, {}).get("normalization", {}).get("truncated", False) for eid in ALL_ANDROID_ENGINES],
             ])
 
     lines = [
@@ -458,8 +432,8 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
         f"- **Total APKs processed:** {len(manifests)}",
         f"- **Generated at:** {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}",
         "",
-        "| APK | Size (MiB) | Runtimes | JADX | Apktool | Androguard | APKiD | APKEditor | APKLeaks | Hermes | Kept (MiB) |",
-        "|---|---:|---|---|---|---|---|---|---|---|---:|",
+        "| APK | Size (MiB) | Runtimes | " + " | ".join(ALL_ANDROID_ENGINES) + " | Kept (MiB) |",
+        "|---|---:|---|" + "|".join(["---"] * len(ALL_ANDROID_ENGINES)) + "|---:|",
     ]
     for m in manifests:
         rp = m.get("runtime_profile", {})
@@ -467,14 +441,8 @@ def write_batch_reports(output_dir: Path, manifests: list[dict]) -> None:
         lines.append(
             f"| {m.get('apk_name')} | {m.get('input_size_bytes', 0)/(1024*1024):.1f} | "
             f"{', '.join(rp.get('runtime_families', []))} | "
-            f"{eng.get('jadx', {}).get('status', '-')} | "
-            f"{eng.get('apktool', {}).get('status', '-')} | "
-            f"{eng.get('androguard', {}).get('status', '-')} | "
-            f"{eng.get('apkid', {}).get('status', '-')} | "
-            f"{eng.get('apkeditor', {}).get('status', '-')} | "
-            f"{eng.get('apkleaks', {}).get('status', '-')} | "
-            f"{eng.get('hermes-dec', {}).get('status', '-')} | "
-            f"{m.get('total_retained_bytes', 0)/(1024*1024):.2f} |"
+            + " | ".join(str(eng.get(eid, {}).get("status", "-")) for eid in ALL_ANDROID_ENGINES)
+            + f" | {m.get('total_retained_bytes', 0)/(1024*1024):.2f} |"
         )
     (output_dir / "BATCH_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -489,7 +457,28 @@ def main() -> int:
     parser.add_argument("--force", action="store_true", help="Re-run even if run-manifest.json exists")
     parser.add_argument("--limit", type=int, default=0, help="Optional max number of APKs to process in this run")
     parser.add_argument("--only", nargs="*", default=[], help="Optional exact APK filenames to process")
+    parser.add_argument(
+        "--engines", nargs="+", default=None,
+        help="Engine IDs to execute, or use --engines all for every registered Android engine. "
+             "Default: seven core engines plus Ghidra and Blutter.",
+    )
+    parser.add_argument(
+        "--raw-retention", choices=["archive", "directory"], default="archive",
+        help="Preserve complete raw outputs in raw-output.tar.gz (default) or expanded directories.",
+    )
     args = parser.parse_args()
+
+    if args.engines is None:
+        selected_engines = list(DEFAULT_ENGINES)
+    elif args.engines == ["all"]:
+        selected_engines = list(ALL_ANDROID_ENGINES)
+    else:
+        unknown = sorted(set(args.engines) - set(ALL_ANDROID_ENGINES))
+        if unknown:
+            parser.error("Unknown engine ID(s): " + ", ".join(unknown))
+        selected_engines = list(dict.fromkeys(args.engines))
+        if not selected_engines:
+            parser.error("At least one engine must be selected.")
 
     os.environ["TMPDIR"] = str(args.scratch_dir.parent)
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -521,7 +510,8 @@ def main() -> int:
             slug = unique_slug(apk.name, args.source_dir.name)
             m = analyze_single_apk(
                 apk, args.source_dir.name, slug, args.output_dir, args.scratch_dir,
-                INTEGRATED_ENGINES, delete_apk=args.delete_apk, force=args.force,
+                selected_engines, delete_apk=args.delete_apk, force=args.force,
+                raw_retention=args.raw_retention,
             )
             manifests.append(m)
             processed_count += 1
@@ -542,18 +532,6 @@ def main() -> int:
                 if args.limit and processed_count >= args.limit:
                     break
                 slug = unique_slug(entry_name, archive.name)
-                manifest_path = args.output_dir / slug / "run-manifest.json"
-                if manifest_path.is_file() and not args.force:
-                    try:
-                        existing = json.loads(manifest_path.read_text(encoding="utf-8"))
-                        if existing.get("completed") is True:
-                            print(f"[SKIP] {entry_name} ({archive.name}) -> {slug} already completed.")
-                            manifests.append(existing)
-                            processed_count += 1
-                            continue
-                    except (OSError, json.JSONDecodeError):
-                        pass
-
                 extract_dir = args.scratch_dir / "archive_extract"
                 extract_dir.mkdir(parents=True, exist_ok=True)
                 extracted_apk = extract_dir / entry_name
@@ -564,7 +542,8 @@ def main() -> int:
                 try:
                     m = analyze_single_apk(
                         extracted_apk, archive.name, slug, args.output_dir, args.scratch_dir,
-                        INTEGRATED_ENGINES, delete_apk=True, force=args.force,
+                        selected_engines, delete_apk=True, force=args.force,
+                        raw_retention=args.raw_retention,
                     )
                     manifests.append(m)
                     processed_count += 1

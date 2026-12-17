@@ -31,7 +31,10 @@ def test_apkeditor_adapter_uses_argument_vector(tmp_path, monkeypatch):
     jar.write_bytes(b"fake jar")
     monkeypatch.setenv("APKEDITOR_JAR", str(jar))
     commands = specialist_commands("apkeditor", tmp_path / "input.apk", tmp_path / "raw")
+    assert len(commands) == 2
     assert commands[0][:4] == ["java", "-jar", str(jar), "d"]
+    assert ["-t", "xml"] == commands[0][4:6]
+    assert ["-t", "json"] == commands[1][4:6]
     assert "-i" in commands[0] and "-o" in commands[0]
 
 
@@ -46,22 +49,24 @@ def test_apkleaks_adapter_uses_json_output(tmp_path, monkeypatch):
     ]
 
 
-def test_blutter_uses_prebuilt_executable_without_python_bootstrap(tmp_path, monkeypatch):
+def test_blutter_uses_official_directory_based_python_cli(tmp_path, monkeypatch):
     apk = tmp_path / "flutter.apk"
     make_apk(apk, {
         "lib/arm64-v8a/libapp.so": b"\x7fELFdart",
         "lib/arm64-v8a/libflutter.so": b"\x7fELFflutter",
     })
-    executable = tmp_path / "blutter"
-    executable.write_text("#!/bin/sh\nexit 0\n")
-    executable.chmod(0o755)
-    monkeypatch.setenv("BLUTTER_EXECUTABLE", str(executable))
+    home = tmp_path / "blutter-home"
+    home.mkdir()
+    script = home / "blutter.py"
+    script.write_text("# upstream entry point fixture\n")
+    monkeypatch.setenv("BLUTTER_HOME", str(home))
+    monkeypatch.setenv("BLUTTER_PYTHON", __import__("sys").executable)
     profile = __import__("reverselens_worker.android_runtime", fromlist=["classify_android_apk"]).classify_android_apk(apk)
     commands = specialist_commands("blutter", apk, tmp_path / "raw", profile)
     assert commands == [[
-        str(executable.resolve()), "-i",
-        str(tmp_path / "raw/native-libs/arm64-v8a/libapp.so"),
-        "-o", str(tmp_path / "raw/blutter"),
+        __import__("sys").executable, str(script),
+        str(tmp_path / "raw/native-libs/arm64-v8a"),
+        str(tmp_path / "raw/blutter"),
     ]]
 
 
@@ -88,6 +93,56 @@ def test_mobsf_rejects_public_link_local_and_multicast_dns(tmp_path, monkeypatch
                         lambda *args, **kwargs: [(None, None, None, None, (ip, 8000))])
     with pytest.raises(RuntimeError, match="private"):
         run_mobsf(apk, tmp_path / "out")
+
+
+def test_ghidra_prepares_project_directory_and_uses_headless_analyzer(tmp_path, monkeypatch):
+    apk = tmp_path / "native.apk"
+    make_apk(apk, {
+        "lib/arm64-v8a/libsample.so": b"\x7fELFnative",
+    })
+    home = tmp_path / "ghidra"
+    analyze = home / "support" / "analyzeHeadless"
+    analyze.parent.mkdir(parents=True)
+    analyze.write_text("#!/bin/sh\nexit 0\n")
+    analyze.chmod(0o755)
+    monkeypatch.setenv("GHIDRA_HOME", str(home))
+    profile = __import__("reverselens_worker.android_runtime", fromlist=["classify_android_apk"]).classify_android_apk(apk)
+    raw = tmp_path / "raw"
+    commands = specialist_commands("ghidra", apk, raw, profile)
+    assert commands[0][0] == str(analyze)
+    assert (raw / "ghidra-project").is_dir()
+    assert "-import" in commands[0]
+    assert "-postScript" in commands[0]
+
+
+def test_apkeditor_normalizer_reads_xml_and_json_resources(tmp_path):
+    xml = tmp_path / "raw/apkeditor/decoded-xml/res/values/strings.xml"
+    xml.parent.mkdir(parents=True)
+    xml.write_text(
+        '<resources><string name="api_host">https://api.example.test</string>'
+        '<string name="feature_label">Account Overview</string></resources>'
+    )
+    json_path = tmp_path / "raw/apkeditor/decoded-json/resources.json"
+    json_path.parent.mkdir(parents=True)
+    json_path.write_text(json.dumps({
+        "resources": [{"name": "welcome_text", "value": "Welcome"}]
+    }))
+    rows = normalize_engine("apkeditor", tmp_path)
+    values = [row["observed_value"] for row in rows]
+    assert any("feature_label" in value for value in values)
+    assert any("welcome_text" in value for value in values)
+
+
+def test_blutter_normalizer_inventories_full_output_tree(tmp_path):
+    raw = tmp_path / "raw/blutter"
+    raw.mkdir(parents=True)
+    (raw / "pp.txt").write_text("Dart object pool\n")
+    (raw / "asm").mkdir()
+    (raw / "asm" / "app.s").write_text("mov x0, x1\n")
+    rows = normalize_engine("blutter", tmp_path)
+    inventory = json.loads((tmp_path / "raw/blutter-output-inventory.json").read_text())
+    assert inventory["file_count"] == 2
+    assert any(row["capability_class"] == "flutter_aot" for row in rows)
 
 
 def test_ghidra_normalizer_emits_evidence_linked_call_graph(tmp_path):

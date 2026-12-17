@@ -5,6 +5,7 @@ import json
 import os
 import re
 import shutil
+import sys
 import socket
 import zipfile
 from pathlib import Path, PurePosixPath
@@ -86,16 +87,41 @@ def _required_executable(name: str) -> str:
     return value
 
 
+def _repository_root() -> Path:
+    return Path(__file__).resolve().parents[2]
+
+
+def _configured_tool_home(variable: str, default_path: str, local_name: str) -> Path:
+    configured = os.getenv(variable, "").strip()
+    candidates = [Path(configured)] if configured else []
+    candidates.extend((Path(default_path), _repository_root() / "tooling" / local_name))
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate.resolve()
+    return candidates[0].resolve() if candidates else Path(default_path).resolve()
+
+
 def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
                         profile: AndroidRuntimeProfile | None = None) -> list[list[str]]:
     """Return argument-vector-only commands for configured Android specialist tools."""
     if engine_id == "apkeditor":
-        jar = Path(os.getenv("APKEDITOR_JAR", "/opt/APKEditor.jar"))
-        if not jar.is_file():
-            raise RuntimeError("APKEditor JAR is not installed; configure APKEDITOR_JAR.")
-        output = raw_dir / "apkeditor" / "decoded"
-        output.parent.mkdir(parents=True, exist_ok=True)
-        return [["java", "-jar", str(jar), "d", "-t", "xml", "-i", str(apk_path), "-o", str(output)]]
+        configured = os.getenv("APKEDITOR_JAR", "").strip()
+        candidates = [Path(configured)] if configured else []
+        candidates.extend((
+            Path("/opt/APKEditor.jar"),
+            _repository_root() / "tooling" / "APKEditor.jar",
+            _repository_root() / "tooling" / "apkeditor" / "APKEditor-1.4.9.jar",
+        ))
+        jar = next((candidate.resolve() for candidate in candidates if candidate.is_file()), None)
+        if jar is None:
+            raise RuntimeError("APKEditor 1.4.9 is not provisioned; use the android-analysis image or set APKEDITOR_JAR.")
+        output = raw_dir / "apkeditor"
+        xml_output, json_output = output / "decoded-xml", output / "decoded-json"
+        output.mkdir(parents=True, exist_ok=True)
+        return [
+            ["java", "-jar", str(jar), "d", "-t", "xml", "-i", str(apk_path), "-o", str(xml_output)],
+            ["java", "-jar", str(jar), "d", "-t", "json", "-i", str(apk_path), "-o", str(json_output)],
+        ]
 
     if engine_id == "apkleaks":
         output = raw_dir / "apkleaks" / "results.json"
@@ -113,44 +139,55 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
         ]
 
     if engine_id == "blutter":
-        executable_value = os.getenv("BLUTTER_EXECUTABLE", "")
-        executable = Path(executable_value).resolve() if executable_value else None
-        if executable is None or not executable.is_file() or not os.access(executable, os.X_OK):
-            raise RuntimeError("Blutter is optional; set BLUTTER_EXECUTABLE to an executable prebuilt for the target Dart runtime.")
+        home = _configured_tool_home("BLUTTER_HOME", "/opt/blutter", "blutter")
+        script = home / "blutter.py"
+        if not script.is_file():
+            raise RuntimeError("Pinned upstream Blutter checkout is missing; set BLUTTER_HOME or use the android-analysis image.")
+        python_value = os.getenv("BLUTTER_PYTHON", "").strip()
+        python_candidates = [Path(python_value)] if python_value else []
+        python_candidates.extend((home / ".venv" / "bin" / "python", Path(sys.executable)))
+        python_executable = next((str(candidate.resolve()) for candidate in python_candidates if candidate.is_file()), sys.executable)
         libs = extract_native_libraries(apk_path, raw_dir / "native-libs", {"arm64-v8a"})
-        by_name = {path.name: path for path in libs}
-        app_lib = by_name.get("libapp.so")
-        flutter_lib = by_name.get("libflutter.so")
-        if app_lib is None or flutter_lib is None:
-            raise RuntimeError("Blutter requires both valid arm64-v8a/libapp.so and libflutter.so files.")
+        by_name = {item.name: item for item in libs}
+        if "libapp.so" not in by_name or "libflutter.so" not in by_name:
+            raise RuntimeError("Blutter requires valid ARM64 libapp.so and libflutter.so files.")
+        input_directory = raw_dir / "native-libs" / "arm64-v8a"
         output = raw_dir / "blutter"
         output.mkdir(parents=True, exist_ok=True)
-        return [[str(executable), "-i", str(app_lib), "-o", str(output)]]
+        # Official CLI: blutter.py <directory-containing-libapp-and-libflutter> <output-directory>.
+        return [[python_executable, str(script), str(input_directory), str(output)]]
 
     if engine_id == "ghidra":
-        home = Path(os.getenv("GHIDRA_HOME", "")).expanduser()
+        home = _configured_tool_home("GHIDRA_HOME", "/opt/ghidra", "ghidra")
         analyze = home / "support" / "analyzeHeadless"
         if not analyze.is_file():
-            raise RuntimeError("Ghidra is optional; set GHIDRA_HOME to a pre-installed distribution.")
+            raise RuntimeError("Ghidra 12.2 is not provisioned; use the android-analysis image or set GHIDRA_HOME.")
+        java_home = os.getenv("GHIDRA_JAVA_HOME", "").strip()
+        if java_home and not (Path(java_home) / "bin" / "java").is_file():
+            raise RuntimeError("GHIDRA_JAVA_HOME must point to a JDK containing bin/java.")
         script_dir = Path(__file__).with_name("ghidra_scripts")
         script = script_dir / "ExportProgramAnalysis.java"
         if not script.is_file():
             raise RuntimeError("ReverseLens Ghidra export script is missing.")
         libs = extract_native_libraries(apk_path, raw_dir / "native-libs")
         if not libs:
-            raise RuntimeError("No native ELF libraries were available for Ghidra.")
+            raise RuntimeError("No native ELF shared libraries were available for Ghidra.")
         project = raw_dir / "ghidra-project"
         output = raw_dir / "ghidra-export"
+        project.mkdir(parents=True, exist_ok=True)
         output.mkdir(parents=True, exist_ok=True)
-        return [[str(analyze), str(project), "ReverseLens", "-import", str(raw_dir / "native-libs"),
-                 "-recursive", "-scriptPath", str(script_dir), "-postScript", script.name,
-                 str(output), "-analysisTimeoutPerFile", "180", "-max-cpu", "1", "-deleteProject"]]
+        analysis_timeout = os.getenv("REVERSE_LENS_GHIDRA_ANALYSIS_TIMEOUT_SECONDS", "300")
+        max_cpu = os.getenv("REVERSE_LENS_GHIDRA_MAX_CPU", "2")
+        return [[
+            str(analyze), str(project), "ReverseLens", "-import", str(raw_dir / "native-libs"),
+            "-recursive", "-scriptPath", str(script_dir), "-postScript", script.name, str(output),
+            "-analysisTimeoutPerFile", analysis_timeout, "-max-cpu", max_cpu, "-deleteProject",
+        ]]
 
     if engine_id == "mobsf":
         output = raw_dir / "mobsf"
         output.mkdir(parents=True, exist_ok=True)
-        return [[_required_executable("python3"), "-m", "reverselens_worker.mobsf_adapter",
-                 str(apk_path), str(output)]]
+        return [[_required_executable("python3"), "-m", "reverselens_worker.mobsf_adapter", str(apk_path), str(output)]]
 
     if engine_id == "exodus-standalone":
         script = os.getenv("EXODUS_ANALYZE", "")
@@ -161,7 +198,6 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
         return [[_required_executable("python3"), script, "-j", "-o", str(output), str(apk_path)]]
 
     raise ValueError(f"No specialist adapter registered for {engine_id}.")
-
 
 def _mobsf_request(session, method: str, url: str, *, timeout, **kwargs):
     response = session.request(method, url, timeout=timeout, allow_redirects=False, **kwargs)

@@ -110,11 +110,85 @@ def _androguard(root: Path, rows: list[dict]) -> None:
             _add(rows, "androguard", "dex_analysis", "dex_entry", "DEX entry", str(name), path, root, "high")
 
 
+def _xml_resource_observations(engine: str, path: Path, root: Path,
+                               rows: list[dict]) -> None:
+    try:
+        if path.stat().st_size > 10 * 1024 * 1024:
+            return
+        xml_root = ET.parse(path).getroot()
+    except (OSError, ET.ParseError):
+        return
+    useful_tags = {
+        "string", "plurals", "item", "bool", "integer", "dimen", "color",
+        "style", "declare-styleable", "attr", "public", "array",
+    }
+    for element in xml_root.iter():
+        tag = str(element.tag).rsplit("}", 1)[-1]
+        name = element.attrib.get("name")
+        if tag not in useful_tags or not name:
+            continue
+        value = " ".join(part.strip() for part in element.itertext() if part and part.strip())
+        if not value:
+            value = json.dumps(element.attrib, sort_keys=True)
+        safe_value = _redact(value[:1200])
+        _add(rows, engine, "android_resources", "resource_value",
+             "Decoded Android resource", f"{tag}/{name}={safe_value}",
+             path, root, "low", {"resource_type": tag, "resource_name": str(name)})
+
+
+def _json_resource_observations(engine: str, path: Path, root: Path,
+                                rows: list[dict]) -> None:
+    data = _load_json(path)
+    if data is None:
+        return
+    count = 0
+
+    def walk(value, parent_key: str = ""):
+        nonlocal count
+        if count >= 20000 or len(rows) >= MAX_OBSERVATIONS:
+            _mark_truncated(rows)
+            return
+        if isinstance(value, dict):
+            name = value.get("name") or value.get("resourceName")
+            item_value = value.get("value")
+            if name is not None and item_value is not None and not isinstance(item_value, (dict, list)):
+                _add(rows, engine, "android_resources", "resource_value",
+                     "Decoded Android resource", f"{parent_key}/{name}={str(item_value)[:1200]}",
+                     path, root, "low", {"resource_name": str(name)})
+                count += 1
+            for key, child in value.items():
+                if isinstance(child, (dict, list)):
+                    walk(child, f"{parent_key}/{key}".strip("/"))
+        elif isinstance(value, list):
+            for child in value:
+                if isinstance(child, (dict, list)):
+                    walk(child, parent_key)
+
+    walk(data)
+
+
+def _decoded_resource_tree(engine: str, base: Path, root: Path, rows: list[dict]) -> None:
+    if not base.is_dir():
+        return
+    for path in sorted(base.rglob("*")):
+        if not path.is_file():
+            continue
+        suffix = path.suffix.lower()
+        if suffix == ".xml":
+            if path.name == "AndroidManifest.xml":
+                _manifest_observations(engine, path, root, rows, "manifest")
+            else:
+                _xml_resource_observations(engine, path, root, rows)
+        elif suffix == ".json":
+            _json_resource_observations(engine, path, root, rows)
+
+
 def _apktool(root: Path, rows: list[dict]) -> None:
     base = root / "raw/decoded"
     manifest = base / "AndroidManifest.xml"
     if manifest.is_file():
         _manifest_observations("apktool", manifest, root, rows, "manifest")
+    _decoded_resource_tree("apktool", base / "res", root, rows)
     pattern_class = re.compile(r"^\.class\s+.*?\s+(L[^;]+;)", re.MULTILINE)
     pattern_method = re.compile(r"^\.method\s+.*?\s+([A-Za-z0-9_$<>-]+)\(([^)]*)\)", re.MULTILINE)
     for path in base.rglob("*.smali"):
@@ -329,9 +403,9 @@ def _load_json(path: Path):
 
 def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
     if engine == "apkeditor":
-        manifest = root / "raw/apkeditor/decoded/AndroidManifest.xml"
-        if manifest.is_file():
-            _manifest_observations(engine, manifest, root, rows, "manifest")
+        output = root / "raw/apkeditor"
+        _decoded_resource_tree(engine, output / "decoded-xml", root, rows)
+        _decoded_resource_tree(engine, output / "decoded-json", root, rows)
 
     elif engine == "hermes-dec":
         for path in (root / "raw/hermes/bundle.pseudo.js", root / "raw/hermes/bundle.hasm"):
@@ -348,8 +422,32 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
                  "note": "Reconstructed output is approximate and is not source-equivalence proof."})
 
     elif engine == "blutter":
-        for name in ("pp.txt", "objs.txt"):
-            path = root / "raw/blutter" / name
+        base = root / "raw/blutter"
+        files = [item for item in base.rglob("*") if item.is_file()] if base.is_dir() else []
+        by_extension: dict[str, int] = {}
+        total_bytes = 0
+        for item in files:
+            suffix = item.suffix.lower() or "[no-extension]"
+            by_extension[suffix] = by_extension.get(suffix, 0) + 1
+            total_bytes += item.stat().st_size
+        if files:
+            inventory_path = root / "raw/blutter-output-inventory.json"
+            inventory_path.write_text(json.dumps({
+                "file_count": len(files), "total_bytes": total_bytes,
+                "extensions": dict(sorted(by_extension.items())),
+                "files": [
+                    {"path": item.relative_to(root).as_posix(), "size_bytes": item.stat().st_size}
+                    for item in sorted(files)
+                ],
+            }, indent=2, sort_keys=True), encoding="utf-8")
+            _add(rows, engine, "flutter_aot", "reconstruction_inventory",
+                 "Blutter Flutter AOT output inventory",
+                 f"{len(files)} files, {total_bytes} bytes",
+                 inventory_path, root, "medium",
+                 {"file_count": len(files), "total_bytes": total_bytes,
+                  "extensions": by_extension})
+        for name in ("pp.txt", "objs.txt", "blutter_frida.js"):
+            path = base / name
             if not path.is_file():
                 continue
             try:
@@ -357,7 +455,7 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
             except OSError:
                 continue
             _add(rows, engine, "dart_object_pool", "object_pool_summary",
-                 "Blutter object pool", f"{name}: {line_count} lines",
+                 "Blutter generated artifact", f"{name}: {line_count} lines",
                  path, root, "medium", {"line_count": line_count})
 
     elif engine == "ghidra":
@@ -374,7 +472,11 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
                 if not isinstance(item, dict) or not item.get("entry"):
                     continue
                 name, entry = str(item.get("name") or "FUN_"), str(item["entry"])
-                functions.append({"id": entry, "name": name, "binary": data.get("binary_name")})
+                functions.append({
+                    "id": entry, "name": name, "binary": data.get("binary_name"),
+                    "pseudocode": str(item.get("pseudocode") or ""),
+                    "pseudocode_available": bool(item.get("pseudocode")),
+                })
                 _add(rows, engine, "native_pseudocode", "native_function",
                      "Ghidra native function", f"{name}@{entry}", path, root, "medium",
                      {"binary": data.get("binary_name"), "language_id": data.get("language_id")})

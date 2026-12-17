@@ -14,8 +14,8 @@ from .normalizer import normalize_engine_with_metadata
 from .android_runtime import classify_android_apk, compatibility
 from .specialist_adapters import specialist_commands
 
-ADAPTER_VERSION = "0.3.0"
-TOOL_VERSIONS = {"jadx": "1.5.7", "apktool": "3.0.3", "androguard": "4.1.4", "apkid": "3.2.0", "bundletool": "1.18.3", "apkeditor": "1.4.9", "apkleaks": "2.6.3", "hermes-dec": "0.1.8", "ghidra": "12.2", "blutter": "pre-provisioned", "mobsf": "self-hosted", "exodus-standalone": "pre-provisioned"}
+ADAPTER_VERSION = "0.4.0"
+TOOL_VERSIONS = {"jadx": "1.5.7", "apktool": "3.0.3", "androguard": "4.1.4", "apkid": "3.2.0", "bundletool": "1.18.3", "apkeditor": "1.4.9", "apkleaks": "2.6.3", "hermes-dec": "0.1.8", "ghidra": "12.2", "blutter": "4a60ac648bf448c5a7596437243bcd0b9376fdf0", "mobsf": "self-hosted", "exodus-standalone": "pre-provisioned"}
 
 
 def run_command(command: list[str], timeout: int, metrics_path: Path,
@@ -96,20 +96,46 @@ def _termination_details(wrapper_exit_code: int, metrics: dict) -> dict:
     }
 
 
+def _tree_has_files(root: Path, suffixes: set[str] | None = None) -> bool:
+    if not root.is_dir():
+        return False
+    return any(
+        path.is_file() and path.stat().st_size > 0
+        and (suffixes is None or path.suffix.lower() in suffixes)
+        for path in root.rglob("*")
+    )
+
+
 def _has_meaningful_output(engine_id: str, raw_dir: Path, observations: list[dict]) -> bool:
     if observations:
         return True
-    if engine_id == "jadx":
-        source_dir = raw_dir / "decompiled"
-        return source_dir.is_dir() and any(
-            path.is_file() and path.stat().st_size > 0
-            for path in source_dir.rglob("*.java")
-        )
-    return any(
-        path.is_file() and path.stat().st_size > 0
-        and path.name != "android-runtime-profile.json"
-        for path in raw_dir.rglob("*")
-    )
+    checks = {
+        "apkid": _tree_has_files(raw_dir / "apkid") or (
+            (raw_dir / "apkid-summary.json").is_file()
+            and (raw_dir / "apkid-summary.json").stat().st_size > 0
+        ),
+        "androguard": (raw_dir / "analysis" / "androguard-summary.json").is_file(),
+        "apktool": _tree_has_files(raw_dir / "decoded", {".xml", ".yml", ".smali"}),
+        "apkeditor": (
+            _tree_has_files(raw_dir / "apkeditor" / "decoded-xml")
+            or _tree_has_files(raw_dir / "apkeditor" / "decoded-json")
+        ),
+        "apkleaks": (raw_dir / "apkleaks" / "results.json").is_file()
+        and (raw_dir / "apkleaks" / "results.json").stat().st_size > 0,
+        "jadx": _tree_has_files(raw_dir / "decompiled", {".java", ".xml"}),
+        "hermes-dec": _tree_has_files(raw_dir / "hermes", {".hasm", ".js"}),
+        "ghidra": _tree_has_files(raw_dir / "ghidra-export", {".json"}),
+        "blutter": _tree_has_files(raw_dir / "blutter"),
+        "mobsf": (raw_dir / "mobsf" / "mobsf-report.json").is_file(),
+        "exodus-standalone": (raw_dir / "exodus" / "report.json").is_file(),
+        "bundletool": (
+            (raw_dir / "manifest.xml").is_file()
+            or (raw_dir / "split-inventory.json").is_file()
+        ),
+    }
+    if engine_id in checks:
+        return bool(checks[engine_id])
+    return _tree_has_files(raw_dir)
 
 
 def _status_from_termination(termination: dict, has_output: bool) -> str:
@@ -181,7 +207,10 @@ def execute(job: dict, workspace_root: Path) -> dict:
     execution_configuration: dict = {}
 
     try:
-        if fmt == "apks" and engine_id == "bundletool":
+        if engine_id == "bundletool" and fmt not in {"aab", "apks"}:
+            status, exit_code = "incompatible", 0
+            warnings.append("Bundletool accepts AAB/APKS inputs, not standalone APK files.")
+        elif fmt == "apks" and engine_id == "bundletool":
             splits = extract_apks_safely(input_path, raw_dir / "split-inventory")
             write_json(raw_dir / "split-inventory.json", {
                 "archive": input_path.name, "split_count": len(splits),
@@ -226,7 +255,7 @@ def execute(job: dict, workspace_root: Path) -> dict:
             elif engine_id == "apktool":
                 commands = [["apktool", "d", "-f", "-o", str(raw_dir / "decoded"), str(effective_input)]]
             elif engine_id == "androguard":
-                commands = [[sys.executable, "/app/reverselens_worker/androguard_adapter.py",
+                commands = [[sys.executable, str(Path(__file__).with_name("androguard_adapter.py")),
                              str(effective_input), str(raw_dir / "analysis")]]
             elif engine_id == "apkid":
                 (raw_dir / "matches").mkdir()
@@ -239,6 +268,8 @@ def execute(job: dict, workspace_root: Path) -> dict:
                 ]
             else:
                 raise ValueError(f"Engine {engine_id} does not support format {fmt}")
+        command_failures: list[dict] = []
+        command_successes = 0
         for index, command in enumerate(commands, start=1):
             metrics_path = logs_dir / f"command-{index}.metrics.json"
             command_env = None
@@ -248,19 +279,35 @@ def execute(job: dict, workspace_root: Path) -> dict:
                     for key in ("MOBSF_URL", "MOBSF_API_KEY", "MOBSF_ALLOWED_HOSTS")
                     if key in os.environ
                 }
+            if engine_id == "ghidra":
+                java_home = os.environ.get("GHIDRA_JAVA_HOME", "").strip()
+                if java_home:
+                    command_env = {
+                        "JAVA_HOME": java_home,
+                        "PATH": str(Path(java_home) / "bin") + os.pathsep + os.environ.get("PATH", ""),
+                    }
+
             if engine_id == "jadx":
-                jadx_threads = _validated_env_int("REVERSE_LENS_JADX_THREADS", 2, 1, 16)
-                jadx_cpu_seconds = _validated_env_int("REVERSE_LENS_JADX_CPU_SECONDS", 1800, 1, 3600)
-                jadx_wall_seconds = _validated_env_int("REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS", 2400, 1, 3600)
-                if jadx_cpu_seconds > jadx_wall_seconds:
-                    raise ValueError("REVERSE_LENS_JADX_CPU_SECONDS cannot exceed REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS")
+                tool_threads = _validated_env_int("REVERSE_LENS_JADX_THREADS", 2, 1, 16)
+                command_cpu_limit = _validated_env_int("REVERSE_LENS_JADX_CPU_SECONDS", 1800, 1, 7200)
+                command_timeout = _validated_env_int("REVERSE_LENS_JADX_WALL_TIMEOUT_SECONDS", 2400, 1, 9000)
+                if command_cpu_limit > command_timeout:
+                    raise ValueError("JADX CPU limit cannot exceed its wall timeout")
                 execution_configuration = {
-                    "threads_count": jadx_threads,
-                    "cpu_limit_seconds": jadx_cpu_seconds,
-                    "wall_timeout_seconds": jadx_wall_seconds,
+                    "threads_count": tool_threads,
+                    "cpu_limit_seconds": command_cpu_limit,
+                    "wall_timeout_seconds": command_timeout,
                 }
-                command_timeout = jadx_wall_seconds
-                command_cpu_limit = jadx_cpu_seconds
+            elif engine_id in {"ghidra", "blutter"}:
+                prefix = "GHIDRA" if engine_id == "ghidra" else "BLUTTER"
+                command_cpu_limit = _validated_env_int(f"REVERSE_LENS_{prefix}_CPU_SECONDS", 3600, 1, 14400)
+                command_timeout = _validated_env_int(f"REVERSE_LENS_{prefix}_WALL_TIMEOUT_SECONDS", 5400, 1, 18000)
+                if command_cpu_limit > command_timeout:
+                    raise ValueError(f"{prefix} CPU limit cannot exceed its wall timeout")
+                execution_configuration = {
+                    "cpu_limit_seconds": command_cpu_limit,
+                    "wall_timeout_seconds": command_timeout,
+                }
             else:
                 command_timeout = 900
                 command_cpu_limit = 900
@@ -276,15 +323,49 @@ def execute(job: dict, workspace_root: Path) -> dict:
             (logs_dir / f"command-{index}.stderr.txt").write_text(stderr, encoding="utf-8")
             if engine_id == "bundletool" and fmt == "aab" and "manifest" in command and code == 0:
                 (raw_dir / "manifest.xml").write_text(stdout, encoding="utf-8")
-            if code != 0:
-                exit_code = code
-                termination_details = _termination_details(code, command_metrics)
-                status = "timed_out" if termination_details["kind"] == "wall_timeout" else "failed"
+            if code == 0:
+                command_successes += 1
+                continue
+            failure = {
+                "command_index": index,
+                "exit_code": code,
+                "termination": _termination_details(code, command_metrics),
+            }
+            command_failures.append(failure)
+            if engine_id == "apkeditor":
                 warnings.append(
-                    f"Command {index} exited with code {code} "
-                    f"({termination_details['kind']})"
+                    f"APKEditor command {index} exited with code {code} "
+                    f"({failure['termination']['kind']}); trying remaining decode mode."
                 )
-                break
+                continue
+            exit_code = code
+            termination_details = failure["termination"]
+            status = "timed_out" if termination_details["kind"] == "wall_timeout" else "failed"
+            warnings.append(f"Command {index} exited with code {code} ({termination_details['kind']})")
+            break
+
+        if engine_id == "apkeditor":
+            xml_root = raw_dir / "apkeditor" / "decoded-xml"
+            json_root = raw_dir / "apkeditor" / "decoded-json"
+            xml_has_files = xml_root.is_dir() and any(
+                item.is_file() and item.stat().st_size > 0 for item in xml_root.rglob("*")
+            )
+            json_has_files = json_root.is_dir() and any(
+                item.is_file() and item.stat().st_size > 0 for item in json_root.rglob("*")
+            )
+            if not (xml_has_files or json_has_files):
+                status = "failed"
+                exit_code = command_failures[-1]["exit_code"] if command_failures else 1
+                warnings.append("APKEditor produced no non-empty decoded XML or JSON files.")
+            elif command_failures or not (xml_has_files and json_has_files):
+                status = "partial"
+                exit_code = command_failures[-1]["exit_code"] if command_failures else 0
+                execution_configuration["successful_commands"] = command_successes
+                execution_configuration["command_failures"] = command_failures
+                warnings.append("APKEditor retained at least one decode format; inspect per-command logs.")
+            else:
+                status, exit_code = "succeeded", 0
+                execution_configuration["successful_commands"] = command_successes
     except Exception as exc:
         status, exit_code = "failed", 1
         warnings.append(f"{type(exc).__name__}: {exc}")
@@ -294,6 +375,20 @@ def execute(job: dict, workspace_root: Path) -> dict:
         warnings.append(
             "Normalization reached its observation limit; output is explicitly marked truncated."
         )
+    if status in {"failed", "timed_out"} and _has_meaningful_output(engine_id, raw_dir, observations):
+        status = "partial"
+        warnings.append(
+            f"{engine_id} did not exit cleanly (exit={exit_code}) but retained usable output artifacts."
+        )
+    elif status == "succeeded" and engine_id in {
+        "apkid", "androguard", "apktool", "apkeditor", "apkleaks",
+        "jadx", "hermes-dec", "ghidra", "blutter", "mobsf",
+        "exodus-standalone", "bundletool",
+    } and not _has_meaningful_output(engine_id, raw_dir, observations):
+        status = "failed"
+        exit_code = exit_code or 1
+        warnings.append(f"{engine_id} exited successfully but produced no engine-specific analysis artifacts.")
+
     if termination_details is not None:
         has_partial_output = _has_meaningful_output(engine_id, raw_dir, observations)
         status = _status_from_termination(termination_details, has_partial_output)
