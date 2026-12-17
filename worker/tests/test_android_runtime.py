@@ -114,3 +114,11 @@ def test_runtime_classifier_rejects_unsafe_archive_names(tmp_path):
     profile = classify_android_apk(apk)
     assert "flutter-aot" in profile.runtime_families
     assert profile.warnings
+
+
+def test_runtime_classifier_allows_case_colliding_apk_resources(tmp_path):
+    apk = tmp_path / "aapt2.apk"
+    make_apk(apk, {"classes.dex": b"dex\n035\0", "res/2F.xml": b"a", "res/2f.xml": b"b"})
+    profile = classify_android_apk(apk)
+    assert "android-java-kotlin" in profile.runtime_families
+    assert any("case-colliding" in w for w in profile.warnings)

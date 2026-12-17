@@ -81,13 +81,15 @@ def inspect_zip_archive(archive: Path, *, max_entries: int = MAX_ARCHIVE_ENTRIES
                         max_total_uncompressed: int = MAX_ARCHIVE_UNCOMPRESSED_BYTES,
                         max_entry_uncompressed: int = MAX_ARCHIVE_ENTRY_BYTES,
                         max_compression_ratio: float = MAX_COMPRESSION_RATIO,
-                        reject_unsafe_paths: bool = True) -> dict:
+                        reject_unsafe_paths: bool = True,
+                        reject_case_collisions: bool = True) -> dict:
     """Validate ZIP metadata before any member is opened or extracted."""
     total_uncompressed = 0
     total_compressed = 0
     files = 0
     seen: set[str] = set()
     warnings: list[str] = []
+    case_collision_warned = False
     try:
         with zipfile.ZipFile(archive) as zf:
             infos = zf.infolist()
@@ -102,7 +104,11 @@ def inspect_zip_archive(archive: Path, *, max_entries: int = MAX_ARCHIVE_ENTRIES
                     warnings.append("Unsafe archive member skipped during inspection.")
                     continue
                 if normalized.casefold() in seen:
-                    raise ValueError("Archive contains duplicate or case-colliding member paths")
+                    if reject_case_collisions:
+                        raise ValueError("Archive contains duplicate or case-colliding member paths")
+                    if not case_collision_warned:
+                        warnings.append("Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).")
+                        case_collision_warned = True
                 seen.add(normalized.casefold())
                 if info.flag_bits & 0x1:
                     raise ValueError("Encrypted ZIP members are not supported")

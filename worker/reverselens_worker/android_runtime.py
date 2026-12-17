@@ -55,8 +55,10 @@ def classify_android_apk(apk_path) -> AndroidRuntimeProfile:
         apk_path, max_entries=MAX_APK_ENTRIES,
         max_total_uncompressed=2 * 1024 * 1024 * 1024,
         max_entry_uncompressed=1024 * 1024 * 1024,
-        max_compression_ratio=200.0,
+        # Legitimate sparse/patch assets (e.g. Hermes bundle patches) can exceed 200x deflate ratio.
+        max_compression_ratio=2000.0,
         reject_unsafe_paths=False,
+        reject_case_collisions=False,
     )
     warnings.extend(archive_limits.get("warnings", []))
     with zipfile.ZipFile(apk_path) as archive:

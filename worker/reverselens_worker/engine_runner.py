@@ -27,7 +27,8 @@ def run_command(command: list[str], timeout: int, metrics_path: Path,
     process = subprocess.Popen(wrapper, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                                text=True, errors="replace", start_new_session=True,
                                env={"PATH": os.environ.get("PATH", "/opt/venv/bin:/usr/local/bin:/usr/bin:/bin"),
-                                    "HOME": "/tmp", "LANG": "C.UTF-8", "PYTHONUNBUFFERED": "1",
+                                    "HOME": "/tmp", "TMPDIR": os.environ.get("TMPDIR", "/tmp"),
+                                    "LANG": "C.UTF-8", "PYTHONUNBUFFERED": "1",
                                     **(extra_env or {})})
     try:
         stdout, stderr = process.communicate(timeout=timeout + 20)
@@ -196,9 +197,20 @@ def execute(job: dict, workspace_root: Path) -> dict:
     (output_dir / "normalized-observations.json").write_text(
         json.dumps(observations, indent=2, sort_keys=True), encoding="utf-8"
     )
-    artifacts = inventory_files(output_dir)
-    output_bytes = sum(item["size_bytes"] for item in artifacts)
-    if not artifacts:
+    try:
+        artifacts = inventory_files(output_dir, max_files=500_000, max_total_bytes=8 * 1024 * 1024 * 1024)
+        output_bytes = sum(item["size_bytes"] for item in artifacts)
+        artifact_count = len(artifacts)
+    except ValueError as exc:
+        warnings.append(f"Artifact inventory capped: {exc}")
+        artifacts = []
+        output_bytes = 0
+        artifact_count = 0
+        for path in output_dir.rglob("*"):
+            if not path.is_symlink() and path.is_file():
+                artifact_count += 1
+                output_bytes += path.stat().st_size
+    if artifact_count == 0:
         status = "failed"
         warnings.append("Engine produced no output artifacts.")
     result = {
@@ -207,8 +219,8 @@ def execute(job: dict, workspace_root: Path) -> dict:
         "input_sha256": actual_hash, "status": status, "exit_code": exit_code,
         "duration_ms": duration_ms, "cpu_time_ms": cpu_time_ms, "peak_rss_bytes": peak_rss_bytes,
         "host_profile": machine_profile,
-        "output_bytes": output_bytes, "output_file_count": len(artifacts),
-        "artifact_count": len(artifacts), "observation_count": len(observations),
+        "output_bytes": output_bytes, "output_file_count": artifact_count,
+        "artifact_count": artifact_count, "observation_count": len(observations),
         "warnings": warnings, "artifacts": artifacts, "completed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     }
     write_json(output_dir / "engine-result.json", result)
