@@ -1,0 +1,87 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-22T13:10:26Z",
+  "configuration": {},
+  "cpu_time_ms": 8246,
+  "duration_ms": 8557,
+  "engine_id": "apkid",
+  "engine_version": "3.2.0",
+  "execution_id": "Clash_of_Clans-apkid-86f766a3",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "e7398dc7886ba3f9eb19f60a57626fed4b2626e85e59d0a6d52fcb4152fcd184",
+  "normalization": {
+    "emitted": 37,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 37,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 34971,
+  "output_file_count": 6,
+  "peak_rss_bytes": 353206272,
+  "raw_archive": null,
+  "raw_artifact_count": 6,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 34971,
+  "raw_retention": "compact",
+  "retained_artifact_count": 7,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "ffafae87eda2ca60da5c69962c3a224427ebdba29a8cb283ae4d2042ee38a425",
+      "size_bytes": 579
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "6964cf8eb5e5d75f1db90a67f322b29afafecbea857d1badf2db3b7ea9af3246",
+      "size_bytes": 2176
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkid-summary.json",
+      "sha256": "6720c11fa0e4a61b67885241bd4a24965e646bc138585f4a66228f225a97c633",
+      "size_bytes": 2340
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "94d47903f24e576cd56e6ee6b6a6da6ea996054c382d846f729dd7b291ffdd3c",
+      "size_bytes": 575
+    }
+  ],
+  "retained_bytes": 5998,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-4151b1e8781a",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "termination": null,
+  "warnings": []
+}

@@ -1,0 +1,67 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/com.dts.freefiremax_2019118645_base.apk",
+      "matches": {
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/com.dts.freefiremax_2019118645_base.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.BRAND check",
+          "Build.DEVICE check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "ro.kernel.qemu check"
+        ],
+        "compiler": [
+          "dexlib 2.x"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/com.dts.freefiremax_2019118645_base.apk!classes2.dex",
+      "matches": {
+        "compiler": [
+          "dexlib 2.x"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/com.dts.freefiremax_2019118645_base.apk!classes3.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "dexlib 2.x"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

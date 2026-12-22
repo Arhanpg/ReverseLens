@@ -1,0 +1,13 @@
+{
+  "base_apk": "com.pubg.imobile_4.7.0.apk",
+  "package_id": "com.pubg.imobile",
+  "split_count": 1,
+  "splits": [
+    {
+      "name": "com.pubg.imobile_4.7.0.apk",
+      "sha256": "568cfbabd607834cbd6c03ac6c60d375c95d144e9de83d61f2fa0ad692c9da7f",
+      "size_bytes": 98755123
+    }
+  ],
+  "total_bytes": 98755123
+}

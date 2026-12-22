@@ -1,0 +1,109 @@
+{
+  "activities": [
+    "androidx.credentials.playservices.HiddenActivity",
+    "androidx.credentials.playservices.IdentityCredentialApiHiddenActivity",
+    "com.android.billingclient.api.ProxyBillingActivity",
+    "com.android.billingclient.api.ProxyBillingActivityV2",
+    "com.braze.push.NotificationTrampolineActivity",
+    "com.braze.ui.BrazeWebViewActivity",
+    "com.braze.ui.activities.ContentCardsActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.gms.games.internal.v2.resolution.GamesResolutionActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.helpshift.activities.HSDebugActivity",
+    "com.helpshift.activities.HSMainActivity",
+    "com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivity",
+    "com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance",
+    "com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivity",
+    "com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivitySingleInstance",
+    "com.pichillilorenzo.flutter_inappwebview_android.in_app_browser.InAppBrowserActivity",
+    "com.supercell.titan.GameApp",
+    "io.flutter.plugins.urllauncher.WebViewActivity",
+    "zendesk.messaging.android.internal.conversationscreen.ImageViewerActivity",
+    "zendesk.messaging.android.internal.messagingscreen.MessagingActivity"
+  ],
+  "dex_entries": [
+    {
+      "name": "classes.dex",
+      "size_bytes": 8707928
+    },
+    {
+      "name": "classes2.dex",
+      "size_bytes": 9274296
+    },
+    {
+      "name": "classes3.dex",
+      "size_bytes": 8673676
+    }
+  ],
+  "engine": "androguard",
+  "limitations": [
+    "Metadata and DEX inventory only; this adapter does not claim full Java source reconstruction."
+  ],
+  "package": "com.supercell.clashofclans",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CHANGE_WIFI_STATE",
+    "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_BASIC_PHONE_STATE",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.WAKE_LOCK",
+    "com.android.vending.BILLING",
+    "com.android.vending.CHECK_LICENSE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO",
+    "com.supercell.clashofclans.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.supercell.id.SHARED_DATA_ACCESS"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.google.android.gms.games.provider.PlayGamesInitProvider",
+    "com.google.firebase.provider.FirebaseInitProvider",
+    "com.google.mlkit.common.internal.MlKitInitProvider",
+    "com.supercell.id.scid_plugin.platform_interface.SharedDataContentProvider",
+    "com.supercell.titan.NativeSharingFileProvider",
+    "com.supercell.titan.imagesharing.ImageSharingFileProvider",
+    "dev.fluttercommunity.plus.share.ShareFileProvider",
+    "io.sentry.android.core.SentryInitProvider",
+    "io.sentry.android.core.SentryPerformanceProvider",
+    "io.sentry.ndk.SentryNdkPreloadProvider",
+    "zendesk.messaging.android.internal.ZendeskFileProvider"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "com.braze.BrazeFlushPushDeliveryReceiver",
+    "com.braze.push.BrazePushReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+    "com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ActionBroadcastReceiver",
+    "com.supercell.titan.TimeAlarm",
+    "dev.fluttercommunity.plus.share.SharePlusPendingIntent"
+  ],
+  "services": [
+    "androidx.camera.core.impl.MetadataHolderService",
+    "androidx.credentials.playservices.CredentialProviderMetadataHolder",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+    "com.supercell.titan.PushMessageService"
+  ],
+  "version_code": "190032022",
+  "version_name": "19.32.21"
+}

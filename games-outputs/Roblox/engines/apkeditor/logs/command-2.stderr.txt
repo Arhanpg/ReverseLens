@@ -1,0 +1,27 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = json                                                     
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Roblox/input/com.roblo
+                     = x.client_25104_base.apk                                  
+                  -o = /var/tmp/reverselens_games_scratch/Roblox/engines/apkedit
+                     = or/raw/apkeditor/decoded-json                            
+ ______________________________________________________________________________ 
+00.020 I: [DECOMPILE] Loading ...
+00.233 I: [DECOMPILE] Decompiling to json ...
+00.694 I: [DECOMPILE] Initializing android framework ...
+00.694 I: [DECOMPILE] Loading android framework for version: 36
+00.811 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.854 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.948 I: [DECOMPILE] Decode: archive-info.json
+00.955 I: [DECOMPILE] Decode: uncompressed-files.json
+01.772 I: [DECOMPILE] Decoding res files ...
+02.852 I: [DECOMPILE] Dex files: 3
+02.852 I: [DECOMPILE] Loading full dex files ...
+04.631 I: [DECOMPILE] Baksmali: v038<3459> classes.dex
+10.801 I: [DECOMPILE] Baksmali: v038<8792> classes2.dex
+22.305 I: [DECOMPILE] Baksmali: v038<4354> classes3.dex
+28.978 I: [DECOMPILE] Extracting root files ...
+29.761 I: [DECOMPILE] Dumping signatures ...
+29.764 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Roblox/engines/apkeditor/raw/apkeditor/decoded-json

@@ -1,0 +1,119 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk",
+      "matches": {
+        "manipulator": [
+          "Resources Confusion"
+        ],
+        "packer": [
+          "DexGuard"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!assets/audience_network/classes.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "compiler": [
+          "unknown (please file detection issue!)"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!classes2.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "SIM operator check",
+          "network operator name check",
+          "ro.hardware check",
+          "ro.kernel.qemu check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "obfuscator": [
+          "unreadable field names",
+          "unreadable method names"
+        ],
+        "protector": [
+          "Play Integrity API"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!classes4.dex",
+      "matches": {
+        "anti_debug": [
+          "Debug.isDebuggerConnected() check"
+        ],
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.BOARD check",
+          "SIM operator check",
+          "network operator name check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "r8"
+        ],
+        "obfuscator": [
+          "unreadable field names",
+          "unreadable method names"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input/com.king.candycrushsaga_13422040_base.apk!classes5.dex",
+      "matches": {
+        "compiler": [
+          "r8"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

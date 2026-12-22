@@ -1,0 +1,18 @@
+{
+  "base_apk": "io.voodoo.paper2_532_base.apk",
+  "package_id": "io.voodoo.paper2",
+  "split_count": 2,
+  "splits": [
+    {
+      "name": "io.voodoo.paper2_532_base.apk",
+      "sha256": "3b7f83c85c5bbedf5757b7899748f73bc8b2e7526fa7a2607d8b2d8d8ff4e3bb",
+      "size_bytes": 159899648
+    },
+    {
+      "name": "io.voodoo.paper2_532_config.arm64_v8a.apk",
+      "sha256": "eb0cf1a499d1db28484a51dd4243722d3376213d96a93ae12bbda75e8331577f",
+      "size_bytes": 54651365
+    }
+  ],
+  "total_bytes": 214551013
+}

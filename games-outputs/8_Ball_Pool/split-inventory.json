@@ -1,0 +1,18 @@
+{
+  "base_apk": "com.miniclip.eightballpool_4100_base.apk",
+  "package_id": "com.miniclip.eightballpool",
+  "split_count": 2,
+  "splits": [
+    {
+      "name": "com.miniclip.eightballpool_4100_base.apk",
+      "sha256": "facb976c48e0ff6a5816cd084ec15a10180e8c8a94003affc91992338596fdaa",
+      "size_bytes": 156766200
+    },
+    {
+      "name": "com.miniclip.eightballpool_4100_config.arm64_v8a.apk",
+      "sha256": "4598904c8405dc03f73fb9ee8a6b5b55bd5f9df689b3c68ec82583a96065025a",
+      "size_bytes": 103577513
+    }
+  ],
+  "total_bytes": 260343713
+}

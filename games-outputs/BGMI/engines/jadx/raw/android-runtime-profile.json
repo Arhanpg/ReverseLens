@@ -1,0 +1,39 @@
+{
+  "abis": [
+    "arm64-v8a"
+  ],
+  "classifier_version": "1.0.0",
+  "dex_count": 3,
+  "evidence": [
+    "DEX files:3"
+  ],
+  "flutter_libapp_abis": [],
+  "hermes_bundle_path": null,
+  "hermes_bytecode_version": null,
+  "native_libraries": [
+    "lib/arm64-v8a/libAntsVoice.so",
+    "lib/arm64-v8a/libCrashKit.so",
+    "lib/arm64-v8a/libINTLCompliance.so",
+    "lib/arm64-v8a/libINTLFoundation.so",
+    "lib/arm64-v8a/libITOP.so",
+    "lib/arm64-v8a/libRoosterNN.so",
+    "lib/arm64-v8a/libRoosterPlugin.so",
+    "lib/arm64-v8a/libTBlueData.so",
+    "lib/arm64-v8a/libUE4.so",
+    "lib/arm64-v8a/libanogs.so",
+    "lib/arm64-v8a/libanort.so",
+    "lib/arm64-v8a/libhdmpve.so",
+    "lib/arm64-v8a/libhdmpvecore.so",
+    "lib/arm64-v8a/libkk-image.so",
+    "lib/arm64-v8a/libmeemo_mmkv.so",
+    "lib/arm64-v8a/libsigner.so"
+  ],
+  "native_library_count": 16,
+  "runtime_families": [
+    "android-java-kotlin",
+    "native-elf"
+  ],
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

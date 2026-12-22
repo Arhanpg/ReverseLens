@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 import os
 import re
@@ -66,15 +67,85 @@ def _safe_archive_filter(member: tarfile.TarInfo):
     return member
 
 
+def _write_json_gz(path: Path, data: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    raw = json.dumps(data, separators=(",", ":"), sort_keys=True).encode("utf-8")
+    with gzip.open(path, "wb", compresslevel=6) as handle:
+        handle.write(raw)
+
+
+def _retain_compact_raw(engine_id: str, scratch_engine_dir: Path, final_engine_dir: Path) -> list[str]:
+    notes: list[str] = []
+    logs_src = scratch_engine_dir / "logs"
+    if logs_src.is_dir():
+        shutil.copytree(logs_src, final_engine_dir / "logs", dirs_exist_ok=True)
+
+    raw_src = scratch_engine_dir / "raw"
+    raw_dst = final_engine_dir / "raw"
+    raw_dst.mkdir(parents=True, exist_ok=True)
+    copy_if_file(raw_src / "android-runtime-profile.json", raw_dst / "android-runtime-profile.json")
+
+    if engine_id == "androguard":
+        copy_if_file(raw_src / "analysis" / "androguard-summary.json",
+                     raw_dst / "analysis" / "androguard-summary.json")
+    elif engine_id == "apkid":
+        if not copy_if_file(raw_src / "apkid-summary.json", raw_dst / "apkid-summary.json"):
+            matches_src = raw_src / "matches"
+            if matches_src.is_dir():
+                for candidate in matches_src.rglob("*"):
+                    if candidate.is_file() and candidate.stat().st_size <= 5 * 1024 * 1024:
+                        try:
+                            parsed = json.loads(candidate.read_text(encoding="utf-8", errors="replace"))
+                            write_json(raw_dst / "apkid-summary.json", parsed)
+                            break
+                        except (OSError, json.JSONDecodeError):
+                            pass
+    elif engine_id == "apkleaks":
+        src = raw_src / "apkleaks" / "results.json"
+        if src.is_file() and not copy_if_file(src, raw_dst / "apkleaks" / "results.json", max_bytes=15 * 1024 * 1024):
+            notes.append(f"Skipped retaining raw results.json ({src.stat().st_size} bytes > 15 MiB limit).")
+    elif engine_id == "apktool":
+        copy_if_file(raw_src / "decoded" / "AndroidManifest.xml", raw_dst / "decoded" / "AndroidManifest.xml")
+        copy_if_file(raw_src / "decoded" / "apktool.yml", raw_dst / "decoded" / "apktool.yml")
+        notes.append("Compact retention: pruned raw Smali and res/ assets after normalization; full index kept in raw-output-index.json.gz.")
+    elif engine_id == "apkeditor":
+        for rel in (
+            "apkeditor/decoded-xml/AndroidManifest.xml",
+            "apkeditor/decoded-json/AndroidManifest.json",
+            "apkeditor/decoded/AndroidManifest.xml",
+        ):
+            copy_if_file(raw_src / rel, raw_dst / rel)
+        notes.append("Compact retention: pruned raw APKEditor decoded XML/JSON trees after normalization; full index kept in raw-output-index.json.gz.")
+    elif engine_id == "jadx":
+        copy_if_file(raw_src / "decompiled" / "resources" / "AndroidManifest.xml",
+                     raw_dst / "decompiled" / "resources" / "AndroidManifest.xml")
+        notes.append("Compact retention: pruned raw JADX decompiled .java and resource trees after normalization; full index kept in raw-output-index.json.gz.")
+    elif engine_id == "hermes-dec":
+        for fname in ("bundle.hasm", "bundle.pseudo.js"):
+            src = raw_src / "hermes" / fname
+            if src.is_file():
+                gz_dst = raw_dst / "hermes" / f"{fname}.gz"
+                gz_dst.parent.mkdir(parents=True, exist_ok=True)
+                with src.open("rb") as fin, gzip.open(gz_dst, "wb", compresslevel=6) as fout:
+                    shutil.copyfileobj(fin, fout, length=1024 * 1024)
+                if gz_dst.stat().st_size > 15 * 1024 * 1024:
+                    gz_dst.unlink(missing_ok=True)
+                    notes.append(f"Skipped retaining {fname}.gz (> 15 MiB compressed limit).")
+                else:
+                    notes.append(f"Retained gzip-compressed {fname}.gz.")
+    return notes
+
+
 def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine_dir: Path,
                           result: dict, raw_retention: str = "archive") -> dict:
-    """Preserve complete raw output, logs and generated graphs."""
-    if raw_retention not in {"archive", "directory"}:
-        raise ValueError("raw_retention must be archive or directory")
+    """Preserve raw output, logs and generated graphs according to raw_retention."""
+    if raw_retention not in {"archive", "directory", "compact"}:
+        raise ValueError("raw_retention must be archive, directory, or compact")
     if final_engine_dir.exists():
         shutil.rmtree(final_engine_dir)
     final_engine_dir.mkdir(parents=True, exist_ok=True)
 
+    compact_notes: list[str] = []
     if raw_retention == "archive":
         archive_path = final_engine_dir / "raw-output.tar.gz"
         with tarfile.open(archive_path, mode="w:gz", compresslevel=1) as archive:
@@ -82,38 +153,50 @@ def retain_engine_outputs(engine_id: str, scratch_engine_dir: Path, final_engine
                 source = scratch_engine_dir / name
                 if source.exists() and not source.is_symlink():
                     archive.add(source, arcname=name, recursive=True, filter=_safe_archive_filter)
-    else:
+    elif raw_retention == "directory":
         for name in ("raw", "logs", "graphs"):
             source = scratch_engine_dir / name
             if source.is_dir() and not source.is_symlink():
                 shutil.copytree(source, final_engine_dir / name, symlinks=False, dirs_exist_ok=True)
+    else:
+        compact_notes = _retain_compact_raw(engine_id, scratch_engine_dir, final_engine_dir)
 
     obs_src = scratch_engine_dir / "normalized-observations.json"
+    obs_filename = "normalized-observations.json.gz" if raw_retention == "compact" else "normalized-observations.json"
     if obs_src.is_file():
         obs_data = json.loads(obs_src.read_text(encoding="utf-8"))
-        write_json(final_engine_dir / "normalized-observations.json", obs_data, compact=True)
+        if raw_retention == "compact":
+            _write_json_gz(final_engine_dir / obs_filename, obs_data)
+        else:
+            write_json(final_engine_dir / obs_filename, obs_data, compact=True)
 
-    inventory = inventory_files(final_engine_dir)
-    retained_bytes = sum(item["size_bytes"] for item in inventory)
     result_path = scratch_engine_dir / "engine-result.json"
     original = json.loads(result_path.read_text(encoding="utf-8")) if result_path.is_file() else dict(result or {})
     raw_index = {
         "schema_version": "1.0.0",
         "engine_id": engine_id,
         "files": original.get("artifacts", []),
-        "note": "Per-file SHA-256 and size inventory recorded before raw output compression.",
+        "note": "Per-file SHA-256 and size inventory recorded before raw output compression/pruning.",
     }
-    write_json(final_engine_dir / "raw-output-index.json", raw_index, compact=True)
+    index_filename = "raw-output-index.json.gz" if raw_retention == "compact" else "raw-output-index.json"
+    if raw_retention == "compact":
+        _write_json_gz(final_engine_dir / index_filename, raw_index)
+    else:
+        write_json(final_engine_dir / index_filename, raw_index, compact=True)
+
+    inventory = inventory_files(final_engine_dir)
+    retained_bytes = sum(item["size_bytes"] for item in inventory)
     pruned = {key: value for key, value in original.items() if key != "artifacts"}
     pruned["raw_output_bytes"] = original.get("output_bytes", 0)
     pruned["raw_artifact_count"] = original.get("artifact_count", 0)
     pruned["raw_retention"] = raw_retention
     pruned["raw_archive"] = "raw-output.tar.gz" if raw_retention == "archive" else None
-    pruned["raw_artifact_index"] = "raw-output-index.json"
+    pruned["raw_artifact_index"] = index_filename
+    pruned["observations_file"] = obs_filename
     pruned["retained_bytes"] = retained_bytes
     pruned["retained_artifact_count"] = len(inventory)
     pruned["retained_artifacts"] = inventory
-    pruned["retention_notes"] = [
+    pruned["retention_notes"] = compact_notes or [
         "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
     ]
     write_json(final_engine_dir / "engine-result.json", pruned)
@@ -232,6 +315,7 @@ def analyze_single_apk(
                     and (
                         (raw_retention == "archive" and (final_engine_dir / "raw-output.tar.gz").is_file())
                         or (raw_retention == "directory" and (final_engine_dir / "raw").is_dir())
+                        or (raw_retention == "compact" and (final_engine_dir / "normalized-observations.json.gz").is_file())
                     )
                 ):
                     engine_summaries[engine_id] = {
@@ -471,8 +555,9 @@ def main() -> int:
              "Default: seven core engines plus Ghidra and Blutter.",
     )
     parser.add_argument(
-        "--raw-retention", choices=["archive", "directory"], default="archive",
-        help="Preserve complete raw outputs in raw-output.tar.gz (default) or expanded directories.",
+        "--raw-retention", choices=["archive", "directory", "compact"], default="archive",
+        help="Preserve complete raw outputs in raw-output.tar.gz (default), expanded directories, "
+             "or compact structured outputs with gzipped observations and raw file index.",
     )
     args = parser.parse_args()
 

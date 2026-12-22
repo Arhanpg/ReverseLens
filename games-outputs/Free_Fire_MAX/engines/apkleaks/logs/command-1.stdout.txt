@@ -1,0 +1,417 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 7804 (0%)
+INFO  - progress: 1433 of 7804 (18%)
+INFO  - progress: 1434 of 7804 (18%)
+INFO  - progress: 1471 of 7804 (18%)
+INFO  - progress: 1525 of 7804 (19%)
+INFO  - progress: 1667 of 7804 (21%)
+INFO  - progress: 1988 of 7804 (25%)
+INFO  - progress: 2235 of 7804 (28%)
+INFO  - progress: 2456 of 7804 (31%)
+INFO  - progress: 2662 of 7804 (34%)
+INFO  - progress: 2897 of 7804 (37%)
+INFO  - progress: 3125 of 7804 (40%)
+INFO  - progress: 3268 of 7804 (41%)
+INFO  - progress: 3370 of 7804 (43%)
+INFO  - progress: 3513 of 7804 (45%)
+INFO  - progress: 3616 of 7804 (46%)
+INFO  - progress: 3865 of 7804 (49%)
+INFO  - progress: 4155 of 7804 (53%)
+INFO  - progress: 4460 of 7804 (57%)
+INFO  - progress: 4898 of 7804 (62%)
+INFO  - progress: 5089 of 7804 (65%)
+INFO  - progress: 5221 of 7804 (66%)
+INFO  - progress: 5328 of 7804 (68%)
+INFO  - progress: 5479 of 7804 (70%)
+INFO  - progress: 5584 of 7804 (71%)
+INFO  - progress: 5832 of 7804 (74%)
+INFO  - progress: 5967 of 7804 (76%)
+INFO  - progress: 6179 of 7804 (79%)
+INFO  - progress: 6290 of 7804 (80%)
+INFO  - progress: 6415 of 7804 (82%)
+INFO  - progress: 6556 of 7804 (84%)
+INFO  - progress: 6659 of 7804 (85%)
+INFO  - progress: 6690 of 7804 (85%)
+INFO  - progress: 6805 of 7804 (87%)
+INFO  - progress: 6915 of 7804 (88%)
+INFO  - progress: 6962 of 7804 (89%)
+INFO  - progress: 7026 of 7804 (90%)
+INFO  - progress: 7167 of 7804 (91%)
+INFO  - progress: 7277 of 7804 (93%)
+INFO  - progress: 7386 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7408 of 7804 (94%)
+INFO  - progress: 7450 of 7804 (95%)
+INFO  - progress: 7599 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7619 of 7804 (97%)
+INFO  - progress: 7752 of 7804 (99%)
+                                                             
+ERROR - finished with errors, count: 1007
+[94m
+** Scanning against 'com.dts.freefiremax'
+[0m[92m
+[Authorization_Basic]
+[0m- basic constraint
+- basic constraints
+- basic constraints.
+- basic events
+[92m
+[Facebook_Secret_Key]
+[0m- || "308205873082036fa003020102021500
+[92m
+[Firebase]
+[0m- free-fire-8cd39.firebaseio.com
+[92m
+[Generic_Secret]
+[0m- SecretMethodsTracker, "clientIdClientSecretMethodsTracker"
+[92m
+[Google_API_Key]
+[0m- AIzaSyAQVCgKDW_SRT-zsTiNbHVpeRtwKVWXy1Y
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 185753624591-05c2mb4t0qpr9gb47t42a1uhcehnbl33.apps.googleusercontent.com
+- 185753624591-369kjq2nk2rqt7bat4uhim8cds7gpl6t.apps.googleusercontent.com
+- 185753624591-3sg2arfuus5i1anc2jcfarepnf6cdlaq.apps.googleusercontent.com
+- 185753624591-5t0hqtr6h5df81pp8j8jc7c8j8fq9ss6.apps.googleusercontent.com
+- 185753624591-6njui4ut2t0k0e8sd5lg0ib45iu523lf.apps.googleusercontent.com
+- 185753624591-7jr00d7grt874kdngt8490hc30saanla.apps.googleusercontent.com
+- 185753624591-a5gl0o8ba141nbh7kd5islh8v9850961.apps.googleusercontent.com
+- 185753624591-bc00q30fo9rd10qrpl1vdvk2ub97o5i3.apps.googleusercontent.com
+- 185753624591-kmnb3fbqp7upje6knl26q782a5pg6i0f.apps.googleusercontent.com
+- 185753624591-pif8bds1kuk15mgn7br7npu2cqbpbfp7.apps.googleusercontent.com
+- 185753624591-r0ocg755h6q6e24uabqsfpa43aq1ut4k.apps.googleusercontent.com
+- 185753624591-uavl56vk7f7ep2cudd1je4lh83orj2hh.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.2.1.0
+- 1.2.156.1
+- 1.2.250.1
+- 1.3.132.0
+- 1.3.132.1
+- 1.3.133.1
+- 1.3.36.3
+- 122.11.128.6
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-alpha05
+- 1.0.0-rc01
+- 1.1.0-alpha06
+- 1.1.0-beta11
+- androidGradlePluginVersion=8.10.1
+- billing_client=8.0.0
+- common_client=18.11.0
+- image_client=1.0.0-beta1
+- integrity_client=1.3.0
+- review_client=2.0.1
+- sidekick_client=1.0.16
+- version=0.0.4
+- version=1.0.0-beta1
+- version=1.0.16
+- version=1.3.0
+- version=16.0.0
+- version=16.2.0
+- version=16.3.0
+- version=17.0.0
+- version=17.0.2
+- version=17.1.0
+- version=17.2.0
+- version=17.3.0
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.11.0
+- version=18.2.1
+- version=18.3.1
+- version=18.6.0
+- version=18.9.0
+- version=19.0.0
+- version=2.0.1
+- version=2.0.4
+- version=20.0.0
+- version=20.0.1
+- version=21.1.0
+- version=21.1.1
+- version=22.4.0
+- version=8.0.0
+[92m
+[LinkFinder]
+[0m- -//WcardshillsteamsPhototruthclean.php?saintmetallouismeantproofbriefrow\
+- /...
+- /.well-known/oauth/openid/keys/
+- /1.1/account/verify_credentials.json
+- /1.1/collections/entries.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/create.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/destroy.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/list.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/guest/activate.json
+- /1.1/help/configuration.json
+- /1.1/lists/statuses.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/search/tweets.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/destroy/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/home_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/lookup.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/mentions_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/retweet/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/retweets_of_me.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/show.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/unretweet/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/update.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/user_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /2/media/upload
+- /2/media/upload/initialize
+- /2/media/upload/{id}/append
+- /2/media/upload/{id}/finalize
+- /2/tweets
+- /?.*
+- /AppsFlyer_6.17.3 
+- /FreeFire
+- /GeneralUpload
+- /LogEvent
+- /LogEventV2
+- /MajorLogin
+- /PcmDumpUpload
+- /RefreshVoiceServiceAddress
+- /ReplayKit
+- /ReportedUpload
+- /WebRTC-AudioDevicePeriodicStats/
+- /android/
+- /androidevent?app_id=
+- /api/msdk
+- /api/v1/game/local-requirement
+- /api/v1/game/local-requirement/user-info
+- /api/v1/id-verification/
+- /api/v1/id-verification/configuration
+- /api/v2/oauth/guest/token:grant
+- /api/v2/oauth/guest:register
+- /bind/app/platform/create
+- /bind/app/platform/info/get
+- /blank.html
+- /capi/
+- /challenge.html
+- /cloudbridge_settings
+- /cmdline
+- /com.garena.msdk
+- /data/local/tmp/pre_install.appsflyer
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /dev/null
+- /device/api/v1/android/device-id:generate
+- /device/api/v1/android/device-id:refresh
+- /dialog/
+- /distinguishedthousands of communicationclear\
+- /etc/pre_install.appsflyer
+- /game/account_security/bind:cancel_request
+- /game/account_security/bind:create_bind_request
+- /game/account_security/bind:create_rebind_request
+- /game/account_security/bind:create_unbind_request
+- /game/account_security/bind:get_bind_info
+- /game/account_security/bind:send_otp
+- /game/account_security/bind:verify_identity
+- /game/account_security/bind:verify_otp
+- /game/account_security/swap:exchange_session
+- /game/account_security/swap:send_otp
+- /game/account_security/swap:verify_otp
+- /game/bind_mobile_no
+- /game/get_mobile_info
+- /game/guest/bind
+- /game/send_sms_otp
+- /game/social-profile/info
+- /game/social-profile:create
+- /game/social-profile:delete
+- /game/unbind_mobile_no
+- /game/verify_sms_otp
+- /index.html
+- /lib
+- /libmain.so
+- /maps
+- /me/
+- /method
+- /method/
+- /oauth/access_token
+- /oauth/authorize/callback/
+- /oauth/garena?
+- /oauth/logout
+- /oauth/request_token
+- /oauth/token/exchange
+- /oauth/token/facebook/exchange
+- /oauth/token/google/exchange
+- /oauth/token/inspect
+- /oauth/token/line/exchange
+- /oauth/token/pgs/exchange
+- /oauth/token/refresh
+- /oauth/token/twitter/exchange
+- /oauth/token/vk/exchange/v3
+- /oauth/user/friends/get/v2
+- /oauth/user/friends/inapp/get/v2
+- /oauth/user/friends/info/get/v2
+- /oauth/user/info/get
+- /oauth/user/recall
+- /oauth/user/store
+- /oauth2/token
+- /oauth2/v2.1/authorize/consent
+- /open
+- /open/max
+- /platform/oauth/connect/
+- /proc/
+- /proc/cpuinfo
+- /proc/meminfo
+- /proc/net/tcp
+- /proc/self/fd/
+- /raw/
+- /sidekick/current_game_state.json
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /system/app/Superuser.apk
+- /system/xbin/su
+- /topics/
+- /transaction_id
+- /universal/email/login?
+- /universal/oauth?
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/info/event/config
+- /v2/info/event/pricing
+- /v2/info/pricing
+- /v2/info/rebates
+- /v2/options/get
+- /v2/pay/eligibility
+- /v2/pay/event/cancel
+- /v2/pay/event/init
+- /v2/pay/google/commit
+- /v2/pay/test-channel/commit
+- /v2/rebates/redeem
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /videos
+- /wrapper\
+- AES/CBC/PKCS5Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- Africa/Abidjan
+- Africa/Bujumbura
+- Africa/Timbuktu
+- Atlantic/South_Georgia
+- Australia/Darwin
+- DCIM/FreeFire
+- M/d/yy
+- META-INF/MANIFEST.MF
+- WebRTC-Audio-DynamicFec/Enabled
+- api.txt
+- app.json
+- app/model_asset
+- config/app/
+- content/unknown
+- content://com.android.externalstorage.documents/document/primary:com.garena.msdk
+- content://com.facebook.app.FacebookContentProvider
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.lite.provider.InstallReferrerProvider/
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.huawei.appmarket.commondata/item/5
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.samsung.android.mapsagent.providers.apptracking/info
+- device.json
+- device/login
+- device/login_status
+- dexopt/baseline.prof
+- flutter_assets/NOTICES.Z
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.example.com
+- http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01
+- http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time
+- https://.facebook.com
+- https://access.line.me/.well-known/openid-configuration
+- https://access.line.me/oauth2/v2.1/login
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://api-sdk.datadome.co/sdk/
+- https://api.line.me/
+- https://api.twitter.com
+- https://api.vk.com/oauth/authorize
+- https://api.vk.ru
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://connect.garena.com
+- https://connect.garenanow.com/app/feedback
+- https://devconnect.garena.com
+- https://devmsdk.garena.com
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+- https://free-fire-8cd39.firebaseio.com
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://id.vk.ru
+- https://msdk.garena.com
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://privacy-sandbox.appsflyersdk.com/api/trigger
+- https://upload.twitter.com/1.1/media/upload.json
+- https://www.google.com
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- me/permissions
+- me/staging_resources
+- oauth/access_token
+- oauth/authorize
+- okhttp3/internal/publicsuffix/publicsuffixes
+- os.json
+- overrides.txt
+- pay/channel/cancel
+- pay/result?
+- privacy-sandbox/register-app-conversion
+- self_smaps.txt
+- self_status.txt
+- session.json
+- stats.txt
+- terms/agreement
+- vodka_heap.txt
+[92m
+[Twitter_ClientID]
+[0m- twitter.android", "3082025d308201c6a00302010
+- twitter.android.beta", "308203523082023aa00302010
+[92m
+[Twitter_Secret_Key]
+[0m- twitter.android", "3082025d308201c6a00302010202044bd76cce300d06
+- twitter.android.beta", "308203523082023aa00302010202044fd0006b300d06
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_games_scratch/Free_Fire_MAX/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

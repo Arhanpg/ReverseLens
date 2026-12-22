@@ -1,0 +1,21 @@
+{
+  "adapter_version": "0.4.0",
+  "completed_at": "2026-12-22T13:24:45Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "exodus-standalone",
+  "engine_version": "pre-provisioned",
+  "execution_id": "950d9b9f-4305-4e18-a9dd-3189ccdfc717",
+  "exit_code": null,
+  "input_sha256": "e846f04642a3f5dfd5d386425b644bf5845d11d13eba3cc4886a7396af71d115",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-16c54f05a929",
+  "schema_version": "1.0.0",
+  "status": "not_selected",
+  "warnings": [
+    "Engine was not selected for this batch run."
+  ]
+}

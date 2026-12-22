@@ -1,0 +1,34 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/co
+                     = m.dts.freefiremax_2019118645_base.apk                    
+                  -o = /var/tmp/reverselens_games_scratch/Free_Fire_MAX/engines/
+                     = apkeditor/raw/apkeditor/decoded-xml                      
+ ______________________________________________________________________________ 
+00.021 I: [DECOMPILE] Loading ...
+00.214 I: [DECOMPILE] Decompiling to xml ...
+00.690 I: [DECOMPILE] Initializing android framework ...
+00.691 I: [DECOMPILE] Loading android framework for version: 36
+00.809 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.884 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.937 I: [DECOMPILE] Validating resource names ...
+00.991 I: [DECOMPILE] All resource names are valid
+00.992 I: [DECOMPILE] Decode: archive-info.json
+00.997 I: [DECOMPILE] Decode: uncompressed-files.json
+01.025 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.127 I: [DECOMPILE] public.xml: com.dts.freefiremax -> package_1
+01.152 I: [DECOMPILE] Res files: resources
+02.575 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+02.576 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+02.576 I: [DECOMPILE] Ignore non bin xml: res/raw/keep.xml
+03.163 I: [DECOMPILE] Dex files: 3
+03.164 I: [DECOMPILE] Loading full dex files ...
+06.770 I: [DECOMPILE] Baksmali: v035<11425> classes.dex
+21.380 I: [DECOMPILE] Baksmali: v035<565> classes2.dex
+22.000 I: [DECOMPILE] Baksmali: v035<5814> classes3.dex
+29.104 I: [DECOMPILE] Extracting root files ...
+29.280 I: [DECOMPILE] Dumping signatures ...
+29.283 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Free_Fire_MAX/engines/apkeditor/raw/apkeditor/decoded-xml

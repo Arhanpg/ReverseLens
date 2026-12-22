@@ -144,3 +144,25 @@ def test_normalizer_reports_truncation_and_preserves_legacy_interface(tmp_path, 
 
     legacy_rows = normalizer.normalize_engine("apkid", tmp_path)
     assert isinstance(legacy_rows, list)
+
+
+def test_apkleaks_normalizer_falls_back_to_stdout_when_results_json_is_empty(tmp_path):
+    raw = tmp_path / "raw/apkleaks/results.json"
+    raw.parent.mkdir(parents=True)
+    raw.write_text("", encoding="utf-8")
+    stdout = tmp_path / "logs/command-1.stdout.txt"
+    stdout.parent.mkdir(parents=True)
+    stdout.write_text(
+        "\x1b[92m[Firebase]\x1b[0m\n"
+        "- https://demo.firebaseio.com\n"
+        "[Generic_API_Key]\n"
+        "- ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789\n",
+        encoding="utf-8",
+    )
+    rows = normalize_engine("apkleaks", tmp_path)
+    values = [row["observed_value"] for row in rows]
+    assert len(rows) == 2
+    assert any("demo.firebaseio.com" in v for v in values)
+    assert all("ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZ" not in v for v in values)
+    assert any("REDACTED" in v for v in values)
+    assert all(row["attributes"]["source"] == "stdout_fallback" for row in rows)
