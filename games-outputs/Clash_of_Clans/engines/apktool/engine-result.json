@@ -1,0 +1,99 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 35384,
+  "completed_at": "2026-12-22T13:16:13Z",
+  "configuration": {},
+  "cpu_time_ms": 105119,
+  "duration_ms": 10500,
+  "engine_id": "apktool",
+  "engine_version": "3.0.3",
+  "execution_id": "Clash_of_Clans-apktool-cce558bc",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "e7398dc7886ba3f9eb19f60a57626fed4b2626e85e59d0a6d52fcb4152fcd184",
+  "normalization": {
+    "emitted": 100000,
+    "limit": 100000,
+    "omitted_count": null,
+    "omitted_count_exact": false,
+    "truncated": true,
+    "truncation_reason": "max_observations_reached"
+  },
+  "observation_count": 100000,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 299085359,
+  "output_file_count": 35384,
+  "peak_rss_bytes": 670285824,
+  "raw_archive": null,
+  "raw_artifact_count": 35384,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 299085359,
+  "raw_retention": "compact",
+  "retained_artifact_count": 9,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "fdb2c7beac2fef3b06a1ef62cb17ecb707c4395b8ec51102f4355e669eab5ff2",
+      "size_bytes": 3034
+    },
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "c7cbf09e8cb98771951f9fae6bec2d50791602525a4b42b57aa54e7f8ba810f3",
+      "size_bytes": 590
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "837e8d8c31ef1232d8adc20045472025e71f8a1036aeb8f9577e3789a845c7cb",
+      "size_bytes": 10140
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "de4e6427c73760e601630f041cf7bcea4f921aa2ec0423096a3ebb8517475880",
+      "size_bytes": 503
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "4108ac7aff5c590b8a4168e11b2caa7a28785d38309df0c04db6f9661ee56446",
+      "size_bytes": 4430423
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/decoded/AndroidManifest.xml",
+      "sha256": "5b74daa052658d45a401c10eaeadc4e5d6e41f7d5ce7be89b8be5eaf57832e00",
+      "size_bytes": 27678
+    },
+    {
+      "path": "raw/decoded/apktool.yml",
+      "sha256": "ff9fc290de887062bd157d0e989af87b4a77a7f2fc464c5f66b2ec6d7b6a2fdc",
+      "size_bytes": 111907
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "c8cb9c4be58504503e6e841e63da74ba1ec51aec93401f1d8a6d65d83c3fe21b",
+      "size_bytes": 1708544
+    }
+  ],
+  "retained_bytes": 6293147,
+  "retention_notes": [
+    "Compact retention: pruned raw Smali and res/ assets after normalization; full index kept in raw-output-index.json.gz."
+  ],
+  "run_id": "run-4151b1e8781a",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "termination": null,
+  "warnings": [
+    "Normalization reached its observation limit; output is explicitly marked truncated."
+  ]
+}

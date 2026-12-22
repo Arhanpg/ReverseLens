@@ -1,0 +1,28 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = json                                                     
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Candy_Crush_Saga/input
+                     = /com.king.candycrushsaga_13422040_base.apk               
+                  -o = /var/tmp/reverselens_games_scratch/Candy_Crush_Saga/engin
+                     = es/apkeditor/raw/apkeditor/decoded-json                  
+ ______________________________________________________________________________ 
+00.019 I: [DECOMPILE] Loading ...
+00.452 I: [DECOMPILE] Decompiling to json ...
+00.819 I: [DECOMPILE] Initializing android framework ...
+00.819 I: [DECOMPILE] Loading android framework for version: 37
+00.914 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.948 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.045 I: [DECOMPILE] Decode: archive-info.json
+01.053 I: [DECOMPILE] Decode: uncompressed-files.json
+01.597 I: [DECOMPILE] Decoding res files ...
+02.806 I: [DECOMPILE] Dex files: 5
+04.292 I: [DECOMPILE] Baksmali: v037<9358> classes.dex
+18.367 I: [DECOMPILE] Baksmali: v037<10717> classes2.dex
+30.629 I: [DECOMPILE] Baksmali: v037<11779> classes3.dex
+44.408 I: [DECOMPILE] Baksmali: v037<10341> classes4.dex
+57.726 I: [DECOMPILE] Baksmali: v037<1486> classes5.dex
+59.268 I: [DECOMPILE] Extracting root files ...
+01:04.126 I: [DECOMPILE] Dumping signatures ...
+01:04.128 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Candy_Crush_Saga/engines/apkeditor/raw/apkeditor/decoded-json

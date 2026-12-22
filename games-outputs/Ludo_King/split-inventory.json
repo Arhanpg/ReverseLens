@@ -1,0 +1,28 @@
+{
+  "base_apk": "com.ludo.king_435_base.apk",
+  "package_id": "com.ludo.king",
+  "split_count": 4,
+  "splits": [
+    {
+      "name": "com.ludo.king_435_AddressablesAssetPack.apk",
+      "sha256": "f86fa591fa518a37d7757707ea63956ceb9eb4fdf7e3c365d99d426068b80080",
+      "size_bytes": 66250
+    },
+    {
+      "name": "com.ludo.king_435_UnityDataAssetPack.apk",
+      "sha256": "8f01be94722c2a209d233113eb6a5857596ff0241d9761e29d423e1f38d5f6c1",
+      "size_bytes": 142127559
+    },
+    {
+      "name": "com.ludo.king_435_base.apk",
+      "sha256": "8b752694c2f68e171a3d40eb0c5589e6d98ed93e645535ca29d669595392fa72",
+      "size_bytes": 110559417
+    },
+    {
+      "name": "com.ludo.king_435_config.arm64_v8a.apk",
+      "sha256": "0e86f70c76df08676be660428bcc5d531cad78427ac1318612d0e3d7b71e41fe",
+      "size_bytes": 46704575
+    }
+  ],
+  "total_bytes": 299457801
+}

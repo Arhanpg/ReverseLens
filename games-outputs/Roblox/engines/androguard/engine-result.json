@@ -1,0 +1,92 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-22T13:18:55Z",
+  "configuration": {},
+  "cpu_time_ms": 1259,
+  "duration_ms": 1870,
+  "engine_id": "androguard",
+  "engine_version": "4.1.4",
+  "execution_id": "Roblox-androguard-be5a3f39",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "e846f04642a3f5dfd5d386425b644bf5845d11d13eba3cc4886a7396af71d115",
+  "normalization": {
+    "emitted": 105,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 105,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 867281,
+  "output_file_count": 6,
+  "peak_rss_bytes": 164798464,
+  "raw_archive": null,
+  "raw_artifact_count": 6,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 867281,
+  "raw_retention": "compact",
+  "retained_artifact_count": 8,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "f9028ccb3919b8812ebf6de1068aee3c1cb80d636eff9d3becd7a842be09722b",
+      "size_bytes": 2711
+    },
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "0792e4caf1765f62f13e16e47be2936d26cbfd1b2c34401f8b6d36c0c06cde31",
+      "size_bytes": 582
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "f485b70c6cca185741160c23f377e383775963d86fd7de2dad3a9a8ab7dfb1ee",
+      "size_bytes": 788247
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "7b7cd66ffae94d7613fd4d5aca01ef7c79bd728c69d2ce412fd5eefc26023850",
+      "size_bytes": 6200
+    },
+    {
+      "path": "raw/analysis/androguard-summary.json",
+      "sha256": "9bdc6f87955daf4134c18b70cf1adea38fb3d78724618d7edd9103e59f035007",
+      "size_bytes": 6739
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "97fc2f7ba026c778c9430adafabb6167bcbe1d2c2405eeddf8aa15431df90872",
+      "size_bytes": 568
+    }
+  ],
+  "retained_bytes": 805375,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-16c54f05a929",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "termination": null,
+  "warnings": []
+}

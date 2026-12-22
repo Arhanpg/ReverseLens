@@ -1,0 +1,97 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 6,
+  "completed_at": "2026-12-22T14:07:39Z",
+  "configuration": {
+    "cpu_limit_seconds": 1800,
+    "wall_timeout_seconds": 2400
+  },
+  "cpu_time_ms": 442071,
+  "duration_ms": 123863,
+  "engine_id": "apkleaks",
+  "engine_version": "2.6.3",
+  "execution_id": "BGMI-apkleaks-9eea599e",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "568cfbabd607834cbd6c03ac6c60d375c95d144e9de83d61f2fa0ad692c9da7f",
+  "normalization": {
+    "emitted": 12,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 12,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 87722,
+  "output_file_count": 6,
+  "peak_rss_bytes": 4916084736,
+  "raw_archive": null,
+  "raw_artifact_count": 6,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 87722,
+  "raw_retention": "compact",
+  "retained_artifact_count": 8,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "92a7194cc6244e77bcaee6784f20e5e4a2e62fda1c875c115f85d21d0143e5b4",
+      "size_bytes": 2853
+    },
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "f9da0036f1b640a0b859ce0e33a2d1ad9d49a3ac64977f83cc9c6b3d8d185040",
+      "size_bytes": 595
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "4b8066d79de4c22482d87aee0dc7e0513e94553c40727277ddbd852605457f5b",
+      "size_bytes": 334
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "d68aad9b8f69cd549d3a931f8b3e17e825d8e5b7051ffbc689f16f505fe25e61",
+      "size_bytes": 20347
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "f02b6bf20317a31cbd2cc0528cc4ede4b5e4b0d6547e232ae08e5bfa346dccb9",
+      "size_bytes": 5528
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "d8294eea73e0ee991b275289602035a5a9c8bf6b3d39c410e72c34ac2263b8f1",
+      "size_bytes": 1038
+    },
+    {
+      "path": "raw/apkleaks/results.json",
+      "sha256": "035a03dbdcb56d4ff91e3eadd3a0fdf45a0732785e67b1b4b1175bc0d07be87b",
+      "size_bytes": 35635
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "59631b475be5eed5e60082f8a0903a8fc74c033eb21858226e2a3b0b9857d302",
+      "size_bytes": 563
+    }
+  ],
+  "retained_bytes": 66893,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-ef3281f2963e",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "termination": null,
+  "warnings": [
+    "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+  ]
+}

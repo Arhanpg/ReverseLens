@@ -1,0 +1,24 @@
+{
+  "cpu_time_ms": 1805352,
+  "peak_rss_bytes": 6636642304,
+  "user_cpu_ms": 1757217,
+  "system_cpu_ms": 48135,
+  "wall_time_ms": 594593,
+  "timed_out": false,
+  "stdout_truncated": false,
+  "stderr_truncated": false,
+  "stdout_bytes_captured": 17155,
+  "stderr_bytes_captured": 0,
+  "exit_code": -24,
+  "termination_reason": "cpu_limit_exceeded",
+  "termination_signal": 24,
+  "termination_signal_name": "SIGXCPU",
+  "limits": {
+    "cpu_seconds": 1800,
+    "wall_timeout_seconds": 2400,
+    "file_bytes": 1073741824,
+    "open_files": 256,
+    "processes": 128,
+    "capture_bytes_per_stream": 8388608
+  }
+}

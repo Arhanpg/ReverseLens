@@ -1,0 +1,18 @@
+{
+  "base_apk": "com.kiloo.subwaysurf_99334_base.apk",
+  "package_id": "com.kiloo.subwaysurf",
+  "split_count": 2,
+  "splits": [
+    {
+      "name": "com.kiloo.subwaysurf_99334_base.apk",
+      "sha256": "c7b169e0848f7243e7e3442d44b87d23ae1b7625a4c6eb8323d3944d29fcea8c",
+      "size_bytes": 251797256
+    },
+    {
+      "name": "com.kiloo.subwaysurf_99334_config.arm64_v8a.apk",
+      "sha256": "9655b69f5e4ddf34e2aaf1266b7ddffa959614ff4cbb5e487ec52d5e7c8e759b",
+      "size_bytes": 33548129
+    }
+  ],
+  "total_bytes": 285345385
+}

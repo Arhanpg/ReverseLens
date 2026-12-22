@@ -1,0 +1,97 @@
+{
+  "apkid_version": "3.2.0",
+  "files": [
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk",
+      "matches": {
+        "manipulator": [
+          "Resources Confusion"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!classes.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "possible Build.SERIAL check",
+          "Build.TAGS check",
+          "SIM operator check",
+          "network operator name check",
+          "device ID check",
+          "possible VM check"
+        ],
+        "compiler": [
+          "dexlib 2.x"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!classes2.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MODEL check",
+          "Build.MANUFACTURER check",
+          "Build.PRODUCT check",
+          "Build.HARDWARE check",
+          "Build.TAGS check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!classes3.dex",
+      "matches": {
+        "anti_vm": [
+          "Build.FINGERPRINT check",
+          "Build.MANUFACTURER check",
+          "ro.kernel.qemu check",
+          "emulator file check"
+        ],
+        "compiler": [
+          "r8"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!lib/arm64-v8a/libCrashKit.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!lib/arm64-v8a/libUE4.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!lib/arm64-v8a/libanogs.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    },
+    {
+      "filename": "/var/tmp/reverselens_games_scratch/BGMI/input/com.pubg.imobile_4.7.0.apk!lib/arm64-v8a/libanort.so",
+      "matches": {
+        "anti_hook": [
+          "syscalls"
+        ]
+      }
+    }
+  ],
+  "rules_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

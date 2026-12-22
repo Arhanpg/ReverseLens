@@ -1,0 +1,276 @@
+{
+  "adapter_version": "0.4.0",
+  "apk_name": "com.miniclip.eightballpool_4100_base.apk",
+  "apk_slug": "8_Ball_Pool",
+  "completed": false,
+  "completed_at": "2026-12-22T12:05:02Z",
+  "engines": {
+    "androguard": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 2033,
+      "engine_version": "4.1.4",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 199,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 199,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 1253104,
+      "retained_bytes": 1130569,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": []
+    },
+    "apkeditor": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 277507,
+      "engine_version": "1.4.9",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 45888,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 45888,
+      "raw_artifact_count": 198274,
+      "raw_output_bytes": 1896159305,
+      "retained_bytes": 12937951,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": []
+    },
+    "apkid": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 18581,
+      "engine_version": "3.2.0",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 103,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 103,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 95301,
+      "retained_bytes": 17034,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": []
+    },
+    "apkleaks": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 461322,
+      "engine_version": "2.6.3",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 11,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 11,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 1329987,
+      "retained_bytes": 1284762,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": []
+    },
+    "apktool": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 19504,
+      "engine_version": "3.0.3",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 100000,
+        "limit": 100000,
+        "omitted_count": null,
+        "omitted_count_exact": false,
+        "truncated": true,
+        "truncation_reason": "max_observations_reached"
+      },
+      "observation_count": 100000,
+      "raw_artifact_count": 99250,
+      "raw_output_bytes": 889623341,
+      "retained_bytes": 10270002,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Normalization reached its observation limit; output is explicitly marked truncated."
+      ]
+    },
+    "blutter": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "4a60ac648bf448c5a7596437243bcd0b9376fdf0",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "bundletool": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "1.18.3",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "exodus-standalone": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "pre-provisioned",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "ghidra": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "12.2",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "hermes-dec": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "0.1.8",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 0,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 0,
+      "raw_artifact_count": 2,
+      "raw_output_bytes": 332,
+      "retained_bytes": 2790,
+      "status": "incompatible",
+      "termination": null,
+      "warnings": [
+        "No Hermes HBC bundle magic was found in the APK."
+      ]
+    },
+    "jadx": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 595030,
+      "engine_version": "1.5.7",
+      "exit_code": 232,
+      "normalization": {
+        "emitted": 100000,
+        "limit": 100000,
+        "omitted_count": null,
+        "omitted_count_exact": false,
+        "truncated": true,
+        "truncation_reason": "max_observations_reached"
+      },
+      "observation_count": 100000,
+      "raw_artifact_count": 55215,
+      "raw_output_bytes": 405502335,
+      "retained_bytes": 7409162,
+      "status": "partial",
+      "termination": {
+        "cpu_limit_seconds": 1800,
+        "cpu_time_ms": 1805352,
+        "kind": "cpu_limit_exceeded",
+        "process_exit_code": -24,
+        "signal_name": "SIGXCPU",
+        "signal_number": 24,
+        "wall_timeout_seconds": 2400,
+        "wrapper_exit_code": 232
+      },
+      "warnings": [
+        "Command 1 exited with code 232 (cpu_limit_exceeded)",
+        "Normalization reached its observation limit; output is explicitly marked truncated.",
+        "jadx did not exit cleanly (exit=232) but retained usable output artifacts.",
+        "Command terminated before clean completion; retained 100000 normalized observations and partial raw evidence."
+      ]
+    },
+    "mobsf": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "self-hosted",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    }
+  },
+  "input_sha256": "facb976c48e0ff6a5816cd084ec15a10180e8c8a94003affc91992338596fdaa",
+  "input_size_bytes": 156766200,
+  "package_id": "com.miniclip.eightballpool",
+  "raw_retention": "compact",
+  "requested_engines": [
+    "apkid",
+    "androguard",
+    "apkleaks",
+    "apkeditor",
+    "apktool",
+    "jadx",
+    "hermes-dec"
+  ],
+  "run_id": "run-25efc7e35dc8",
+  "runtime_profile": {
+    "abis": [],
+    "classifier_version": "1.0.0",
+    "dex_count": 18,
+    "evidence": [
+      "DEX files:18"
+    ],
+    "flutter_libapp_abis": [],
+    "hermes_bundle_path": null,
+    "hermes_bytecode_version": null,
+    "native_libraries": [],
+    "native_library_count": 0,
+    "runtime_families": [
+      "android-java-kotlin"
+    ],
+    "warnings": []
+  },
+  "schema_version": "1.0.0",
+  "source_origin": "gplay:com.miniclip.eightballpool",
+  "split_count": 2,
+  "total_download_bytes": 260343713,
+  "total_duration_ms": 1583327,
+  "total_retained_bytes": 33052270
+}

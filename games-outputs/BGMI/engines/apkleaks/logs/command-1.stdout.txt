@@ -1,0 +1,676 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 11515 (0%)
+INFO  - progress: 868 of 11515 (7%)
+INFO  - progress: 1297 of 11515 (11%)
+INFO  - progress: 1297 of 11515 (11%)
+INFO  - progress: 1297 of 11515 (11%)
+INFO  - progress: 1303 of 11515 (11%)
+INFO  - progress: 1323 of 11515 (11%)
+INFO  - progress: 1362 of 11515 (11%)
+INFO  - progress: 1435 of 11515 (12%)
+INFO  - progress: 1514 of 11515 (13%)
+INFO  - progress: 1652 of 11515 (14%)
+INFO  - progress: 1792 of 11515 (15%)
+INFO  - progress: 2138 of 11515 (18%)
+INFO  - progress: 2536 of 11515 (22%)
+INFO  - progress: 2888 of 11515 (25%)
+INFO  - progress: 3169 of 11515 (27%)
+INFO  - progress: 3551 of 11515 (30%)
+INFO  - progress: 3690 of 11515 (32%)
+INFO  - progress: 4020 of 11515 (34%)
+INFO  - progress: 4377 of 11515 (38%)
+INFO  - progress: 4530 of 11515 (39%)
+INFO  - progress: 4773 of 11515 (41%)
+INFO  - progress: 4966 of 11515 (43%)
+INFO  - progress: 5096 of 11515 (44%)
+INFO  - progress: 5335 of 11515 (46%)
+INFO  - progress: 5534 of 11515 (48%)
+INFO  - progress: 5848 of 11515 (50%)
+INFO  - progress: 6072 of 11515 (52%)
+INFO  - progress: 6222 of 11515 (54%)
+INFO  - progress: 6377 of 11515 (55%)
+INFO  - progress: 6536 of 11515 (56%)
+INFO  - progress: 6682 of 11515 (58%)
+INFO  - progress: 6868 of 11515 (59%)
+INFO  - progress: 7020 of 11515 (60%)
+INFO  - progress: 7231 of 11515 (62%)
+INFO  - progress: 7471 of 11515 (64%)
+INFO  - progress: 7639 of 11515 (66%)
+INFO  - progress: 7763 of 11515 (67%)
+INFO  - progress: 8028 of 11515 (69%)
+INFO  - progress: 8204 of 11515 (71%)
+INFO  - progress: 8312 of 11515 (72%)
+INFO  - progress: 8436 of 11515 (73%)
+INFO  - progress: 8579 of 11515 (74%)
+INFO  - progress: 8896 of 11515 (77%)
+INFO  - progress: 9130 of 11515 (79%)
+INFO  - progress: 9685 of 11515 (84%)
+INFO  - progress: 10168 of 11515 (88%)
+INFO  - progress: 10385 of 11515 (90%)
+INFO  - progress: 10674 of 11515 (92%)
+INFO  - progress: 10817 of 11515 (93%)
+INFO  - progress: 10842 of 11515 (94%)
+INFO  - progress: 10909 of 11515 (94%)
+INFO  - progress: 11006 of 11515 (95%)
+INFO  - progress: 11443 of 11515 (99%)
+                                                             
+ERROR - finished with errors, count: 35
+[94m
+** Scanning against 'com.pubg.imobile'
+[0m[92m
+[Artifactory_Password]
+[0m-  APAL4kC0GxjHdgKa81GDVnY4PHvCTiJidX1O14BnoU0
+-  APEZProvider
+- "APBaseHttpReq
+- "APBaseRestore
+- "APCommMethod
+- "APDataReportAns
+- "APDataReportManager
+- "APDataReportReq
+- "APEndGetIPInterceptor
+- "APEndGetKeyInterceptor
+- "APFrontGetIPInterceptor
+[92m
+[Authorization_Basic]
+[0m- basic events
+[92m
+[Facebook_ClientID]
+[0m- FACEBOOK_SIGNATURE = "30820268308201
+[92m
+[Facebook_Secret_Key]
+[0m- FACEBOOK_SIGNATURE = "30820268308201d102044a9c4610300d
+[92m
+[Firebase]
+[0m- pubg-mobile-fit-29242572.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- [REDACTED_CANDIDATE]
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 646362697320-ng2m2uj8a53arsiqgk7btc3bq9ia3rep.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 0.0.0.0
+- 0.2.0.0
+- 0.6.0.0
+- 1.12.56.5
+- 1.186.107.0
+- 10.0.0.0
+- 114.133.255.3
+- 127.0.0.0
+- 2.29.0.7
+- 2.30.0.9
+- 2.5.1.2
+- 3.1.1.9
+- 3.8.2.1
+- 4.3.8.9
+- 67.134.175.2
+- 74.11.56.3
+- 76.36.127.3
+- 77.255.157.3
+[92m
+[JSON_Web_Token]
+[0m- 1.0.0-beta01
+- 1.0.0-beta04
+- 1.0.0-beta05
+- 1.0.0-rc01
+- androidGradlePluginVersion=8.10.1
+- googleid_client=1.1.1
+- review_client=2.0.1
+- version=1.1.1
+- version=16.0.0
+- version=16.0.1
+- version=16.0.8
+- version=16.2.0
+- version=17.0.0
+- version=17.0.1
+- version=17.0.2
+- version=17.1.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.1.0
+- version=18.1.7
+- version=18.4.0
+- version=18.9.0
+- version=19.0.0
+- version=19.1.0
+- version=19.2.0
+- version=2.0.1
+- version=2.0.2
+- version=21.0.0
+- version=21.1.1
+- version=21.5.0
+- version=25.2.0
+- version=3.0.0
+- version=3.1.8
+- version=4.0.0
+[92m
+[LinkFinder]
+[0m- ../flutter_assets/anim/loading.json
+- /...
+- /.tmp
+- /.well-known/oauth/openid/keys/
+- //pagead2.googlesyndication.com/pagead/gen_204
+- /1.1/account/verify_credentials.json
+- /1.1/collections/entries.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/create.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/destroy.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/favorites/list.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/guest/activate.json
+- /1.1/help/configuration.json
+- /1.1/lists/statuses.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/search/tweets.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/destroy/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/home_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/lookup.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/mentions_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/retweet/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/retweets_of_me.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/show.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/unretweet/{id}.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/update.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1.1/statuses/user_timeline.json?tweet_mode=extended&include_cards=true&cards_platform=TwitterKit-13
+- /1773362577665.dex
+- /1773362577665.tmp
+- /?.*
+- /Android/data/
+- /Android/obb/
+- /BhgxpXYgahRBmZkS3xjCzPdid3mZtzdZmJFkhACyEa2oS6asfWgI5KysEGcSPE9
+- /COLOROS/
+- /EMOTION/
+- /FUNTOUCH/
+- /HyusJxcst6GC6sxvcSXH3tMw8sGRae2S909c2O+Y30=
+- /IsolateSnapshotData.dat
+- /MIUI/
+- /MWebCache
+- /Rewarded
+- /VmSnapshotData.dat
+- /aclk
+- /adMetadata
+- /adMuted
+- /ad_revenue
+- /add_widget_guide?&needPerm=1&
+- /afs/ads/i/webview.html
+- /android/helpcenter.js
+- /android_asset/
+- /appEvent
+- /app_flutter/flutter_assets/icudtl.dat
+- /attachCached
+- /aws4_request
+- /backButton
+- /batch
+- /billingsdk
+- /bindPlayStoreOverlay
+- /canOpenApp
+- /canOpenIntents
+- /canOpenURLs
+- /capi/
+- /centauri_oversea_cp.cfg
+- /cert_author_main_page
+- /cgi-bin/iap_query.fcg
+- /cgi-bin/log_data.fcg?offer_id=%s
+- /cgi-bin/wxvoicereco
+- /cldnn_spkvector.mnn
+- /clearLocalStorageKeys
+- /click
+- /clickRecorded
+- /close
+- /closePlayStoreOverlay
+- /cloudbridge_settings
+- /cmdline
+- /collapsePlayStoreOverlay
+- /collect
+- /com.antssdk.ants.rooster/config/rooster.cfg
+- /config/clientkv
+- /contentHeight
+- /crash
+- /customClose
+- /data/app/
+- /data/data/
+- /data/local/tmp/CrashKit_OpenDebugKey
+- /data/local/tmp/adjust.preinstall
+- /data/share1/hardware_info.txt
+- /decoder_v4_small.nn
+- /delayPageClosed
+- /delayPageLoaded
+- /dialog/
+- /dse_v1.nn
+- /dse_v1_align.nn
+- /dse_v1_mono.nn
+- /encoder_v4_small.nn
+- /error
+- /event
+- /events/v1/
+- /expandPlayStoreOverlay
+- /flutter_assets
+- /gdpr_forget_device
+- /getLocationInfo
+- /getNativeAdViewSignals
+- /getNativeClickMeta
+- /h5ads
+- /hc-android-mapping.json
+- /heartbeat/overseas_common_android
+- /hideOverlay
+- /hideValidatorOverlay
+- /httpTrack
+- /http_monitor.html
+- /identity
+- /ig/universallinks
+- /in/itop/whatsapp
+- /index.html
+- /inspectorNetworkExtras
+- /inspectorOutOfContextTest
+- /inspectorStorage
+- /instrument
+- /jsLoaded
+- /latest/android/android-mapping.json
+- /latest/android/webChat.js
+- /libapp.so
+- /libroosternsmodel.bin
+- /libwxvoiceembed.bin
+- /loadHtml
+- /loadNativeAdPolicyViolations
+- /log
+- /logScionEvent
+- /logout
+- /main
+- /me/
+- /me/feed
+- /me/invitable_friends
+- /measurement_consent
+- /mmkv
+- /mraid
+- /mraidLoaded
+- /nativeAdCustomClick
+- /nativeImpression
+- /nativeImpressionFlowControl
+- /oauth/access_token
+- /oauth/request_token
+- /oauth2/token
+- /obb/
+- /obb_files/
+- /obblib
+- /onDeviceStorageEvent
+- /open
+- /pagead/adview
+- /pb/async
+- /precache
+- /presentPlayStoreOverlay
+- /proc/
+- /proc/cpuinfo
+- /proc/iomem
+- /proc/meminfo
+- /proc/net/route
+- /proc/self/fd/
+- /proc/self/maps
+- /r?
+- /r?id=
+- /raw/
+- /refresh
+- /region
+- /request
+- /requestReload
+- /resetPAID
+- /result
+- /reward
+- /rotate-tokens
+- /screenshot
+- /scribe/{sequence}
+- /sdcard/Android/obb/
+- /sdk-data
+- /sdk_click
+- /sdk_info
+- /sdkx/crash-log
+- /sendMessageToSdk
+- /session
+- /setInterstitialProperties
+- /setPAIDPersonalizationEnabled
+- /shareSheet
+- /showOverlay
+- /showValidatorOverlay
+- /sys/class/thermal/
+- /sys/devices/system/cpu/
+- /sys/devices/system/cpu/cpu
+- /sys/devices/system/cpu/cpu0/cpufreq/cpu_temp
+- /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+- /system/bin/cat
+- /system/bin/ping -c 
+- /system/fonts
+- /system/lib/libc.so
+- /system/lib/vbox
+- /system/lib64/libc.so
+- /temp
+- /third_party_sharing
+- /topics/
+- /touch
+- /trackActiveViewUnit
+- /type
+- /unconfirmedClick
+- /untrackActiveViewUnit
+- /updateActiveView
+- /upload/prepareFile?
+- /userInfoLite
+- /v1/activities/list
+- /v1/r/%s/mobile_mp_info
+- /v1/r/%s/mobile_overseas_common
+- /v1/{resource=**}:getAcl
+- /v2/acls/{resource=**}:getAcl
+- /v2/purchase
+- /v2/{resource=**}
+- /v2/{resource=**}:getAcl
+- /v3/goods/list
+- /verify
+- /video
+- /videoClicked
+- /videoMeta
+- /videos
+- /wave_3d_data.bin
+- /wave_dafx_data.bin
+- /websdk/
+- /writeToLocalStorage
+- /xlog
+- /{version}/jot/{type}
+- 00Zqkn2vthPYFLR6iH1rsdxNkw6KyQ/MlAMxaONveqkDgXIjpGg039P2HSigYq2Q
+- 4UiqdD16WGcqj9vsERkA6tbA4c/2yE/sXnYMi3TR5nPXoyMXncc0iB8g5zhndeqU
+- AES/CBC/PKCS5Padding
+- AES/CBC/PKCS7Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NoPadding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- A_DTS/EXPRESS
+- A_DTS/LOSSLESS
+- A_MS/ACM
+- A_PCM/FLOAT/IEEE
+- A_PCM/INT/BIG
+- A_PCM/INT/LIT
+- Ake3rgkWMjm/WV6IwjgYPC5W5wzEVsBo
+- AntsVoice/cldnn_spkvector.mnn
+- AntsVoice/config.json
+- AntsVoice/decoder_v4_small.nn
+- AntsVoice/dse_v1.nn
+- AntsVoice/dse_v1_align.nn
+- AntsVoice/dse_v1_mono.nn
+- AntsVoice/encoder_v4_small.nn
+- AntsVoice/libroosternsmodel.bin
+- AntsVoice/libwxvoiceembed.bin
+- AntsVoice/wave_3d_data.bin
+- AntsVoice/wave_dafx_data.bin
+- BkCyvAwRMTm/WV6IwjgYPC5Y7R/NUsZm
+- BkCyvAwRMTm0TkOZyDYQMHRR/BfGWZQu16Q1Ljk3pdYDZK5S
+- CGiPgSorCUyTbWu/8h89FUJv2jv9YuYG54BUEgMB
+- CrashKitNativeLog.txt
+- DWCPizoyE02Vb26y8hI/DFx53Cf2cuwL/YZBFxkK
+- FD_record.txt
+- G2/bixlyGCE81T8XD1821hdaWkYSafkSwXLAJIGuuGqYRgIdSuokiuQCkAmmYtmy
+- GA/LogCatTransport
+- GH2AjC4gAlaSf3mg4BswBkh/2iHkdv0G55BAEBUQhe0k
+- GkIdfnRezKvEfAeB5157D8Ci3lpp/e7Oge9xr/GzO3KjC7JXvYHgpg7VRCtGuOw4
+- HDmpveInfo.json
+- M/d/yy
+- Meizu/FLYME/
+- NA/NA/NA
+- NrTiKoqiGsnW0YmEvrYFxN8MEHR3HtreklnLu5ZS2/gdKln4kN9VtqKQ3DYD1lNw
+- P28XMQKwxb7t4RJM54Abd563bFUm9uASQiuwtqttjr6XDpyPt/FmHs2sVrWjtmTo
+- PonnamKarthik/fluttertoast
+- Pop/Funk
+- RSA/ECB/PKCS1Padding
+- SHA256withRSA/PSS
+- SHA384withRSA/PSS
+- SHA512withRSA/PSS
+- S_HDMV/PGS
+- S_TEXT/ASS
+- S_TEXT/SSA
+- S_TEXT/UTF8
+- S_TEXT/WEBVTT
+- ShadowTrackerExtra/Content/libs/
+- UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/Paks
+- UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/Paks/
+- V_MPEG4/ISO/AP
+- V_MPEG4/ISO/ASP
+- V_MPEG4/ISO/AVC
+- V_MPEG4/ISO/SP
+- V_MPEGH/ISO/HEVC
+- V_MS/VFW/FOURCC
+- Zte/NUBIA/
+- _info.json
+- account/changepassword
+- account/codestatus
+- account/connect
+- account/deleteAllAccount
+- account/deleteDeviceAccount
+- account/disconnect
+- account/getMigrateCode
+- account/getMigrateInfo
+- account/login
+- account/loginwithcode
+- account/migrate
+- account/migrateAccount
+- account/modify
+- account/popupstatus
+- account/reconnect
+- account/recover
+- account/register
+- account/registerstatus
+- account/restore
+- account/sendcode
+- alltimes.txt
+- anrLastExitInfo.txt
+- anrMessage.txt
+- app/model_asset
+- backup_record.txt
+- bind/bind
+- bind/bindRelationInfo
+- ca-app-pub-3940256099942544/1712485313
+- cacheFile.txt
+- caption/unknown
+- clearcut_events.txt
+- conf/get
+- config/app/
+- config/client_version_update
+- config/get_client_framework
+- content/unknown
+- content://com.facebook.app.FacebookContentProvider
+- content://com.facebook.katana.provider.AttributionIdProvider
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.lite.provider.InstallReferrerProvider/
+- content://com.facebook.wakizashi.provider.AttributionIdProvider
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.transsion.gamespace.app.ts.provider
+- content://com.transsion.gamespace.app.ts.provider/external_files/transmission.json
+- cpuInfoFeatures.txt
+- crashInfos.txt
+- crashkitlog.txt
+- debug_signals_id.txt
+- device/login
+- device/login_status
+- flutter/accessibility
+- flutter/backgesture
+- flutter/deferredcomponent
+- flutter/isolate
+- flutter/keyboard
+- flutter/keydata
+- flutter/keyevent
+- flutter/lifecycle
+- flutter/localization
+- flutter/mousecursor
+- flutter/navigation
+- flutter/platform
+- flutter/platform_views
+- flutter/processtext
+- flutter/restoration
+- flutter/settings
+- flutter/spellcheck
+- flutter/system
+- flutter/textinput
+- friends/lists
+- g8Hou5USbHgGLmPw1BkH9QPyVyp2SXRCRzY3yGPbL7sxfyxqHR6KXwoo/P2bI6wU
+- helpshift/Helpcenter.js
+- helpshift/Webchat.js
+- http://ns.adobe.com/xap/1.0/
+- http://schemas.android.com/apk/lib/com.google.android.gms.plus
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.example.com
+- http://www.google-analytics.com
+- http://www.google.com
+- http://www.w3.org/2000/svg
+- http://www.w3.org/ns/ttml#parameter
+- https://.facebook.com
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://admob-gmats.uc.r.appspot.com/
+- https://api.adpiex.com/adp/config
+- https://api.adpiex.com/ssp/request
+- https://api.twitter.com
+- https://app-measurement.com/a
+- https://app.adjust.com
+- https://app.adjust.io
+- https://csi.gstatic.com/csi
+- https://d2duuy9yo5pldo.cloudfront.net
+- https://d2duuy9yo5pldo.cloudfront.net/android/helpcenter.js
+- https://d2duuy9yo5pldo.cloudfront.net/hc-android-mapping.json
+- https://facebook.com
+- https://facebook.com/device?user_code=%1$s&qr=1
+- https://firebaseremoteconfig.googleapis.com/v1/projects/%s/namespaces/%s:fetch
+- https://fundingchoicesmessages.google.com/a/consent
+- https://gdpr.adjust.com
+- https://gdpr.adjust.io
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://googleads.g.doubleclick.net
+- https://googleads.g.doubleclick.net,https://pubads.g.doubleclick.net
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/native_ads.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_expanded_banner.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/mraid/v3/mraid_app_interstitial.js
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html
+- https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/sdk-core-v40-loader.html
+- https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html
+- https://imasdk.googleapis.com/admob/sdkloader/native_video.html
+- https://in-voiceconfig.globh.com:443
+- https://mediation.goog/mads/static/sdk/native/sdk-core-v40.html
+- https://offline-voice.globh.com:443
+- https://pagead2.googlesyndication.com/mads/asp
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://pagead2.googlesyndication.com/pagead/ping?e=2&f=1
+- https://play.google.com/d
+- https://play.google.com/store/apps/details?%s
+- https://play.google.com/store/apps/details?id=
+- https://player.twitch.tv/?channel=%s&parent=player.twitch.tv&referrer=player.twitch.tv
+- https://pubg-mobile-fit-29242572.firebaseio.com
+- https://ssl.google-analytics.com
+- https://ssrv.adjust.com
+- https://ssrv.adjust.io
+- https://subscription.adjust.com
+- https://subscription.adjust.io
+- https://support.google.com/accounts/answer/6208650
+- https://support.google.com/dfp_premium/answer/7160685#push
+- https://syndication.twitter.com
+- https://twitter.com/intent/tweet?text=%s&url=%s
+- https://upload.twitter.com/1.1/media/upload.json
+- https://voicereportcomplaint.globh.com
+- https://voicesiproxy.globh.com
+- https://webchat.helpshift.com
+- https://webchat.helpshift.com/latest/android/android-mapping.json
+- https://webchat.helpshift.com/latest/android/webChat.js
+- https://www.adpies.com
+- https://www.example.com
+- https://www.facebook.com/plugins/video.php?href=%s&autoplay=true&allowfullscreen=true
+- https://www.google.com
+- https://www.google.com/dfp/debugSignals
+- https://www.google.com/dfp/inAppPreview
+- https://www.google.com/dfp/linkDevice
+- https://www.google.com/dfp/sendDebugData
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/appstate
+- https://www.googleapis.com/auth/datastoremobile
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.googleapis.com/auth/plus.login
+- https://www.googleapis.com/auth/plus.me
+- https://www.googleapis.com/auth/userinfo.email
+- https://www.googleapis.com/auth/userinfo.profile
+- https://www.googletagmanager.com
+- https://www.youtube.com
+- huawei/emotion/
+- iCmAdyXMN2wNdoDGZPKplFblNf0e3f9Gr4uP4gCRDt/ctzDAq8UfSYwC5u9g4DzW
+- iVBORw0KGgoAAAANSUhEUgAAAMAAAADAAQAAAAB6p1GqAAAAAnRSTlMAAHaTzTgAAAAlSURBVHgB7cmhDQAACAMw/n8aLHpuSWs7XQD2EUIIkYUQQlQBOFk4e71mc8r3AAAAAElFTkSuQmCC
+- imsdkuser/aotbind
+- imsdkuser/areacode
+- imsdkuser/login
+- imsdkuser/modpwd
+- imsdkuser/recoverycheck
+- imsdkuser/recoverycode
+- imsdkuser/sendcode
+- jniLog.txt
+- lbs/getLbsInfo
+- lenovo/vibe/
+- lib/arm64-v8a
+- lib/armeabi
+- lib/armeabi-v7a
+- log.txt
+- m7g/XX2t5caOhtOM/ogmEO9Vkwmhkxe5gTS2qje4vP8HJASoqVE/26NLNeDuMz/t
+- map_record.txt
+- market://details?id=com.google.android.gms.ads
+- martianlog.txt
+- me/permissions
+- me/staging_resources
+- meizu/flyme/
+- mraid.js
+- next/connect
+- next/recover
+- next/sendEmail
+- notice/getNotice
+- oauth/access_token
+- oauth/authorize
+- oppo/coloros/
+- overrides.txt
+- packages/flutter_video_player_page/assets/youtube_player.html
+- page_config.json
+- patch_info.json
+- pre_warm/flutter_2_native
+- privacy-sandbox/register-app-conversion
+- reg_record.txt
+- report/send
+- sdk_csi_data.txt
+- so_info.json
+- udp://in-voice.globh.com:8700
+- udp://voice-qos.globh.com:8011
+- url/getUrl
+- user/checkTokenValid
+- user/checkandlogin
+- user/getTicket
+- user/login
+- user/logout
+- user/logoutAll
+- user/quickLogin
+- user/renewalToken
+- user/whatsAppPreAuth
+- uuidInfo.txt
+- vivo/functouch/
+- xiaomi/miui/
+- y0L1OSEMWW8/imV1M3pvQITWJfkGk5GAMqJuL5aNLdq8sTbK6BFpI8/D5pLc65zr
+- zte/nubia/
+- gmsg://mobileads.google.com/contentHeight?
+[92m
+[Twitter_ClientID]
+[0m- twitter.android", "3082025d308201c6a00302010
+- twitter.android.beta", "308203523082023aa00302010
+[92m
+[Twitter_Secret_Key]
+[0m- twitter.android", "3082025d308201c6a00302010202044bd76cce300d06
+- twitter.android.beta", "308203523082023aa00302010202044fd0006b300d06
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_games_scratch/BGMI/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

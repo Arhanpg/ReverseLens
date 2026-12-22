@@ -1,0 +1,27 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = json                                                     
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Free_Fire_MAX/input/co
+                     = m.dts.freefiremax_2019118645_base.apk                    
+                  -o = /var/tmp/reverselens_games_scratch/Free_Fire_MAX/engines/
+                     = apkeditor/raw/apkeditor/decoded-json                     
+ ______________________________________________________________________________ 
+00.020 I: [DECOMPILE] Loading ...
+00.202 I: [DECOMPILE] Decompiling to json ...
+00.702 I: [DECOMPILE] Initializing android framework ...
+00.702 I: [DECOMPILE] Loading android framework for version: 36
+00.839 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.924 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.983 I: [DECOMPILE] Decode: archive-info.json
+00.989 I: [DECOMPILE] Decode: uncompressed-files.json
+01.949 I: [DECOMPILE] Decoding res files ...
+02.794 I: [DECOMPILE] Dex files: 3
+02.795 I: [DECOMPILE] Loading full dex files ...
+06.182 I: [DECOMPILE] Baksmali: v035<11425> classes.dex
+21.547 I: [DECOMPILE] Baksmali: v035<565> classes2.dex
+22.269 I: [DECOMPILE] Baksmali: v035<5814> classes3.dex
+29.238 I: [DECOMPILE] Extracting root files ...
+29.565 I: [DECOMPILE] Dumping signatures ...
+29.567 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Free_Fire_MAX/engines/apkeditor/raw/apkeditor/decoded-json

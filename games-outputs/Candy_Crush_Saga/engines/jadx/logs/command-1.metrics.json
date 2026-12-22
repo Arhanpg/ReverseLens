@@ -1,0 +1,24 @@
+{
+  "cpu_time_ms": 446398,
+  "peak_rss_bytes": 5891252224,
+  "user_cpu_ms": 417402,
+  "system_cpu_ms": 28995,
+  "wall_time_ms": 130453,
+  "timed_out": false,
+  "stdout_truncated": false,
+  "stderr_truncated": false,
+  "stdout_bytes_captured": 8597,
+  "stderr_bytes_captured": 0,
+  "exit_code": 3,
+  "termination_reason": "nonzero_exit",
+  "termination_signal": null,
+  "termination_signal_name": null,
+  "limits": {
+    "cpu_seconds": 1800,
+    "wall_timeout_seconds": 2400,
+    "file_bytes": 1073741824,
+    "open_files": 256,
+    "processes": 128,
+    "capture_bytes_per_stream": 8388608
+  }
+}

@@ -1,0 +1,435 @@
+[94m** Decompiling APK...
+[0mINFO  - loading ...
+INFO  - processing ...
+INFO  - progress: 0 of 13659 (0%)
+INFO  - progress: 1881 of 13659 (13%)
+INFO  - progress: 1882 of 13659 (13%)
+INFO  - progress: 1910 of 13659 (13%)
+INFO  - progress: 1947 of 13659 (14%)
+INFO  - progress: 2013 of 13659 (14%)
+INFO  - progress: 2045 of 13659 (14%)
+INFO  - progress: 2094 of 13659 (15%)
+INFO  - progress: 2446 of 13659 (17%)
+INFO  - progress: 2600 of 13659 (19%)
+INFO  - progress: 2903 of 13659 (21%)
+INFO  - progress: 3266 of 13659 (23%)
+INFO  - progress: 3614 of 13659 (26%)
+INFO  - progress: 3838 of 13659 (28%)
+INFO  - progress: 4184 of 13659 (30%)
+INFO  - progress: 4461 of 13659 (32%)
+INFO  - progress: 4632 of 13659 (33%)
+INFO  - progress: 4770 of 13659 (34%)
+INFO  - progress: 4972 of 13659 (36%)
+INFO  - progress: 5129 of 13659 (37%)
+INFO  - progress: 5498 of 13659 (40%)
+INFO  - progress: 5738 of 13659 (42%)
+INFO  - progress: 5887 of 13659 (43%)
+INFO  - progress: 6084 of 13659 (44%)
+INFO  - progress: 6278 of 13659 (45%)
+INFO  - progress: 6522 of 13659 (47%)
+INFO  - progress: 7014 of 13659 (51%)
+INFO  - progress: 7302 of 13659 (53%)
+INFO  - progress: 7514 of 13659 (55%)
+INFO  - progress: 7776 of 13659 (56%)
+INFO  - progress: 7973 of 13659 (58%)
+INFO  - progress: 8175 of 13659 (59%)
+INFO  - progress: 8387 of 13659 (61%)
+INFO  - progress: 8582 of 13659 (62%)
+INFO  - progress: 8706 of 13659 (63%)
+INFO  - progress: 8838 of 13659 (64%)
+INFO  - progress: 8974 of 13659 (65%)
+INFO  - progress: 9162 of 13659 (67%)
+INFO  - progress: 9297 of 13659 (68%)
+INFO  - progress: 9419 of 13659 (68%)
+INFO  - progress: 9716 of 13659 (71%)
+INFO  - progress: 9971 of 13659 (72%)
+INFO  - progress: 10046 of 13659 (73%)
+INFO  - progress: 10266 of 13659 (75%)
+INFO  - progress: 10431 of 13659 (76%)
+INFO  - progress: 10751 of 13659 (78%)
+INFO  - progress: 10975 of 13659 (80%)
+INFO  - progress: 11258 of 13659 (82%)
+INFO  - progress: 11412 of 13659 (83%)
+INFO  - progress: 11639 of 13659 (85%)
+INFO  - progress: 11859 of 13659 (86%)
+INFO  - progress: 11964 of 13659 (87%)
+INFO  - progress: 12175 of 13659 (89%)
+INFO  - progress: 12465 of 13659 (91%)
+INFO  - progress: 12641 of 13659 (92%)
+INFO  - progress: 12706 of 13659 (93%)
+INFO  - progress: 12748 of 13659 (93%)
+INFO  - progress: 12832 of 13659 (93%)
+INFO  - progress: 12912 of 13659 (94%)
+INFO  - progress: 13130 of 13659 (96%)
+INFO  - progress: 13291 of 13659 (97%)
+INFO  - progress: 13357 of 13659 (97%)
+INFO  - progress: 13439 of 13659 (98%)
+INFO  - progress: 13483 of 13659 (98%)
+INFO  - progress: 13532 of 13659 (99%)
+INFO  - progress: 13557 of 13659 (99%)
+INFO  - progress: 13619 of 13659 (99%)
+INFO  - progress: 13654 of 13659 (99%)
+INFO  - progress: 13654 of 13659 (99%)
+INFO  - progress: 13656 of 13659 (99%)
+INFO  - progress: 13657 of 13659 (99%)
+INFO  - progress: 13657 of 13659 (99%)
+INFO  - progress: 13657 of 13659 (99%)
+INFO  - progress: 13657 of 13659 (99%)
+INFO  - progress: 13657 of 13659 (99%)
+INFO  - progress: 13658 of 13659 (99%)
+                                                             
+ERROR - finished with errors, count: 2409
+[94m
+** Scanning against 'com.supercell.clashofclans'
+[0m[92m
+[Firebase]
+[0m- api-project-972855262455.firebaseio.com
+[92m
+[Google_API_Key]
+[0m- [REDACTED_CANDIDATE]
+[92m
+[Google_Cloud_Platform_OAuth]
+[0m- 972855262455-9qjd6mqcb5lp2cs2e0hvceqhc2d1boka.apps.googleusercontent.com
+- 972855262455-s867h2tgvnaf3tmrh41u8oheicekrtv1.apps.googleusercontent.com
+[92m
+[IP_Address]
+[0m- 10.0.2.1
+- 10.0.2.2
+[92m
+[JSON_Web_Token]
+[0m- 1.1.0-alpha06
+- 1.1.0-beta02
+- 1.1.0-beta11
+- 1.5.0-beta01
+- androidGradlePluginVersion=8.13.2
+- billing_client=9.1.0
+- common_client=18.11.0
+- googleid_client=1.1.0
+- inputmapping_client=1.1.0-beta
+- integrity_client=1.4.0
+- io.sentry.ProguardUuids=85c5e3a6-12a3-39af-9d5e-81a5b0fee93b
+- recaptcha_client=18.7.1
+- translate_client=17.0.3
+- version=0.0.2
+- version=1.1.0
+- version=1.1.0-beta
+- version=1.4.0
+- version=16.0.0
+- version=16.0.0-alpha02
+- version=16.1.0
+- version=16.2.0
+- version=16.4.0
+- version=17.0.0
+- version=17.0.2
+- version=17.0.3
+- version=17.1.0
+- version=17.2.0
+- version=18.0.0
+- version=18.0.10
+- version=18.0.2
+- version=18.11.0
+- version=18.2.0
+- version=18.5.0
+- version=18.7.1
+- version=18.9.0
+- version=19.0.0
+- version=2.0.4
+- version=2.1.0
+- version=21.0.0
+- version=21.3.0
+- version=22.5.0
+- version=9.1.0
+[92m
+[LinkFinder]
+[0m- -//WcardshillsteamsPhototruthclean.php?saintmetallouismeantproofbriefrow\
+- /...
+- /AppsFlyer_6.17.6 
+- /ab_triggers
+- /ab_triggers/
+- /aggregate/
+- /alignment_offset
+- /androidevent?app_id=
+- /api/services/end_user_connector/conversations/
+- /api/v2/cts/proactive_message
+- /api/v2/help_center
+- /api/v2/help_center/
+- /articles/
+- /bin/50-bliss.sh
+- /braze-html-inapp-messages
+- /cid
+- /cmdline
+- /consent/ua/3
+- /csd
+- /data
+- /data/data/com.bignox.appcenter
+- /data/local/
+- /data/local/tmp/pre_install.appsflyer
+- /data/misc/profiles/cur/0/
+- /data/misc/profiles/ref/
+- /date
+- /depth
+- /dev/
+- /dev/socket/genyd
+- /dev/socket/qemud
+- /device
+- /disallow_write_zeroes
+- /discard_granularity
+- /discard_max_bytes
+- /distinguishedthousands of communicationclear\
+- /embeddable/brands.json
+- /embeddable/campaigns/{integrationId}
+- /embeddable/messaging/custom_ticket_fields
+- /envelope/
+- /etc/pre_install.appsflyer
+- /events/v1/
+- /ext_csd_rev
+- /frontendevents/dl
+- /frontendevents/pca
+- /frontendevents/pv
+- /fstab.andy
+- /fwrev
+- /gvl/v3/
+- /gvl/v3/en.json
+- /hw_sector_size
+- /hwrev
+- /id
+- /index
+- /index.html
+- /inflight
+- /iostats
+- /jsonschema/1-0-0
+- /languages.json
+- /lib/arm/
+- /logical_block_size
+- /manfid
+- /maps
+- /max_hw_sectors_kb
+- /max_sectors_kb
+- /meta/connect
+- /meta/disconnect
+- /meta/handshake
+- /meta/subscribe
+- /meta/unsubscribe
+- /minimum_io_size
+- /model
+- /name
+- /nr_requests
+- /oemid
+- /optimal_io_size
+- /physical_block_size
+- /proc/
+- /proc/cpuinfo
+- /proc/meminfo
+- /proc/net/tcp
+- /proc/self/fd
+- /proc/self/fd/
+- /proc/self/stat
+- /proc/tty/drivers
+- /proc/version
+- /prv
+- /queue
+- /raw/
+- /read_ahead_kb
+- /rev
+- /rotational
+- /ruleSet/
+- /sbin/su
+- /sdk/apps/
+- /serial
+- /size
+- /stat
+- /sys/block/
+- /sys/devices/system/cpu
+- /sys/devices/virtual/dmi/id/
+- /system
+- /system/bin/
+- /system/bin/cat /proc/cpuinfo
+- /system/bin/flash-archive.sh
+- /system/bin/getprop
+- /system/bin/microvirtd
+- /system/bin/netcfg
+- /system/bin/nox-prop
+- /system/priv-app/com.bluestacks.settings
+- /system/xbin/which
+- /tcfac/acp.json
+- /topics/
+- /transaction_id
+- /translations/translations-
+- /type
+- /uct?v=1&sid=
+- /uevent
+- /ukF7
+- /vendor
+- /wlun
+- /wrapper\
+- /write_cache
+- /write_zeroes_max_bytes
+- AES/CBC/PKCS5Padding
+- AES/CTR/NOPADDING
+- AES/CTR/NoPadding
+- AES/ECB/NOPADDING
+- AES/ECB/NoPadding
+- AES/ECB/PKCS5Padding
+- AES/GCM-SIV/NoPadding
+- AES/GCM/NoPadding
+- M/d/yy
+- META-INF/MANIFEST.MF
+- Pinput/SmartAuth
+- SM-A715F/DSM
+- banners/sync
+- braze-html-bridge.js
+- breadcrumbs.json
+- com/google/android/libraries/play/games/inputmapping/Input
+- com/google/android/libraries/play/games/inputmapping/InputMappingClientImpl
+- com/google/android/libraries/play/games/inputmapping/InputMappingUtils
+- com/google/android/libraries/play/games/inputmapping/InternalMappingProvider
+- com/google/android/libraries/play/games/inputmapping/NoOpInputMappingClientImpl
+- com/google/android/libraries/play/games/inputmapping/UlexLoggerFactoryImpl
+- com/google/android/libraries/play/logging/ulex/LogId
+- com/google/android/libraries/play/logging/ulex/UlexLoggerImpl
+- com/google/android/libraries/play/logging/ulex/common/play/logsystem/PlayGlobalDimensionData
+- com/google/android/libraries/play/logging/ulex/common/play/logsystem/UlexNodeWrapper
+- config/app/
+- content://com.facebook.katana.provider.InstallReferrerProvider/
+- content://com.facebook.lite.provider.InstallReferrerProvider/
+- content://com.google.android.gms.phenotype/
+- content://com.google.android.gsf.gservices
+- content://com.google.android.gsf.gservices/prefix
+- content://com.google.settings/partner
+- content://com.huawei.appmarket.commondata/item/5
+- content://com.instagram.contentprovider.InstallReferrerProvider/
+- content://com.samsung.android.mapsagent.providers.apptracking/info
+- content_cards/sync
+- contexts.json
+- cpufreq/cpuinfo_max_freq
+- debugger/init
+- debugger/log
+- dexopt/baseline.prof
+- dist.json
+- dust/config
+- environment.json
+- extras.json
+- feature_flags/sync
+- fingerprint.json
+- flutter/accessibility
+- flutter/backgesture
+- flutter/deferredcomponent
+- flutter/isolate
+- flutter/keyboard
+- flutter/keydata
+- flutter/keyevent
+- flutter/lifecycle
+- flutter/localization
+- flutter/mousecursor
+- flutter/navigation
+- flutter/platform
+- flutter/platform_views
+- flutter/platform_views_2
+- flutter/processtext
+- flutter/restoration
+- flutter/scribe
+- flutter/sensitivecontent
+- flutter/settings
+- flutter/spellcheck
+- flutter/system
+- flutter/textinput
+- geofence/report
+- geofence/request
+- go/gmscore-restrictedinheritance
+- helpshift/Helpcenter.js
+- helpshift/Webchat.js
+- http://ns.adobe.com/xap/1.0/\u0000
+- http://schemas.android.com/apk/res-auto
+- http://schemas.android.com/apk/res/android
+- http://schemas.android.com/tools
+- http://www.example.com
+- http://www.w3.org/1999/xlink
+- http://www.w3.org/2000/svg
+- http://www.w3.org/TR/SVG11/feature#
+- http://xml.org/sax/features/external-general-entities
+- http://xml.org/sax/features/external-parameter-entities
+- http://xml.org/sax/properties/lexical-handler
+- http://xmlpull.org/v1/doc/features.html#process-docdecl
+- http://xmlpull.org/v1/doc/features.html#process-namespaces
+- https://aab1c9bf9d16400a889093ab5b519672@o315582.ingest.sentry.io/5245995
+- https://accounts.google.com/o/oauth2/revoke?token=
+- https://aggregator.eu.usercentrics.eu
+- https://aggregator.service.usercentrics.eu
+- https://api.quago.io/v1/record
+- https://api.usercentrics.eu
+- https://app-measurement.com/a
+- https://app-measurement.com/s/d
+- https://app.eu.usercentrics.eu/session/1px.png
+- https://app.usercentrics.eu/session/1px.png
+- https://config.eu.usercentrics.eu
+- https://consent-api.service.consent.eu1.usercentrics.eu
+- https://consent-api.service.consent.usercentrics.eu
+- https://consent-rt-ret.service.consent.eu1.usercentrics.eu
+- https://consent-rt-ret.service.consent.usercentrics.eu
+- https://d2duuy9yo5pldo.cloudfront.net/android/helpcenter.js
+- https://d2duuy9yo5pldo.cloudfront.net/hc-android-mapping.json
+- https://dl.google.com/translate/offline/%s/high/%s/%s.zip
+- https://docs.sentry.io/platforms/android/troubleshooting/mixed-versions
+- https://firebaseinstallations.googleapis.com/v1
+- https://firebaseremoteconfig.googleapis.com/v1/projects/%s/namespaces/%s:fetch
+- https://github.com/google/gson/blob/main/Troubleshooting.md#
+- https://google.com/search?
+- https://iamcache.braze/
+- https://iamcache.braze/ab_triggers
+- https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+- https://play.google.com/store
+- https://play.googleapis.com/play/log
+- https://play.googleapis.com/play/log/timestamp
+- https://privacy-sandbox.appsflyersdk.com/api/trigger
+- https://redirector.gvt1.com/edgedl/translate/offline/%s/high/%s/%s.zip
+- https://sentry.io
+- https://sondheim.braze.com/api/v3/
+- https://staging.nonprod.id.supercell.com/en/
+- https://supercell.com/en/privacy-policy
+- https://supercell.com/en/safe-and-fair-play/
+- https://supercell.com/en/terms-of-service
+- https://supercell.com/en/terms-of-service/
+- https://support.google.com/accounts/answer/6208650
+- https://uct.eu.usercentrics.eu
+- https://uct.service.usercentrics.eu
+- https://webchat.helpshift.com/latest/android/android-mapping.json
+- https://webchat.helpshift.com/latest/android/webChat.js
+- https://www.google.com
+- https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+- https://www.googleapis.com/auth/drive
+- https://www.googleapis.com/auth/drive.appdata
+- https://www.googleapis.com/auth/drive.apps
+- https://www.googleapis.com/auth/drive.file
+- https://www.googleapis.com/auth/games
+- https://www.googleapis.com/auth/games.firstparty
+- https://www.googleapis.com/auth/games_lite
+- https://www.recaptcha.net/recaptcha/api3
+- https://youtu.be/VymLtGx_itc
+- labels.txt
+- level.json
+- lib/libc.so
+- manifest.json
+- mobile/android/sdk/messaging
+- overrides.txt
+- packages/flutter_inappwebview/assets/t_rex_runner/t-rex.css
+- previous_session.json
+- privacy-sandbox/register-app-conversion
+- proguard-uuid.json
+- push/delivery_events
+- push/redeliver
+- release.json
+- replay-error-sample-rate.json
+- replay.json
+- request.json
+- sdk-version.json
+- sentry-external-modules.txt
+- session.json
+- supercell/platform
+- tags.json
+- thread-dump.txt
+- trace.json
+- transaction.json
+- user.json
+- view-hierarchy.json
+[95m
+** Results saved into '[0m[92m/var/tmp/reverselens_games_scratch/Clash_of_Clans/engines/apkleaks/raw/apkleaks/results.json[95m'[0m.

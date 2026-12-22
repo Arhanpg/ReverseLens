@@ -1,0 +1,74 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 2,
+  "completed_at": "2026-12-22T13:24:44Z",
+  "configuration": {},
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "hermes-dec",
+  "engine_version": "0.1.8",
+  "execution_id": "Roblox-hermes-dec-fe51cf14",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "e846f04642a3f5dfd5d386425b644bf5845d11d13eba3cc4886a7396af71d115",
+  "normalization": {
+    "emitted": 0,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 0,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 330,
+  "output_file_count": 2,
+  "peak_rss_bytes": 0,
+  "raw_archive": null,
+  "raw_artifact_count": 2,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 330,
+  "raw_retention": "compact",
+  "retained_artifact_count": 4,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "db114b4247b2d28fe30806ff0e4597abe651329b9df6ca51edc7b42e1f625db3",
+      "size_bytes": 2072
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "84738c1927d7f2608f32c64f81a85703711eb5f285d72559686782791d59f228",
+      "size_bytes": 51
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "f41fa7a184784a4ff469e8d2ba2ab713cadb6f527c2a0c60a39e936bb1168af6",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "ed86bdf64805fe4d6888a431f4c200e81cf4c940ba8b7afd9bf6f9f00256941f",
+      "size_bytes": 332
+    }
+  ],
+  "retained_bytes": 2783,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-16c54f05a929",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "termination": null,
+  "warnings": [
+    "No Hermes HBC bundle magic was found in the APK."
+  ]
+}

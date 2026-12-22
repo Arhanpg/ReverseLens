@@ -153,7 +153,7 @@ def _json_resource_observations(engine: str, path: Path, root: Path,
             item_value = value.get("value")
             if name is not None and item_value is not None and not isinstance(item_value, (dict, list)):
                 _add(rows, engine, "android_resources", "resource_value",
-                     "Decoded Android resource", f"{parent_key}/{name}={str(item_value)[:1200]}",
+                     "Decoded Android resource", f"{parent_key}/{name}={_redact(str(item_value)[:1200])}",
                      path, root, "low", {"resource_name": str(name)})
                 count += 1
             for key, child in value.items():
@@ -382,8 +382,8 @@ def _bundletool(root: Path, rows: list[dict]) -> None:
 
 
 _SECRET_VALUE = re.compile(
-    r"(?i)(?:AKIA[0-9A-Z]{16}|(?:gh[pousr]_[A-Za-z0-9_]{20,})|"
-    r"(?:sk-[A-Za-z0-9_-]{20,})|(?:Bearer\s+[A-Za-z0-9._~-]{12,})|"
+    r"(?i)(?:(?-i:AIza[0-9A-Za-z_-]{35})|AKIA[0-9A-Z]{16}|(?:gh[pousr]_[A-Za-z0-9_]{20,})|"
+    r"(?:sk-[A-Za-z0-9_-]{20,})|(?:xox[baprs]-[0-9A-Za-z-]{10,})|(?:Bearer\s+[A-Za-z0-9._~-]{12,})|"
     r"(?:eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{8,}))"
 )
 
@@ -510,10 +510,12 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
     elif engine == "apkleaks":
         path = root / "raw/apkleaks/results.json"
         data = _load_json(path)
-        candidates = data if isinstance(data, list) else (
-            data.get("results", data.get("findings", [])) if isinstance(data, dict) else []
+        candidates = (
+            data if isinstance(data, list)
+            else data.get("results", data.get("findings", [])) if isinstance(data, dict)
+            else None
         )
-        if isinstance(candidates, list):
+        if data is not None and isinstance(candidates, list):
             if len(candidates) > MAX_OBSERVATIONS:
                 _mark_truncated(rows)
             for item in candidates[:MAX_OBSERVATIONS]:
@@ -522,12 +524,24 @@ def _specialist(engine: str, root: Path, rows: list[dict]) -> None:
                      "APKLeaks URI/string candidate", value, path, root, "low",
                      {"validation_status": "unverified_candidate"})
         else:
-            path = root / "logs/command-1.stdout.txt"
-            if path.is_file():
-                for line in path.read_text(encoding="utf-8", errors="replace").splitlines()[:1000]:
-                    _add(rows, engine, "uri_extraction", "apk_candidate",
-                         "APKLeaks output candidate", _redact(line), path, root, "low",
-                         {"validation_status": "unverified_candidate"})
+            stdout_path = root / "logs/command-1.stdout.txt"
+            if stdout_path.is_file():
+                ansi_re = re.compile(r"\x1b\[[0-9;]*m")
+                section = None
+                for raw_line in stdout_path.read_text(encoding="utf-8", errors="replace").splitlines()[:5000]:
+                    line = ansi_re.sub("", raw_line).strip()
+                    if not line:
+                        continue
+                    sec_match = re.fullmatch(r"\[([A-Za-z0-9_.-]+)\]", line)
+                    if sec_match:
+                        section = sec_match.group(1)
+                        continue
+                    if section and line.startswith("- "):
+                        value = _redact(f"[{section}] {line[2:].strip()}")
+                        _add(rows, engine, "uri_extraction", "apk_candidate",
+                             "APKLeaks partial stdout candidate", value, stdout_path, root, "low",
+                             {"validation_status": "unverified_candidate", "category": section,
+                              "source": "stdout_fallback"})
 
     elif engine == "exodus-standalone":
         path = root / "raw/exodus/report.json"

@@ -1,0 +1,74 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 2,
+  "completed_at": "2026-12-22T13:08:33Z",
+  "configuration": {},
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "hermes-dec",
+  "engine_version": "0.1.8",
+  "execution_id": "Subway_Surfers-hermes-dec-ccaa0bd9",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "c7b169e0848f7243e7e3442d44b87d23ae1b7625a4c6eb8323d3944d29fcea8c",
+  "normalization": {
+    "emitted": 0,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 0,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 330,
+  "output_file_count": 2,
+  "peak_rss_bytes": 0,
+  "raw_archive": null,
+  "raw_artifact_count": 2,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 330,
+  "raw_retention": "compact",
+  "retained_artifact_count": 4,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "f2e8458bfb52191f7cefbd88444c6a34b047bad7319bc0fd61a6379bd5616869",
+      "size_bytes": 2080
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "484ab6f6109d6c02275df1784ccd2e9931aecd794cc56323ce943d02cb15d6e5",
+      "size_bytes": 51
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "c77186cd4917b08a7013235d7c9ead0e0d32b7b0223112b9fdbf20c16d5953f1",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "0222258a47b220bd52dd4a61fe11f11496e9299b7087329504e8a284a7c99328",
+      "size_bytes": 332
+    }
+  ],
+  "retained_bytes": 2791,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-5f95e38b7916",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "termination": null,
+  "warnings": [
+    "No Hermes HBC bundle magic was found in the APK."
+  ]
+}

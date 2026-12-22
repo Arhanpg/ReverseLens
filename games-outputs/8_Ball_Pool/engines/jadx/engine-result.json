@@ -1,0 +1,110 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 55215,
+  "completed_at": "2026-12-22T12:04:53Z",
+  "configuration": {
+    "cpu_limit_seconds": 1800,
+    "threads_count": 2,
+    "wall_timeout_seconds": 2400
+  },
+  "cpu_time_ms": 1805352,
+  "duration_ms": 595030,
+  "engine_id": "jadx",
+  "engine_version": "1.5.7",
+  "execution_id": "8_Ball_Pool-jadx-314eca50",
+  "exit_code": 232,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "facb976c48e0ff6a5816cd084ec15a10180e8c8a94003affc91992338596fdaa",
+  "normalization": {
+    "emitted": 100000,
+    "limit": 100000,
+    "omitted_count": null,
+    "omitted_count_exact": false,
+    "truncated": true,
+    "truncation_reason": "max_observations_reached"
+  },
+  "observation_count": 100000,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 405502335,
+  "output_file_count": 55215,
+  "peak_rss_bytes": 6636642304,
+  "raw_archive": null,
+  "raw_artifact_count": 55215,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 405502335,
+  "raw_retention": "compact",
+  "retained_artifact_count": 8,
+  "retained_artifacts": [
+    {
+      "path": "engine-result.json",
+      "sha256": "900aa185c6772ee983bc55e0921a49785164d3ffb45546656317451bb4f04c22",
+      "size_bytes": 3484
+    },
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "13fbf4822b6fb3f4c31dfa5988494cfe2276dc7343b1d3239e2caad5b64b21de",
+      "size_bytes": 609
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "5f354453c29b709f7232acef93aeee43d711bf2ec90998b5ee882c0cc6ed7edf",
+      "size_bytes": 17155
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "327867cf55d85bb7e67e29ccad88d06c57159cd7eeb6633efc179d57e0354047",
+      "size_bytes": 4495033
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "2f9a5467b3ffb9cfa8cbccc01b4dac37235a92120431de3bd17e59bd77642a8e",
+      "size_bytes": 330
+    },
+    {
+      "path": "raw/decompiled/resources/AndroidManifest.xml",
+      "sha256": "94d627abf87696ddc03cc264257fa51dd0eede9c3df923dd86d165815a83b327",
+      "size_bytes": 71731
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "410639e9cf3f0ad9dc12a36124e89255c20c766988c03b46d22f3d52f10868ff",
+      "size_bytes": 2820820
+    }
+  ],
+  "retained_bytes": 7409162,
+  "retention_notes": [
+    "Compact retention: pruned raw JADX decompiled .java and resource trees after normalization; full index kept in raw-output-index.json.gz."
+  ],
+  "run_id": "run-25efc7e35dc8",
+  "schema_version": "1.0.0",
+  "status": "partial",
+  "termination": {
+    "cpu_limit_seconds": 1800,
+    "cpu_time_ms": 1805352,
+    "kind": "cpu_limit_exceeded",
+    "process_exit_code": -24,
+    "signal_name": "SIGXCPU",
+    "signal_number": 24,
+    "wall_timeout_seconds": 2400,
+    "wrapper_exit_code": 232
+  },
+  "warnings": [
+    "Command 1 exited with code 232 (cpu_limit_exceeded)",
+    "Normalization reached its observation limit; output is explicitly marked truncated.",
+    "jadx did not exit cleanly (exit=232) but retained usable output artifacts.",
+    "Command terminated before clean completion; retained 100000 normalized observations and partial raw evidence."
+  ]
+}

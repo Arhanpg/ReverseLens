@@ -1,0 +1,28 @@
+{
+  "base_apk": "com.king.candycrushsaga_13422040_base.apk",
+  "package_id": "com.king.candycrushsaga",
+  "split_count": 4,
+  "splits": [
+    {
+      "name": "com.king.candycrushsaga_13422040_base.apk",
+      "sha256": "4305b3a7f19dd0fe427502fc88289b0568c433490d0eefd45f01f2566cae01ac",
+      "size_bytes": 94661047
+    },
+    {
+      "name": "com.king.candycrushsaga_13422040_config.arm64_v8a.apk",
+      "sha256": "6df35ebe35d02481216707ddaa126d0c4f676c0212465e43963915c97a627cde",
+      "size_bytes": 96031335
+    },
+    {
+      "name": "com.king.candycrushsaga_13422040_config.en.apk",
+      "sha256": "20ac51ea50453eba66e9d9d8d3b817ae377a0c74dd762f31b0532cc00c21ac29",
+      "size_bytes": 70041
+    },
+    {
+      "name": "com.king.candycrushsaga_13422040_config.xxhdpi.apk",
+      "sha256": "a48c11ef428a0779c7eeb01dc73f2dddffe6194b63b7644a90b343a19e63fa9d",
+      "size_bytes": 240495
+    }
+  ],
+  "total_bytes": 191002918
+}

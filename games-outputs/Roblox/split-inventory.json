@@ -1,0 +1,23 @@
+{
+  "base_apk": "com.roblox.client_25104_base.apk",
+  "package_id": "com.roblox.client",
+  "split_count": 3,
+  "splits": [
+    {
+      "name": "com.roblox.client_25104_base.apk",
+      "sha256": "e846f04642a3f5dfd5d386425b644bf5845d11d13eba3cc4886a7396af71d115",
+      "size_bytes": 103210402
+    },
+    {
+      "name": "com.roblox.client_25104_config.arm64_v8a.apk",
+      "sha256": "4ff0fa5d726200517ad8519fe141015014ef85d3477a198bcf0b7b8f327a4dea",
+      "size_bytes": 51442674
+    },
+    {
+      "name": "com.roblox.client_25104_pgs.apk",
+      "sha256": "6304f0f0c86209e779b5a24804e8243edc368aa7b53f6fd821a32d2eba774603",
+      "size_bytes": 16594
+    }
+  ],
+  "total_bytes": 154669670
+}
