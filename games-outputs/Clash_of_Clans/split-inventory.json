@@ -1,0 +1,33 @@
+{
+  "base_apk": "com.supercell.clashofclans_190032022_base.apk",
+  "package_id": "com.supercell.clashofclans",
+  "split_count": 5,
+  "splits": [
+    {
+      "name": "com.supercell.clashofclans_190032022_base.apk",
+      "sha256": "e7398dc7886ba3f9eb19f60a57626fed4b2626e85e59d0a6d52fcb4152fcd184",
+      "size_bytes": 50467841
+    },
+    {
+      "name": "com.supercell.clashofclans_190032022_config.arm64_v8a.apk",
+      "sha256": "61feac8a73803565cfbfe7b0da0f8f1dd1f49f9d846282ffe0715b29f4076747",
+      "size_bytes": 105199009
+    },
+    {
+      "name": "com.supercell.clashofclans_190032022_config.en.apk",
+      "sha256": "76b327739fa60e0e3f8af80c5caa1b191b6f744bbeaae8bffb14355909db99ad",
+      "size_bytes": 123289
+    },
+    {
+      "name": "com.supercell.clashofclans_190032022_config.xxhdpi.apk",
+      "sha256": "eced470c3cfa38e8db16d2c22e13884dca2bc6d7b84763ef22944c6592117800",
+      "size_bytes": 137617
+    },
+    {
+      "name": "com.supercell.clashofclans_190032022_install_time_asset_pack.apk",
+      "sha256": "8d28d31a50764dd9e80a41cd31b2540318407fc5c4809f5fe9921b5aae641815",
+      "size_bytes": 726389273
+    }
+  ],
+  "total_bytes": 882317029
+}

@@ -1,0 +1,104 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 107769,
+  "completed_at": "2026-12-22T12:14:06Z",
+  "configuration": {
+    "successful_commands": 2
+  },
+  "cpu_time_ms": 261810,
+  "duration_ms": 136937,
+  "engine_id": "apkeditor",
+  "engine_version": "1.4.9",
+  "execution_id": "Candy_Crush_Saga-apkeditor-77622196",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "4305b3a7f19dd0fe427502fc88289b0568c433490d0eefd45f01f2566cae01ac",
+  "normalization": {
+    "emitted": 18650,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 18650,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 943107918,
+  "output_file_count": 107769,
+  "peak_rss_bytes": 1789710336,
+  "raw_archive": null,
+  "raw_artifact_count": 107769,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 943107918,
+  "raw_retention": "compact",
+  "retained_artifact_count": 10,
+  "retained_artifacts": [
+    {
+      "path": "logs/command-1.metrics.json",
+      "sha256": "b388541b5a69403cb0a19a5a32af8bd5728a963de56b688ce8e326bd133fbf51",
+      "size_bytes": 588
+    },
+    {
+      "path": "logs/command-1.stderr.txt",
+      "sha256": "7b9105e1803d0e228fed372ad60e1455880d1534065ae8096445644884e07366",
+      "size_bytes": 2187
+    },
+    {
+      "path": "logs/command-1.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "logs/command-2.metrics.json",
+      "sha256": "d74c4248bba95dbb56a9454934d6a965ea8020b62556b5b37f88d2e216d48a9d",
+      "size_bytes": 588
+    },
+    {
+      "path": "logs/command-2.stderr.txt",
+      "sha256": "5f588ea0e1c260595966fc1944c22af66917a2a56204425885be0a715b4cd20c",
+      "size_bytes": 1814
+    },
+    {
+      "path": "logs/command-2.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "d74cb1e5f0ba3ef5bafb1ecac5117e4d1efcb771a8bb66cdf419400d6d75501a",
+      "size_bytes": 1002016
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "985fe78b8f60a708db0813a34d9f2d82b6b6aa44b34014d4d82b78c257ba1095",
+      "size_bytes": 328
+    },
+    {
+      "path": "raw/apkeditor/decoded-xml/AndroidManifest.xml",
+      "sha256": "c00ba023d08617c7bfc8b148e3ab6e27f252bed8083f1dc29b8b2bb9dec1411b",
+      "size_bytes": 42883
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "66544f841af1b75f99102d0178c72924d4006356d93ee7c244b2385a16f8042d",
+      "size_bytes": 5509050
+    }
+  ],
+  "retained_bytes": 6559454,
+  "retention_notes": [
+    "Compact retention: pruned raw APKEditor decoded XML/JSON trees after normalization; full index kept in raw-output-index.json.gz."
+  ],
+  "run_id": "run-2005c36312ed",
+  "schema_version": "1.0.0",
+  "status": "succeeded",
+  "termination": null,
+  "warnings": []
+}

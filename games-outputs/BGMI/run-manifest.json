@@ -1,0 +1,309 @@
+{
+  "adapter_version": "0.4.0",
+  "apk_name": "com.pubg.imobile_4.7.0.apk",
+  "apk_slug": "BGMI",
+  "completed": false,
+  "completed_at": "2026-12-22T14:11:29Z",
+  "engines": {
+    "androguard": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 1861,
+      "engine_version": "4.1.4",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 131,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 131,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 1047891,
+      "retained_bytes": 967638,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkeditor": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 84360,
+      "engine_version": "1.4.9",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 8305,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 8305,
+      "raw_artifact_count": 50554,
+      "raw_output_bytes": 931464664,
+      "retained_bytes": 3047426,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkid": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 12637,
+      "engine_version": "3.2.0",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 29,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 29,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 26922,
+      "retained_bytes": 6559,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apkleaks": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 123863,
+      "engine_version": "2.6.3",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 12,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 12,
+      "raw_artifact_count": 6,
+      "raw_output_bytes": 87722,
+      "retained_bytes": 62692,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+      ]
+    },
+    "apktool": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 13484,
+      "engine_version": "3.0.3",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 100000,
+        "limit": 100000,
+        "omitted_count": null,
+        "omitted_count_exact": false,
+        "truncated": true,
+        "truncation_reason": "max_observations_reached"
+      },
+      "observation_count": 100000,
+      "raw_artifact_count": 25291,
+      "raw_output_bytes": 517583904,
+      "retained_bytes": 5863359,
+      "status": "succeeded",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).",
+        "Normalization reached its observation limit; output is explicitly marked truncated."
+      ]
+    },
+    "blutter": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "4a60ac648bf448c5a7596437243bcd0b9376fdf0",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "bundletool": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "1.18.3",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "exodus-standalone": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "pre-provisioned",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "ghidra": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "12.2",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    },
+    "hermes-dec": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "0.1.8",
+      "exit_code": 0,
+      "normalization": {
+        "emitted": 0,
+        "limit": 100000,
+        "omitted_count": 0,
+        "omitted_count_exact": true,
+        "truncated": false,
+        "truncation_reason": null
+      },
+      "observation_count": 0,
+      "raw_artifact_count": 2,
+      "raw_output_bytes": 1040,
+      "retained_bytes": 1422,
+      "status": "incompatible",
+      "termination": null,
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).",
+        "No Hermes HBC bundle magic was found in the APK."
+      ]
+    },
+    "jadx": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 63044,
+      "engine_version": "1.5.7",
+      "exit_code": 3,
+      "normalization": {
+        "emitted": 100000,
+        "limit": 100000,
+        "omitted_count": null,
+        "omitted_count_exact": false,
+        "truncated": true,
+        "truncation_reason": "max_observations_reached"
+      },
+      "observation_count": 100000,
+      "raw_artifact_count": 17814,
+      "raw_output_bytes": 398018437,
+      "retained_bytes": 5602414,
+      "status": "partial",
+      "termination": {
+        "cpu_limit_seconds": 1800,
+        "cpu_time_ms": 264223,
+        "kind": "tool_error",
+        "process_exit_code": 3,
+        "signal_name": null,
+        "signal_number": null,
+        "wall_timeout_seconds": 2400,
+        "wrapper_exit_code": 3
+      },
+      "warnings": [
+        "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources).",
+        "Command 1 exited with code 3 (tool_error)",
+        "Normalization reached its observation limit; output is explicitly marked truncated.",
+        "jadx did not exit cleanly (exit=3) but retained usable output artifacts.",
+        "Command terminated before clean completion; retained 100000 normalized observations and partial raw evidence."
+      ]
+    },
+    "mobsf": {
+      "adapter_version": "0.4.0",
+      "duration_ms": 0,
+      "engine_version": "self-hosted",
+      "observation_count": 0,
+      "raw_artifact_count": 0,
+      "raw_output_bytes": 0,
+      "retained_bytes": 0,
+      "status": "not_selected",
+      "warnings": [
+        "Engine was not selected for this batch run."
+      ]
+    }
+  },
+  "input_sha256": "568cfbabd607834cbd6c03ac6c60d375c95d144e9de83d61f2fa0ad692c9da7f",
+  "input_size_bytes": 98755123,
+  "package_id": "com.pubg.imobile",
+  "raw_retention": "compact",
+  "requested_engines": [
+    "apkid",
+    "androguard",
+    "apkleaks",
+    "apkeditor",
+    "apktool",
+    "jadx",
+    "hermes-dec"
+  ],
+  "run_id": "run-ef3281f2963e",
+  "runtime_profile": {
+    "abis": [
+      "arm64-v8a"
+    ],
+    "classifier_version": "1.0.0",
+    "dex_count": 3,
+    "evidence": [
+      "DEX files:3"
+    ],
+    "flutter_libapp_abis": [],
+    "hermes_bundle_path": null,
+    "hermes_bytecode_version": null,
+    "native_libraries": [
+      "lib/arm64-v8a/libAntsVoice.so",
+      "lib/arm64-v8a/libCrashKit.so",
+      "lib/arm64-v8a/libINTLCompliance.so",
+      "lib/arm64-v8a/libINTLFoundation.so",
+      "lib/arm64-v8a/libITOP.so",
+      "lib/arm64-v8a/libRoosterNN.so",
+      "lib/arm64-v8a/libRoosterPlugin.so",
+      "lib/arm64-v8a/libTBlueData.so",
+      "lib/arm64-v8a/libUE4.so",
+      "lib/arm64-v8a/libanogs.so",
+      "lib/arm64-v8a/libanort.so",
+      "lib/arm64-v8a/libhdmpve.so",
+      "lib/arm64-v8a/libhdmpvecore.so",
+      "lib/arm64-v8a/libkk-image.so",
+      "lib/arm64-v8a/libmeemo_mmkv.so",
+      "lib/arm64-v8a/libsigner.so"
+    ],
+    "native_library_count": 16,
+    "runtime_families": [
+      "android-java-kotlin",
+      "native-elf"
+    ],
+    "warnings": [
+      "Archive contains case-colliding member paths (e.g. AAPT2 obfuscated resources)."
+    ]
+  },
+  "schema_version": "1.0.0",
+  "source_origin": "gplay:com.pubg.imobile",
+  "split_count": 1,
+  "total_download_bytes": 98755123,
+  "total_duration_ms": 370395,
+  "total_retained_bytes": 15551510
+}

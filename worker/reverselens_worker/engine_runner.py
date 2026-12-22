@@ -298,6 +298,15 @@ def execute(job: dict, workspace_root: Path) -> dict:
                     "cpu_limit_seconds": command_cpu_limit,
                     "wall_timeout_seconds": command_timeout,
                 }
+            elif engine_id == "apkleaks":
+                command_cpu_limit = _validated_env_int("REVERSE_LENS_APKLEAKS_CPU_SECONDS", 1800, 1, 7200)
+                command_timeout = _validated_env_int("REVERSE_LENS_APKLEAKS_WALL_TIMEOUT_SECONDS", 2400, 1, 9000)
+                if command_cpu_limit > command_timeout:
+                    raise ValueError("APKLeaks CPU limit cannot exceed its wall timeout")
+                execution_configuration = {
+                    "cpu_limit_seconds": command_cpu_limit,
+                    "wall_timeout_seconds": command_timeout,
+                }
             elif engine_id in {"ghidra", "blutter"}:
                 prefix = "GHIDRA" if engine_id == "ghidra" else "BLUTTER"
                 command_cpu_limit = _validated_env_int(f"REVERSE_LENS_{prefix}_CPU_SECONDS", 3600, 1, 14400)

@@ -1,0 +1,33 @@
+{
+  "base_apk": "com.block.juggle_11220_base.apk",
+  "package_id": "com.block.juggle",
+  "split_count": 5,
+  "splits": [
+    {
+      "name": "com.block.juggle_11220_base.apk",
+      "sha256": "7831f0198771d9ad067a981d60dc7ccf2e6f0753011fd7cb5cf0e6b42fe3a039",
+      "size_bytes": 181833988
+    },
+    {
+      "name": "com.block.juggle_11220_config.arm64_v8a.apk",
+      "sha256": "071333d75cc5667576dc7905c1633449726d32280b1b7bf32622f480ef70bb06",
+      "size_bytes": 71838589
+    },
+    {
+      "name": "com.block.juggle_11220_config.en.apk",
+      "sha256": "4fc76a82acaba74e7027fadd6961548b10da29fc8bd088e978ec3c1b190937b9",
+      "size_bytes": 90521
+    },
+    {
+      "name": "com.block.juggle_11220_config.xxhdpi.apk",
+      "sha256": "88b4e575e1b507fb4a8f8abd4958e794d24a751c0c6b822e0f95b1a03e59a36e",
+      "size_bytes": 271213
+    },
+    {
+      "name": "com.block.juggle_11220_gamedatalib.apk",
+      "sha256": "1bdf69b2a11e09e69e4434596736f2ead5dbc1dd7b864113da45ff84fed786f0",
+      "size_bytes": 16794
+    }
+  ],
+  "total_bytes": 254051105
+}

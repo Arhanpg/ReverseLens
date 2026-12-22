@@ -1,0 +1,69 @@
+{
+  "adapter_version": "0.4.0",
+  "artifact_count": 2,
+  "completed_at": "2026-12-22T12:05:02Z",
+  "configuration": {},
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "hermes-dec",
+  "engine_version": "0.1.8",
+  "execution_id": "8_Ball_Pool-hermes-dec-e50ac6c5",
+  "exit_code": 0,
+  "host_profile": {
+    "architecture": "x86_64",
+    "containerized": false,
+    "cpu_model": "AMD Ryzen 7 7435HS",
+    "memory_bytes": 8228855808,
+    "os": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor_count": 16,
+    "python_version": "3.14.4"
+  },
+  "input_sha256": "facb976c48e0ff6a5816cd084ec15a10180e8c8a94003affc91992338596fdaa",
+  "normalization": {
+    "emitted": 0,
+    "limit": 100000,
+    "omitted_count": 0,
+    "omitted_count_exact": true,
+    "truncated": false,
+    "truncation_reason": null
+  },
+  "observation_count": 0,
+  "observations_file": "normalized-observations.json.gz",
+  "output_bytes": 332,
+  "output_file_count": 2,
+  "peak_rss_bytes": 0,
+  "raw_archive": null,
+  "raw_artifact_count": 2,
+  "raw_artifact_index": "raw-output-index.json.gz",
+  "raw_output_bytes": 332,
+  "raw_retention": "compact",
+  "retained_artifact_count": 3,
+  "retained_artifacts": [
+    {
+      "path": "normalized-observations.json.gz",
+      "sha256": "4f75abb64d59116b45aac9ef36d55da233a09250ed993930003077a1852b978a",
+      "size_bytes": 51
+    },
+    {
+      "path": "raw/android-runtime-profile.json",
+      "sha256": "2f9a5467b3ffb9cfa8cbccc01b4dac37235a92120431de3bd17e59bd77642a8e",
+      "size_bytes": 330
+    },
+    {
+      "path": "raw-output-index.json.gz",
+      "sha256": "c100d94be8bad870bc875c46614f2c3e837eb5ba5d2c80ab496cd4d2d6d042be",
+      "size_bytes": 332
+    }
+  ],
+  "retained_bytes": 713,
+  "retention_notes": [
+    "Complete raw tool output, logs and generated graphs are retained; no source/resource tree pruning is performed."
+  ],
+  "run_id": "run-25efc7e35dc8",
+  "schema_version": "1.0.0",
+  "status": "incompatible",
+  "termination": null,
+  "warnings": [
+    "No Hermes HBC bundle magic was found in the APK."
+  ]
+}

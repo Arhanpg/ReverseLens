@@ -1,0 +1,835 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="435"
+          android:versionName="10.9.0.435"
+          android:installLocation="auto"
+          android:compileSdkVersion="36"
+          android:compileSdkVersionCodename="16"
+          android:requiredSplitTypes="base__abi"
+          android:splitTypes=""
+          package="com.ludo.king"
+          platformBuildVersionCode="36"
+          platformBuildVersionName="16" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="24"
+            android:targetSdkVersion="36" />
+  <supports-screens android:anyDensity="true"
+                    android:smallScreens="true"
+                    android:normalScreens="true"
+                    android:largeScreens="true"
+                    android:xlargeScreens="true" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+  <uses-permission android:name="com.ludo.king.permission.C2D_MESSAGE" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-feature android:glEsVersion="0x00030000" />
+  <uses-feature android:name="android.hardware.vulkan.version"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen.multitouch"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct"
+                android:required="false" />
+  <permission android:name="com.ludo.king.permission.C2D_MESSAGE"
+              android:protectionLevel="signature" />
+  <permission android:name="com.ludo.king.gcm.permission.C2D_MESSAGE"
+              android:protectionLevel="signature" />
+  <queries>
+    <provider android:name="androidx.car.app.connection.provider"
+              android:authorities="androidx.car.app.connection" />
+    <package android:name="com.facebook.katana" />
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT" />
+      <data android:mimeType="vnd.android.cursor.dir/event" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="sms" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL" />
+      <data android:path="tel:" />
+    </intent>
+    <package android:name="com.android.vending" />
+    <package android:name="com.google.android.gms" />
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+    </intent>
+    <intent>
+      <action android:name="com.attribution.REFERRAL_PROVIDER" />
+    </intent>
+    <package android:name="com.google.market" />
+    <package android:name="com.amazon.venezia" />
+    <package android:name="com.sec.android.app.samsungapps" />
+    <package android:name="com.xiaomi.market" />
+    <package android:name="com.huawei.appmarket" />
+    <package android:name="com.oppo.market" />
+    <package android:name="com.bbk.appstore" />
+    <intent>
+      <action android:name="androidx.browser.customtabs.CustomTabsService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <category android:name="android.intent.category.BROWSABLE" />
+      <data android:scheme="http" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="market" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+    </intent>
+    <package android:name="com.topjohnwu.magisk" />
+    <package android:name="eu.chainfire.supersu" />
+    <package android:name="com.noshufou.android.su" />
+    <package android:name="com.koushikdutta.superuser" />
+    <package android:name="com.thirdparty.superuser" />
+    <intent>
+      <action android:name="com.digitalturbine.ignite.cl.IgniteRemoteService" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND_MULTIPLE" />
+      <data android:mimeType="*/*" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+    </intent>
+  </queries>
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+  <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+  <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+  <uses-permission android:name="com.android.vending.BILLING" />
+  <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE" />
+  <uses-permission android:name="com.amazon.privacypass.ATTEST" />
+  <permission android:name="com.ludo.king.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              android:protectionLevel="signature" />
+  <uses-permission android:name="com.ludo.king.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+  <uses-permission android:name="android.permission.RECORD_AUDIO" />
+  <uses-permission android:name="android.permission.BLUETOOTH" />
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <application android:label="@string/app_name"
+               android:icon="@mipmap/app_icon"
+               android:allowBackup="false"
+               android:hardwareAccelerated="true"
+               android:supportsRtl="true"
+               android:extractNativeLibs="true"
+               android:networkSecurityConfig="@xml/network_security_config"
+               android:appCategory="game"
+               android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+               android:requestLegacyExternalStorage="true"
+               android:allowNativeHeapPointerTagging="false"
+               android:enableOnBackInvokedCallback="false">
+    <service android:name="com.google.firebase.messaging.MessageForwardingService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="true" />
+    <provider android:name="com.facebook.FacebookContentProvider"
+              android:exported="true"
+              android:authorities="com.facebook.app.FacebookContentProvider321549981551150" />
+    <meta-data android:name="com.facebook.sdk.ApplicationId"
+               android:value="fb321549981551150" />
+    <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+               android:value="true" />
+    <meta-data android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled"
+               android:value="true" />
+    <meta-data android:name="com.google.android.gms.version"
+               android:value="@integer/google_play_services_version" />
+    <meta-data android:name="android.supports_size_changes"
+               android:value="true" />
+    <meta-data android:name="com.facebook.sdk.ClientToken"
+               android:value="6846dc2ab31bc7b0b5ebc1e45d2ae516" />
+    <meta-data android:name="crackle_key"
+               android:value="fai=1:955279182414:android:7a16a6cd0782385af3d11f~~~fak=AIzaSyBkkDOizqkLMxAJfjTvQ2yBoSlVMjXOVIM~~~fpi=android-sdk-g1-1~~~s5=444439" />
+    <meta-data android:name="unity.splash-mode"
+               android:value="2" />
+    <meta-data android:name="unity.splash-enable"
+               android:value="true" />
+    <meta-data android:name="unity.launch-fullscreen"
+               android:value="true" />
+    <meta-data android:name="android.max_aspect"
+               android:value="2.4" />
+    <meta-data android:name="unity.render-outside-safearea"
+               android:value="true" />
+    <meta-data android:name="notch.config"
+               android:value="portrait|landscape" />
+    <meta-data android:name="unity.auto-report-fully-drawn"
+               android:value="true" />
+    <meta-data android:name="unity.strip-engine-code"
+               android:value="false" />
+    <meta-data android:name="unity.auto-set-game-state"
+               android:value="true" />
+    <activity android:name="com.gametion.ludoking.LudoKingPlayerActivity"
+              android:exported="true"
+              android:launchMode="singleTask"
+              android:screenOrientation="portrait"
+              android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:hardwareAccelerated="false"
+              android:resizeableActivity="true"
+              android:maxAspectRatio="2.4"
+              android:minAspectRatio="1.0">
+      <intent-filter>
+        <category android:name="android.intent.category.LAUNCHER" />
+        <category android:name="android.intent.category.CAR_LAUNCHER" />
+        <action android:name="android.intent.action.MAIN" />
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="http" />
+        <data android:scheme="https" />
+        <data android:host="lk.gggred.com" />
+        <action android:name="android.intent.action.VIEW" />
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity"
+                 android:exported="true"
+                 android:value="true" />
+      <meta-data android:name="WindowManagerPreference:FreeformWindowSize"
+                 android:value="@string/FreeformWindowSize_maximize" />
+      <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation"
+                 android:value="@string/FreeformWindowOrientation_portrait" />
+      <meta-data android:name="notch_support"
+                 android:value="true" />
+    </activity>
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.facebook.unity.FBUnityLoginActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.facebook.unity.FBUnityDialogsActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" />
+    <activity android:name="com.facebook.unity.FBUnityAppLinkActivity"
+              android:exported="true" />
+    <activity android:name="com.facebook.unity.FBUnityDeepLinkingActivity"
+              android:exported="true" />
+    <activity android:name="com.facebook.unity.FBUnityGameRequestActivity" />
+    <activity android:name="com.facebook.unity.FBUnityCreateGameGroupActivity" />
+    <activity android:name="com.facebook.unity.FBUnityJoinGameGroupActivity" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.facebook.unity.FBUnityGamingServicesFriendFinderActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" />
+    <property android:name="android.window.PROPERTY_COMPAT_ALLOW_SYNCHRONIZED_INSETS_ANIMATION"
+              android:value="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="androidx.car.app.CarAppPermissionActivity"
+              android:exported="false" />
+    <receiver android:name="androidx.car.app.notification.CarAppNotificationBroadcastReceiver"
+              android:exported="false" />
+    <meta-data android:name="com.google.android.gms.ads.ADAPTER_SCOPE"
+               android:value="all" />
+    <meta-data android:name="com.google.android.gms.ads.flag.NATIVE_AD_DEBUGGER_ENABLED"
+               android:value="false" />
+    <meta-data android:name="com.google.android.gms.ads.INTEGRATION_MANAGER"
+               android:value="webview" />
+    <activity android:theme="@style/CrackleFullscreenTheme"
+              android:name="tech.crackle.core_sdk.ads.CrackleFullScreenActivity"
+              android:exported="false"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.vast.ShowFullScreenVideo"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.vast.ShowFullScreenVideoVPAID"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.vast.ShowFullScreenVideoIMA"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/Theme.CrackleRTB"
+              android:name="tech.crackle.cracklertbsdk.ShowFullScreenStatic"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@style/com_facebook_activity_theme"
+              android:name="com.facebook.FacebookActivity"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:name="com.facebook.CustomTabMainActivity" />
+    <activity android:name="com.facebook.CustomTabActivity"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:scheme="fbconnect"
+              android:host="cct.com.ludo.king" />
+      </intent-filter>
+    </activity>
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.templates.renderer.fullscreen.FullscreenWebviewActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.vast.VastActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.staticrenderer.StaticAdActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@style/FullscreenAdActivity"
+              android:name="com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.mraid.MraidActivity"
+              android:exported="false"
+              android:screenOrientation="fullSensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <service android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+             android:enabled="true"
+             android:exported="false">
+      <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                 android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+    </service>
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.controllers.identityauth.HiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@style/Theme.Hidden"
+              android:name="androidx.credentials.playservices.controllers.identitycredentials.IdentityCredentialApiHiddenActivity"
+              android:enabled="true"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize"
+              android:fitsSystemWindows="true" />
+    <activity android:theme="@android:style/Theme.Translucent"
+              android:name="com.google.android.gms.ads.AdActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:enableOnBackInvokedCallback="false" />
+    <provider android:name="com.google.android.gms.ads.MobileAdsInitProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.mobileadsinitprovider"
+              android:initOrder="100" />
+    <service android:name="com.google.android.gms.ads.AdService"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:name="com.google.android.gms.ads.OutOfContextTestingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.ads.NotificationHandlerActivity"
+              android:exported="false"
+              android:taskAffinity=""
+              android:excludeFromRecents="true"
+              android:launchMode="singleTask" />
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+               android:value="true" />
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+               android:value="true" />
+    <activity android:theme="@style/Theme.HsdpServiceTransparent"
+              android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity"
+              android:exported="false"
+              android:excludeFromRecents="true"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+    <uses-library android:name="androidx.window.extensions"
+                  android:required="false" />
+    <uses-library android:name="androidx.window.sidecar"
+                  android:required="false" />
+    <provider android:name="com.google.android.gms.games.provider.PlayGamesInitProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.playgamesinitprovider"
+              android:initOrder="99" />
+    <activity android:theme="@style/Theme.Games.Transparent"
+              android:name="com.google.android.gms.games.internal.v2.resolution.GamesResolutionActivity"
+              android:exported="false" />
+    <activity android:theme="@style/Theme.Games.Transparent"
+              android:name="com.google.android.gms.games.internal.v2.appshortcuts.PlayGamesAppShortcutsActivity"
+              android:exported="true" />
+    <meta-data android:name="com.google.android.gms.games.version"
+               android:value="@string/play_games_sdk_version" />
+    <service android:name="com.google.android.gms.nearby.exposurenotification.WakeUpService"
+             android:permission="com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK"
+             android:exported="true" />
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+              android:permission="com.google.android.c2dm.permission.SEND"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                 android:value="true" />
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService"
+             android:exported="false"
+             android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService"
+             android:exported="false"
+             android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+    </service>
+    <meta-data android:name="com.google.android.play.billingclient.version"
+               android:value="9.0.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivity"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+              android:exported="false"
+              android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay"
+              android:exported="false"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:hardwareAccelerated="true"
+              android:enableOnBackInvokedCallback="false" />
+    <provider android:name="androidx.startup.InitializationProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.androidx-startup">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.work.WorkManagerInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                 android:value="androidx.startup" />
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                 android:value="androidx.startup" />
+    </provider>
+    <provider android:name="com.applovin.sdk.AppLovinInitProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.applovininitprovider"
+              android:initOrder="101" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.applovin.adview.AppLovinFullscreenActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:screenOrientation="behind"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:name="com.applovin.adview.AppLovinFullscreenImmersiveActivity"
+              android:exported="false"
+              android:launchMode="singleTop"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:name="com.applovin.sdk.AppLovinWebViewActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerDetailActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+              android:name="com.applovin.mediation.MaxDebuggerAxonEventsListActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"
+              android:name="com.applovin.creative.MaxCreativeDebuggerActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <activity android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"
+              android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <service android:name="com.applovin.impl.adview.activity.FullscreenAdService"
+             android:exported="false"
+             android:stopWithTask="false" />
+    <service android:name="com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.NoTitleBar"
+              android:name="com.inmobi.ads.rendering.InMobiAdActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.inmobi.ads.rendering.InMobiInAppBrowserActivity"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+              android:enabled="true"
+              android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService"
+             android:enabled="true"
+             android:exported="false" />
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="true"
+             android:exported="false" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+             android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+             android:exported="true"
+             android:visibleToInstantApps="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.google.android.gms.common.api.GoogleApiActivity"
+              android:exported="false" />
+    <service android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"
+             android:enabled="false"
+             android:exported="true">
+      <meta-data android:name="com.google.android.play.core.assetpacks.versionCode"
+                 android:value="20300" />
+    </service>
+    <service android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"
+             android:enabled="false"
+             android:exported="false"
+             android:foregroundServiceType="dataSync" />
+    <receiver android:name="com.google.android.play.core.assetpacks.SessionStateBroadcastReceiver"
+              android:permission="android.permission.INSTALL_PACKAGES"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.play.core.assetpacks.receiver.ACTION_SESSION_UPDATE" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.firebaseinitprovider"
+              android:initOrder="100"
+              android:directBootAware="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.facebook.ads.AudienceNetworkActivity"
+              android:exported="false"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <provider android:name="com.facebook.ads.AudienceNetworkContentProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.AudienceNetworkContentProvider" />
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+             android:enabled="@bool/enable_system_alarm_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:enabled="@bool/enable_system_job_service_default"
+             android:exported="true"
+             android:directBootAware="false" />
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+             android:enabled="@bool/enable_system_foreground_service_default"
+             android:exported="false"
+             android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+              android:enabled="true"
+              android:exported="false"
+              android:directBootAware="false" />
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY" />
+        <action android:name="android.intent.action.BATTERY_LOW" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+              android:enabled="false"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.TIME_SET" />
+        <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+              android:enabled="@bool/enable_system_alarm_service_default"
+              android:exported="false"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+      </intent-filter>
+    </receiver>
+    <provider android:name="com.facebook.internal.FacebookInitProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.FacebookInitProvider" />
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+              android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+      </intent-filter>
+    </receiver>
+    <uses-library android:name="android.ext.adservices"
+                  android:required="false" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.vungle.ads.internal.ui.VungleActivity"
+              android:launchMode="singleTop"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+              android:hardwareAccelerated="true" />
+    <provider android:name="com.vungle.ads.VungleProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.vungle-provider"
+              android:initOrder="102" />
+    <uses-library android:name="com.amazon.privacypass"
+                  android:required="false" />
+    <activity android:theme="@style/NoWindow"
+              android:name="com.amazon.aps.ads.activity.ApsInterstitialActivity"
+              android:exported="true"
+              android:configChanges="orientation|screenSize" />
+    <activity android:name="com.amazon.device.ads.DTBInterstitialActivity"
+              android:exported="true"
+              android:configChanges="orientation|screenSize" />
+    <service android:name="com.google.firebase.messaging.cpp.ListenerService"
+             android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.google.firebase.messaging.cpp.RegistrationIntentService"
+             android:exported="false" />
+    <service android:name="androidx.room.MultiInstanceInvalidationService"
+             android:exported="false"
+             android:directBootAware="true" />
+    <activity android:name="com.fyber.inneractive.sdk.activities.InneractiveInternalBrowserActivity"
+              android:screenOrientation="fullUser"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.fyber.inneractive.sdk.activities.InneractiveFullscreenAdActivity"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+              android:name="com.fyber.inneractive.sdk.activities.InneractiveRichMediaVideoPlayerActivityCore"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar"
+              android:name="com.fyber.inneractive.sdk.activities.InternalStoreWebpageActivity"
+              android:excludeFromRecents="true"
+              android:screenOrientation="sensor"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" />
+    <activity android:name="com.fyber.inneractive.sdk.activities.FyberReportAdActivity"
+              android:screenOrientation="fullUser"
+              android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+              android:hardwareAccelerated="true" />
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+             android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                 android:value="cct" />
+    </service>
+    <provider android:name="com.squareup.picasso.PicassoProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.com.squareup.picasso" />
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver"
+              android:permission="android.permission.DUMP"
+              android:enabled="true"
+              android:exported="true"
+              android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+             android:permission="android.permission.BIND_JOB_SERVICE"
+             android:exported="false" />
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+              android:exported="false" />
+    <uses-library android:name="org.apache.http.legacy"
+                  android:required="false" />
+    <activity android:theme="@style/Theme.NativeShareTransparent"
+              android:name="com.yasirkula.unity.NativeShareCustomShareDialogActivity"
+              android:exported="false" />
+    <receiver android:name="com.yasirkula.unity.NativeShareBroadcastListener"
+              android:exported="false" />
+    <provider android:name="com.yasirkula.unity.NativeShareContentProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.NativeShareContentProvider"
+              android:grantUriPermissions="true" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:label="GenericResolutionActivity"
+              android:name="com.google.games.bridge.GenericResolutionActivity"
+              android:exported="false">
+      <meta-data android:name="instantapps.clients.allowed"
+                 android:value="true" />
+    </activity>
+    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID"
+               android:value="ca-app-pub-6685996456292814~9090983008" />
+    <meta-data android:name="com.google.unity.ads.UNITY_VERSION"
+               android:value="6000.0.63f1" />
+    <meta-data android:name="com.google.android.gms.games.APP_ID"
+               android:value="883097641214" />
+    <meta-data android:name="com.google.android.gms.games.unityVersion"
+               android:value="2.1.0" />
+    <activity android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+              android:name="com.google.games.bridge.NativeBridgeActivity" />
+    <receiver android:name="com.unity.androidnotifications.UnityNotificationManager"
+              android:exported="false" />
+    <meta-data android:name="custom_notification_android_activity"
+               android:value="com.gametion.ludoking.LudoKingPlayerActivity" />
+    <meta-data android:name="com.unity.androidnotifications.exact_scheduling"
+               android:value="0" />
+    <provider android:name="com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider"
+              android:exported="false"
+              android:authorities="com.ludo.king.mbcomponentlifcycleprovider" />
+    <activity android:theme="@style/mbridge_transparent_activity_style"
+              android:name="com.mbridge.msdk.config.activity.MBRewardVideoActivity"
+              android:exported="false"
+              android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+    <service android:name="com.mbridge.msdk.config.activity.MBAdTaskWatchService"
+             android:exported="false"
+             android:stopWithTask="false" />
+    <activity android:theme="@style/mbridge_common_activity_style"
+              android:name="com.mbridge.msdk.activity.MBCommonActivity"
+              android:exported="false"
+              android:configChanges="keyboard|orientation" />
+    <activity android:name="com.mbridge.msdk.out.LoadingActivity" />
+    <activity android:theme="@style/mbridge_transparent_activity_style"
+              android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity"
+              android:configChanges="keyboardHidden|orientation|screenSize" />
+    <receiver android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@style/Theme.PlayCore.Transparent"
+              android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+              android:exported="false"
+              android:stateNotNeeded="true" />
+    <meta-data android:name="com.android.vending.splits.required"
+               android:value="true" />
+    <meta-data android:name="com.android.stamp.source"
+               android:value="https://play.google.com/store" />
+    <meta-data android:name="com.android.stamp.type"
+               android:value="STAMP_TYPE_DISTRIBUTION_APK" />
+    <meta-data android:name="com.android.vending.splits"
+               android:resource="@xml/splits0" />
+    <meta-data android:name="com.android.vending.derived.apk.id"
+               android:value="3" />
+  </application>
+</manifest>

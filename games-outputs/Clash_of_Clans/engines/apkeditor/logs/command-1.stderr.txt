@@ -1,0 +1,33 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Clash_of_Clans/input/c
+                     = om.supercell.clashofclans_190032022_base.apk             
+                  -o = /var/tmp/reverselens_games_scratch/Clash_of_Clans/engines
+                     = /apkeditor/raw/apkeditor/decoded-xml                     
+ ______________________________________________________________________________ 
+00.019 I: [DECOMPILE] Loading ...
+00.224 I: [DECOMPILE] Decompiling to xml ...
+00.577 I: [DECOMPILE] Initializing android framework ...
+00.578 I: [DECOMPILE] Loading android framework for version: 37
+00.679 I: [DECOMPILE] Initialized framework: android-36 (16)
+00.708 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+00.735 I: [DECOMPILE] Validating resource names ...
+00.798 I: [DECOMPILE] All resource names are valid
+00.798 I: [DECOMPILE] Decode: archive-info.json
+00.804 I: [DECOMPILE] Decode: uncompressed-files.json
+00.872 I: [DECOMPILE] Decoding: AndroidManifest.xml
+00.973 I: [DECOMPILE] public.xml: com.supercell.clashofclans -> package_1
+01.006 I: [DECOMPILE] Res files: resources
+02.239 I: [DECOMPILE] Ignore non bin xml: res/raw/braze_sdk_keep.xml
+02.248 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+02.651 I: [DECOMPILE] Dex files: 3
+02.651 I: [DECOMPILE] Loading full dex files ...
+06.505 I: [DECOMPILE] Baksmali: v037<10957> classes.dex
+20.785 I: [DECOMPILE] Baksmali: v037<12094> classes2.dex
+36.632 I: [DECOMPILE] Baksmali: v037<10396> classes3.dex
+49.027 I: [DECOMPILE] Extracting root files ...
+49.357 I: [DECOMPILE] Dumping signatures ...
+49.360 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Clash_of_Clans/engines/apkeditor/raw/apkeditor/decoded-xml

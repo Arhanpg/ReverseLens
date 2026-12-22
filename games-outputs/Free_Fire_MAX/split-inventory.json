@@ -1,0 +1,23 @@
+{
+  "base_apk": "com.dts.freefiremax_2019118645_base.apk",
+  "package_id": "com.dts.freefiremax",
+  "split_count": 3,
+  "splits": [
+    {
+      "name": "com.dts.freefiremax_2019118645_asset_pack_install_time.apk",
+      "sha256": "8bd6af060b152fdae7d74d304a4851b46ec557e4918b45394f8cfc086f830864",
+      "size_bytes": 359741745
+    },
+    {
+      "name": "com.dts.freefiremax_2019118645_base.apk",
+      "sha256": "a71716e7293266502e8918abdce49dfcc37ea23804fe1206fea63804d6bc1ca1",
+      "size_bytes": 15429225
+    },
+    {
+      "name": "com.dts.freefiremax_2019118645_config.arm64_v8a.apk",
+      "sha256": "d639087e2a8b357cb26e89bd9e53bd2967ddd239c9f61f32e065199320c1958b",
+      "size_bytes": 86301201
+    }
+  ],
+  "total_bytes": 461472171
+}

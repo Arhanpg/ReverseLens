@@ -1,0 +1,39 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_batch_scratch/io.voodoo.paper2_532_b
+                     = ase/input/io.voodoo.paper2_532_base.apk                  
+                  -o = /var/tmp/reverselens_batch_scratch/io.voodoo.paper2_532_b
+                     = ase/engines/apkeditor/raw/apkeditor/decoded-xml          
+ ______________________________________________________________________________ 
+00.061 I: [DECOMPILE] Loading ...
+00.408 I: [DECOMPILE] Decompiling to xml ...
+00.844 I: [DECOMPILE] Initializing android framework ...
+00.844 I: [DECOMPILE] Loading android framework for version: 36
+01.020 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.076 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.089 I: [DECOMPILE] Validating resource names ...
+01.163 I: [DECOMPILE] All resource names are valid
+01.164 I: [DECOMPILE] Decode: archive-info.json
+01.176 I: [DECOMPILE] Decode: uncompressed-files.json
+01.284 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.479 I: [DECOMPILE] public.xml: io.voodoo.paper2 -> package_1
+01.529 I: [DECOMPILE] Res files: resources
+03.503 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+03.504 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+03.504 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+03.775 I: [DECOMPILE] Dex files: 9
+06.001 I: [DECOMPILE] Baksmali: v039<8926> classes.dex
+21.730 I: [DECOMPILE] Baksmali: v039<7624> classes2.dex
+31.167 I: [DECOMPILE] Baksmali: v039<5774> classes3.dex
+40.233 I: [DECOMPILE] Baksmali: v039<9254> classes4.dex
+52.057 I: [DECOMPILE] Baksmali: v039<11742> classes5.dex
+01:06.745 I: [DECOMPILE] Baksmali: v039<8522> classes6.dex
+01:17.906 I: [DECOMPILE] Baksmali: v039<9096> classes7.dex
+01:30.032 I: [DECOMPILE] Baksmali: v039<5787> classes8.dex
+01:39.010 I: [DECOMPILE] Baksmali: v039<1282> classes9.dex
+01:40.507 I: [DECOMPILE] Extracting root files ...
+01:41.160 I: [DECOMPILE] Dumping signatures ...
+01:41.163 I: [DECOMPILE] Saved to: /var/tmp/reverselens_batch_scratch/io.voodoo.paper2_532_base/engines/apkeditor/raw/apkeditor/decoded-xml

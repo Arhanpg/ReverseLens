@@ -81,3 +81,31 @@ def test_unselected_engines_are_explicit_not_selected(tmp_path):
     assert rows["blutter"]["status"] == "not_selected"
     assert rows["hermes-dec"]["status"] == "not_selected"
     assert not (final / "engines/ghidra/engine-result.json").exists()
+
+
+def test_compact_retention_gzips_observations_and_index(tmp_path):
+    import gzip
+
+    scratch = tmp_path / "scratch" / "sample" / "engines" / "apktool"
+    (scratch / "raw/decoded/res/values").mkdir(parents=True)
+    (scratch / "raw/decoded/smali/com/example").mkdir(parents=True)
+    (scratch / "logs").mkdir()
+    (scratch / "raw/decoded/AndroidManifest.xml").write_text("<manifest/>")
+    (scratch / "raw/decoded/res/values/strings.xml").write_text("<resources/>")
+    (scratch / "raw/decoded/smali/com/example/Main.smali").write_text(".class public Lcom/example/Main;")
+    (scratch / "logs/command-1.stderr.txt").write_text("tool log")
+    _write_json(scratch / "normalized-observations.json", [{"observed_value": "hello"}])
+    _write_json(scratch / "engine-result.json", {
+        "engine_id": "apktool", "status": "succeeded",
+        "output_bytes": 1024, "artifact_count": 3, "artifacts": [{"path": "raw/decoded/AndroidManifest.xml"}],
+    })
+    final = tmp_path / "outputs" / "sample" / "engines" / "apktool"
+    result = retain_engine_outputs("apktool", scratch, final, {}, raw_retention="compact")
+    assert result["raw_retention"] == "compact"
+    assert result["raw_archive"] is None
+    assert (final / "raw/decoded/AndroidManifest.xml").is_file()
+    assert not (final / "raw/decoded/smali").exists()
+    obs = json.loads(gzip.decompress((final / "normalized-observations.json.gz").read_bytes()))
+    idx = json.loads(gzip.decompress((final / "raw-output-index.json.gz").read_bytes()))
+    assert obs[0]["observed_value"] == "hello"
+    assert idx["files"][0]["path"] == "raw/decoded/AndroidManifest.xml"

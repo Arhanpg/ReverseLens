@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="auto" package="com.pubg.imobile" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-feature android:glEsVersion="0x30000" android:required="true"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <queries>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.facebook.orca"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="com.google.android.play.games"/>
+        <package android:name="com.discord"/>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.android.chrome"/>
+        <package android:name="com.android.browser"/>
+        <package android:name="org.mozilla.firefox"/>
+        <package android:name="com.sec.android.app.sbrowser"/>
+        <package android:name="com.challengermode.android"/>
+        <package android:name="com.krafton.bgmilite"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <package android:name="com.microsoft.emmx"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.google.android.youtube"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT"/>
+            <data android:mimeType="vnd.android.cursor.dir/event"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="sms"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:path="tel:"/>
+        </intent>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.facebook.lite"/>
+    </queries>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="com.pubg.imobile.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <permission android:name="com.pubg.imobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.pubg.imobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:allowNativeHeapPointerTagging="false" android:appCategory="game" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="true" android:hardwareAccelerated="true" android:hasCode="true" android:icon="@mipmap/icon" android:label="@string/app_name" android:name="androidx.multidex.MultiDexApplication" android:networkSecurityConfig="@xml/network_security_config" android:resizeableActivity="true" android:roundIcon="@mipmap/icon_round" android:supportsRtl="true" android:usesCleartextTraffic="true">
+        <meta-data android:name="AnoStamp" android:value="7wwiMw8PDw4PDw8Op/3N16f9zdY="/>
+        <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+        <meta-data android:name="android.notch_support" android:value="true"/>
+        <activity android:debuggable="false" android:exported="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.epicgames.ue4.SplashActivity" android:resizeableActivity="true" android:screenOrientation="sensorLandscape" android:theme="@style/UE4SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="imobile1450"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="h5.battlegroundsmobileindia.com" android:pathPrefix="/ig/universallinks" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:debuggable="false" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.epicgames.ue4.GameActivity" android:resizeableActivity="true" android:screenOrientation="sensorLandscape" android:theme="@style/UE4BaseTheme">
+            <meta-data android:name="android.app.lib_name" android:value="UE4"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|uiMode|screenSize|density" android:name="com.pubg.imobile.DownloaderActivity" android:screenOrientation="sensorLandscape" android:theme="@style/UE4SplashTheme"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.EngineVersion" android:value="4.18.1"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.DepthBufferPreference" android:value="0"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bPackageDataInsideApk" android:value="false"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bVerifyOBBOnStartUp" android:value="true"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bShouldHideUI" android:value="true"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bAsanVersion" android:value="false"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.ProjectName" android:value="ShadowTrackerExtra"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bHasOBBFiles" android:value="true"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.BuildConfiguration" android:value="Shipping"/>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.bUseExternalFilesDir" android:value="true"/>
+        <meta-data android:name="android.min_aspect" android:value="1.0"/>
+        <meta-data android:name="miui.supportAppContinuity" android:value="true"/>
+        <meta-data android:name="com.google.android.gms.games.APP_ID" android:value="@string/app_id"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:enableOnBackInvokedCallback="false" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:resizeableActivity="true" android:theme="@android:style/Theme.Translucent"/>
+        <service android:foregroundServiceType="dataSync" android:name="com.pubg.imobile.OBBDownloaderService"/>
+        <receiver android:name="com.pubg.imobile.AlarmReceiver"/>
+        <receiver android:name="com.epicgames.ue4.LocalNotificationReceiver"/>
+        <meta-data android:name="android.max_aspect" android:value="2.74"/>
+        <meta-data android:name="isReprovideTimerOn" android:value="false"/>
+        <meta-data android:name="isShowErrDialog" android:value="false"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.centauri.oversea.business.CTIMallActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.centauri.oversea.business.pay.CTIProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:name="com.centauri.oversea.newnetwork.service.CTINetDetectService" android:process=":networkDetector"/>
+        <meta-data android:name="isQuerySecondSkuDetails" android:value="true"/>
+        <meta-data android:name="com.gcore.rdm.uuid" android:value="2096e2ac-b50e-4a8c-b01a-59c22386e5c1"/>
+        <meta-data android:name="HDmpve.HDmpve.GameId" android:value="@string/hdmpve_game_id"/>
+        <meta-data android:name="HDmpve.HDmpve.GameKey" android:value="@string/hdmpve_game_key"/>
+        <meta-data android:name="HDmpve.HDmpveCore.RemoteConfigUrl" android:value="@string/hdmpve_config_url"/>
+        <meta-data android:name="HDmpve.HDmpveCore.LogLevel" android:value="Error"/>
+        <meta-data android:name="HDmpve.HDmpveCore.LogAppendMode" android:value="0"/>
+        <meta-data android:name="HDmpve.HDmpveCore.LogCompress" android:value="1"/>
+        <meta-data android:name="HDmpve.HDmpveCore.LogPubKey" android:value="270d9d51fe74584e5729f7bd1bce0174d5dba599f8415e4000b15d7e917ce068951f2fd64af566a1925e0da50b76f915c94fc8d4d60b720ffed40b18176a9aa5"/>
+        <meta-data android:name="HDmpve.TDM.TGEMIT_ROUTER_ADDRESS_FORMAL" android:value="@string/hdmpve_tdm_url"/>
+        <meta-data android:name="HDmpve.HDmpveCore.EnableVersionCode" android:value="true"/>
+        <provider android:authorities="com.pubg.imobile.ApolloFileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.gcore.hdmpve.ApolloProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/apollo_file_paths"/>
+        </provider>
+        <meta-data android:name="com.gpc.helpshift.HelpshiftAppKey" android:value="286b72a39d70724ab4ff6a5550826dfb"/>
+        <meta-data android:name="com.gpc.helpshift.HelpshiftDomainName" android:value="bgmi.helpshift.com"/>
+        <meta-data android:name="com.gpc.helpshift.HelpshiftAppId" android:value="bgmi_platform_20230601201718270-75fa8fbecb318e7"/>
+        <meta-data android:name="android.vendor.full_screen" android:value="true"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:exported="true" android:launchMode="singleTop" android:multiprocess="true" android:name="com.itop.imsdk.android.base.IMSDKProxyActivity" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.itop.twitterwrapper.TwitterWebActivity" android:screenOrientation="sensorLandscape" android:theme="@style/TwitterTheme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:exported="false" android:name="com.itop.imsdk.android.login.apple.WebLoginActivity" android:screenOrientation="sensor" android:theme="@style/WebLoginTheme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.itop.imsdk.android.base.login.customtabs.ITOPCustomTabActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="twitter-auth" android:scheme="itoptwitter1450"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="facebook-auth" android:scheme="itopfacebook1450"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="discord-auth" android:scheme="itopdiscord1450"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="apple-auth" android:scheme="itopapple1450"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.blue.studio.IGProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="igproxy1450"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="IMSDK_SERVER_SDKAPI" android:value="@string/imsdk_server_sdkapi"/>
+        <meta-data android:name="IMSDK_SERVER_NOTICE" android:value="@string/imsdk_server_notice"/>
+        <meta-data android:name="IMSDK_SERVER_HELP" android:value="@string/imsdk_server_help"/>
+        <meta-data android:name="IMSDK_SERVER_HELP_SCHEME" android:value="@string/imsdk_server_help_scheme"/>
+        <meta-data android:name="IMSDK_SERVER_CONFIG" android:value="@string/imsdk_server_config"/>
+        <meta-data android:name="IMSDK_GAME_ID" android:value="@integer/imsdk_game_id"/>
+        <meta-data android:name="IMSDK_LOG_LEVEL" android:value="@integer/imsdk_log_level"/>
+        <meta-data android:name="IMSDK_NOTICE_INTERVAL_REQUEST" android:value="@integer/imsdk_notice_interval_request"/>
+        <meta-data android:name="IMSDK_NETWORK_TIMEOUT_MS" android:value="@integer/imsdk_network_timeout_ms"/>
+        <meta-data android:name="IMSDK_NETWORK_MAX_RETRIES" android:value="@integer/imsdk_network_max_retries"/>
+        <meta-data android:name="IMSDK_BIND_MODIFY_API_BY_SDK" android:value="true"/>
+        <meta-data android:name="IMSDK_WEB_LOGIN_BASE_URL" android:value="@string/imsdk_web_login_base_url"/>
+        <meta-data android:name="IMSDK_GOOGLE_CREDENTIALS_MANAGER_ENABLED" android:value="false"/>
+        <meta-data android:name="IMSDK_APPLE_CLIENT_ID" android:value="@string/imsdk_apple_client_id"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/notification_icon"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:label="@string/app_name" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:name="com.facebook.CustomTabMainActivity"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/imsdk_facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/imsdk_facebook_client_token"/>
+        <meta-data android:name="IMSDK_GOOGLE_CLIENT_KEY" android:value="@string/imsdk_google_client_key"/>
+        <meta-data android:name="IMSDK_FACEBOOK_AUTO_LOGOUT" android:value="true"/>
+        <meta-data android:name="IMSDK_NEW_API_ENABLE" android:value="false"/>
+        <meta-data android:name="IMSDK_BIND_FORCE_TARGET_LOGOUT" android:value="true"/>
+        <meta-data android:name="IMSDK_INNER_REPORT_TYPE" android:value="@string/imsdk_inner_report_type"/>
+        <meta-data android:name="IMSDK_STAT_ADJUST_APP_TOKEN" android:value="@string/imsdk_adjust_apptoken"/>
+        <meta-data android:name="IMSDK_ADJUST_SECRETID" android:value="@string/imsdk_adjust_secretid"/>
+        <meta-data android:name="IMSDK_ADJUST_INFO1" android:value="@string/imsdk_adjust_info01"/>
+        <meta-data android:name="IMSDK_ADJUST_INFO2" android:value="@string/imsdk_adjust_info02"/>
+        <meta-data android:name="IMSDK_ADJUST_INFO3" android:value="@string/imsdk_adjust_info03"/>
+        <meta-data android:name="IMSDK_ADJUST_INFO4" android:value="@string/imsdk_adjust_info04"/>
+        <meta-data android:name="IMSDK_ADJUST_PREINSTALL_TRACKING" android:value="true"/>
+        <meta-data android:name="IMSDK_ADJUST_URL_STRATEGY" android:value="@string/adjust_url_strategy"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <service android:exported="true" android:name="com.blue.studio.IGFirebaseInstanceIDService">
+            <intent-filter>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION"/>
+                <category android:name="com.pubg.imobile"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="true" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.facebook.app.FacebookContentProvider655359725392741" android:exported="true" android:name="com.facebook.FacebookContentProvider"/>
+        <meta-data android:name="TWITTER_CONSUMER_KEY" android:value="@string/twitter_consumer_key"/>
+        <meta-data android:name="TWITTER_CONSUMER_SECRET" android:value="@string/twitter_consumer_secret"/>
+        <meta-data android:name="IMSDK_TWITTER_LOGIN_USING_WEB" android:value="true"/>
+        <meta-data android:name="IMSDK_TWITTER_LOGIN_MODE_SWITCH" android:value="0"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|screenSize|fontScale" android:launchMode="singleTask" android:name="com.itop.imsdk.android.webview.itop.WebViewWithFavActivity" android:process=":imsdk_inner_webview" android:screenOrientation="sensor" android:theme="@style/IMSDKWebViewTheme" android:windowSoftInputMode="adjustPan"/>
+        <service android:name="com.itop.imsdk.android.webview.itop.WebViewService"/>
+        <meta-data android:name="IMSDK_WEBVIEW_SHOW_HORIZONTAL_BAR" android:value="false"/>
+        <meta-data android:name="IMSDK_WEBVIEW_SHOW_VERTICAL_BAR" android:value="false"/>
+        <meta-data android:name="IMSDK_WEBVIEW_ITOP_X5_UPLOAD" android:value="false"/>
+        <meta-data android:name="IMSDK_WEBVIEW_ITOP_X5_CORE_WORK" android:value="false"/>
+        <meta-data android:name="IMSDK_WEBVIEW_ITOP_NAV_NEST_SCROLL" android:value="true"/>
+        <meta-data android:name="IMSDK_WEBVIEW_ITOP_NAV_HIDE" android:value="false"/>
+        <provider android:authorities="com.pubg.imobile.IMSDKFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.itop.imsdk.android.friend.IMSDKFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/imsdk_file_paths"/>
+        </provider>
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="@string/admob_application_id"/>
+        <meta-data android:name="IMSDK_ADPIEX_APP_ID" android:value="@string/imsdk_adpiex_app_id"/>
+        <meta-data android:name="IMSDK_ADPIEX_AD_TYPE" android:value="@integer/imsdk_adpiex_ad_type"/>
+        <meta-data android:name="IMSDK_ADPIEX_SLOT_ID_REWARD" android:value="@string/imsdk_adpiex_slot_id_reward"/>
+        <meta-data android:name="IMSDK_ADPIEX_SLOT_ID_INTERSTITIAL" android:value="@string/imsdk_adpiex_slot_id_interstitial"/>
+        <meta-data android:name="IMSDK_SERVER_UNIFIED_ACCOUNT" android:value="@string/imsdk_server_unified_account"/>
+        <meta-data android:name="IMSDK_SERVER_UNIFIED_ACCOUNT_BACKUP" android:value="@string/imsdk_server_unified_account_backup"/>
+        <meta-data android:name="IMSDK_UNIFIED_ACCOUNT_APP_ID" android:value="@string/imsdk_unified_account_app_id"/>
+        <meta-data android:name="IMSDK_UNIFIED_ACCOUNT_CHECK_PASSWORD" android:value="false"/>
+        <meta-data android:name="IMSDK_UNIFIED_ACCOUNT_PLATFORM_TYPE" android:value="3"/>
+        <meta-data android:name="IMSDK_UNIFIED_ACCOUNT_CHANNEL_ID" android:value="42"/>
+        <meta-data android:name="IMSDK_CHECK_CHANNEL_LOGIN_STATUS" android:value="false"/>
+        <meta-data android:name="IMSDK_WHATSAPP_LOGIN_TIMEOUT" android:value="@integer/imsdk_whatsapp_login_timeout"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|density" android:exported="true" android:launchMode="singleTop" android:multiprocess="true" android:name="com.itop.imsdk.android.login.whatsapp.IMSDKWhatsAppProxyActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="h5.battlegroundsmobileindia.com" android:pathPrefix="/in/itop/whatsapp" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.epicgames.ue4.GameActivity.SplashMo" android:value="2201122G,24117RN76G,24117RN76O,23053RN02A,23053RN02Y,23053RN02I,23053RN02L,23077RABDC"/>
+        <meta-data android:name="QFirebase_RemoteConfig_DEBUG" android:value="false"/>
+        <meta-data android:name="QFirebase_RemoteConfig_CacheSeconds" android:value="900"/>
+        <meta-data android:name="google_analytics_default_allow_analytics_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_storage" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_user_data" android:value="true"/>
+        <meta-data android:name="google_analytics_default_allow_ad_personalization_signals" android:value="true"/>
+        <meta-data android:name="ignore_alien_screen_arr" android:resource="@array/ignore_alien_screen_arr"/>
+        <service android:enabled="true" android:foregroundServiceType="dataSync" android:name="com.blue.studio.download.GCBGDownloadService"/>
+        <service android:enabled="true" android:foregroundServiceType="microphone" android:name="com.blue.studio.voicechat.BackgroundVoiceChatService"/>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|uiMode|screenSize|density" android:name="com.blue.studio.GameProcessUtility" android:screenOrientation="sensorLandscape" android:theme="@style/UE4SplashTheme"/>
+        <provider android:authorities="com.pubg.imobile.share.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.blue.studio.share.QFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.pubg.imobile.touch_transmission.fileprovider" android:exported="true" android:grantUriPermissions="false" android:name="com.gamespace.ts.TSFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/transmission_provider_paths"/>
+        </provider>
+        <provider android:authorities="com.pubg.imobile.meemo_init" android:exported="false" android:name="com.sirius.flutter.MeemoInitProvider" android:process=":plugin"/>
+        <service android:exported="false" android:name="com.sirius.flutter.im.MeemoBGService" android:process=":plugin">
+            <intent-filter>
+                <action android:name="query_live_status"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="show_danmu_toggle"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="sns.action.CLOSE_PIP"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.sirius.flutter.im.SNSFlutterActivity" android:process=":plugin" android:screenOrientation="sensorLandscape" android:theme="@style/MeemoSDKTheme" android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="true"/>
+            <meta-data android:name="io.flutter.app.android.SplashScreenUntilFirstFrame" android:value="true"/>
+            <meta-data android:name="io.flutter.embedding.android.SplashScreenDrawable" android:resource="@drawable/flutter_splash"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.sirius.flutter.engine.ShortcutActivity" android:process=":plugin" android:screenOrientation="sensorPortrait" android:theme="@style/MeemoShortcutSplashTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.sirius.flutter.engine.DeeplinkActivity" android:process=":plugin" android:screenOrientation="sensorLandscape" android:theme="@style/MeemoSDKTheme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="meemo" android:scheme="imobile1450"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.sirius.flutter.engine.LoadingActivity" android:process=":plugin" android:screenOrientation="sensorLandscape" android:theme="@style/MeemoSDKTheme" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.yalantis.ucrop.UCropActivity" android:screenOrientation="landscape" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.3.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="flutterProjectType" android:value="module"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.pubg.imobile" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|screenSize|density|layoutDirection|fontScale" android:name="com.pichillilorenzo.flutter_inappwebview.in_app_browser.InAppBrowserActivity" android:theme="@style/AppTheme"/>
+        <activity android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ChromeCustomTabsActivity" android:theme="@style/ThemeTransparent"/>
+        <receiver android:name="com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ActionBroadcastReceiver"/>
+        <meta-data android:name="io.flutter.embedded_views_preview" android:value="true"/>
+        <provider android:authorities="com.pubg.imobile.flutter_inappwebview.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.pichillilorenzo.flutter_inappwebview.WebViewFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/inappwebview_provider_paths"/>
+        </provider>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.helpshift.activities.HSMainActivity" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.helpshift.proactive.HSProactiveNotificationActivity" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.helpshift.activities.HSDebugActivity" android:theme="@style/Theme.AppCompat.NoActionBar"/>
+        <provider android:authorities="com.pubg.imobile.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.ads.AdService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.gms.ads.OutOfContextTestingActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.google.android.gms.ads.NotificationHandlerActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true"/>
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION" android:value="true"/>
+        <provider android:authorities="com.pubg.imobile.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.pubg.imobile.adjust-lifecycle-provider" android:exported="false" android:name="com.adjust.sdk.SystemLifecycleContentProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <property android:name="android.adservices.AD_SERVICES_CONFIG" android:resource="@xml/ga_ad_services_config"/>
+        <provider android:authorities="com.pubg.imobile.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.InterstitialActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.videoads.VideoFullScreenActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.SP_InterstitialActivity" android:process=":adpie" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.videoads.SP_VideoFullScreenActivity" android:process=":adpie" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.L_InterstitialActivity" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.videoads.L_VideoFullScreenActivity" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.L_SP_InterstitialActivity" android:process=":adpie" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.gomfactory.adpie.sdk.videoads.L_SP_VideoFullScreenActivity" android:process=":adpie" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTop" android:name="com.gomfactory.adpie.sdk.InAppBrowser" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:windowSoftInputMode="adjustResize"/>
+        <service android:exported="false" android:foregroundServiceType="shortService" android:name="com.sirius.meemo.foreground_service.ForegroundService"/>
+        <provider android:authorities="com.pubg.imobile.flutter.share_provider" android:exported="false" android:grantUriPermissions="true" android:name="dev.fluttercommunity.plus.share.ShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/flutter_share_file_paths"/>
+        </provider>
+        <activity android:exported="false" android:name="io.flutter.plugins.urllauncher.WebViewActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.twitter.sdk.android.core.identity.OAuthActivity"/>
+        <provider android:authorities="com.pubg.imobile.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+    </application>
+</manifest>

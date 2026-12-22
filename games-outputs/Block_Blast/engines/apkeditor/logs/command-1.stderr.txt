@@ -1,0 +1,44 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Block_Blast/input/com.
+                     = block.juggle_11220_base.apk                              
+                  -o = /var/tmp/reverselens_games_scratch/Block_Blast/engines/ap
+                     = keditor/raw/apkeditor/decoded-xml                        
+ ______________________________________________________________________________ 
+00.043 I: [DECOMPILE] Loading ...
+00.592 I: [DECOMPILE] Decompiling to xml ...
+01.134 I: [DECOMPILE] Initializing android framework ...
+01.135 I: [DECOMPILE] Loading android framework for version: 36
+01.396 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.449 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.633 I: [DECOMPILE] Validating resource names ...
+01.727 I: [DECOMPILE] All resource names are valid
+01.728 I: [DECOMPILE] Decode: archive-info.json
+01.742 I: [DECOMPILE] Decode: uncompressed-files.json
+01.900 I: [DECOMPILE] Decoding: AndroidManifest.xml
+02.059 I: [DECOMPILE] public.xml: com.block.juggle -> package_1
+02.129 I: [DECOMPILE] Res files: resources
+04.895 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+04.898 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+04.908 I: [DECOMPILE] Ignore non bin xml: res/raw/pangle_mediation_keep.xml
+05.206 I: [DECOMPILE] Dex files: 14
+05.488 I: [DECOMPILE] Baksmali: v035<45> classes.dex
+07.241 I: [DECOMPILE] Baksmali: v037<6720> classes2.dex
+19.241 I: [DECOMPILE] Baksmali: v037<5987> classes3.dex
+29.607 I: [DECOMPILE] Baksmali: v037<6249> classes4.dex
+39.788 I: [DECOMPILE] Baksmali: v037<5926> classes5.dex
+48.942 I: [DECOMPILE] Baksmali: v037<6980> classes6.dex
+59.900 I: [DECOMPILE] Baksmali: v037<6963> classes7.dex
+01:10.549 I: [DECOMPILE] Baksmali: v037<6962> classes8.dex
+01:21.431 I: [DECOMPILE] Baksmali: v037<6442> classes9.dex
+01:31.999 I: [DECOMPILE] Baksmali: v037<7982> classes10.dex
+01:43.777 I: [DECOMPILE] Baksmali: v037<8113> classes11.dex
+01:54.380 I: [DECOMPILE] Baksmali: v037<6226> classes12.dex
+02:04.492 I: [DECOMPILE] Baksmali: v037<5605> classes13.dex
+02:13.521 I: [DECOMPILE] Baksmali: v037<38> classes14.dex
+02:13.592 I: [DECOMPILE] Extracting root files ...
+02:20.114 I: [DECOMPILE] Dumping signatures ...
+02:20.116 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Block_Blast/engines/apkeditor/raw/apkeditor/decoded-xml

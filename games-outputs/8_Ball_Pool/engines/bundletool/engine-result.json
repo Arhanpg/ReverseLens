@@ -1,0 +1,21 @@
+{
+  "adapter_version": "0.4.0",
+  "completed_at": "2026-12-22T12:05:02Z",
+  "cpu_time_ms": 0,
+  "duration_ms": 0,
+  "engine_id": "bundletool",
+  "engine_version": "1.18.3",
+  "execution_id": "863c8305-b1e7-468c-b697-c5b27766867c",
+  "exit_code": null,
+  "input_sha256": "facb976c48e0ff6a5816cd084ec15a10180e8c8a94003affc91992338596fdaa",
+  "observation_count": 0,
+  "output_bytes": 0,
+  "output_file_count": 0,
+  "peak_rss_bytes": 0,
+  "run_id": "run-25efc7e35dc8",
+  "schema_version": "1.0.0",
+  "status": "not_selected",
+  "warnings": [
+    "Engine was not selected for this batch run."
+  ]
+}

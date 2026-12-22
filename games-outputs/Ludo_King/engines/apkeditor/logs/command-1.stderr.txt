@@ -1,0 +1,38 @@
+00.000 I: [DECOMPILE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+                  -t = xml                                                      
+           -load-dex = 3                                                        
+            -dex-lib = internal                                                 
+      -comment-level = basic                                                    
+                  -i = /var/tmp/reverselens_games_scratch/Ludo_King/input/com.lu
+                     = do.king_435_base.apk                                     
+                  -o = /var/tmp/reverselens_games_scratch/Ludo_King/engines/apke
+                     = ditor/raw/apkeditor/decoded-xml                          
+ ______________________________________________________________________________ 
+00.051 I: [DECOMPILE] Loading ...
+00.336 I: [DECOMPILE] Decompiling to xml ...
+00.866 I: [DECOMPILE] Initializing android framework ...
+00.866 I: [DECOMPILE] Loading android framework for version: 36
+01.012 I: [DECOMPILE] Initialized framework: android-36 (16)
+01.057 I: [DECOMPILE] [SANITIZE]: Sanitizing paths ...
+01.088 I: [DECOMPILE] Validating resource names ...
+01.144 I: [DECOMPILE] All resource names are valid
+01.144 I: [DECOMPILE] Decode: archive-info.json
+01.153 I: [DECOMPILE] Decode: uncompressed-files.json
+01.197 I: [DECOMPILE] Decoding: AndroidManifest.xml
+01.319 I: [DECOMPILE] public.xml: com.ludo.king -> package_1
+01.362 I: [DECOMPILE] Res files: resources
+03.281 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_common_keep.xml
+03.282 I: [DECOMPILE] Ignore non bin xml: res/raw/firebase_crashlytics_keep.xml
+03.285 I: [DECOMPILE] Ignore non bin xml: res/raw/keep_cronet_api.xml
+03.943 I: [DECOMPILE] Dex files: 8
+05.720 I: [DECOMPILE] Baksmali: v037<8948> classes.dex
+20.078 I: [DECOMPILE] Baksmali: v037<7975> classes2.dex
+32.050 I: [DECOMPILE] Baksmali: v037<9245> classes3.dex
+46.443 I: [DECOMPILE] Baksmali: v037<12341> classes4.dex
+01:03.145 I: [DECOMPILE] Baksmali: v037<8057> classes5.dex
+01:13.331 I: [DECOMPILE] Baksmali: v037<8870> classes6.dex
+01:25.631 I: [DECOMPILE] Baksmali: v037<7546> classes7.dex
+01:35.855 I: [DECOMPILE] Baksmali: v037<1529> classes8.dex
+01:38.230 I: [DECOMPILE] Extracting root files ...
+01:39.139 I: [DECOMPILE] Dumping signatures ...
+01:39.142 I: [DECOMPILE] Saved to: /var/tmp/reverselens_games_scratch/Ludo_King/engines/apkeditor/raw/apkeditor/decoded-xml
