@@ -27,6 +27,11 @@ if str(ROOT) not in sys.path:
 if str(ROOT / "worker") not in sys.path:
     sys.path.insert(0, str(ROOT / "worker"))
 
+# Note: configure_deep_env() should run before importing normalizer so module-level
+# MAX_OBSERVATIONS picks up REVERSE_LENS_MAX_OBSERVATIONS when invoked directly.
+if __name__ == "__main__":
+    os.environ.setdefault("REVERSE_LENS_MAX_OBSERVATIONS", "500000")
+
 from reverselens_worker.android_runtime import classify_android_apk  # noqa: E402
 from reverselens_worker.engine_runner import ADAPTER_VERSION, TOOL_VERSIONS, execute  # noqa: E402
 from reverselens_worker.normalizer import _SECRET_VALUE  # noqa: E402
