@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import uuid
 import xml.etree.ElementTree as ET
@@ -9,7 +10,20 @@ from urllib.parse import urlsplit, urlunsplit
 from pathlib import Path
 
 ANDROID_NS = "{http://schemas.android.com/apk/res/android}"
-MAX_OBSERVATIONS = 100000
+
+
+def _observation_limit_from_env() -> int:
+    raw = os.getenv("REVERSE_LENS_MAX_OBSERVATIONS", "100000")
+    try:
+        value = int(raw)
+    except ValueError as exc:
+        raise ValueError("REVERSE_LENS_MAX_OBSERVATIONS must be an integer") from exc
+    if not 1000 <= value <= 2_000_000:
+        raise ValueError("REVERSE_LENS_MAX_OBSERVATIONS must be between 1000 and 2000000")
+    return value
+
+
+MAX_OBSERVATIONS = _observation_limit_from_env()
 
 
 class _ObservationRows(list):

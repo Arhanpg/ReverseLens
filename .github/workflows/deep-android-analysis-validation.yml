@@ -1,0 +1,55 @@
+name: Deep Android analysis validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/deep_static_analysis.py"
+      - "scripts/run_deep_game_analysis.py"
+      - "scripts/adb_capture_session.py"
+      - "scripts/batch_analyze_apks.py"
+      - "worker/reverselens_worker/**"
+      - "worker/tests/test_deep_analysis_configuration.py"
+      - "tests/test_deep_android_analysis.py"
+      - ".github/workflows/deep-android-analysis-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/deep_static_analysis.py"
+      - "scripts/run_deep_game_analysis.py"
+      - "scripts/adb_capture_session.py"
+      - "scripts/batch_analyze_apks.py"
+      - "worker/reverselens_worker/**"
+      - "worker/tests/test_deep_analysis_configuration.py"
+      - "tests/test_deep_android_analysis.py"
+      - ".github/workflows/deep-android-analysis-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install test runner
+        run: python -m pip install --upgrade pip pytest requests
+      - name: Compile analysis tools
+        env:
+          PYTHONPATH: worker
+        run: |
+          python -m compileall -q scripts/deep_static_analysis.py scripts/run_deep_game_analysis.py scripts/adb_capture_session.py scripts/batch_analyze_apks.py worker/reverselens_worker
+      - name: Run deep-analysis and specialist regression tests
+        env:
+          PYTHONPATH: worker
+        run: |
+          python -m pytest -q \
+            tests/test_deep_android_analysis.py \
+            worker/tests/test_deep_analysis_configuration.py \
+            worker/tests/test_phase4_specialists.py \
+            worker/tests/test_normalizer.py

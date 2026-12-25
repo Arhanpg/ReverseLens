@@ -311,6 +311,7 @@ def analyze_single_apk(
                     and existing_res.get("adapter_version") == ADAPTER_VERSION
                     and existing_res.get("engine_version") == TOOL_VERSIONS.get(engine_id, "unknown")
                     and existing_res.get("status") in {"succeeded", "incompatible"}
+                    and not existing_res.get("normalization", {}).get("truncated", False)
                     and existing_res.get("raw_retention") == raw_retention
                     and (
                         (raw_retention == "archive" and (final_engine_dir / "raw-output.tar.gz").is_file())
