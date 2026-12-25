@@ -75,6 +75,8 @@ def test_deep_static_scan_indexes_source_ads_models_and_ghidra(tmp_path):
     # Native libraries are not misclassified as serialized model files.
     model_csv = (app / "deep-analysis/model-artifact-candidates.csv").read_text(encoding="utf-8")
     assert "libgame.so" not in model_csv
+    assert "sha256" in model_csv.splitlines()[0]
+    assert len(model_csv.splitlines()[1].split(",")[3]) == 64
 
 
 def test_ad_log_events_are_classified_and_summarized_by_state():

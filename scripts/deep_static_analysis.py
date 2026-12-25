@@ -344,7 +344,7 @@ def analyze_app(app_dir: Path) -> dict:
         "app", "engine", "path", "line", "term", "evidence_type", "snippet"
     ])
     write_csv("model-artifact-candidates.csv", model_files, [
-        "engine", "path", "size_bytes", "sha256_prefix", "candidate_evidence",
+        "engine", "path", "size_bytes", "sha256", "candidate_evidence",
         "confidence", "scan_truncated"
     ])
     write_csv("model-runtime-references.csv", runtime_refs, [

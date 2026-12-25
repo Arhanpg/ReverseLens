@@ -23,8 +23,10 @@ public class ExportProgramAnalysis extends ghidra.app.script.GhidraScript {
     private static final int DEFAULT_DECOMPILE_FUNCTIONS = 2500;
     private static final int DEFAULT_MAX_PSEUDOCODE_CHARS = 20000;
     private static final Pattern HIGH_SIGNAL_NAME = Pattern.compile(
-        "(?i).*(ad|reward|monet|model|predict|infer|score|difficulty|native|jni|"
-        + "config|experiment|remote|http|grpc|tensorflow|onnx|xgboost|lightgbm).*"
+        "(?i).*(^|[^a-z0-9])(ad|ads|adunit|admanager|adloader|adview|adshow|"
+        + "adrequest|adnetwork|adrevenue|applovin|reward|impression|monet|model|"
+        + "predict|inference|score|difficulty|native|jni|config|experiment|remote|"
+        + "http|grpc|tensorflow|onnx|xgboost|lightgbm)([^a-z0-9]|$).*"
     );
 
     private String escape(String value) {

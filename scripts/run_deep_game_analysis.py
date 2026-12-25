@@ -102,7 +102,7 @@ def collect_statuses(output_dir: Path, only_apk_names: set[str] | None = None) -
         "schema_version": "1.0.0",
         "apps_seen": len(apps),
         "apps": apps,
-        "all_requested_engines_clean": all(
+        "all_requested_engines_clean": bool(apps) and all(
             row.get("completed", False) and not row.get("incomplete_or_truncated")
             for row in apps
         ),
