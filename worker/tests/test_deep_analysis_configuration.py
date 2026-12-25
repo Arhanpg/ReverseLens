@@ -42,7 +42,7 @@ def test_ghidra_export_budgets_are_passed_to_postscript(tmp_path, monkeypatch):
     commands = specialist_commands("ghidra", apk, tmp_path / "raw", profile)
     command = commands[0]
     post_script = command.index("-postScript")
-    assert command[post_script + 2:post_script + 6] == ["1234", "5678", "321", "16000"]
+    assert command[post_script + 3:post_script + 7] == ["1234", "5678", "321", "16000"]
     assert "-analysisTimeoutPerFile" in command
     assert "-max-cpu" in command
 
