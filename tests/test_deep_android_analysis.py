@@ -71,7 +71,7 @@ def test_deep_static_scan_indexes_source_ads_models_and_ghidra(tmp_path):
     assert (app / "deep-analysis/ad-callsite-candidates.csv").is_file()
     assert (app / "deep-analysis/model-artifact-candidates.csv").is_file()
     assert (app / "deep-analysis/native-function-index.csv").is_file()
-    assert "not proof" in summary["ad_static_analysis"]["note"]
+    assert "do not prove" in summary["ad_static_analysis"]["note"]
     # Native libraries are not misclassified as serialized model files.
     model_csv = (app / "deep-analysis/model-artifact-candidates.csv").read_text(encoding="utf-8")
     assert "libgame.so" not in model_csv

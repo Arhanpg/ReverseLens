@@ -38,7 +38,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - name: Install test runner
-        run: python -m pip install --upgrade pip pytest
+        run: python -m pip install --upgrade pip pytest requests
       - name: Compile analysis tools
         env:
           PYTHONPATH: worker
