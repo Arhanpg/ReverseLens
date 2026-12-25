@@ -48,22 +48,28 @@ def main() -> int:
     if os.name != "posix":
         print("resource_wrapper: POSIX resource limits are required", file=sys.stderr)
         return 2
-    if not 1 <= timeout <= 3600:
-        print("resource_wrapper: wall timeout must be between 1 and 3600 seconds", file=sys.stderr)
+    if not 1 <= timeout <= 18000:
+        print("resource_wrapper: wall timeout must be between 1 and 18000 seconds", file=sys.stderr)
         return 2
-    if not 1 <= cpu_seconds <= 3600:
-        print("resource_wrapper: CPU limit must be between 1 and 3600 seconds", file=sys.stderr)
+    if not 1 <= cpu_seconds <= 14400:
+        print("resource_wrapper: CPU limit must be between 1 and 14400 seconds", file=sys.stderr)
         return 2
 
     max_output = int(os.getenv("REVERSE_LENS_MAX_CAPTURE_BYTES", str(DEFAULT_CAPTURE_BYTES)))
     max_file_bytes = int(os.getenv("REVERSE_LENS_MAX_FILE_BYTES", str(1024 * 1024 * 1024)))
-    max_open_files = int(os.getenv("REVERSE_LENS_MAX_OPEN_FILES", "256"))
-    max_processes = int(os.getenv("REVERSE_LENS_MAX_PROCESSES", "128"))
+    max_open_files = int(os.getenv("REVERSE_LENS_MAX_OPEN_FILES", "4096"))
+    max_processes = int(os.getenv("REVERSE_LENS_MAX_PROCESSES", "512"))
     if not 1024 <= max_output <= 64 * 1024 * 1024:
         print("resource_wrapper: invalid stdout/stderr capture limit", file=sys.stderr)
         return 2
     if not 1024 * 1024 <= max_file_bytes <= 4 * 1024 * 1024 * 1024:
         print("resource_wrapper: invalid child file-size limit", file=sys.stderr)
+        return 2
+    if not 64 <= max_open_files <= 65536:
+        print("resource_wrapper: invalid open-files limit", file=sys.stderr)
+        return 2
+    if not 16 <= max_processes <= 4096:
+        print("resource_wrapper: invalid process limit", file=sys.stderr)
         return 2
 
     started = time.monotonic()

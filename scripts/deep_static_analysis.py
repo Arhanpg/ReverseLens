@@ -55,8 +55,11 @@ MODEL_RUNTIME_RE = re.compile(
     "|".join(re.escape(x) for x in sorted(MODEL_RUNTIME_TERMS, key=len, reverse=True)), re.I
 )
 SECRET_RE = re.compile(
-    r"(?i)\b(bearer\s+)[A-Za-z0-9._~+/-]{8,}|"
-    r"\b(password|passwd|token|secret|api[_-]?key)\s*[:=]\s*[\"']?[^\"'\s,;]{6,}"
+    r"(?i)(?:(?-i:AIza[0-9A-Za-z_-]{35})|AKIA[0-9A-Z]{16}|(?:gh[pousr]_[A-Za-z0-9_]{20,})|"
+    r"(?:sk-[A-Za-z0-9_-]{20,})|(?:xox[baprs]-[0-9A-Za-z-]{10,})|"
+    r"(?:eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{8,})|"
+    r"\b(bearer\s+)[A-Za-z0-9._~+/-]{8,}|"
+    r"\b(password|passwd|token|secret|api[_-]?key)\s*[:=]\s*[\"']?[^\"'\s,;]{6,})"
 )
 URL_QUERY_RE = re.compile(r"(https?://[^\s\"'<>?]+)\?[^\s\"'<>]+")
 
@@ -81,6 +84,33 @@ def _entry_limit(path: str) -> int:
     return MAX_BINARY_BYTES if suffix == ".so" or suffix in MODEL_SUFFIXES or suffix == ".bin" else MAX_SOURCE_BYTES
 
 
+SOURCE_INDEX_SUFFIXES = {
+    ".java", ".kt", ".kts", ".smali", ".cpp", ".cc", ".c", ".h", ".hpp", ".mm", ".m",
+}
+SKIP_MEDIA_SUFFIXES = {
+    ".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".ico", ".svg",
+    ".mp3", ".ogg", ".wav", ".aac", ".m4a", ".flac", ".mp4", ".webm",
+    ".ttf", ".otf", ".woff", ".woff2", ".dex", ".arsc",
+}
+
+
+def _needs_entry_read(rel: str) -> bool:
+    suffix = Path(rel).suffix.lower()
+    lower_path = rel.lower()
+    if suffix == ".so":
+        return True
+    if suffix == ".json" and "ghidra-export" in lower_path:
+        return True
+    if suffix in MODEL_SUFFIXES or (suffix == ".bin" and MODEL_NAME_HINT.search(rel)):
+        return True
+    if suffix in SOURCE_INDEX_SUFFIXES:
+        return True
+    if suffix in SKIP_MEDIA_SUFFIXES:
+        return False
+    # Probe unknown/data files with model-related names, or small non-source files for model magic headers.
+    return bool(MODEL_NAME_HINT.search(rel)) or suffix in {"", ".dat", ".bytes", ".asset", ".assets", ".bundle", ".unity3d"}
+
+
 def iter_engine_entries(engine_dir: Path) -> Iterator[tuple[str, bytes, int, bool]]:
     """Yield safe files from a retained directory or raw-output.tar.gz without extraction."""
     archive_path = engine_dir / "raw-output.tar.gz"
@@ -96,13 +126,25 @@ def iter_engine_entries(engine_dir: Path) -> Iterator[tuple[str, bytes, int, boo
                 count += 1
                 if count > MAX_FILES_PER_ENGINE:
                     break
+                rel = name[4:]
+                if not _needs_entry_read(rel):
+                    continue
                 limit = _entry_limit(name)
+                suffix = Path(rel).suffix.lower()
+                is_source_or_model = (
+                    suffix == ".so"
+                    or suffix in SOURCE_INDEX_SUFFIXES
+                    or suffix in MODEL_SUFFIXES
+                    or (suffix == ".bin" and bool(MODEL_NAME_HINT.search(rel)))
+                    or (suffix == ".json" and "ghidra-export" in rel.lower())
+                )
+                read_limit = limit if is_source_or_model else 16
                 stream = archive.extractfile(member)
                 if stream is None:
                     continue
-                data = stream.read(limit + 1)
-                truncated = len(data) > limit or member.size > limit
-                yield name[4:], data[:limit], member.size, truncated
+                data = stream.read(read_limit + 1)
+                truncated = is_source_or_model and (len(data) > read_limit or member.size > read_limit)
+                yield rel, data[:read_limit], member.size, truncated
         return
 
     raw_dir = engine_dir / "raw"
@@ -261,26 +303,34 @@ def analyze_app(app_dir: Path) -> dict:
                         "classes": ";".join(classes[:10]),
                         "class_count": len(classes), "scan_truncated": was_truncated,
                     })
+                has_ad = len(ad_sites) < MAX_MATCHES_PER_APP and bool(AD_RE.search(text))
+                has_rt = len(runtime_refs) < MAX_MATCHES_PER_APP and bool(MODEL_RUNTIME_RE.search(text))
+                if not has_ad and not has_rt:
+                    continue
                 for line_no, line in enumerate(text.splitlines(), start=1):
-                    for match in AD_RE.finditer(line):
-                        if len(ad_sites) >= MAX_MATCHES_PER_APP:
-                            match_limit_hit = True
-                            break
-                        ad_sites.append({
-                            "app": app_dir.name, "engine": engine_id, "path": rel,
-                            "line": line_no, "term": match.group(0),
-                            "evidence_type": "static_source_callsite",
-                            "snippet": safe_snippet(line),
-                        })
-                    for match in MODEL_RUNTIME_RE.finditer(line):
-                        if len(runtime_refs) >= MAX_MATCHES_PER_APP:
-                            match_limit_hit = True
-                            break
-                        runtime_refs.append({
-                            "engine": engine_id, "path": rel,
-                            "term": match.group(0)[:120],
-                            "evidence_type": "source_runtime_reference",
-                        })
+                    if has_ad:
+                        for match in AD_RE.finditer(line):
+                            if len(ad_sites) >= MAX_MATCHES_PER_APP:
+                                match_limit_hit = True
+                                has_ad = False
+                                break
+                            ad_sites.append({
+                                "app": app_dir.name, "engine": engine_id, "path": rel,
+                                "line": line_no, "term": match.group(0),
+                                "evidence_type": "static_source_callsite",
+                                "snippet": safe_snippet(line),
+                            })
+                    if has_rt:
+                        for match in MODEL_RUNTIME_RE.finditer(line):
+                            if len(runtime_refs) >= MAX_MATCHES_PER_APP:
+                                match_limit_hit = True
+                                has_rt = False
+                                break
+                            runtime_refs.append({
+                                "engine": engine_id, "path": rel,
+                                "term": match.group(0)[:120],
+                                "evidence_type": "source_runtime_reference",
+                            })
 
     source_engine_status = _engine_status(app_dir, "jadx")
     native_engine_status = _engine_status(app_dir, "ghidra")
