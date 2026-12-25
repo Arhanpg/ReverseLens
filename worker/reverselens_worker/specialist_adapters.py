@@ -176,12 +176,27 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
         output = raw_dir / "ghidra-export"
         project.mkdir(parents=True, exist_ok=True)
         output.mkdir(parents=True, exist_ok=True)
-        analysis_timeout = os.getenv("REVERSE_LENS_GHIDRA_ANALYSIS_TIMEOUT_SECONDS", "300")
-        max_cpu = os.getenv("REVERSE_LENS_GHIDRA_MAX_CPU", "2")
+        def bounded_env(name: str, default: int, minimum: int, maximum: int) -> int:
+            raw = os.getenv(name, str(default))
+            try:
+                value = int(raw)
+            except ValueError as exc:
+                raise ValueError(f"{name} must be an integer") from exc
+            if not minimum <= value <= maximum:
+                raise ValueError(f"{name} must be between {minimum} and {maximum}")
+            return value
+
+        analysis_timeout = bounded_env("REVERSE_LENS_GHIDRA_ANALYSIS_TIMEOUT_SECONDS", 1200, 60, 3600)
+        max_cpu = bounded_env("REVERSE_LENS_GHIDRA_MAX_CPU", 2, 1, 16)
+        max_functions = bounded_env("REVERSE_LENS_GHIDRA_MAX_FUNCTIONS", 10000, 100, 50000)
+        max_call_edges = bounded_env("REVERSE_LENS_GHIDRA_MAX_CALL_EDGES", 100000, 100, 500000)
+        decompile_functions = bounded_env("REVERSE_LENS_GHIDRA_DECOMPILE_FUNCTIONS", 2500, 0, 20000)
+        max_pseudocode_chars = bounded_env("REVERSE_LENS_GHIDRA_MAX_PSEUDOCODE_CHARS", 20000, 1000, 100000)
         return [[
             str(analyze), str(project), "ReverseLens", "-import", str(raw_dir / "native-libs"),
             "-recursive", "-scriptPath", str(script_dir), "-postScript", script.name, str(output),
-            "-analysisTimeoutPerFile", analysis_timeout, "-max-cpu", max_cpu, "-deleteProject",
+            str(max_functions), str(max_call_edges), str(decompile_functions), str(max_pseudocode_chars),
+            "-analysisTimeoutPerFile", str(analysis_timeout), "-max-cpu", str(max_cpu), "-deleteProject",
         ]]
 
     if engine_id == "mobsf":
