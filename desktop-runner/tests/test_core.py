@@ -52,6 +52,7 @@ def test_procmon_is_opt_in_by_contract():
 def test_run_inspection_executes_only_selected_engines_and_hashes_evidence(monkeypatch, tmp_path):
     monkeypatch.setattr(core, "is_windows", lambda: True)
     monkeypatch.setattr(core, "windows_major_version", lambda: 10)
+    monkeypatch.setattr(core, "windows_build_number", lambda: 19045)
     monkeypatch.setattr(core, "process_inventory", lambda names: [{"pid": 42, "name": "demo.exe"}])
 
     def fake_winapp(name, output_dir, duration):
@@ -78,6 +79,7 @@ def test_run_inspection_executes_only_selected_engines_and_hashes_evidence(monke
 def test_explicit_procmon_flag_adds_optional_engine(monkeypatch, tmp_path):
     monkeypatch.setattr(core, "is_windows", lambda: True)
     monkeypatch.setattr(core, "windows_major_version", lambda: 10)
+    monkeypatch.setattr(core, "windows_build_number", lambda: 19045)
     monkeypatch.setattr(core, "process_inventory", lambda names: [{"pid": 42, "name": "demo.exe"}])
 
     def fake_winapp(name, output_dir, duration):
