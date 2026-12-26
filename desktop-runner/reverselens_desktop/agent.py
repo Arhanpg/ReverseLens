@@ -73,6 +73,47 @@ def _wait_for_processes(process_names: list[str], display_name: str, timeout: in
     )
 
 
+def _request_graceful_close(process_names: list[str], timeout_seconds: int = 25) -> dict:
+    """Request WM_CLOSE through UIA; never terminate a target process."""
+    try:
+        from pywinauto import Desktop
+    except ImportError:
+        return {"status": "manual_close_required", "reason": "pywinauto_unavailable"}
+
+    pids = {int(item["pid"]) for item in process_inventory(process_names) if item.get("pid")}
+    if not pids:
+        return {"status": "closed", "close_requests": 0, "remaining_pids": []}
+
+    close_requests = 0
+    errors = []
+    try:
+        for window in Desktop(backend="uia").windows():
+            try:
+                if window.process_id() in pids and window.is_visible():
+                    window.close()  # Sends a graceful window-close request; it does not kill the process.
+                    close_requests += 1
+            except Exception as exc:
+                errors.append(type(exc).__name__)
+    except Exception as exc:
+        errors.append(type(exc).__name__)
+
+    deadline = time.monotonic() + max(1, min(timeout_seconds, 60))
+    remaining = pids
+    while time.monotonic() < deadline:
+        remaining = {int(item["pid"]) for item in process_inventory(process_names) if item.get("pid")}
+        if not remaining:
+            return {"status": "closed", "close_requests": close_requests, "remaining_pids": []}
+        time.sleep(1)
+
+    return {
+        "status": "manual_close_required",
+        "close_requests": close_requests,
+        "remaining_pids": sorted(remaining),
+        "errors": errors[:20],
+        "note": "The app did not exit after a graceful close request. Close it manually; ReverseLens did not kill it.",
+    }
+
+
 def process_job(job: dict, workspace: Path) -> dict:
     package_id = str(job.get("packageId",""))
     if package_id not in ALLOWED_PACKAGES:
@@ -100,13 +141,15 @@ def process_job(job: dict, workspace: Path) -> dict:
     if capture_procmon and "sysinternals-procmon" not in engine_ids:
         raise DesktopRunnerError("Procmon opt-in requires sysinternals-procmon in the engine list.")
     installed_here = False
+    launched_by_session = False
+    manifest: dict[str, Any] = {}
     out = workspace / session_id
     out.mkdir(parents=True, exist_ok=False)
     try:
         if bool(job.get("installIfMissing",True)):
             installed_here = _install_if_missing(package_id)
         if not process_inventory(process_names):
-            _launch_from_start_menu(package_id)
+            launched_by_session = _launch_from_start_menu(package_id)
         _wait_for_processes(process_names,display_name)
         manifest = run_inspection(display_name,process_names,out,duration,
                                    capture_procmon,engine_ids)
@@ -119,9 +162,26 @@ def process_job(job: dict, workspace: Path) -> dict:
         return {"status":status,"manifest":manifest,"hostLabel":platform.node(),"errorSummary":None}
     finally:
         if installed_here and bool(job.get("uninstallAfter",True)):
-            code, output = _run(["winget","uninstall","--id",package_id,"--exact","--disable-interactivity"],600)
-            if code != 0:
-                log.warning("Could not uninstall temporary package %s: %s",package_id,output[-1000:])
+            close_result = _request_graceful_close(process_names) if launched_by_session else {
+                "status": "manual_close_required",
+                "note": "The target process was already running before this session. It was left open; close it manually before uninstalling.",
+            }
+            if close_result["status"] == "closed":
+                code, output = _run(["winget","uninstall","--id",package_id,"--exact","--disable-interactivity"],600)
+                manifest["application_uninstall"] = {
+                    "status": "succeeded" if code == 0 else "failed",
+                    "exit_code": code,
+                    "details": output[-2000:],
+                }
+                if code != 0:
+                    log.warning("Could not uninstall temporary package %s: %s",package_id,output[-1000:])
+            else:
+                manifest["application_uninstall"] = close_result
+                log.warning("App %s needs a manual close before uninstall; no process was force-killed.",package_id)
+        elif installed_here:
+            manifest["application_uninstall"] = {"status": "kept_by_request"}
+        else:
+            manifest["application_uninstall"] = {"status": "not_owned_by_session"}
 
 
 def run_agent(api_url: str, token: str, workspace: Path, poll_seconds: int = 5) -> None:
