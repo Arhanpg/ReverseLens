@@ -33,4 +33,4 @@ for flag in "$@"; do
   esac
 done
 
-"$PS_EXE" "\${RUNNER_ARGS[@]}"
+"$PS_EXE" "${RUNNER_ARGS[@]}"
