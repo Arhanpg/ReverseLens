@@ -9,7 +9,7 @@
   "properties": {
     "schema_version": { "const": "1.0.0" },
     "target_id": { "type": "string", "minLength": 3, "maxLength": 128, "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]+$" },
-    "target_type": { "enum": ["android_artifact", "web_url", "web_bundle", "capture_file"] },
+    "target_type": { "enum": ["android_artifact", "web_url", "web_bundle", "capture_file", "desktop_application"] },
     "display_name": { "type": "string", "minLength": 1, "maxLength": 200 },
     "identifier": { "type": "string", "maxLength": 512, "description": "Package name, hostname, or other non-secret target identifier." },
     "created_at": { "type": "string", "format": "date-time" },
@@ -18,12 +18,14 @@
       "additionalProperties": false,
       "required": ["kind"],
       "properties": {
-        "kind": { "enum": ["local_file", "web_url", "offline_archive", "browser_capture"] },
+        "kind": { "enum": ["local_file", "web_url", "offline_archive", "browser_capture", "installed_desktop_app"] },
         "filename": { "type": "string", "maxLength": 512 },
         "url": { "type": "string", "format": "uri", "maxLength": 2048 },
         "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
         "size_bytes": { "type": "integer", "minimum": 0 },
-        "media_type": { "type": "string", "maxLength": 255 }
+        "media_type": { "type": "string", "maxLength": 255 },
+        "package_id": { "enum": ["ByteDance.CapCut", "Wondershare.Filmora", "BlenderFoundation.Blender"] },
+        "process_names": { "type": "array", "minItems": 1, "maxItems": 10, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Za-z0-9_.-]{1,100}$" } }
       }
     },
     "authorization_record_id": { "type": "string", "minLength": 3, "maxLength": 128 },
