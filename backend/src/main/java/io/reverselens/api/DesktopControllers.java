@@ -1,0 +1,329 @@
+package io.reverselens.api;
+
+import com.fasterxml.jackson.core.JsonProcessingException;
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.data.redis.core.StringRedisTemplate;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.support.TransactionSynchronization;
+import org.springframework.transaction.support.TransactionSynchronizationManager;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
+
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.sql.Timestamp;
+import java.time.Duration;
+import java.time.Instant;
+import java.util.*;
+import java.util.regex.Pattern;
+
+record DesktopTargetRequest(
+    String displayName, String packageId, List<String> processNames,
+    String authorizationBasis, String authorizationReference,
+    Boolean authorizationConfirmed, Instant authorizationExpiresAt
+) {}
+record DesktopTargetResponse(
+    UUID id, String displayName, String packageId, List<String> processNames,
+    String authorizationBasis, Instant authorizationExpiresAt, String status, Instant createdAt
+) {}
+record DesktopSessionRequest(
+    List<String> engineIds, Integer durationSeconds, Boolean captureProcmon,
+    Boolean installIfMissing, Boolean uninstallAfter
+) {}
+record DesktopSessionResponse(
+    UUID id, UUID desktopTargetId, String status, List<String> engineIds,
+    int durationSeconds, boolean captureProcmon, boolean installIfMissing,
+    boolean uninstallAfter, String hostLabel, Map<String,Object> manifest,
+    String errorSummary, Instant createdAt, Instant startedAt, Instant finishedAt
+) {}
+record DesktopWorkerUpdate(String status, String hostLabel, Map<String,Object> manifest, String errorSummary) {}
+
+final class DesktopTargetValidation {
+    static final Set<String> PACKAGE_IDS = Set.of(
+        "ByteDance.CapCut", "Wondershare.Filmora", "BlenderFoundation.Blender"
+    );
+    static final Set<String> ENGINE_IDS = Set.of(
+        "winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"
+    );
+    static final Pattern PROCESS_NAME = Pattern.compile("^[A-Za-z0-9_.-]{1,100}$");
+    private static final Set<String> AUTHORIZATION_BASES = Set.of(
+        "owner_or_developer", "written_permission", "local_training_lab",
+        "lawful_possession_or_access", "other_documented_basis"
+    );
+
+    private DesktopTargetValidation() {}
+
+    static DesktopTargetRequest validate(DesktopTargetRequest request, Instant now) {
+        if (request == null || !Boolean.TRUE.equals(request.authorizationConfirmed())) {
+            throw new IllegalArgumentException("Confirm that you own or are authorized to inspect this desktop application.");
+        }
+        String display = require(request.displayName(), "displayName", 200);
+        String packageId = require(request.packageId(), "packageId", 128);
+        if (!PACKAGE_IDS.contains(packageId)) throw new IllegalArgumentException("Unsupported desktop package ID.");
+        String basis = require(request.authorizationBasis(), "authorizationBasis", 64);
+        if (!AUTHORIZATION_BASES.contains(basis)) throw new IllegalArgumentException("Unsupported authorization basis.");
+        String reference = require(request.authorizationReference(), "authorizationReference", 2000);
+        if (reference.length() < 10) throw new IllegalArgumentException("Authorization reference must contain at least 10 characters.");
+        Instant expiry = request.authorizationExpiresAt();
+        if (expiry == null || !expiry.isAfter(now) || expiry.isAfter(now.plus(Duration.ofDays(30)))) {
+            throw new IllegalArgumentException("Authorization expiry must be in the future and no more than 30 days ahead.");
+        }
+        List<String> processes = request.processNames() == null ? List.of()
+            : request.processNames().stream().map(v -> require(v, "processName", 100)).distinct().toList();
+        if (processes.isEmpty() || processes.size() > 10 || processes.stream().anyMatch(v -> !PROCESS_NAME.matcher(v).matches())) {
+            throw new IllegalArgumentException("Provide 1-10 valid process names (letters, numbers, dot, underscore or hyphen).");
+        }
+        return new DesktopTargetRequest(display, packageId, processes, basis, reference, true, expiry);
+    }
+
+    static List<String> validateEngines(DesktopSessionRequest request) {
+        List<String> selected = request == null || request.engineIds() == null || request.engineIds().isEmpty()
+            ? List.of("winapp-cli","pywinauto","pefile") : request.engineIds().stream().distinct().toList();
+        if (selected.isEmpty() || selected.size() > 4 || !ENGINE_IDS.containsAll(selected)) {
+            throw new IllegalArgumentException("Select one or more supported desktop engines.");
+        }
+        return selected;
+    }
+
+    private static String require(String value, String field, int max) {
+        if (value == null || value.isBlank() || value.length() > max) {
+            throw new IllegalArgumentException(field + " is required and must not exceed " + max + " characters.");
+        }
+        return value.trim();
+    }
+}
+
+@Service
+class DesktopAnalysisService {
+    private final JdbcTemplate jdbc;
+    private final StringRedisTemplate redis;
+    private final ObjectMapper mapper;
+    private final String queue;
+
+    DesktopAnalysisService(JdbcTemplate jdbc, StringRedisTemplate redis, ObjectMapper mapper,
+        @Value("$" + "{reverselens.desktop-queue:reverselens:desktop:jobs}") String queue) {
+        this.jdbc = jdbc; this.redis = redis; this.mapper = mapper; this.queue = queue;
+    }
+
+    @Transactional
+    DesktopTargetResponse register(DesktopTargetRequest request) throws JsonProcessingException {
+        DesktopTargetRequest value = DesktopTargetValidation.validate(request, Instant.now());
+        UUID id = UUID.randomUUID(); Instant now = Instant.now();
+        jdbc.update("""
+            INSERT INTO desktop_targets(id,display_name,package_id,process_names,authorization_basis,
+              authorization_reference,authorization_confirmed,authorization_expires_at,status,created_at)
+            VALUES(?,?,?,CAST(? AS jsonb),?,?,TRUE,?,'active',?)
+            """, id, value.displayName(), value.packageId(), mapper.writeValueAsString(value.processNames()),
+            value.authorizationBasis(), value.authorizationReference(),
+            Timestamp.from(value.authorizationExpiresAt()), Timestamp.from(now));
+        return new DesktopTargetResponse(id,value.displayName(),value.packageId(),value.processNames(),
+            value.authorizationBasis(),value.authorizationExpiresAt(),"active",now);
+    }
+
+    List<DesktopTargetResponse> targets() {
+        return jdbc.query("SELECT * FROM desktop_targets ORDER BY created_at DESC LIMIT 100",
+            (rs,n) -> new DesktopTargetResponse(rs.getObject("id",UUID.class),rs.getString("display_name"),
+                rs.getString("package_id"),readStringList(rs.getString("process_names")),
+                rs.getString("authorization_basis"),rs.getTimestamp("authorization_expires_at").toInstant(),
+                rs.getString("status"),rs.getTimestamp("created_at").toInstant()));
+    }
+
+    @Transactional
+    DesktopSessionResponse createSession(UUID targetId, DesktopSessionRequest request) throws JsonProcessingException {
+        DesktopTargetResponse target = getTarget(targetId);
+        if (target == null) throw new IllegalArgumentException("Desktop target not found.");
+        if (!"active".equals(target.status()) || !target.authorizationExpiresAt().isAfter(Instant.now())) {
+            throw new IllegalArgumentException("Desktop target authorization is disabled or expired.");
+        }
+        List<String> engines = DesktopTargetValidation.validateEngines(request);
+        int duration = request == null || request.durationSeconds() == null ? 12 : request.durationSeconds();
+        if (duration < 1 || duration > 180) throw new IllegalArgumentException("durationSeconds must be between 1 and 180.");
+        boolean procmon = request != null && Boolean.TRUE.equals(request.captureProcmon());
+        if (procmon && !engines.contains("sysinternals-procmon")) {
+            throw new IllegalArgumentException("captureProcmon requires sysinternals-procmon in engineIds.");
+        }
+        boolean install = request == null || request.installIfMissing() == null || request.installIfMissing();
+        boolean uninstall = request == null || request.uninstallAfter() == null || request.uninstallAfter();
+        UUID sessionId = UUID.randomUUID(); Instant now = Instant.now();
+        jdbc.update("""
+            INSERT INTO desktop_analysis_sessions(id,desktop_target_id,status,requested_engine_ids,
+              duration_seconds,capture_procmon,install_if_missing,uninstall_after,created_at)
+            VALUES(?,?,'queued',CAST(? AS jsonb),?,?,?,?,?)
+            """, sessionId,targetId,mapper.writeValueAsString(engines),duration,procmon,install,uninstall,Timestamp.from(now));
+        for (String engine : engines) {
+            jdbc.update("""
+                INSERT INTO desktop_engine_executions(id,session_id,engine_id,status,manifest_json)
+                VALUES(?,?,?,'queued','{}'::jsonb)
+                """,UUID.randomUUID(),sessionId,engine);
+        }
+        Map<String,Object> job = new LinkedHashMap<>();
+        job.put("sessionId",sessionId.toString());
+        job.put("targetId",targetId.toString());
+        job.put("displayName",target.displayName());
+        job.put("packageId",target.packageId());
+        job.put("processNames",target.processNames());
+        job.put("engineIds",engines);
+        job.put("durationSeconds",duration);
+        job.put("captureProcmon",procmon);
+        job.put("installIfMissing",install);
+        job.put("uninstallAfter",uninstall);
+        job.put("authorizationExpiresAt",target.authorizationExpiresAt().toString());
+        String encoded = mapper.writeValueAsString(job);
+        Runnable enqueue = () -> redis.opsForList().leftPush(queue,encoded);
+        if (TransactionSynchronizationManager.isSynchronizationActive()) {
+            TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
+                @Override public void afterCommit() { enqueue.run(); }
+            });
+        } else enqueue.run();
+        return getSession(sessionId);
+    }
+
+    DesktopTargetResponse getTarget(UUID id) {
+        List<DesktopTargetResponse> rows = jdbc.query("SELECT * FROM desktop_targets WHERE id=?",
+            (rs,n) -> new DesktopTargetResponse(rs.getObject("id",UUID.class),rs.getString("display_name"),
+                rs.getString("package_id"),readStringList(rs.getString("process_names")),
+                rs.getString("authorization_basis"),rs.getTimestamp("authorization_expires_at").toInstant(),
+                rs.getString("status"),rs.getTimestamp("created_at").toInstant()),id);
+        return rows.stream().findFirst().orElse(null);
+    }
+
+    DesktopSessionResponse getSession(UUID id) {
+        List<DesktopSessionResponse> rows = jdbc.query("SELECT * FROM desktop_analysis_sessions WHERE id=?",
+            (rs,n) -> new DesktopSessionResponse(rs.getObject("id",UUID.class),
+                rs.getObject("desktop_target_id",UUID.class),rs.getString("status"),
+                readStringList(rs.getString("requested_engine_ids")),rs.getInt("duration_seconds"),
+                rs.getBoolean("capture_procmon"),rs.getBoolean("install_if_missing"),
+                rs.getBoolean("uninstall_after"),rs.getString("host_label"),
+                readMap(rs.getString("manifest_json")),rs.getString("error_summary"),
+                rs.getTimestamp("created_at").toInstant(),
+                rs.getTimestamp("started_at")==null?null:rs.getTimestamp("started_at").toInstant(),
+                rs.getTimestamp("finished_at")==null?null:rs.getTimestamp("finished_at").toInstant()),id);
+        return rows.stream().findFirst().orElse(null);
+    }
+
+    String nextJob(int waitSeconds) {
+        int wait = Math.max(0,Math.min(waitSeconds,10));
+        return wait == 0 ? redis.opsForList().rightPop(queue)
+            : redis.opsForList().rightPop(queue,Duration.ofSeconds(wait));
+    }
+
+    @Transactional
+    void updateSession(UUID id, DesktopWorkerUpdate update) throws JsonProcessingException {
+        if (update == null || !Set.of("running","succeeded","partial","failed","cancelled").contains(update.status())) {
+            throw new IllegalArgumentException("Invalid desktop session status.");
+        }
+        DesktopSessionResponse current = getSession(id);
+        if (current == null) throw new IllegalArgumentException("Desktop session not found.");
+        Map<String,Object> manifest = update.manifest() == null ? Map.of() : update.manifest();
+        int changed = jdbc.update("""
+            UPDATE desktop_analysis_sessions SET status=?,host_label=COALESCE(?,host_label),
+              manifest_json=CAST(? AS jsonb),error_summary=?,
+              started_at=CASE WHEN ?='running' THEN COALESCE(started_at,NOW()) ELSE started_at END,
+              finished_at=CASE WHEN ? IN ('succeeded','partial','failed','cancelled') THEN NOW() ELSE finished_at END
+            WHERE id=? AND status IN ('queued','running')
+            """,update.status(),truncate(update.hostLabel()),mapper.writeValueAsString(manifest),
+            truncate(update.errorSummary()),update.status(),update.status(),id);
+        if (changed == 0) throw new IllegalArgumentException("Desktop session is already terminal.");
+        Object value = manifest.get("engine_results");
+        if (value instanceof Map<?,?> engineResults) {
+            for (String engine : current.engineIds()) {
+                Object engineValue = engineResults.get(engine);
+                Map<String,Object> detail = engineValue instanceof Map<?,?> map ? castMap(map) : Map.of();
+                String engineStatus = String.valueOf(detail.getOrDefault("status","not_requested"));
+                if (!Set.of("succeeded","partial","failed","unavailable","unsupported_platform","not_requested").contains(engineStatus)) {
+                    engineStatus = "partial";
+                }
+                jdbc.update("""
+                    UPDATE desktop_engine_executions SET status=?,manifest_json=CAST(? AS jsonb),
+                      started_at=COALESCE(started_at,NOW()),finished_at=NOW(),error_summary=?
+                    WHERE session_id=? AND engine_id=?
+                    """,engineStatus,mapper.writeValueAsString(detail),
+                    truncate(String.valueOf(detail.getOrDefault("error",""))),id,engine);
+            }
+        }
+    }
+
+    private static String truncate(String value) {
+        return value == null ? null : value.substring(0,Math.min(4000,value.length()));
+    }
+    private static List<String> readStringList(String json) {
+        try { return new ObjectMapper().readValue(json,new TypeReference<List<String>>(){}); }
+        catch (Exception e) { return List.of(); }
+    }
+    private static Map<String,Object> readMap(String json) {
+        try { return new ObjectMapper().readValue(json,new TypeReference<Map<String,Object>>(){}); }
+        catch (Exception e) { return Map.of(); }
+    }
+    private static Map<String,Object> castMap(Map<?,?> raw) {
+        Map<String,Object> result = new LinkedHashMap<>();
+        raw.forEach((key,value) -> { if (key instanceof String text) result.put(text,value); });
+        return result;
+    }
+}
+
+@RestController
+@RequestMapping("/api/v1/desktop")
+class DesktopAnalysisController {
+    private final DesktopAnalysisService service;
+    DesktopAnalysisController(DesktopAnalysisService service) { this.service = service; }
+
+    @PostMapping("/targets")
+    @ResponseStatus(HttpStatus.CREATED)
+    DesktopTargetResponse register(@RequestBody DesktopTargetRequest request) throws JsonProcessingException {
+        return service.register(request);
+    }
+    @GetMapping("/targets")
+    List<DesktopTargetResponse> targets() { return service.targets(); }
+
+    @PostMapping("/targets/{id}/sessions")
+    @ResponseStatus(HttpStatus.CREATED)
+    DesktopSessionResponse create(@PathVariable UUID id,@RequestBody(required=false) DesktopSessionRequest request)
+        throws JsonProcessingException { return service.createSession(id,request); }
+
+    @GetMapping("/sessions/{id}")
+    DesktopSessionResponse get(@PathVariable UUID id) {
+        DesktopSessionResponse result = service.getSession(id);
+        if (result == null) throw new IllegalArgumentException("Desktop session not found.");
+        return result;
+    }
+}
+
+@RestController
+@RequestMapping("/internal/v1/desktop")
+class DesktopWorkerController {
+    private final DesktopAnalysisService service;
+    private final String token;
+    DesktopWorkerController(DesktopAnalysisService service,
+        @Value("$" + "{reverselens.worker-token}") String token) {
+        this.service = service; this.token = token;
+    }
+
+    @GetMapping("/jobs/next")
+    ResponseEntity<String> next(@RequestHeader("X-ReverseLens-Worker-Token") String supplied,
+        @RequestParam(defaultValue="5") int waitSeconds) {
+        verify(supplied);
+        String job = service.nextJob(waitSeconds);
+        return job == null ? ResponseEntity.noContent().build() : ResponseEntity.ok(job);
+    }
+
+    @PutMapping("/sessions/{id}")
+    ResponseEntity<Void> update(@PathVariable UUID id,
+        @RequestHeader("X-ReverseLens-Worker-Token") String supplied,
+        @RequestBody DesktopWorkerUpdate update) throws JsonProcessingException {
+        verify(supplied);
+        service.updateSession(id,update);
+        return ResponseEntity.noContent().build();
+    }
+
+    private void verify(String supplied) {
+        if (supplied == null || !MessageDigest.isEqual(token.getBytes(StandardCharsets.UTF_8),supplied.getBytes(StandardCharsets.UTF_8))) {
+            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED,"Desktop worker token rejected");
+        }
+    }
+}
