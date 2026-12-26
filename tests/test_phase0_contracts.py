@@ -105,3 +105,20 @@ def test_benchmark_publication_schema_fixture_is_draft_only():
         "metrics": {"coverage": 0.9},
     }
     assert validation_messages(unsafe_public, schema)
+
+
+def test_desktop_reverse_engineering_engines_are_registered():
+    registry = yaml.safe_load((ROOT / "engines" / "registry.yaml").read_text(encoding="utf-8"))
+    engines = {item["engine_id"]: item for item in registry["engines"]}
+    assert {"winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"} <= set(engines)
+    assert engines["winapp-cli"]["platforms"] == ["desktop"]
+    assert "windows_uia_tree" in engines["winapp-cli"]["capability_classes"]
+    assert engines["sysinternals-procmon"]["license_review_status"] == "pending"
+
+
+def test_desktop_target_fixture_is_separate_from_android_and_web():
+    import json
+    desktop = json.loads((ROOT / "tests/fixtures/example-desktop-target.json").read_text())
+    assert desktop["target_type"] == "desktop_application"
+    assert desktop["source"]["package_id"] == "ByteDance.CapCut"
+    assert desktop["source"]["process_names"] == ["CapCut"]
