@@ -34,9 +34,9 @@ See [Phase 9 implementation](docs/phase-9/IMPLEMENTATION.md), [testing guide](do
 
 # ReverseLens
 
-**Unified Android & Web Reverse Engineering Workbench**
+**Unified Android, Web & Windows Desktop Reverse Engineering Workbench**
 
-ReverseLens is an open-source, local-first platform for authorized Android artifact and web client analysis. It orchestrates specialist open-source tools, preserves each tool's output independently, normalizes evidence and benchmarks tools against one another.
+ReverseLens is an open-source, local-first platform for authorized Android artifact, web client and Windows desktop application analysis. It orchestrates specialist open-source tools, preserves each tool's output independently, normalizes evidence and benchmarks tools against one another.
 
 > **Core idea:** run multiple engines on the same authorized target, retain separate results, and measure what each engine actually recovers.
 
@@ -46,6 +46,7 @@ ReverseLens is not another wrapper around one decompiler. It is a multi-engine w
 
 - **Android:** APK, AAB and split package analysis; Java/Kotlin DEX; Flutter; React Native/Hermes; native ARM libraries.
 - **Web:** authorized browser capture; DOM, JavaScript bundles, assets, routes and browser-visible network observations.
+- **Desktop:** Windows host-side UI Automation, Win32/UIA control inventory, EXE/DLL metadata and optional process/file/registry event traces.
 - **Many engines:** independently selectable adapters with compatibility-aware orchestration.
 - **Separate outputs:** every engine has its own folder containing raw output, logs, version and metrics.
 - **Benchmarking:** compare recovery coverage, precision/recall where ground truth exists, runtime, memory, output size, repeatability and evidence quality.
@@ -58,9 +59,11 @@ ReverseLens is not another wrapper around one decompiler. It is a multi-engine w
 
 **Phase 2 — Benchmark engine and Android evidence reports — is merged into `main`.** It adds dataset/profile/ground-truth management, repeated independent engine experiments, capability-aware scoring, hashed normalized evidence, host/resource provenance, unique/shared recovery comparison, and JSON/Markdown/HTML reports. Open the [Phase 2 implementation](docs/phase-2/IMPLEMENTATION.md), [API guide](docs/phase-2/API.md), [testing guide](docs/phase-2/TESTING.md) and [review checklist](docs/PHASE_2_CHECKLIST.md).
 
+**Phase 10 — Windows desktop application analysis — is being added to main.** It introduces a dedicated Windows host runner (WinApp CLI, pywinauto, PE metadata and optional Process Monitor), a desktop-target/session API, Flyway V9 tables, install/inspect/uninstall scripts and an initial CapCut/Filmora/Blender test matrix. It is not part of the Linux Docker worker. Windows app-specific acceptance is still a local/manual gate; the new Windows GitHub Actions workflow validates unit/schema contracts and provides an opt-in WinApp CLI smoke run.
+
 The Phase 1 real APK integration run and Phase 2 representative benchmark run remain manual maintainer acceptance items. CI validates code/build/tests and the pinned worker image; it does not claim those local acceptance runs.
 
-See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md), [benchmark methodology](docs/benchmark-methodology/README.md), [third-party notices](THIRD_PARTY_NOTICES_PHASE1.md), [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md), [Phase 0 checklist](docs/PHASE_0_CHECKLIST.md), [Phase 1 checklist](docs/PHASE_1_CHECKLIST.md), [Phase 2 checklist](docs/PHASE_2_CHECKLIST.md), [architecture overview](docs/architecture/OVERVIEW.md), [authorization policy](docs/legal-and-authorization/POLICY.md), [threat model](docs/threat-model/THREAT_MODEL.md), and [engine registry](engines/registry.yaml).
+See [Desktop reverse-engineering guide](docs/DESKTOP_REVERSE_ENGINEERING.md), [Phase 10 implementation](docs/phase-10/IMPLEMENTATION.md), [Phase 10 testing](docs/phase-10/TESTING.md), [Phase 10 checklist](docs/PHASE_10_CHECKLIST.md), [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md), [benchmark methodology](docs/benchmark-methodology/README.md), [third-party notices](THIRD_PARTY_NOTICES_PHASE1.md), [contributing guide](CONTRIBUTING.md), [security policy](SECURITY.md), [code of conduct](CODE_OF_CONDUCT.md), [Phase 0 checklist](docs/PHASE_0_CHECKLIST.md), [Phase 1 checklist](docs/PHASE_1_CHECKLIST.md), [Phase 2 checklist](docs/PHASE_2_CHECKLIST.md), [architecture overview](docs/architecture/OVERVIEW.md), [authorization policy](docs/legal-and-authorization/POLICY.md), [threat model](docs/threat-model/THREAT_MODEL.md), and [engine registry](engines/registry.yaml).
 
 No engine integration is complete until it meets the Definition of Done in the development plan.
 
