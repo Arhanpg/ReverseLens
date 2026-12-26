@@ -66,12 +66,18 @@ def test_run_inspection_executes_only_selected_engines_and_hashes_evidence(monke
     assert evidence["size_bytes"] > 0
 
 
-def test_run_inspection_rejects_procmon_without_explicit_engine_selection(monkeypatch, tmp_path):
+def test_explicit_procmon_flag_adds_optional_engine(monkeypatch, tmp_path):
     monkeypatch.setattr(core, "is_windows", lambda: True)
+    monkeypatch.setattr(core, "windows_major_version", lambda: 10)
     monkeypatch.setattr(core, "process_inventory", lambda names: [{"pid": 42, "name": "demo.exe"}])
-    try:
-        core.run_inspection("Demo", ["demo"], tmp_path, capture_procmon=True,
-                            engine_ids=["winapp-cli"])
-        assert False, "expected explicit Procmon engine selection rejection"
-    except core.DesktopRunnerError as exc:
-        assert "requires sysinternals-procmon" in str(exc)
+
+    def fake_winapp(name, output_dir, duration):
+        output_dir.mkdir(parents=True, exist_ok=True)
+        return {"status": "succeeded"}
+
+    monkeypatch.setattr(core, "winapp_capture", fake_winapp)
+    monkeypatch.setattr(core, "procmon_capture", lambda *args: {"status": "unsupported_platform"})
+    manifest = core.run_inspection("Demo", ["demo"], tmp_path, capture_procmon=True,
+                                   engine_ids=["winapp-cli"])
+    assert "sysinternals-procmon" in manifest["selected_engine_ids"]
+    assert manifest["engine_results"]["sysinternals-procmon"]["status"] == "unsupported_platform"
