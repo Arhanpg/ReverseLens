@@ -55,8 +55,8 @@ try {
   Write-Host "Installed by this script: $installedByThisRun"
   Write-Host "Launch $App and open a disposable sample project."
   Read-Host "When the app is open and ready, press Enter"
-  $args = @("-m","reverselens_desktop","inspect","--app",$App,"--process",$package.Process,"--out",$out,"--duration",[string]([Math]::Max(1,[Math]::Min(60,$DurationSeconds))))
-  if ($CaptureProcmon -and [Environment]::OSVersion.Version.Major -ge 11) { $args += "--procmon" }
+  $runnerArgs = @("-m","reverselens_desktop","inspect","--app",$App,"--process",$package.Process,"--out",$out,"--duration",[string]([Math]::Max(1,[Math]::Min(60,$DurationSeconds))))
+  if ($CaptureProcmon -and [Environment]::OSVersion.Version.Major -ge 11) { $runnerArgs += "--procmon" }
   py @args
   if ($LASTEXITCODE -ne 0) { throw "Desktop inspection did not complete successfully. See $out." }
   Write-Host "Evidence saved to: $out"
