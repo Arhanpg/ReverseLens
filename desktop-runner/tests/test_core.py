@@ -37,3 +37,41 @@ def test_procmon_is_opt_in_by_contract():
     # Procmon is invoked only through run_inspection(capture_procmon=True).
     import inspect
     assert "capture_procmon: bool = False" in inspect.getsource(core.run_inspection)
+
+
+
+def test_run_inspection_executes_only_selected_engines_and_hashes_evidence(monkeypatch, tmp_path):
+    monkeypatch.setattr(core, "is_windows", lambda: True)
+    monkeypatch.setattr(core, "windows_major_version", lambda: 10)
+    monkeypatch.setattr(core, "process_inventory", lambda names: [{"pid": 42, "name": "demo.exe"}])
+
+    def fake_winapp(name, output_dir, duration):
+        output_dir.mkdir(parents=True, exist_ok=True)
+        (output_dir / "uia.json").write_text('{"root":"demo"}', encoding="utf-8")
+        return {"status": "succeeded"}
+
+    monkeypatch.setattr(core, "winapp_capture", fake_winapp)
+    monkeypatch.setattr(core, "pywinauto_capture", lambda *args: (_ for _ in ()).throw(AssertionError("not selected")))
+    monkeypatch.setattr(core, "inspect_pe_modules", lambda *args: (_ for _ in ()).throw(AssertionError("not selected")))
+    monkeypatch.setattr(core, "procmon_capture", lambda *args: (_ for _ in ()).throw(AssertionError("not selected")))
+
+    manifest = core.run_inspection("Demo", ["demo"], tmp_path, engine_ids=["winapp-cli"])
+
+    assert set(manifest["engine_results"]) == {"winapp-cli"}
+    assert manifest["selected_engine_ids"] == ["winapp-cli"]
+    assert len(manifest["evidence"]) == 1
+    evidence = manifest["evidence"][0]
+    assert evidence["artifact_name"] == "winapp-cli/uia.json"
+    assert len(evidence["sha256"]) == 64
+    assert evidence["size_bytes"] > 0
+
+
+def test_run_inspection_rejects_procmon_without_explicit_engine_selection(monkeypatch, tmp_path):
+    monkeypatch.setattr(core, "is_windows", lambda: True)
+    monkeypatch.setattr(core, "process_inventory", lambda names: [{"pid": 42, "name": "demo.exe"}])
+    try:
+        core.run_inspection("Demo", ["demo"], tmp_path, capture_procmon=True,
+                            engine_ids=["winapp-cli"])
+        assert False, "expected explicit Procmon engine selection rejection"
+    except core.DesktopRunnerError as exc:
+        assert "requires sysinternals-procmon" in str(exc)
