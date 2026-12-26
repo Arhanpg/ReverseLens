@@ -29,6 +29,7 @@ reverselens:
   frontend-origin: ${REVERSE_LENS_FRONTEND_ORIGIN:http://localhost:3000}
   upload-max-bytes: 262144000
   execution-queue: reverselens:analysis:jobs
+  desktop-queue: ${REVERSE_LENS_DESKTOP_QUEUE:reverselens:desktop:jobs}
 
   quotas:
     max-stored-upload-bytes: ${REVERSE_LENS_MAX_STORED_UPLOAD_BYTES:21474836480}
