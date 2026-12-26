@@ -55,7 +55,7 @@ flowchart TD
 On Windows, from the repository root:
 
 ~~~powershell
-winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements
+winget install --id Microsoft.WinAppCLI --source winget --accept-source-agreements --accept-package-agreements
 py -m pip install -e .\desktop-runner
 py -m reverselens_desktop doctor
 ~~~
