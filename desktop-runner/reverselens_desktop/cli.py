@@ -41,7 +41,7 @@ def doctor() -> dict:
         "procmon": find_executable("Procmon64.exe", "Procmon.exe", "procmon64.exe", "procmon.exe") or "optional - not installed",
         "pywinauto": _module_available("pywinauto"),
         "pefile": _module_available("pefile"),
-        "note": "Current Procmon 4.21 is documented for Windows 11+; the adapter is disabled on Windows 10.",
+        "note": "Current Procmon 4.21 is documented for Windows 11 build 22000+; the adapter is disabled on older builds.",
     }
 
 
