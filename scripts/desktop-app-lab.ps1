@@ -63,6 +63,8 @@ try {
 }
 finally {
   if ($installedByThisRun -and -not $KeepApplicationInstalled) {
+    Write-Host "Close the test application and any save/prompt dialogs before uninstall."
+    Read-Host "After closing $App, press Enter to remove the package installed by this run"
     Write-Host "Removing only the application package installed by this test..."
     winget uninstall --id $package.Id --exact --disable-interactivity
     if ($LASTEXITCODE -ne 0) { Write-Warning "Automatic uninstall failed. Run winget uninstall --id $($package.Id) --exact" }
