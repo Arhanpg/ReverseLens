@@ -14,7 +14,7 @@ from typing import Any
 
 import psutil
 
-PROCMon_MINIMUM_MAJOR = 11
+PROCMon_MINIMUM_BUILD = 22000
 MAX_UIA_ELEMENTS = 5000
 MAX_MODULES = 300
 
@@ -29,6 +29,10 @@ def is_windows() -> bool:
 
 def windows_major_version() -> int | None:
     return int(sys.getwindowsversion().major) if is_windows() else None
+
+
+def windows_build_number() -> int | None:
+    return int(sys.getwindowsversion().build) if is_windows() else None
 
 
 def find_executable(*names: str) -> str | None:
@@ -246,11 +250,11 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
 def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds: int) -> dict[str, Any]:
     if not is_windows():
         return {"status": "unsupported_platform", "reason": "windows_only"}
-    major = windows_major_version()
-    if major is None or major < PROCMon_MINIMUM_MAJOR:
+    build = windows_build_number()
+    if build is None or build < PROCMon_MINIMUM_BUILD:
         return {"status": "unsupported_platform",
-                "reason": "current_procmon_4_21_requires_windows_11_or_later",
-                "detected_windows_major": major,
+                "reason": "current_procmon_4_21_requires_windows_11_build_22000_or_later",
+                "detected_windows_build": build,
                 "note": "On Windows 10, skip Procmon; UIA, pywinauto and PE metadata remain available."}
     executable = find_executable("Procmon64.exe", "Procmon.exe", "procmon64.exe", "procmon.exe")
     if not executable:
@@ -314,6 +318,7 @@ def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
         "schema_version": "1.0.0", "app_name": app_name, "process_names": process_names,
         "created_at": datetime.now(timezone.utc).isoformat(),
         "host": {"platform": platform.platform(), "windows_major": windows_major_version(),
+                 "windows_build": windows_build_number(),
                  "architecture": platform.machine(), "python": platform.python_version()},
         "processes_before": initial, "processes_after": final_processes,
         "selected_engine_ids": sorted(selected),
