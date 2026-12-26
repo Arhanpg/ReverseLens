@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reverselens.dev/schemas/desktop-target.schema.json",
+  "title": "ReverseLens Desktop Application Target",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "target_id", "target_type", "display_name", "created_at", "source", "authorization_record_id"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "target_id": { "type": "string", "minLength": 3, "maxLength": 128 },
+    "target_type": { "const": "desktop_application" },
+    "display_name": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "identifier": { "type": "string", "maxLength": 128 },
+    "created_at": { "type": "string", "format": "date-time" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "package_id", "process_names"],
+      "properties": {
+        "kind": { "const": "installed_desktop_app" },
+        "package_id": { "enum": ["ByteDance.CapCut", "Wondershare.Filmora", "BlenderFoundation.Blender"] },
+        "process_names": {
+          "type": "array", "minItems": 1, "maxItems": 10, "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Za-z0-9_.-]{1,100}$" }
+        }
+      }
+    },
+    "authorization_record_id": { "type": "string", "minLength": 3, "maxLength": 128 },
+    "labels": { "type": "array", "maxItems": 32, "items": { "type": "string", "maxLength": 64 } },
+    "notes": { "type": "string", "maxLength": 4000 }
+  }
+}
