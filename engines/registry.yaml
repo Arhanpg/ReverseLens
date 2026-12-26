@@ -1,5 +1,5 @@
 registry_version: "1.0.0"
-updated_at: "2026-11-28"
+updated_at: "2026-12-26"
 engines:
   - engine_id: jadx
     name: JADX
@@ -586,3 +586,102 @@ engines:
     dependencies: []
     known_limitations:
       - TLS payload visibility depends on authorized decryption material and capture configuration.
+
+  - engine_id: winapp-cli
+    name: Microsoft WinApp CLI
+    description: Windows UI Automation CLI for semantic UI tree inspection, element properties, screenshots, recording and controlled UI actions.
+    platforms: [desktop]
+    roles: [ui_inspector, desktop_automation]
+    capability_classes: [windows_uia_tree, window_discovery, control_properties, screenshot_capture, ui_recording, accessible_control_actions]
+    repository_url: https://github.com/microsoft/winappcli
+    documentation_url: https://learn.microsoft.com/windows/apps/dev-tools/winapp-cli/ui-automation
+    integration_status: prototype
+    priority: P0
+    license: MIT
+    license_review_status: metadata_checked
+    maintenance_status: active_signal
+    last_repository_check: "2026-12-26"
+    supported_input_types: [installed_desktop_application, running_windows_process]
+    expected_outputs: [window_inventory, uia_tree, control_properties, screenshots, screen_recording, command_logs]
+    network_requirement: none
+    isolation_profile: local_desktop_session
+    runtime_requirements: [Windows 10 or later, WinApp CLI, interactive user session for screen capture and injected input]
+    resource_class: light
+    dependencies: []
+    known_limitations:
+      - Public preview; pin and record the WinApp CLI release because CLI behavior can change.
+      - Only exposes controls represented by Windows UI Automation providers; GPU-rendered canvas surfaces may expose little semantic structure.
+      - Input injection requires an unlocked interactive desktop and correct foreground-window ownership.
+  - engine_id: pywinauto
+    name: pywinauto
+    description: Python Win32 and Microsoft UI Automation fallback for inspecting desktop windows and accessible control metadata.
+    platforms: [desktop]
+    roles: [ui_inspector, desktop_automation]
+    capability_classes: [win32_window_inventory, uia_control_inventory, control_bounds, automation_ids, control_state]
+    repository_url: https://github.com/pywinauto/pywinauto
+    documentation_url: https://pywinauto.readthedocs.io/
+    integration_status: prototype
+    priority: P0
+    license: BSD-3-Clause
+    license_review_status: metadata_checked
+    maintenance_status: active_signal
+    last_repository_check: "2026-12-26"
+    supported_input_types: [installed_desktop_application, running_windows_process]
+    expected_outputs: [window_inventory, control_tree_json, automation_ids, control_bounds]
+    network_requirement: none
+    isolation_profile: local_desktop_session
+    runtime_requirements: [Windows, Python 3.10 or later, pywinauto, psutil]
+    resource_class: light
+    dependencies: []
+    known_limitations:
+      - Coverage depends on the UI Automation or Win32 accessibility provider implemented by the app.
+      - Owner-drawn and GPU-rendered surfaces may not expose their visible contents as controls.
+  - engine_id: pefile
+    name: PE executable metadata inspector
+    description: Local PE metadata inspection for authorized desktop executables and accessible modules; hashes binaries and inventories headers, sections and imports.
+    platforms: [desktop, native]
+    roles: [binary_inspector]
+    capability_classes: [pe_headers, pe_sections, pe_imports, executable_hashing, module_inventory]
+    repository_url: https://github.com/erocarrera/pefile
+    documentation_url: https://github.com/erocarrera/pefile
+    integration_status: prototype
+    priority: P1
+    license: MIT
+    license_review_status: metadata_checked
+    maintenance_status: active_signal
+    last_repository_check: "2026-12-26"
+    supported_input_types: [windows_pe_executable, windows_pe_dll, installed_desktop_application]
+    expected_outputs: [sha256, pe_headers, sections, imports, module_inventory]
+    network_requirement: none
+    isolation_profile: local_desktop_session
+    runtime_requirements: [Windows, Python 3.10 or later, pefile]
+    resource_class: light
+    dependencies: []
+    known_limitations:
+      - Static metadata is not decompilation, source recovery or proof of runtime behavior.
+      - Module enumeration may be incomplete when process access is denied.
+  - engine_id: sysinternals-procmon
+    name: Microsoft Sysinternals Process Monitor
+    description: Optional bounded host trace of file-system, registry, process and thread activity for an authorized desktop test.
+    platforms: [desktop]
+    roles: [process_monitor]
+    capability_classes: [file_system_events, registry_events, process_thread_events, process_tree]
+    repository_url: https://github.com/microsoft/winget-pkgs
+    documentation_url: https://learn.microsoft.com/sysinternals/downloads/procmon
+    integration_status: prototype
+    priority: P1
+    license: PROPRIETARY_EULA
+    license_review_status: pending
+    maintenance_status: active_signal
+    last_repository_check: "2026-12-26"
+    supported_input_types: [installed_desktop_application, running_windows_process]
+    expected_outputs: [procmon_pml_trace, process_activity_metadata]
+    network_requirement: none
+    isolation_profile: local_desktop_session
+    runtime_requirements: [Windows 11 or later for current Procmon 4.21, Sysinternals Process Monitor, explicit user opt-in]
+    resource_class: medium
+    dependencies: []
+    known_limitations:
+      - Current Procmon 4.21 documentation lists Windows 11 or later; the adapter is disabled on Windows 10.
+      - Initial PML capture is system-wide unless the operator loads an explicit Procmon filter profile.
+      - PML files can contain unrelated app activity, usernames, paths and network endpoints; review before sharing.
