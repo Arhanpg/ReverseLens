@@ -36,7 +36,7 @@ try {
     $installedByThisRun = $true
   }
 
-  winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
+  winget install --id Microsoft.WinAppCLI --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
   if ($LASTEXITCODE -ne 0) { throw "WinApp CLI installation failed." }
 
   py -m pip install -e (Join-Path $repoRoot "desktop-runner")
