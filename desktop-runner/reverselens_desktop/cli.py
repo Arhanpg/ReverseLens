@@ -63,7 +63,7 @@ def doctor() -> dict[str, Any]:
         "platform": os.name,
         "windows_build": build,
         "procmon_os_supported": bool(build is not None and build >= PROCMon_MINIMUM_BUILD),
-        "winapp_cli": winapp or "missing - install Microsoft.WinAppCLI",
+        "winapp_cli": winapp or "missing - install Microsoft.WinAppCli",
         "procmon": procmon or "optional - not installed",
         "pywinauto": _module_available("pywinauto"),
         "pefile": _module_available("pefile"),

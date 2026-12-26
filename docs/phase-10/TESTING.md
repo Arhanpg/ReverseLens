@@ -100,7 +100,7 @@ curl -s -X POST http://localhost:8080/api/v1/desktop/targets \
 
 ## Troubleshooting
 
-- **`winapp_cli_not_installed`**: Install via `winget install --id Microsoft.WinAppCLI --exact --source winget`.
+- **`winapp_cli_not_installed`**: Install via `winget install --id Microsoft.WinAppCli --exact --source winget`.
 - **`pywinauto_not_installed` / `pefile_not_installed`**: Install dependencies via `py -m pip install -e ".\desktop-runner"`.
 - **`unsupported_platform` for Procmon**: Expected on Windows 10 (build < 22000); Procmon 4.21 requires Windows 11+.
 - **`manual_close_required`**: Close open save/confirmation dialogs manually; ReverseLens never force-kills applications.
