@@ -153,9 +153,9 @@ The wrapper:
 4. Prompts the operator to open the app and a throwaway project.
 5. Executes the selected local inspection engines.
 6. Writes reports under desktop-reports/<app>.
-7. Uninstalls only an app package installed by that test run. Pre-existing installs are never removed.
+7. Prompts you to close the app, then uninstalls only an app package installed by that test run. Pre-existing installs are never removed.
 
-Use -KeepApplicationInstalled to leave a package installed after inspection. The ReverseLens runner and WinApp CLI are tooling dependencies and stay installed. The wrapper does not forcibly terminate the application; if the app blocks uninstall, close it and rerun winget uninstall manually.
+Use -KeepApplicationInstalled to leave a package installed after inspection. The ReverseLens runner and WinApp CLI are tooling dependencies and stay installed. The wrapper does not forcibly terminate the application; it prompts for a normal close before uninstall. The API host agent sends a graceful UIA close request only to apps launched by that session. If the app blocks uninstall (for example, a save dialog is open), close it manually and rerun winget uninstall.
 
 ## Security and privacy controls
 
