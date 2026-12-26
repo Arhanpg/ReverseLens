@@ -1,74 +1,71 @@
 [CmdletBinding()]
 param(
-  [Parameter(Mandatory=$true)]
-  [ValidateSet("CapCut","Filmora","Blender")]
+  [Parameter(Mandatory=$false)]
   [string]$App,
+  [switch]$List,
+  [string]$Category,
   [int]$DurationSeconds = 12,
   [switch]$CaptureProcmon,
-  [switch]$KeepApplicationInstalled
+  [switch]$KeepApplicationInstalled,
+  [switch]$PreinstalledOnly,
+  [switch]$InstallIfMissing,
+  [switch]$NonInteractive,
+  [switch]$Help
 )
 
 $ErrorActionPreference = "Stop"
-$packages = @{
-  "CapCut"  = @{ Id = "ByteDance.CapCut"; Process = "CapCut" }
-  "Filmora" = @{ Id = "Wondershare.Filmora"; Process = "Filmora" }
-  "Blender" = @{ Id = "BlenderFoundation.Blender"; Process = "blender" }
-}
-$package = $packages[$App]
 $repoRoot = Split-Path -Parent $PSScriptRoot
-$out = Join-Path $repoRoot ("desktop-reports\" + $App.ToLowerInvariant())
-New-Item -ItemType Directory -Force -Path $out | Out-Null
+$runnerPath = Join-Path $repoRoot "desktop-runner"
 
-if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
-  throw "winget is unavailable. Install or update App Installer, then retry."
+# Ensure Python can locate the local desktop-runner package even if not editable-installed yet.
+$pythonExe = if (Get-Command py -ErrorAction SilentlyContinue) { "py" } elseif (Get-Command python -ErrorAction SilentlyContinue) { "python" } else {
+  throw "Python 3.10+ is required. Install Python and retry."
 }
-$wasInstalled = $false
-$installedByThisRun = $false
-try {
-  $list = winget list --id $package.Id --exact --accept-source-agreements 2>&1 | Out-String
-  if ($LASTEXITCODE -eq 0 -and $list -match [regex]::Escape($package.Id)) {
-    $wasInstalled = $true
-  }
+$env:PYTHONPATH = if ($env:PYTHONPATH) { "$runnerPath;$env:PYTHONPATH" } else { $runnerPath }
 
-  if (-not $wasInstalled) {
-    winget install --id $package.Id --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
-    if ($LASTEXITCODE -ne 0) { throw "winget install failed for $($package.Id)." }
-    $installedByThisRun = $true
-  }
-
-  winget install --id Microsoft.WinAppCLI --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
-  if ($LASTEXITCODE -ne 0) { throw "WinApp CLI installation failed." }
-
-  py -m pip install -e (Join-Path $repoRoot "desktop-runner")
-  if ($LASTEXITCODE -ne 0) { throw "Desktop runner Python dependencies failed to install." }
-
-  if ($CaptureProcmon) {
-    if ([Environment]::OSVersion.Version.Build -lt 22000) {
-      Write-Warning "Current Procmon 4.21 is documented for Windows 11 build 22000+. This Windows build will skip Procmon."
-    } else {
-      winget install --id Microsoft.Sysinternals.ProcessMonitor --exact --accept-source-agreements --accept-package-agreements --disable-interactivity
-      if ($LASTEXITCODE -ne 0) { throw "Procmon installation failed." }
-    }
-  }
-
-  Write-Host "Package: $($package.Id)"
-  Write-Host "Installed by this script: $installedByThisRun"
-  Write-Host "Launch $App and open a disposable sample project."
-  Read-Host "When the app is open and ready, press Enter"
-  $runnerArgs = @("-m","reverselens_desktop","inspect","--app",$App,"--process",$package.Process,"--out",$out,"--duration",[string]([Math]::Max(1,[Math]::Min(60,$DurationSeconds))))
-  if ($CaptureProcmon -and [Environment]::OSVersion.Version.Build -ge 22000) { $runnerArgs += "--procmon" }
-  py @runnerArgs
-  if ($LASTEXITCODE -ne 0) { throw "Desktop inspection did not complete successfully. See $out." }
-  Write-Host "Evidence saved to: $out"
+if ($Help -or (-not $List -and [string]::IsNullOrWhiteSpace($App))) {
+  Write-Host "ReverseLens Universal Desktop App Lab (registry-driven)"
+  Write-Host ""
+  Write-Host "Usage:"
+  Write-Host "  .\scripts\desktop-app-lab.ps1 -List [-Category <category>]"
+  Write-Host "  .\scripts\desktop-app-lab.ps1 -App <application-id> [options]"
+  Write-Host ""
+  Write-Host "Options:"
+  Write-Host "  -DurationSeconds <1..180>   Recording/Procmon duration (default: 12)"
+  Write-Host "  -CaptureProcmon             Opt into bounded Procmon capture (Windows 11+)"
+  Write-Host "  -KeepApplicationInstalled   Do not uninstall a newly installed package"
+  Write-Host "  -PreinstalledOnly           Never invoke WinGet install/uninstall"
+  Write-Host "  -InstallIfMissing           Install verified WinGet package if missing"
+  Write-Host "  -NonInteractive             Do not wait for Enter prompt"
+  Write-Host "  -Help                       Show this help"
+  exit $(if ($Help) { 0 } else { 2 })
 }
-finally {
-  if ($installedByThisRun -and -not $KeepApplicationInstalled) {
-    Write-Host "Close the test application and any save/prompt dialogs before uninstall."
-    Read-Host "After closing $App, press Enter to remove the package installed by this run"
-    Write-Host "Removing only the application package installed by this test..."
-    winget uninstall --id $package.Id --exact --disable-interactivity
-    if ($LASTEXITCODE -ne 0) { Write-Warning "Automatic uninstall failed. Run winget uninstall --id $($package.Id) --exact" }
-  } elseif ($wasInstalled -or $KeepApplicationInstalled) {
-    Write-Host "Leaving the application installed because it existed before this run or KeepApplicationInstalled was selected."
+
+if ($List) {
+  $listArgs = @("-m", "reverselens_desktop", "list")
+  if (-not [string]::IsNullOrWhiteSpace($Category)) {
+    $listArgs += @("--category", $Category)
   }
+  & $pythonExe @listArgs
+  exit $LASTEXITCODE
 }
+
+if ($DurationSeconds -lt 1 -or $DurationSeconds -gt 180) {
+  throw "DurationSeconds must be between 1 and 180."
+}
+
+$outRoot = Join-Path $repoRoot "desktop-reports"
+$runArgs = @(
+  "-m", "reverselens_desktop", "run",
+  "--app", $App,
+  "--out", $outRoot,
+  "--duration", [string]$DurationSeconds
+)
+if ($CaptureProcmon) { $runArgs += "--procmon" }
+if ($KeepApplicationInstalled) { $runArgs += "--keep" }
+if ($PreinstalledOnly) { $runArgs += "--preinstalled-only" }
+if ($InstallIfMissing) { $runArgs += "--install-if-missing" }
+if ($NonInteractive) { $runArgs += "--non-interactive" }
+
+& $pythonExe @runArgs
+exit $LASTEXITCODE

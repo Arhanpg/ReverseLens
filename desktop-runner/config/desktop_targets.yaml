@@ -1,0 +1,795 @@
+schema_version: "1.0.0"
+updated_at: "2026-12-26"
+categories:
+  - video-editing
+  - image-editing
+  - media-audio-recording
+  - development
+  - utilities-engineering
+targets:
+  # --- CATEGORY A: VIDEO EDITING AND VIDEO PRODUCTION ---
+  - application_id: capcut
+    display_name: CapCut Desktop
+    aliases: [CapCut]
+    category: video-editing
+    platform: windows
+    publisher: Bytedance Pte. Ltd.
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: ByteDance.CapCut
+      expected_publisher: Bytedance Pte. Ltd.
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: CapCut
+    processes:
+      primary: [CapCut]
+      secondary: [CapCutHelper, VECrashHandler]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v10.1.0.4336 on 2026-12-26).
+
+  - application_id: filmora
+    display_name: Wondershare Filmora
+    aliases: [Filmora]
+    category: video-editing
+    platform: windows
+    publisher: Wondershare Software
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Wondershare.Filmora
+      expected_publisher: Wondershare Software
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Filmora
+    processes:
+      primary: [Filmora]
+      secondary: [Wondershare Filmora, WsToastNotification]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v16.2.11.23778 on 2026-12-26).
+
+  - application_id: premiere-pro
+    display_name: Adobe Premiere Pro
+    aliases: ["Premiere Pro", "Adobe Premiere Pro"]
+    category: video-editing
+    platform: windows
+    publisher: Adobe Inc.
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Adobe Inc.
+      official_install_method: adobe_creative_cloud
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Adobe Premiere Pro
+    processes:
+      primary: [Adobe Premiere Pro]
+      secondary: [GPUSniffer, dynamiclinkmanager]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Requires Adobe Creative Cloud licensed installation; not present as an official WinGet package.
+
+  - application_id: davinci-resolve
+    display_name: DaVinci Resolve
+    aliases: ["DaVinci Resolve", "Resolve"]
+    category: video-editing
+    platform: windows
+    publisher: Blackmagic Design
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Blackmagic Design
+      official_install_method: blackmagic_official_installer
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: DaVinci Resolve
+    processes:
+      primary: [Resolve]
+      secondary: [fuscript, DPDecoder]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Official Blackmagic Design installer required; not present as an official WinGet package (search only returned third-party RPC helper).
+
+  - application_id: after-effects
+    display_name: Adobe After Effects
+    aliases: ["After Effects", "Adobe After Effects"]
+    category: video-editing
+    platform: windows
+    publisher: Adobe Inc.
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Adobe Inc.
+      official_install_method: adobe_creative_cloud
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Adobe After Effects
+    processes:
+      primary: [AfterFX]
+      secondary: [aerender, dynamiclinkmanager]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Requires Adobe Creative Cloud licensed installation; not present as an official WinGet package.
+
+  - application_id: shotcut
+    display_name: Shotcut
+    aliases: [Shotcut]
+    category: video-editing
+    platform: windows
+    publisher: Meltytech
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Meltytech.Shotcut
+      expected_publisher: Meltytech
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Shotcut
+    processes:
+      primary: [shotcut]
+      secondary: [melt]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v26.11.15 on 2026-12-26).
+
+  - application_id: kdenlive
+    display_name: Kdenlive
+    aliases: [Kdenlive]
+    category: video-editing
+    platform: windows
+    publisher: KDE e.V.
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: KDE.Kdenlive
+      expected_publisher: KDE e.V.
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Kdenlive
+    processes:
+      primary: [kdenlive]
+      secondary: [melt]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v26.12.0 on 2026-12-26).
+
+  - application_id: blender
+    display_name: Blender
+    aliases: [Blender]
+    category: video-editing
+    platform: windows
+    publisher: Blender Foundation
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: BlenderFoundation.Blender
+      expected_publisher: Blender Foundation
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Blender
+    processes:
+      primary: [blender]
+      secondary: [blender-launcher]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v5.3.1 on 2026-12-26). Preinstalled locally as Blender 5.3.
+
+  # --- CATEGORY B: IMAGE EDITING, GRAPHIC DESIGN AND DIGITAL ART ---
+  - application_id: photoshop
+    display_name: Adobe Photoshop
+    aliases: ["Photoshop", "Adobe Photoshop"]
+    category: image-editing
+    platform: windows
+    publisher: Adobe Inc.
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Adobe Inc.
+      official_install_method: adobe_creative_cloud
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Adobe Photoshop
+    processes:
+      primary: [Photoshop]
+      secondary: [AdobeSpacesHelper]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: image-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Requires Adobe Creative Cloud licensed installation; not present as an official WinGet package.
+
+  - application_id: gimp
+    display_name: GIMP
+    aliases: [GIMP]
+    category: image-editing
+    platform: windows
+    publisher: The GIMP Team
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: GIMP.GIMP.3
+      expected_publisher: The GIMP Team
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: GIMP
+    processes:
+      primary: [gimp-3, gimp-3.0, gimp-2.10, gimp]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: image-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID GIMP.GIMP.3 verified via winget show (v3.2.8.0 on 2026-12-26).
+
+  - application_id: krita
+    display_name: Krita
+    aliases: [Krita]
+    category: image-editing
+    platform: windows
+    publisher: Krita Foundation
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: KDE.Krita
+      expected_publisher: Krita Foundation
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Krita
+    processes:
+      primary: [krita]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: image-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v5.3.5.0 on 2026-12-26).
+
+  - application_id: inkscape
+    display_name: Inkscape
+    aliases: [Inkscape]
+    category: image-editing
+    platform: windows
+    publisher: Inkscape
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Inkscape.Inkscape
+      expected_publisher: Inkscape
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Inkscape
+    processes:
+      primary: [inkscape]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: image-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v1.4.4 on 2026-12-26).
+
+  # --- CATEGORY C: SCREEN RECORDING, AUDIO AND MEDIA APPLICATIONS ---
+  - application_id: obs-studio
+    display_name: OBS Studio
+    aliases: [OBS, "OBS Studio"]
+    category: media-audio-recording
+    platform: windows
+    publisher: OBS Project
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: OBSProject.OBSStudio
+      expected_publisher: OBS Project
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: OBS Studio
+    processes:
+      primary: [obs64]
+      secondary: [obs-browser-page]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: screen-recording
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v33.0.3 on 2026-12-26).
+
+  - application_id: audacity
+    display_name: Audacity
+    aliases: [Audacity]
+    category: media-audio-recording
+    platform: windows
+    publisher: Audacity
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Audacity.Audacity
+      expected_publisher: Audacity
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Audacity
+    processes:
+      primary: [Audacity]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: audio-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v4.0.2.263060742 on 2026-12-26).
+
+  - application_id: vlc
+    display_name: VLC Media Player
+    aliases: [VLC, "VLC Media Player"]
+    category: media-audio-recording
+    platform: windows
+    publisher: VideoLAN
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: VideoLAN.VLC
+      expected_publisher: VideoLAN
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: VLC media player
+    processes:
+      primary: [vlc]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: media-player
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v3.0.24 on 2026-12-26).
+
+  # --- CATEGORY D: DEVELOPMENT ENVIRONMENTS AND GAME ENGINES ---
+  - application_id: vscode
+    display_name: Visual Studio Code
+    aliases: ["VS Code", "Visual Studio Code", "code"]
+    category: development
+    platform: windows
+    publisher: Microsoft Corporation
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Microsoft.VisualStudioCode
+      expected_publisher: Microsoft Corporation
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Visual Studio Code
+    processes:
+      primary: [Code]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: code-editor
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v1.151.1 on 2026-12-26). Electron multi-process app; preinstalled locally.
+
+  - application_id: android-studio
+    display_name: Android Studio
+    aliases: ["Android Studio"]
+    category: development
+    platform: windows
+    publisher: Google LLC
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Google.AndroidStudio
+      expected_publisher: Google LLC
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Android Studio
+    processes:
+      primary: [studio64]
+      secondary: [fsnotifier]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: android-ide
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v2026.2.3.7 on 2026-12-26). Preinstalled locally.
+
+  - application_id: unity
+    display_name: Unity Editor
+    aliases: [Unity, "Unity Editor"]
+    category: development
+    platform: windows
+    publisher: Unity Technologies Inc.
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Unity Technologies Inc.
+      official_install_method: unity_hub
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Unity
+    processes:
+      primary: [Unity]
+      secondary: [UnityPackageManager, UnityShaderCompiler]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: game-engine
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: WinGet distributes Unity.UnityHub (v4.0.4.65535), not a standalone Unity Editor version. Preinstall the editor via Unity Hub.
+
+  - application_id: unreal-engine
+    display_name: Unreal Engine Editor
+    aliases: ["Unreal Engine", "Unreal", "UE5"]
+    category: development
+    platform: windows
+    publisher: Epic Games
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Epic Games
+      official_install_method: epic_games_launcher
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Unreal Engine
+    processes:
+      primary: [UnrealEditor, UE4Editor]
+      secondary: [ShaderCompileWorker, CrashReportClientEditor]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: game-engine
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Requires Epic Games Launcher installation; not present as an official WinGet package.
+
+  # --- CATEGORY E: UTILITIES, PRODUCTIVITY AND ENGINEERING SOFTWARE ---
+  - application_id: notepad-plus-plus
+    display_name: Notepad++
+    aliases: ["Notepad++", "npp"]
+    category: utilities-engineering
+    platform: windows
+    publisher: Notepad++ Team
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: Notepad++.Notepad++
+      expected_publisher: Notepad++ Team
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: Notepad++
+    processes:
+      primary: [notepad++]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: code-editor
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v8.9.9.1 on 2026-12-26).
+
+  - application_id: 7zip
+    display_name: 7-Zip File Manager
+    aliases: ["7-Zip", "7zFM"]
+    category: utilities-engineering
+    platform: windows
+    publisher: Igor Pavlov
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: 7zip.7zip
+      expected_publisher: Igor Pavlov
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: 7-Zip File Manager
+    processes:
+      primary: [7zFM]
+      secondary: [7zG]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: archive-manager
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package ID and publisher verified via winget show (v26.06 on 2026-12-26).
+
+  - application_id: autocad
+    display_name: AutoCAD
+    aliases: [AutoCAD]
+    category: utilities-engineering
+    platform: windows
+    publisher: Autodesk
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Autodesk
+      official_install_method: autodesk_installer
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: AutoCAD
+    processes:
+      primary: [acad]
+      secondary: [AcCefSubprocess]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: cad-engineering
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: manual_only
+    notes: Vendor-managed licensed Autodesk installation required; not present as an official WinGet package.
+
+  - application_id: freecad
+    display_name: FreeCAD
+    aliases: [FreeCAD]
+    category: utilities-engineering
+    platform: windows
+    publisher: FreeCAD Team
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: FreeCAD.FreeCAD
+      expected_publisher: FreeCAD Team
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: FreeCAD
+    processes:
+      primary: [FreeCAD, freecad]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: cad-engineering
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: Candidate open-source CAD target; WinGet package ID and publisher verified via winget show (v26.3 on 2026-12-26).

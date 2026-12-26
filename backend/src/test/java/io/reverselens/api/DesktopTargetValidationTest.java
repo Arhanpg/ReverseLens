@@ -25,7 +25,51 @@ class DesktopTargetValidationTest {
             request("ByteDance.CapCut", List.of("CapCut", "CapCutHelper"), true,
                 now.plus(1, ChronoUnit.DAYS)), now);
         assertEquals("ByteDance.CapCut", value.packageId());
+        assertEquals("capcut", value.applicationId());
         assertEquals(List.of("CapCut", "CapCutHelper"), value.processNames());
+    }
+
+    @Test
+    void acceptsRegistryApplicationIdsIncludingPreinstalledOnlyTargets() {
+        Instant now = Instant.now();
+        var premiere = new DesktopTargetRequest(
+            "Adobe Premiere Pro lab", null, List.of("Adobe Premiere Pro"),
+            "local_training_lab", "Local disposable desktop lab authorization",
+            true, now.plus(1, ChronoUnit.DAYS),
+            "premiere-pro", "preinstalled_only"
+        );
+        var validated = DesktopTargetValidation.validate(premiere, now);
+        assertEquals("premiere-pro", validated.applicationId());
+        assertNull(validated.packageId());
+        assertEquals("preinstalled_only", validated.installationMode());
+
+        var npp = new DesktopTargetRequest(
+            "Notepad++ lab", null, List.of("notepad++"),
+            "local_training_lab", "Local disposable desktop lab authorization",
+            true, now.plus(1, ChronoUnit.DAYS),
+            "notepad-plus-plus", null
+        );
+        assertEquals("Notepad++.Notepad++", DesktopTargetValidation.validate(npp, now).packageId());
+    }
+
+    @Test
+    void rejectsMismatchedOrArbitraryPackageIds() {
+        Instant now = Instant.now();
+        var mismatch = new DesktopTargetRequest(
+            "Mismatch", "VideoLAN.VLC", List.of("blender"),
+            "local_training_lab", "Local disposable desktop lab authorization",
+            true, now.plus(1, ChronoUnit.DAYS),
+            "blender", null
+        );
+        assertThrows(IllegalArgumentException.class, () -> DesktopTargetValidation.validate(mismatch, now));
+
+        var preinstalledWithPkg = new DesktopTargetRequest(
+            "Premiere bad pkg", "Adobe.Fake", List.of("Adobe Premiere Pro"),
+            "local_training_lab", "Local disposable desktop lab authorization",
+            true, now.plus(1, ChronoUnit.DAYS),
+            "premiere-pro", null
+        );
+        assertThrows(IllegalArgumentException.class, () -> DesktopTargetValidation.validate(preinstalledWithPkg, now));
     }
 
     @Test

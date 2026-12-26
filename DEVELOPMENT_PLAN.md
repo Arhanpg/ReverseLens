@@ -643,13 +643,9 @@ ReverseLens succeeds when a user can submit an authorized APK or web target, sel
 
 Add a separate Windows-host execution path for inspecting installed desktop applications. The existing Android and browser workers remain unchanged: Windows UI Automation cannot be correctly executed inside the current Linux Docker workers.
 
-### Initial target applications
+### Target application registry
 
-- CapCut Desktop — WinGet ID ByteDance.CapCut; observed process default CapCut.
-- Wondershare Filmora — WinGet ID Wondershare.Filmora; process default Filmora.
-- Blender — WinGet ID BlenderFoundation.Blender; process default blender.
-
-Package IDs and process names are configuration defaults, not guarantees for all versions or installation channels. Verify the current WinGet manifest and Task Manager Details entry on the test machine before running. The target schema restricts package IDs to these three initial lab apps.
+The initial three-application allowlist (`CapCut`, `Filmora`, `Blender`) has been expanded into a single-source-of-truth registry (`desktop-runner/config/desktop_targets.yaml`) with **23 Windows desktop applications across 5 categories** (`video-editing`, `image-editing`, `media-audio-recording`, `development`, `utilities-engineering`) and **10 test profiles** (`desktop-runner/config/test_profiles.yaml`). All 16 WinGet package IDs and publishers were verified via `winget show`; the 7 vendor-managed/licensed applications (`premiere-pro`, `davinci-resolve`, `after-effects`, `photoshop`, `unity`, `unreal-engine`, `autocad`) use `preinstalled_only` mode. See `docs/phase-10/APPLICATION_TEST_MATRIX.md` for full status and `backend/src/main/resources/db/migration/V10__desktop_application_registry.sql` for the non-destructive schema expansion.
 
 ### Desktop engines
 

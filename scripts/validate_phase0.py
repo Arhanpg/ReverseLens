@@ -71,6 +71,8 @@ def validate_all(root: Path = ROOT) -> list[str]:
     schema_names = [
         "target.schema.json",
         "desktop-target.schema.json",
+        "desktop-target-catalog.schema.json",
+        "desktop-test-profiles.schema.json",
         "desktop-session.schema.json",
         "authorization.schema.json",
         "engine.schema.json",
@@ -238,6 +240,56 @@ def validate_all(root: Path = ROOT) -> list[str]:
             errors.append("Example benchmark result references the wrong experiment")
         if execution and benchmark_result.get("execution_id") != execution.get("execution_id"):
             errors.append("Example benchmark result references the wrong execution")
+
+    # Validate the single-source-of-truth desktop target catalog and test profiles.
+    desktop_profiles_path = root / "desktop-runner" / "config" / "test_profiles.yaml"
+    desktop_catalog_path = root / "desktop-runner" / "config" / "desktop_targets.yaml"
+    profiles_schema = schemas.get("desktop-test-profiles.schema.json")
+    catalog_schema = schemas.get("desktop-target-catalog.schema.json")
+    known_profile_ids: set[str] = set()
+    if desktop_profiles_path.is_file() and profiles_schema:
+        try:
+            profiles_data = yaml.safe_load(desktop_profiles_path.read_text(encoding="utf-8"))
+            errors.extend(
+                f"desktop-runner/config/test_profiles.yaml: {msg}"
+                for msg in validation_messages(profiles_data, profiles_schema)
+            )
+            if isinstance(profiles_data, dict) and isinstance(profiles_data.get("profiles"), list):
+                for p in profiles_data["profiles"]:
+                    if isinstance(p, dict) and isinstance(p.get("profile_id"), str):
+                        if p["profile_id"] in known_profile_ids:
+                            errors.append(f"Duplicate desktop test profile_id: {p['profile_id']}")
+                        known_profile_ids.add(p["profile_id"])
+        except Exception as exc:
+            errors.append(f"desktop-runner/config/test_profiles.yaml: {exc}")
+
+    if desktop_catalog_path.is_file() and catalog_schema:
+        try:
+            catalog_data = yaml.safe_load(desktop_catalog_path.read_text(encoding="utf-8"))
+            errors.extend(
+                f"desktop-runner/config/desktop_targets.yaml: {msg}"
+                for msg in validation_messages(catalog_data, catalog_schema)
+            )
+            if isinstance(catalog_data, dict):
+                cats = set(catalog_data.get("categories") or [])
+                seen_app_ids: set[str] = set()
+                for t in catalog_data.get("targets") or []:
+                    if not isinstance(t, dict):
+                        continue
+                    aid = t.get("application_id")
+                    if aid in seen_app_ids:
+                        errors.append(f"Duplicate desktop application_id: {aid}")
+                    seen_app_ids.add(str(aid))
+                    if t.get("category") not in cats:
+                        errors.append(f"Desktop target {aid} references unknown category {t.get('category')}")
+                    for eid in (t.get("analysis") or {}).get("engines") or []:
+                        if engine_ids and eid not in engine_ids:
+                            errors.append(f"Desktop target {aid} references unknown engine {eid}")
+                    pid = (t.get("test_profile") or {}).get("profile_id")
+                    if known_profile_ids and pid not in known_profile_ids:
+                        errors.append(f"Desktop target {aid} references unknown profile_id {pid}")
+        except Exception as exc:
+            errors.append(f"desktop-runner/config/desktop_targets.yaml: {exc}")
 
     return errors
 

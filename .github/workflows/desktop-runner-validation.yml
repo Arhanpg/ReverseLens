@@ -8,6 +8,8 @@ on:
       - "engines/registry.yaml"
       - "schemas/**"
       - "scripts/validate_phase0.py"
+      - "scripts/desktop-app-lab.ps1"
+      - "scripts/desktop-app-lab.sh"
       - "tests/test_phase0_contracts.py"
       - "backend/pom.xml"
       - "backend/src/main/**"
@@ -19,9 +21,13 @@ on:
       - "engines/registry.yaml"
       - "schemas/**"
       - "scripts/validate_phase0.py"
+      - "scripts/desktop-app-lab.ps1"
+      - "scripts/desktop-app-lab.sh"
       - "tests/test_phase0_contracts.py"
+      - "backend/pom.xml"
       - "backend/src/main/**"
       - "backend/src/test/**"
+      - ".github/workflows/desktop-runner-validation.yml"
   workflow_dispatch:
 
 permissions:
@@ -41,12 +47,30 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements-dev.txt
           python -m pip install -e "desktop-runner[test]"
-      - name: Run host-runner unit tests
+      - name: Validate desktop target registry and test profiles
+        run: python -m reverselens_desktop validate-registry
+      - name: Run host-runner unit and CLI tests
         run: python -m pytest desktop-runner/tests -q
-      - name: Validate schemas and engine registry
+      - name: Validate schemas, engine registry and desktop catalog
         run: python scripts/validate_phase0.py
+      - name: Run Phase 0 contract tests
+        run: python -m pytest tests/test_phase0_contracts.py -q
       - name: Compile desktop-runner Python modules
         run: python -m compileall -q desktop-runner/reverselens_desktop
+      - name: Validate PowerShell wrapper syntax
+        shell: pwsh
+        run: |
+          $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile(
+            (Resolve-Path "scripts/desktop-app-lab.ps1"), [ref]$null, [ref]$errors
+          ) | Out-Null
+          if ($errors -and $errors.Count -gt 0) {
+            $errors | ForEach-Object { Write-Error $_.ToString() }
+            throw "PowerShell syntax validation failed."
+          }
+      - name: Validate Bash wrapper syntax
+        shell: bash
+        run: bash -n scripts/desktop-app-lab.sh
 
   winapp-cli-smoke:
     runs-on: windows-latest

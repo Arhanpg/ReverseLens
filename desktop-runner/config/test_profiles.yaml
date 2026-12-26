@@ -1,0 +1,402 @@
+schema_version: "1.0.0"
+updated_at: "2026-12-26"
+profiles:
+  - profile_id: video-editing
+    display_name: Video Editing and Production
+    description: Inspect timeline-based desktop video editors using disposable synthetic media and a throwaway project.
+    required_app_state: Blank or disposable project open with a synthetic sample video imported on the timeline.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 15
+    required_screenshots:
+      - main-window
+      - timeline-and-preview
+      - export-dialog
+    expected_ui_controls:
+      - project browser or media bin
+      - timeline track area
+      - video preview panel
+      - audio tracks and volume controls
+      - menus and toolbars
+      - export/render dialog
+      - file-open and file-save dialogs
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - winapp-cli/recording.mp4
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open the application on an unlocked interactive Windows desktop.
+      - Create a blank disposable project.
+      - Import a synthetic sample video containing no personal content.
+      - Place the clip on the timeline and add a basic transition or adjustment.
+      - Inspect relevant interface controls and dialogs.
+      - Save the disposable project locally.
+      - Close the application normally when inspection completes.
+    known_limitations:
+      - GPU-rendered video preview and custom-drawn timeline surfaces may expose limited UI Automation metadata.
+      - Do not automate logins, licensing, subscriptions, cloud uploads or publishing workflows.
+    acceptance_criteria:
+      - Target process inventory matches registry process names without ambiguity.
+      - At least one UIA window record and executable PE hash are recorded, or partial status explains the limitation.
+      - Visual evidence (screenshot/recording) is preserved locally when desktop capture succeeds.
+
+  - profile_id: image-editing
+    display_name: Image Editing and Digital Art
+    description: Inspect raster and vector editors using a disposable synthetic image with no personal content.
+    required_app_state: Disposable synthetic image open with at least one created layer.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 12
+    required_screenshots:
+      - main-canvas
+      - layers-and-tools
+      - export-dialog
+    expected_ui_controls:
+      - main canvas
+      - layers panel
+      - tools panel
+      - properties panel
+      - selection and crop controls
+      - color selection controls
+      - history panel
+      - file and export dialogs
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a synthetic image containing no personal information.
+      - Create a new layer and perform a basic crop or selection.
+      - Change a simple visual property.
+      - Inspect accessible UI controls and export dialog metadata.
+      - Export a temporary image locally and close the app normally.
+    known_limitations:
+      - Canvas rendering regions are commonly owner-drawn or GPU-accelerated and may appear as generic panes in UIA.
+      - Do not upload images to third-party cloud services.
+    acceptance_criteria:
+      - Window hierarchy, bounds and accessible chrome controls are captured.
+      - Primary executable metadata and SHA-256 hash are recorded.
+
+  - profile_id: screen-recording
+    display_name: Screen Recording and Streaming
+    description: Inspect local screen-recording software using a synthetic local scene and disposable output.
+    required_app_state: Synthetic local scene configured; no private notifications or unrelated windows visible.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 12
+    required_screenshots:
+      - main-window
+      - settings-dialog
+    expected_ui_controls:
+      - scene collection and scene list
+      - sources panel
+      - audio mixer
+      - recording controls
+      - settings dialog
+      - output configuration
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open the application with a disposable synthetic local scene.
+      - Avoid capturing private notifications, personal windows or unrelated activity.
+      - Inspect scene, source, mixer, recording and settings controls.
+      - Close the application normally without connecting live streaming accounts.
+    known_limitations:
+      - Never initiate live broadcasts or store stream keys in evidence artifacts.
+    acceptance_criteria:
+      - Scene management, sources, mixer and recording controls are inventoried or gaps documented.
+
+  - profile_id: audio-editing
+    display_name: Audio Editing and Production
+    description: Inspect desktop audio editors using a disposable synthetic audio file.
+    required_app_state: Synthetic tone or local test audio track open in the timeline.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 12
+    required_screenshots:
+      - main-waveform
+      - export-dialog
+    expected_ui_controls:
+      - waveform area
+      - tracks panel
+      - recording and playback controls
+      - timeline
+      - effects menu
+      - audio export dialog
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open the audio editor and load or generate synthetic audio.
+      - Inspect track, timeline, transport, effects and export controls.
+      - Close the application normally without recording microphone audio containing private speech.
+    known_limitations:
+      - Custom-drawn waveform canvases may expose limited per-sample UIA nodes.
+    acceptance_criteria:
+      - Transport, menus, tracks and export controls are recorded or gaps documented.
+
+  - profile_id: media-player
+    display_name: Media Playback Application
+    description: Inspect desktop media players using locally stored public or synthetic media.
+    required_app_state: Synthetic local video or audio file loaded in playback window.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 10
+    required_screenshots:
+      - playback-window
+      - preferences-dialog
+    expected_ui_controls:
+      - main playback window
+      - menus
+      - playlist panel
+      - playback controls
+      - audio and subtitle controls
+      - preferences dialog
+      - media-open dialog
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open locally stored synthetic media.
+      - Inspect playback, playlist, subtitle/audio menus and preferences.
+      - Close normally when inspection finishes.
+    known_limitations:
+      - Hardware-accelerated video overlay regions may render blank in some capture configurations.
+    acceptance_criteria:
+      - Window metadata, control inventory and PE hash are captured.
+
+  - profile_id: code-editor
+    display_name: Code and Text Editor
+    description: Inspect desktop code or text editors using a disposable local scratch folder or synthetic file.
+    required_app_state: Empty or disposable local workspace open with no credentials or private repositories.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 12
+    required_screenshots:
+      - main-editor
+      - settings-or-preferences
+    expected_ui_controls:
+      - editor window and tabs
+      - menus and toolbars
+      - file explorer or activity bar
+      - terminal or search/replace panel
+      - command palette or preferences dialog
+      - file dialogs
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a disposable synthetic text file or empty test workspace.
+      - Do not open private repositories, SSH keys, tokens or personal notes.
+      - Inspect window hierarchy, editor controls, menus, tabs and preferences.
+      - Close normally.
+    known_limitations:
+      - Electron-based editors expose Chromium renderer processes and may require inspecting multiple processes.
+      - Editor text buffers may expose user text in UIA trees; keep raw trees local.
+    acceptance_criteria:
+      - Main window, renderer/editor process tree and PE inventory are captured.
+
+  - profile_id: android-ide
+    display_name: Android IDE
+    description: Inspect Android Studio using a disposable local sample Android project.
+    required_app_state: Disposable sample Android project loaded with indexing settled.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 15
+    required_screenshots:
+      - project-window
+      - tool-windows
+    expected_ui_controls:
+      - project window and explorer
+      - code editor
+      - Gradle tool window
+      - Logcat panel
+      - run and debug controls
+      - build output panel
+      - main menus and dialogs
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a disposable local Android sample project.
+      - Do not open signing keystores or production credentials.
+      - Inspect project explorer, editor, Gradle, Logcat, run/debug and build panels.
+      - Close normally.
+    known_limitations:
+      - JetBrains/Swing accessibility bridges expose varying UIA depth depending on host configuration.
+      - JVM subprocesses spawn alongside studio64.exe.
+    acceptance_criteria:
+      - Main IDE window, process inventory and PE metadata are captured or partial limits documented.
+
+  - profile_id: game-engine
+    display_name: Game Engine Editor
+    description: Inspect 3D game engine editors using a blank disposable local project.
+    required_app_state: Blank disposable project open with a basic test scene loaded.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 15
+    required_screenshots:
+      - main-viewport
+      - build-or-project-settings
+    expected_ui_controls:
+      - viewport
+      - scene hierarchy or outliner
+      - inspector or details panel
+      - project or content browser
+      - console or output log
+      - editor toolbar
+      - build or project settings
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - winapp-cli/recording.mp4
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a blank disposable local project with no cloud sync or asset-store purchases.
+      - Inspect viewport, hierarchy/outliner, inspector/details, asset browser, console and build controls.
+      - Close normally.
+    known_limitations:
+      - 3D viewports are GPU-rendered and do not expose scene meshes as UIA controls.
+      - Unity and Unreal Editors are commonly managed via Unity Hub / Epic Games Launcher rather than standalone WinGet packages.
+    acceptance_criteria:
+      - Main editor window, accessible panels, process tree and PE metadata are captured.
+
+  - profile_id: archive-manager
+    display_name: Archive and File Manager
+    description: Inspect archive managers using disposable synthetic files and test archives.
+    required_app_state: File manager open on a temporary directory containing synthetic test files.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 10
+    required_screenshots:
+      - main-manager
+      - compression-or-extraction-dialog
+    expected_ui_controls:
+      - file manager window
+      - archive listing view
+      - context menus
+      - extraction dialog
+      - compression dialog
+      - file selection controls
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a disposable folder containing synthetic text files.
+      - Inspect archive browsing, compression and extraction dialogs.
+      - Close normally.
+    known_limitations:
+      - Keep test directories free of personal files; UIA captures visible filenames.
+    acceptance_criteria:
+      - Win32/UIA list view, dialogs and PE metadata are captured.
+
+  - profile_id: cad-engineering
+    display_name: CAD and Engineering Software
+    description: Inspect CAD applications using a blank drawing and simple synthetic geometry.
+    required_app_state: Blank drawing or simple synthetic part open locally.
+    required_engines:
+      - winapp-cli
+      - pywinauto
+      - pefile
+    optional_engines:
+      - sysinternals-procmon
+    recommended_duration_seconds: 15
+    required_screenshots:
+      - main-drawing-window
+      - layers-or-properties
+    expected_ui_controls:
+      - main drawing canvas/viewport
+      - command line or python console
+      - ribbon or toolbars
+      - tool palettes
+      - properties panel
+      - layer manager or model tree
+      - drawing tabs
+      - export and save dialogs
+    expected_files:
+      - winapp-cli/status.json
+      - winapp-cli/ui-tree.json
+      - winapp-cli/screenshot.png
+      - pywinauto/windows.json
+      - pywinauto/controls.json
+      - pefile/pe-inventory.json
+    operator_workflow:
+      - Open a blank disposable drawing or synthetic geometry model.
+      - Inspect command line, ribbon/toolbars, properties, layers/tree and export dialogs.
+      - Close normally without modifying production engineering files.
+    known_limitations:
+      - 2D/3D CAD viewports are GPU-rendered; geometry entities are generally not exposed through UIA.
+      - AutoCAD requires a vendor-managed licensed installation (preinstalled_only).
+    acceptance_criteria:
+      - Chrome controls, process inventory and PE metadata are captured or partial status documented.

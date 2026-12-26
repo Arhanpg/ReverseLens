@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reverselens.dev/schemas/desktop-target-catalog.schema.json",
+  "title": "ReverseLens Desktop Target Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "categories", "targets"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "updated_at": { "type": "string", "format": "date" },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" }
+    },
+    "targets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "application_id",
+          "display_name",
+          "category",
+          "platform",
+          "installation",
+          "processes",
+          "analysis",
+          "test_profile",
+          "evidence"
+        ],
+        "properties": {
+          "application_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+          "display_name": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "aliases": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1, "maxLength": 100 }
+          },
+          "category": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+          "platform": { "const": "windows" },
+          "publisher": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "installation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "mode",
+              "package_manager",
+              "package_id",
+              "official_install_method",
+              "uninstall_policy"
+            ],
+            "properties": {
+              "mode": { "enum": ["winget_or_preinstalled", "preinstalled_only"] },
+              "package_manager": { "enum": ["winget", "none"] },
+              "package_id": { "type": ["string", "null"], "minLength": 1, "maxLength": 128 },
+              "expected_publisher": { "type": ["string", "null"], "maxLength": 200 },
+              "official_install_method": {
+                "enum": [
+                  "winget_official",
+                  "adobe_creative_cloud",
+                  "blackmagic_official_installer",
+                  "unity_hub",
+                  "epic_games_launcher",
+                  "autodesk_installer",
+                  "manual_vendor_installer"
+                ]
+              },
+              "uninstall_policy": {
+                "enum": [
+                  "uninstall_if_installed_by_runner",
+                  "never_uninstall_unless_installed_by_runner"
+                ]
+              },
+              "start_menu_label": { "type": ["string", "null"], "maxLength": 120 }
+            }
+          },
+          "processes": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["primary", "secondary"],
+            "properties": {
+              "primary": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 10,
+                "uniqueItems": true,
+                "items": { "type": "string", "pattern": "^[A-Za-z0-9_.+ -]{1,100}$" }
+              },
+              "secondary": {
+                "type": "array",
+                "maxItems": 20,
+                "uniqueItems": true,
+                "items": { "type": "string", "pattern": "^[A-Za-z0-9_.+ -]{1,100}$" }
+              }
+            }
+          },
+          "analysis": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["engines", "optional_engines"],
+            "properties": {
+              "engines": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "enum": ["winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"] }
+              },
+              "optional_engines": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": { "enum": ["winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"] }
+              }
+            }
+          },
+          "test_profile": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "profile_id",
+              "requires_interactive_desktop",
+              "requires_disposable_project",
+              "requires_manual_operator"
+            ],
+            "properties": {
+              "profile_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+              "requires_interactive_desktop": { "type": "boolean" },
+              "requires_disposable_project": { "type": "boolean" },
+              "requires_manual_operator": { "type": "boolean" }
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["screenshots", "recording", "ui_tree", "process_inventory", "pe_inventory"],
+            "properties": {
+              "screenshots": { "type": "boolean" },
+              "recording": { "type": "boolean" },
+              "ui_tree": { "type": "boolean" },
+              "process_inventory": { "type": "boolean" },
+              "pe_inventory": { "type": "boolean" }
+            }
+          },
+          "testing_status": {
+            "enum": [
+              "integrated",
+              "prototype",
+              "candidate",
+              "manual_only",
+              "not_tested",
+              "passed_local_acceptance",
+              "failed_local_acceptance"
+            ]
+          },
+          "notes": { "type": "string", "maxLength": 2000 }
+        }
+      }
+    }
+  }
+}

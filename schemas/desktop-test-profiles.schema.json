@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reverselens.dev/schemas/desktop-test-profiles.schema.json",
+  "title": "ReverseLens Desktop Test Profiles",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "profiles"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "updated_at": { "type": "string", "format": "date" },
+    "profiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "profile_id",
+          "display_name",
+          "description",
+          "required_app_state",
+          "required_engines",
+          "optional_engines",
+          "recommended_duration_seconds",
+          "required_screenshots",
+          "expected_ui_controls",
+          "expected_files",
+          "operator_workflow",
+          "known_limitations",
+          "acceptance_criteria"
+        ],
+        "properties": {
+          "profile_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+          "display_name": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "description": { "type": "string", "minLength": 1, "maxLength": 1000 },
+          "required_app_state": { "type": "string", "minLength": 1, "maxLength": 500 },
+          "required_engines": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "enum": ["winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"] }
+          },
+          "optional_engines": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "enum": ["winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"] }
+          },
+          "recommended_duration_seconds": { "type": "integer", "minimum": 1, "maximum": 180 },
+          "required_screenshots": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "expected_ui_controls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "expected_files": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "operator_workflow": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "known_limitations": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "acceptance_criteria": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

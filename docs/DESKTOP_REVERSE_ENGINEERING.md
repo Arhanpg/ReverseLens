@@ -4,100 +4,99 @@
 
 The Android engines run in the Linux analysis worker; the web engines run in an isolated Playwright worker. Neither can inspect the actual Windows desktop UI Automation tree. Desktop UI inspection must execute on the Windows machine and in the operator's interactive session.
 
-The host runner is a separate execution boundary. It must not be moved into the Linux worker container.
+The host runner is a separate execution boundary and must not be moved into the Linux worker container.
+
+## Central application catalog
+
+ReverseLens uses a single source of truth for desktop targets and test profiles:
+
+- **Application catalog:** `desktop-runner/config/desktop_targets.yaml` (23 applications across 5 categories)
+- **Test profiles:** `desktop-runner/config/test_profiles.yaml` (10 specialized profiles)
+- **JSON Schemas:** `schemas/desktop-target-catalog.schema.json` and `schemas/desktop-test-profiles.schema.json`
+
+The Python CLI, PowerShell wrapper, Bash wrapper, Windows host agent, and Spring Boot backend (`DesktopCatalogLoader`) all consume this central catalog instead of maintaining duplicate hardcoded allowlists.
+
+See the complete verified matrix in [`docs/phase-10/APPLICATION_TEST_MATRIX.md`](phase-10/APPLICATION_TEST_MATRIX.md) and separate web testing profiles in [`docs/phase-10/WEB_TEST_PROFILES.md`](phase-10/WEB_TEST_PROFILES.md).
 
 ## Integrated engines
 
 | Engine ID | Tool | Purpose | Compatibility |
 |---|---|---|---|
-| winapp-cli | Microsoft WinApp CLI | UIA status, semantic tree, properties, screenshots and recording | Core UIA features support Windows 10; public preview |
-| pywinauto | pywinauto | Independent UIA/Win32 control inventory | Windows host |
-| pefile | pefile | PE headers, sections, import DLL metadata and hashes | Windows host |
-| sysinternals-procmon | Sysinternals Process Monitor | Optional file/registry/process/thread trace | Current 4.21 docs list Windows 11+; disabled on Windows 10 |
+| `winapp-cli` | Microsoft WinApp CLI | UIA status, semantic tree (`status.json`, `ui-tree.json`), `screenshot.png`, `recording.mp4`, command logs & version | Windows 10+; public preview |
+| `pywinauto` | pywinauto | Independent UIA/Win32 window (`windows.json`) and control (`controls.json`) inventory | Windows host |
+| `pefile` | pefile | PE headers, architecture, subsystem, image base, entry point, sections/entropy, import DLL names and SHA-256 hashes | Windows host |
+| `sysinternals-procmon` | Sysinternals Process Monitor | Optional bounded system-wide file/registry/process/thread trace (`capture.pml`) | Current 4.21 docs list Windows 11 build 22000+; disabled on Windows 10 |
 
-WinApp CLI supports Win32, WPF, WinForms, WinUI 3 and Electron apps when their controls expose UI Automation metadata. UIA metadata is not source code. GPU-rendered canvas surfaces may expose only a generic pane. Combine screenshots, recordings, process metadata and PE inspection, and mark UIA coverage limitations explicitly.
+GPU-rendered canvas and custom-drawn timeline surfaces may expose little semantic UIA structure. Retain visual evidence and report `partial` coverage honestly rather than fabricating controls.
 
-### Procmon privacy and compatibility
+## Universal CLI commands
 
-PML capture is system-wide unless a filter profile is applied. This integration does not pretend the initial trace is process-filtered. It is disabled by default, bounded to a short capture, and requires explicit --procmon. PML files can contain unrelated app activity, usernames, local paths and network endpoints. Review locally before sharing. Current Process Monitor 4.21 documentation states Windows 11+; Windows 10 is intentionally marked unsupported for this adapter.
+### Native PowerShell
 
-## Target application matrix
+```powershell
+# List applications
+.\scripts\desktop-app-lab.ps1 -List
+.\scripts\desktop-app-lab.ps1 -List -Category video-editing
 
-### Desktop applications
+# Inspect a preinstalled application (safe default; no WinGet install)
+.\scripts\desktop-app-lab.ps1 -App blender -PreinstalledOnly
+.\scripts\desktop-app-lab.ps1 -App premiere-pro -PreinstalledOnly
+.\scripts\desktop-app-lab.ps1 -App vscode -PreinstalledOnly
 
-1. CapCut Desktop — Winget ID ByteDance.CapCut; process CapCut.
-2. Wondershare Filmora — Winget ID Wondershare.Filmora; process normally Filmora.
-3. Blender — Winget ID BlenderFoundation.Blender; process blender.
+# Allow verified WinGet install if absent and keep installed after test
+.\scripts\desktop-app-lab.ps1 -App capcut -InstallIfMissing -KeepApplicationInstalled
 
-Use disposable source media and a throwaway project. Do not automate payment, login, publishing or cloud upload. Confirm current WinGet package manifests and publisher metadata before installing.
+# Longer capture duration and optional Procmon (Windows 11+)
+.\scripts\desktop-app-lab.ps1 -App capcut -DurationSeconds 30 -CaptureProcmon
+```
 
-### Web applications
+### Git Bash / WSL wrapper (delegates to native Windows PowerShell)
 
-Test the existing Playwright/Web Lab separately with:
-- the fictional Conduit Mini fixture already included in the repository;
-- an operator-owned local React/Vite demo with routes, forms, dynamic chunks and canvas;
-- a local Electron renderer test app;
-- an operator-owned staging application that has an explicit authorization record and exact host/path scope.
+```bash
+bash scripts/desktop-app-lab.sh --list
+bash scripts/desktop-app-lab.sh --list --category video-editing
+bash scripts/desktop-app-lab.sh --list --category image-editing
+bash scripts/desktop-app-lab.sh --list --category development
 
-Optional manual compatibility checks may include Canva Web and CapCut Web while the operator signs in manually and remains within the service terms and authorized scope. Do not automate logins, harvest private content or inspect third-party infrastructure without authorization. For desktop Electron apps, prefer WinApp CLI UIA. Use browser DevTools only when the app intentionally exposes a documented debugging port.
+bash scripts/desktop-app-lab.sh capcut
+bash scripts/desktop-app-lab.sh filmora
+bash scripts/desktop-app-lab.sh blender
+bash scripts/desktop-app-lab.sh premiere-pro --preinstalled-only
+bash scripts/desktop-app-lab.sh blender --keep
+bash scripts/desktop-app-lab.sh capcut --duration 30
+bash scripts/desktop-app-lab.sh capcut --procmon
+```
 
-## Install → inspect → uninstall workflow
+### Direct Python CLI
 
-From PowerShell at the repository root:
-
-~~~powershell
-.\scripts\desktop-app-lab.ps1 -App CapCut
-.\scripts\desktop-app-lab.ps1 -App Filmora
-.\scripts\desktop-app-lab.ps1 -App Blender
-~~~
-
-For Git Bash or WSL, use the thin wrapper that hands off to native Windows PowerShell. The actual WinGet installs and UI Automation run on the Windows host, not inside WSL:
-~~~bash
-bash scripts/desktop-app-lab.sh CapCut
-bash scripts/desktop-app-lab.sh Filmora
-bash scripts/desktop-app-lab.sh Blender
-~~~
-
-The script checks whether the application was already installed; installs it with WinGet only if missing; installs WinApp CLI and the ReverseLens runner; prompts the operator to open the app and a disposable project; runs inspection; saves a local evidence bundle; then uninstalls the application only if the current script installed it. Existing installations are never removed. Use -KeepApplicationInstalled to retain a newly installed app.
-
-## Functional test cases
-
-| ID | Test | Expected result |
-|---|---|---|
-| DSK-001 | Runner doctor | Reports OS version and installed tools |
-| DSK-002 | CapCut UIA inspect | Captures status and semantic tree; distinguishes empty tree from command failure |
-| DSK-003 | Filmora screenshot | Saves app window/owned-dialog PNG |
-| DSK-004 | Blender inspection | Captures accessible main window, Outliner and properties controls |
-| DSK-005 | pywinauto fallback | Writes PID, title, control type, AutomationId and bounds |
-| DSK-006 | PE inventory | Hashes executable and accessible EXE/DLL modules and records PE metadata |
-| DSK-007 | UI recording | Saves a short H.264 recording with a bounded duration |
-| DSK-008 | Procmon on Windows 10 | Returns unsupported_platform; no Procmon process starts |
-| DSK-009 | Procmon opt-in on Windows 11+ | Saves PML and always terminates capture |
-| DSK-010 | Application pre-installed | Lab script leaves it installed |
-| DSK-011 | App installed by lab script | Lab script uninstalls it in finally unless KeepApplicationInstalled |
-| DSK-012 | App not running | Runner reports a clear launch instruction rather than empty success |
-| DSK-013 | Canvas-heavy app | Partial coverage is documented and screenshot/recording evidence is preserved |
-| DSK-014 | Session output | desktop-session.json records engine statuses, host facts and artifact paths |
-
-## Exact test commands
-
-~~~powershell
-py -m pip install -e .\desktop-runner[test]
-py -m pytest .\desktop-runner\tests -q
+```powershell
 py -m reverselens_desktop doctor
+py -m reverselens_desktop validate-registry
+py -m reverselens_desktop list --category media-audio-recording
+py -m reverselens_desktop info --app obs-studio
+py -m reverselens_desktop inspect --app blender --out .\desktop-reports\blender\manual --duration 12
+```
 
-py -m reverselens_desktop inspect --app "CapCut" --process "CapCut" --out .\desktop-reports\capcut --duration 12
-py -m reverselens_desktop inspect --app "Wondershare Filmora" --process "Filmora" --out .\desktop-reports\filmora --duration 12
-py -m reverselens_desktop inspect --app "Blender" --process "blender" --out .\desktop-reports\blender --duration 12
+## Safe install & uninstall lifecycle
 
-# Windows 11+ only; explicit opt-in, system-wide capture:
-py -m reverselens_desktop inspect --app "CapCut" --process "CapCut" --out .\desktop-reports\capcut-procmon --duration 8 --procmon
-~~~
+Installation states tracked per session: `already_installed`, `installed_by_runner`, `manual_install_required`, `install_unavailable`, `install_failed`, `installed_launch_failed`.
 
-## Acceptance gates
+Automatic uninstall runs **only** when all six conditions hold:
+1. Application was absent before the current test.
+2. ReverseLens installed that exact package during the current session.
+3. Registry `uninstall_policy` permits uninstall.
+4. `--keep` / `-KeepApplicationInstalled` was not requested.
+5. Application closed gracefully via UIA (never force-killed).
+6. Recorded package ID matches the target registry entry.
 
-- Do not mark an engine integrated merely because its executable exists; a matching application process and meaningful output are required.
-- Preserve failed command output and return partial/failed states honestly.
-- Do not kill target application processes as part of inspection.
-- Uninstall only an app installed by the current test run.
-- Do not commit screenshots, recordings, PML traces, personal projects, proprietary assets or application binaries.
+## Evidence bundle layout
+
+Each session writes to `desktop-reports/<application-id>/<session-id>/` with `manifest.json`, `desktop-session.json` (compatibility mirror), `application.json`, `process-inventory.json`, per-engine folders (`winapp-cli/`, `pywinauto/`, `pefile/`, `procmon/` only when selected), `logs/`, and `reports/*.md`. Raw screenshots, recordings, UI trees, and PML traces remain local and must never be committed to Git.
+
+## Privacy and security controls
+
+- `preinstalled_only` apps never trigger WinGet install or uninstall.
+- WinGet installs verify package publisher via `winget show --id <ID> --exact --source winget` before installing.
+- Procmon is disabled by default, bounded (3–60 s), gated to Windows 11 build 22000+, and flagged as unfiltered/system-wide.
+- Process command lines, credentials, tokens, and environment variables are excluded from evidence manifests.
+- All subprocess calls use argument arrays with `shell=False`.

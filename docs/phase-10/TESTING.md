@@ -1,82 +1,107 @@
 # Phase 10 — Testing Guide
 
-## Automated tests
+## Automated Verification
 
-Run on Windows PowerShell:
+Run from repository root in PowerShell:
 
-~~~powershell
-py -m pip install -e .\desktop-runner[test]
+```powershell
+py -m pip install -e ".\desktop-runner[test]"
+py -m reverselens_desktop validate-registry
 py -m pytest .\desktop-runner\tests -q
-py -m compileall -q .\desktop-runner\reverselens_desktop
+py -m pytest .\tests\test_phase0_contracts.py -q
 py .\scripts\validate_phase0.py
-~~~
+py -m compileall -q .\desktop-runner\reverselens_desktop
+```
 
-Run backend tests:
+Validate PowerShell and Bash wrapper syntax:
 
-~~~powershell
-cd backend
-.\mvnw.cmd test
-cd ..
-~~~
+```powershell
+$errors = $null
+[System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path ".\scripts\desktop-app-lab.ps1"), [ref]$null, [ref]$errors) | Out-Null
+if ($errors.Count -gt 0) { throw "PowerShell syntax error" }
+bash -n scripts/desktop-app-lab.sh
+```
 
-The repository currently uses Maven; if the wrapper is absent, install Maven and run mvn test from backend.
+Run backend tests (requires Java 21 + Maven):
 
-Run the three-app test matrix using the native PowerShell lab:
-~~~powershell
-.\scripts\desktop-app-lab.ps1 -App CapCut
-.\scripts\desktop-app-lab.ps1 -App Filmora
-.\scripts\desktop-app-lab.ps1 -App Blender
-~~~
+```powershell
+mvn -B -f backend/pom.xml test
+```
 
-Equivalent Git Bash/WSL wrapper (still delegates all desktop work to native Windows PowerShell):
-~~~bash
-bash scripts/desktop-app-lab.sh CapCut
-bash scripts/desktop-app-lab.sh Filmora
-bash scripts/desktop-app-lab.sh Blender
-~~~
+## Universal CLI Smoke Commands
 
-## GitHub Actions
+```powershell
+py -m reverselens_desktop doctor
+.\scripts\desktop-app-lab.ps1 -List
+.\scripts\desktop-app-lab.ps1 -List -Category video-editing
+```
 
-- Push/pull request path filter runs the Windows Python unit/schema validation job.
-- workflow_dispatch also runs the separate WinApp CLI smoke job.
-- The smoke job installs WinApp CLI from WinGet, starts Notepad, then checks WinApp status and UI tree inspection.
-- CI validation does not claim CapCut, Filmora or Blender have been manually inspected.
+```bash
+bash scripts/desktop-app-lab.sh --list
+bash scripts/desktop-app-lab.sh --list --category video-editing
+bash scripts/desktop-app-lab.sh --list --category image-editing
+bash scripts/desktop-app-lab.sh --list --category development
+```
 
-## Desktop target matrix
+## Operator Local Test Commands (Disposable Synthetic Projects Only)
 
-| Test ID | Target | Required checks |
-|---|---|---|
-| APP-001 | CapCut Desktop | WinApp CLI status/tree, screenshot, pywinauto controls, PE hash and imports |
-| APP-002 | Filmora Desktop | WinApp CLI status/tree, screenshot, pywinauto controls, PE hash and imports |
-| APP-003 | Blender Desktop | WinApp CLI status/tree, Outliner/properties controls if exposed, short recording, PE hash |
-| WEB-001 | Conduit Mini | Existing Playwright capture and offline analyzer regression |
-| WEB-002 | Local React/Vite sample | DOM, routes, forms, lazy-loaded bundles, console events and local network observations |
-| WEB-003 | Local Electron sample | Browser capture of local renderer plus Windows UIA inspection of the Electron desktop window |
-| WEB-004 | Authorized staging sample | Explicit scope, host/path allowlist, short request cap, no login automation or private data extraction |
+```bash
+# Preinstalled-only inspection (never triggers WinGet install/uninstall)
+bash scripts/desktop-app-lab.sh blender --preinstalled-only
+bash scripts/desktop-app-lab.sh vscode --preinstalled-only
+bash scripts/desktop-app-lab.sh android-studio --preinstalled-only
+bash scripts/desktop-app-lab.sh premiere-pro --preinstalled-only
+bash scripts/desktop-app-lab.sh davinci-resolve --preinstalled-only
+bash scripts/desktop-app-lab.sh after-effects --preinstalled-only
+bash scripts/desktop-app-lab.sh photoshop --preinstalled-only
+bash scripts/desktop-app-lab.sh unity --preinstalled-only
+bash scripts/desktop-app-lab.sh unreal-engine --preinstalled-only
+bash scripts/desktop-app-lab.sh autocad --preinstalled-only
 
-Web apps are tested through existing Playwright/Web Lab engines; they are not installed with WinGet.
+# Verified WinGet-capable targets (pass --install-if-missing only when you want WinGet install)
+bash scripts/desktop-app-lab.sh capcut --keep
+bash scripts/desktop-app-lab.sh filmora --keep
+bash scripts/desktop-app-lab.sh shotcut --duration 20
+bash scripts/desktop-app-lab.sh kdenlive --duration 20
+bash scripts/desktop-app-lab.sh gimp --duration 15
+bash scripts/desktop-app-lab.sh krita --duration 15
+bash scripts/desktop-app-lab.sh inkscape --duration 15
+bash scripts/desktop-app-lab.sh obs-studio --duration 15
+bash scripts/desktop-app-lab.sh audacity --duration 15
+bash scripts/desktop-app-lab.sh vlc --duration 12
+bash scripts/desktop-app-lab.sh notepad-plus-plus --duration 10
+bash scripts/desktop-app-lab.sh 7zip --duration 10
+bash scripts/desktop-app-lab.sh freecad --duration 15
 
-## Expected output bundle
+# Optional Process Monitor run (Windows 11 build 22000+ only)
+bash scripts/desktop-app-lab.sh capcut --preinstalled-only --procmon --duration 10
+```
 
-For every app session, inspect:
-- desktop-session.json;
-- winapp-cli command logs, PNG and MP4 where the environment supports them;
-- pywinauto-uia.json;
-- pe-inventory.json;
-- optional procmon-capture.pml (Windows 11+ and explicit opt-in);
-- evidence metadata with engine ID, relative path, SHA-256 and byte size.
+## API-Backed Desktop Session Example
 
-A command returning partial/unavailable/unsupported_platform is not treated as engine success. Review the actual tree and output files before updating registry integration_status to integrated.
+```bash
+# 1. Inspect trusted catalog
+curl -s http://localhost:8080/api/v1/desktop/catalog | jq .
 
-## Key negative tests
+# 2. Register a target (example: preinstalled-only Premiere Pro)
+curl -s -X POST http://localhost:8080/api/v1/desktop/targets \
+  -H "Content-Type: application/json" \
+  -d '{
+    "applicationId": "premiere-pro",
+    "displayName": "Premiere Pro Disposable Lab",
+    "installationMode": "preinstalled_only",
+    "processNames": ["Adobe Premiere Pro"],
+    "authorizationBasis": "local_training_lab",
+    "authorizationReference": "Authorized local disposable test project",
+    "authorizationConfirmed": true,
+    "authorizationExpiresAt": "2026-12-30T00:00:00Z"
+  }'
+```
 
-1. Runner refuses Linux/WSL/Docker execution.
-2. Unknown package ID is rejected before WinGet.
-3. Expired authorization is rejected before install/launch.
-4. No matching app process returns a helpful message.
-5. Procmon is unsupported on Windows 10.
-6. Procmon does not run unless captureProcmon=true.
-7. A preinstalled package is not removed.
-8. A package installed by the current run is removed only when uninstallAfter=true and after the app closes gracefully; no process is force-killed.
-9. Process command lines are not stored in the session manifest.
-10. Evidence paths containing absolute or parent traversal segments are rejected by the backend.
+## Troubleshooting
+
+- **`winapp_cli_not_installed`**: Install via `winget install --id Microsoft.WinAppCLI --exact --source winget`.
+- **`pywinauto_not_installed` / `pefile_not_installed`**: Install dependencies via `py -m pip install -e ".\desktop-runner"`.
+- **`unsupported_platform` for Procmon**: Expected on Windows 10 (build < 22000); Procmon 4.21 requires Windows 11+.
+- **`manual_close_required`**: Close open save/confirmation dialogs manually; ReverseLens never force-kills applications.
+- **Ambiguous process match**: Check `process-inventory.json` and pass an explicit `--process` override to `inspect`.

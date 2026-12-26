@@ -14,8 +14,13 @@ import org.springframework.transaction.support.TransactionSynchronization;
 import org.springframework.transaction.support.TransactionSynchronizationManager;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
+import org.yaml.snakeyaml.Yaml;
 
+import java.io.IOException;
+import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.sql.Timestamp;
 import java.time.Duration;
@@ -26,32 +31,168 @@ import java.util.regex.Pattern;
 record DesktopTargetRequest(
     String displayName, String packageId, List<String> processNames,
     String authorizationBasis, String authorizationReference,
-    Boolean authorizationConfirmed, Instant authorizationExpiresAt
-) {}
+    Boolean authorizationConfirmed, Instant authorizationExpiresAt,
+    String applicationId, String installationMode
+) {
+    DesktopTargetRequest(
+        String displayName, String packageId, List<String> processNames,
+        String authorizationBasis, String authorizationReference,
+        Boolean authorizationConfirmed, Instant authorizationExpiresAt
+    ) {
+        this(displayName, packageId, processNames, authorizationBasis, authorizationReference,
+            authorizationConfirmed, authorizationExpiresAt, null, null);
+    }
+}
+
 record DesktopTargetResponse(
-    UUID id, String displayName, String packageId, List<String> processNames,
-    String authorizationBasis, Instant authorizationExpiresAt, String status, Instant createdAt
+    UUID id, String applicationId, String displayName, String packageId,
+    String category, String installationMode, String testProfileId,
+    List<String> processNames, String authorizationBasis,
+    Instant authorizationExpiresAt, String status, Instant createdAt
 ) {}
+
 record DesktopSessionRequest(
     List<String> engineIds, Integer durationSeconds, Boolean captureProcmon,
-    Boolean installIfMissing, Boolean uninstallAfter
-) {}
+    Boolean installIfMissing, Boolean uninstallAfter, Boolean preinstalledOnly
+) {
+    DesktopSessionRequest(
+        List<String> engineIds, Integer durationSeconds, Boolean captureProcmon,
+        Boolean installIfMissing, Boolean uninstallAfter
+    ) {
+        this(engineIds, durationSeconds, captureProcmon, installIfMissing, uninstallAfter, false);
+    }
+}
+
 record DesktopSessionResponse(
     UUID id, UUID desktopTargetId, String status, List<String> engineIds,
     int durationSeconds, boolean captureProcmon, boolean installIfMissing,
-    boolean uninstallAfter, String hostLabel, Map<String,Object> manifest,
-    String errorSummary, Instant createdAt, Instant startedAt, Instant finishedAt
+    boolean uninstallAfter, boolean preinstalledOnly, String hostLabel,
+    Map<String,Object> manifest, String errorSummary,
+    Instant createdAt, Instant startedAt, Instant finishedAt
 ) {}
+
 record DesktopWorkerUpdate(String status, String hostLabel, Map<String,Object> manifest, String errorSummary) {}
 
+record DesktopCatalogEntry(
+    String applicationId, String displayName, String category,
+    String installationMode, String packageId, String testProfileId,
+    List<String> primaryProcesses, List<String> allowedEngines
+) {
+    boolean supportsWinget() {
+        return "winget_or_preinstalled".equals(installationMode) && packageId != null && !packageId.isBlank();
+    }
+}
+
+final class DesktopCatalogLoader {
+    private static volatile Map<String, DesktopCatalogEntry> cachedById;
+    private static volatile Map<String, DesktopCatalogEntry> cachedByPackage;
+
+    private DesktopCatalogLoader() {}
+
+    static Path resolveCatalogPath() {
+        String configured = System.getProperty("reverselens.desktop-catalog-path",
+            System.getenv("REVERSE_LENS_DESKTOP_CATALOG_PATH"));
+        List<Path> candidates = new ArrayList<>();
+        if (configured != null && !configured.isBlank()) {
+            candidates.add(Path.of(configured));
+        }
+        candidates.add(Path.of("desktop-runner/config/desktop_targets.yaml"));
+        candidates.add(Path.of("../desktop-runner/config/desktop_targets.yaml"));
+        for (Path candidate : candidates) {
+            if (Files.isRegularFile(candidate)) {
+                return candidate;
+            }
+        }
+        throw new IllegalStateException(
+            "Unable to locate central desktop target catalog desktop-runner/config/desktop_targets.yaml");
+    }
+
+    @SuppressWarnings("unchecked")
+    private static synchronized void ensureLoaded() {
+        if (cachedById != null && cachedByPackage != null) {
+            return;
+        }
+        Path path = resolveCatalogPath();
+        Map<String, DesktopCatalogEntry> byId = new LinkedHashMap<>();
+        Map<String, DesktopCatalogEntry> byPkg = new LinkedHashMap<>();
+        try (InputStream in = Files.newInputStream(path)) {
+            Object loaded = new Yaml().load(in);
+            if (!(loaded instanceof Map<?,?> root)) {
+                throw new IllegalStateException("Desktop target catalog must be a YAML mapping.");
+            }
+            Object rawTargets = root.get("targets");
+            if (!(rawTargets instanceof List<?> targets)) {
+                throw new IllegalStateException("Desktop target catalog is missing 'targets' list.");
+            }
+            for (Object raw : targets) {
+                if (!(raw instanceof Map<?,?> map)) continue;
+                String appId = str(map.get("application_id"));
+                String display = str(map.get("display_name"));
+                String category = str(map.get("category"));
+                Map<?,?> inst = map.get("installation") instanceof Map<?,?> m ? m : Map.of();
+                String mode = str(inst.get("mode"));
+                String pkg = inst.get("package_id") == null ? null : str(inst.get("package_id"));
+                Map<?,?> tp = map.get("test_profile") instanceof Map<?,?> m ? m : Map.of();
+                String profileId = str(tp.get("profile_id"));
+                Map<?,?> procs = map.get("processes") instanceof Map<?,?> m ? m : Map.of();
+                List<String> primary = toStringList(procs.get("primary"));
+                Map<?,?> analysis = map.get("analysis") instanceof Map<?,?> m ? m : Map.of();
+                List<String> allowed = new ArrayList<>(toStringList(analysis.get("engines")));
+                allowed.addAll(toStringList(analysis.get("optional_engines")));
+                if (appId == null || appId.isBlank()) continue;
+                DesktopCatalogEntry entry = new DesktopCatalogEntry(
+                    appId, display, category, mode, pkg, profileId, primary, List.copyOf(new LinkedHashSet<>(allowed))
+                );
+                byId.put(appId.toLowerCase(Locale.ROOT), entry);
+                if (pkg != null && !pkg.isBlank()) {
+                    byPkg.put(pkg.toLowerCase(Locale.ROOT), entry);
+                }
+            }
+        } catch (IOException exc) {
+            throw new IllegalStateException("Failed to read desktop target catalog: " + path, exc);
+        }
+        cachedById = Collections.unmodifiableMap(byId);
+        cachedByPackage = Collections.unmodifiableMap(byPkg);
+    }
+
+    static DesktopCatalogEntry findByApplicationId(String appId) {
+        if (appId == null || appId.isBlank()) return null;
+        ensureLoaded();
+        return cachedById.get(appId.trim().toLowerCase(Locale.ROOT));
+    }
+
+    static DesktopCatalogEntry findByPackageId(String packageId) {
+        if (packageId == null || packageId.isBlank()) return null;
+        ensureLoaded();
+        return cachedByPackage.get(packageId.trim().toLowerCase(Locale.ROOT));
+    }
+
+    static Collection<DesktopCatalogEntry> allEntries() {
+        ensureLoaded();
+        return cachedById.values();
+    }
+
+    private static String str(Object value) {
+        return value == null ? null : String.valueOf(value).trim();
+    }
+
+    private static List<String> toStringList(Object value) {
+        if (!(value instanceof List<?> list)) return List.of();
+        List<String> out = new ArrayList<>();
+        for (Object item : list) {
+            if (item != null && !String.valueOf(item).isBlank()) {
+                out.add(String.valueOf(item).trim());
+            }
+        }
+        return List.copyOf(out);
+    }
+}
+
 final class DesktopTargetValidation {
-    static final Set<String> PACKAGE_IDS = Set.of(
-        "ByteDance.CapCut", "Wondershare.Filmora", "BlenderFoundation.Blender"
-    );
     static final Set<String> ENGINE_IDS = Set.of(
         "winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"
     );
-    static final Pattern PROCESS_NAME = Pattern.compile("^[A-Za-z0-9_.-]{1,100}$");
+    static final Pattern PROCESS_NAME = Pattern.compile("^[A-Za-z0-9_.+ -]{1,100}$");
     private static final Set<String> AUTHORIZATION_BASES = Set.of(
         "owner_or_developer", "written_permission", "local_training_lab",
         "lawful_possession_or_access", "other_documented_basis"
@@ -59,13 +200,39 @@ final class DesktopTargetValidation {
 
     private DesktopTargetValidation() {}
 
+    static DesktopCatalogEntry resolveCatalogEntry(DesktopTargetRequest request) {
+        String appId = request.applicationId();
+        String pkgId = request.packageId();
+        if (appId != null && !appId.isBlank()) {
+            DesktopCatalogEntry entry = DesktopCatalogLoader.findByApplicationId(appId);
+            if (entry == null) {
+                throw new IllegalArgumentException("Unsupported desktop applicationId: " + appId);
+            }
+            if (pkgId != null && !pkgId.isBlank() && entry.packageId() != null
+                && !entry.packageId().equals(pkgId.trim())) {
+                throw new IllegalArgumentException("packageId does not match the registered applicationId.");
+            }
+            if (pkgId != null && !pkgId.isBlank() && entry.packageId() == null) {
+                throw new IllegalArgumentException("Preinstalled-only application does not accept an arbitrary packageId.");
+            }
+            return entry;
+        }
+        if (pkgId != null && !pkgId.isBlank()) {
+            DesktopCatalogEntry entry = DesktopCatalogLoader.findByPackageId(pkgId);
+            if (entry == null) {
+                throw new IllegalArgumentException("Unsupported desktop package ID.");
+            }
+            return entry;
+        }
+        throw new IllegalArgumentException("Provide a registered applicationId or packageId.");
+    }
+
     static DesktopTargetRequest validate(DesktopTargetRequest request, Instant now) {
         if (request == null || !Boolean.TRUE.equals(request.authorizationConfirmed())) {
             throw new IllegalArgumentException("Confirm that you own or are authorized to inspect this desktop application.");
         }
         String display = require(request.displayName(), "displayName", 200);
-        String packageId = require(request.packageId(), "packageId", 128);
-        if (!PACKAGE_IDS.contains(packageId)) throw new IllegalArgumentException("Unsupported desktop package ID.");
+        DesktopCatalogEntry entry = resolveCatalogEntry(request);
         String basis = require(request.authorizationBasis(), "authorizationBasis", 64);
         if (!AUTHORIZATION_BASES.contains(basis)) throw new IllegalArgumentException("Unsupported authorization basis.");
         String reference = require(request.authorizationReference(), "authorizationReference", 2000);
@@ -74,12 +241,28 @@ final class DesktopTargetValidation {
         if (expiry == null || !expiry.isAfter(now) || expiry.isAfter(now.plus(Duration.ofDays(30)))) {
             throw new IllegalArgumentException("Authorization expiry must be in the future and no more than 30 days ahead.");
         }
-        List<String> processes = request.processNames() == null ? List.of()
+        List<String> processes = request.processNames() == null || request.processNames().isEmpty()
+            ? entry.primaryProcesses()
             : request.processNames().stream().map(v -> require(v, "processName", 100)).distinct().toList();
-        if (processes.isEmpty() || processes.size() > 10 || processes.stream().anyMatch(v -> !PROCESS_NAME.matcher(v).matches())) {
-            throw new IllegalArgumentException("Provide 1-10 valid process names (letters, numbers, dot, underscore or hyphen).");
+        if (processes.isEmpty() || processes.size() > 10 || processes.stream().anyMatch(
+            v -> v.contains("..") || v.contains("/") || v.contains("\\") || !PROCESS_NAME.matcher(v).matches())) {
+            throw new IllegalArgumentException("Provide 1-10 valid process names.");
         }
-        return new DesktopTargetRequest(display, packageId, processes, basis, reference, true, expiry);
+        String requestedMode = request.installationMode();
+        String resolvedMode = entry.installationMode();
+        if (requestedMode != null && !requestedMode.isBlank()) {
+            if (!Set.of("winget_or_preinstalled", "preinstalled_only").contains(requestedMode)) {
+                throw new IllegalArgumentException("Invalid installationMode.");
+            }
+            if ("winget_or_preinstalled".equals(requestedMode) && !entry.supportsWinget()) {
+                throw new IllegalArgumentException("Application is preinstalled_only in the trusted registry.");
+            }
+            resolvedMode = requestedMode;
+        }
+        return new DesktopTargetRequest(
+            display, entry.packageId(), processes, basis, reference, true, expiry,
+            entry.applicationId(), resolvedMode
+        );
     }
 
     static List<String> validateEngines(DesktopSessionRequest request) {
@@ -114,24 +297,40 @@ class DesktopAnalysisService {
     @Transactional
     DesktopTargetResponse register(DesktopTargetRequest request) throws JsonProcessingException {
         DesktopTargetRequest value = DesktopTargetValidation.validate(request, Instant.now());
+        DesktopCatalogEntry entry = DesktopCatalogLoader.findByApplicationId(value.applicationId());
         UUID id = UUID.randomUUID(); Instant now = Instant.now();
         jdbc.update("""
-            INSERT INTO desktop_targets(id,display_name,package_id,process_names,authorization_basis,
+            INSERT INTO desktop_targets(id,application_id,display_name,package_id,category,
+              installation_mode,test_profile_id,process_names,authorization_basis,
               authorization_reference,authorization_confirmed,authorization_expires_at,status,created_at)
-            VALUES(?,?,?,CAST(? AS jsonb),?,?,TRUE,?,'active',?)
-            """, id, value.displayName(), value.packageId(), mapper.writeValueAsString(value.processNames()),
+            VALUES(?,?,?,?,?,?,?,CAST(? AS jsonb),?,?,TRUE,?,'active',?)
+            """, id, value.applicationId(), value.displayName(), value.packageId(),
+            entry == null ? null : entry.category(), value.installationMode(),
+            entry == null ? null : entry.testProfileId(),
+            mapper.writeValueAsString(value.processNames()),
             value.authorizationBasis(), value.authorizationReference(),
             Timestamp.from(value.authorizationExpiresAt()), Timestamp.from(now));
-        return new DesktopTargetResponse(id,value.displayName(),value.packageId(),value.processNames(),
-            value.authorizationBasis(),value.authorizationExpiresAt(),"active",now);
+        return new DesktopTargetResponse(id, value.applicationId(), value.displayName(), value.packageId(),
+            entry == null ? null : entry.category(), value.installationMode(),
+            entry == null ? null : entry.testProfileId(), value.processNames(),
+            value.authorizationBasis(), value.authorizationExpiresAt(), "active", now);
     }
 
     List<DesktopTargetResponse> targets() {
         return jdbc.query("SELECT * FROM desktop_targets ORDER BY created_at DESC LIMIT 100",
-            (rs,n) -> new DesktopTargetResponse(rs.getObject("id",UUID.class),rs.getString("display_name"),
-                rs.getString("package_id"),readStringList(rs.getString("process_names")),
-                rs.getString("authorization_basis"),rs.getTimestamp("authorization_expires_at").toInstant(),
-                rs.getString("status"),rs.getTimestamp("created_at").toInstant()));
+            (rs,n) -> new DesktopTargetResponse(
+                rs.getObject("id",UUID.class),
+                rs.getString("application_id"),
+                rs.getString("display_name"),
+                rs.getString("package_id"),
+                rs.getString("category"),
+                rs.getString("installation_mode"),
+                rs.getString("test_profile_id"),
+                readStringList(rs.getString("process_names")),
+                rs.getString("authorization_basis"),
+                rs.getTimestamp("authorization_expires_at").toInstant(),
+                rs.getString("status"),
+                rs.getTimestamp("created_at").toInstant()));
     }
 
     @Transactional
@@ -149,14 +348,17 @@ class DesktopAnalysisService {
         if (!procmon && engines.contains("sysinternals-procmon")) {
             throw new IllegalArgumentException("Selecting sysinternals-procmon requires explicit captureProcmon=true.");
         }
-        boolean install = request == null || request.installIfMissing() == null || request.installIfMissing();
-        boolean uninstall = request == null || request.uninstallAfter() == null || request.uninstallAfter();
+        boolean preinstalledOnly = (request != null && Boolean.TRUE.equals(request.preinstalledOnly()))
+            || "preinstalled_only".equals(target.installationMode())
+            || target.packageId() == null;
+        boolean install = !preinstalledOnly && (request == null || request.installIfMissing() == null || request.installIfMissing());
+        boolean uninstall = !preinstalledOnly && (request == null || request.uninstallAfter() == null || request.uninstallAfter());
         UUID sessionId = UUID.randomUUID(); Instant now = Instant.now();
         jdbc.update("""
             INSERT INTO desktop_analysis_sessions(id,desktop_target_id,status,requested_engine_ids,
-              duration_seconds,capture_procmon,install_if_missing,uninstall_after,created_at)
-            VALUES(?,?,'queued',CAST(? AS jsonb),?,?,?,?,?)
-            """, sessionId,targetId,mapper.writeValueAsString(engines),duration,procmon,install,uninstall,Timestamp.from(now));
+              duration_seconds,capture_procmon,install_if_missing,uninstall_after,preinstalled_only,created_at)
+            VALUES(?,?,'queued',CAST(? AS jsonb),?,?,?,?,?,?)
+            """, sessionId,targetId,mapper.writeValueAsString(engines),duration,procmon,install,uninstall,preinstalledOnly,Timestamp.from(now));
         for (String engine : engines) {
             jdbc.update("""
                 INSERT INTO desktop_engine_executions(id,session_id,engine_id,status,manifest_json)
@@ -166,14 +368,17 @@ class DesktopAnalysisService {
         Map<String,Object> job = new LinkedHashMap<>();
         job.put("sessionId",sessionId.toString());
         job.put("targetId",targetId.toString());
+        job.put("applicationId",target.applicationId());
         job.put("displayName",target.displayName());
         job.put("packageId",target.packageId());
+        job.put("installationMode",target.installationMode());
         job.put("processNames",target.processNames());
         job.put("engineIds",engines);
         job.put("durationSeconds",duration);
         job.put("captureProcmon",procmon);
         job.put("installIfMissing",install);
         job.put("uninstallAfter",uninstall);
+        job.put("preinstalledOnly",preinstalledOnly);
         job.put("authorizationExpiresAt",target.authorizationExpiresAt().toString());
         String encoded = mapper.writeValueAsString(job);
         Runnable enqueue = () -> redis.opsForList().leftPush(queue,encoded);
@@ -187,10 +392,19 @@ class DesktopAnalysisService {
 
     DesktopTargetResponse getTarget(UUID id) {
         List<DesktopTargetResponse> rows = jdbc.query("SELECT * FROM desktop_targets WHERE id=?",
-            (rs,n) -> new DesktopTargetResponse(rs.getObject("id",UUID.class),rs.getString("display_name"),
-                rs.getString("package_id"),readStringList(rs.getString("process_names")),
-                rs.getString("authorization_basis"),rs.getTimestamp("authorization_expires_at").toInstant(),
-                rs.getString("status"),rs.getTimestamp("created_at").toInstant()),id);
+            (rs,n) -> new DesktopTargetResponse(
+                rs.getObject("id",UUID.class),
+                rs.getString("application_id"),
+                rs.getString("display_name"),
+                rs.getString("package_id"),
+                rs.getString("category"),
+                rs.getString("installation_mode"),
+                rs.getString("test_profile_id"),
+                readStringList(rs.getString("process_names")),
+                rs.getString("authorization_basis"),
+                rs.getTimestamp("authorization_expires_at").toInstant(),
+                rs.getString("status"),
+                rs.getTimestamp("created_at").toInstant()),id);
         return rows.stream().findFirst().orElse(null);
     }
 
@@ -200,7 +414,8 @@ class DesktopAnalysisService {
                 rs.getObject("desktop_target_id",UUID.class),rs.getString("status"),
                 readStringList(rs.getString("requested_engine_ids")),rs.getInt("duration_seconds"),
                 rs.getBoolean("capture_procmon"),rs.getBoolean("install_if_missing"),
-                rs.getBoolean("uninstall_after"),rs.getString("host_label"),
+                rs.getBoolean("uninstall_after"),rs.getBoolean("preinstalled_only"),
+                rs.getString("host_label"),
                 readMap(rs.getString("manifest_json")),rs.getString("error_summary"),
                 rs.getTimestamp("created_at").toInstant(),
                 rs.getTimestamp("started_at")==null?null:rs.getTimestamp("started_at").toInstant(),
@@ -289,24 +504,29 @@ class DesktopAnalysisService {
         try { return new ObjectMapper().readValue(json,new TypeReference<Map<String,Object>>(){}); }
         catch (Exception e) { return Map.of(); }
     }
-    private static Map<String,Object> castMap(Map<?,?> raw) {
-        Map<String,Object> result = new LinkedHashMap<>();
-        raw.forEach((key,value) -> { if (key instanceof String text) result.put(text,value); });
-        return result;
+    @SuppressWarnings("unchecked")
+    private static Map<String,Object> castMap(Map<?,?> input) {
+        Map<String,Object> out = new LinkedHashMap<>();
+        for (Map.Entry<?,?> e : input.entrySet()) out.put(String.valueOf(e.getKey()),e.getValue());
+        return out;
     }
 }
 
 @RestController
 @RequestMapping("/api/v1/desktop")
-class DesktopAnalysisController {
+class DesktopController {
     private final DesktopAnalysisService service;
-    DesktopAnalysisController(DesktopAnalysisService service) { this.service = service; }
+    DesktopController(DesktopAnalysisService service) { this.service = service; }
+
+    @GetMapping("/catalog")
+    Collection<DesktopCatalogEntry> catalog() { return DesktopCatalogLoader.allEntries(); }
 
     @PostMapping("/targets")
     @ResponseStatus(HttpStatus.CREATED)
     DesktopTargetResponse register(@RequestBody DesktopTargetRequest request) throws JsonProcessingException {
         return service.register(request);
     }
+
     @GetMapping("/targets")
     List<DesktopTargetResponse> targets() { return service.targets(); }
 

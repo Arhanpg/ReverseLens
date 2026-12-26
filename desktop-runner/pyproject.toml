@@ -7,7 +7,7 @@ name = "reverselens-desktop-runner"
 version = "0.1.0"
 description = "Windows host-side desktop application inspection runner for ReverseLens"
 requires-python = ">=3.10"
-dependencies = ["requests>=2.32,<3", "psutil>=6.0,<8", "pywinauto>=0.6.9,<1", "pefile>=2024.8.26"]
+dependencies = ["requests>=2.32,<3", "psutil>=6.0,<8", "pywinauto>=0.6.9,<1", "pefile>=2024.8.26", "PyYAML>=6.0,<7"]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]

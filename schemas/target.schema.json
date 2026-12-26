@@ -24,8 +24,10 @@
         "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
         "size_bytes": { "type": "integer", "minimum": 0 },
         "media_type": { "type": "string", "maxLength": 255 },
-        "package_id": { "enum": ["ByteDance.CapCut", "Wondershare.Filmora", "BlenderFoundation.Blender"] },
-        "process_names": { "type": "array", "minItems": 1, "maxItems": 10, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Za-z0-9_.-]{1,100}$" } }
+        "application_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+        "installation_mode": { "enum": ["winget_or_preinstalled", "preinstalled_only"] },
+        "package_id": { "type": ["string", "null"], "minLength": 1, "maxLength": 128 },
+        "process_names": { "type": "array", "minItems": 1, "maxItems": 10, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Za-z0-9_.+ -]{1,100}$" } }
       }
     },
     "authorization_record_id": { "type": "string", "minLength": 3, "maxLength": 128 },
