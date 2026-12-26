@@ -111,9 +111,20 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
                    "--max-edge", "1600", "--output", str(output_dir / "desktop-ui.mp4"), "--json"],
     }
     results = {}
+    logs_dir = output_dir / "logs"
+    logs_dir.mkdir(parents=True, exist_ok=True)
     for name, command in commands.items():
         timeout = max(90, duration_seconds + 45) if name == "record" else 90
-        results[name] = run_command(command, timeout=timeout)
+        raw = run_command(command, timeout=timeout)
+        stdout_path = logs_dir / f"{name}.stdout.txt"
+        stderr_path = logs_dir / f"{name}.stderr.txt"
+        stdout_path.write_text(raw.get("stdout", ""), encoding="utf-8")
+        stderr_path.write_text(raw.get("stderr", ""), encoding="utf-8")
+        results[name] = {
+            "return_code": raw["return_code"],
+            "stdout_artifact": stdout_path.relative_to(output_dir).as_posix(),
+            "stderr_artifact": stderr_path.relative_to(output_dir).as_posix(),
+        }
     files = [p.name for p in output_dir.iterdir() if p.is_file()]
     expected_files = {"desktop-ui.png", "desktop-ui.mp4"}
     missing_files = sorted(expected_files - set(files))
@@ -190,7 +201,15 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
     payload = {"status": "succeeded" if windows else "partial", "backend": "pywinauto-uia",
                "windows": windows, "errors": errors[:100], "element_limit": MAX_UIA_ELEMENTS}
     (output_dir / "pywinauto-uia.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    return payload
+    return {
+        "status": payload["status"],
+        "backend": payload["backend"],
+        "window_count": len(windows),
+        "control_count": sum(len(window.get("controls", [])) for window in windows),
+        "error_count": len(errors),
+        "raw_inventory_artifact": "pywinauto-uia.json",
+        "element_limit": MAX_UIA_ELEMENTS,
+    }
 
 
 def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, Any]:
@@ -254,7 +273,13 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
               "files": inspected, "errors": errors[:100],
               "warning": "PE metadata is not decompilation and does not prove runtime behavior."}
     (output_dir / "pe-inventory.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
-    return result
+    return {
+        "status": result["status"],
+        "files_inspected": result["files_inspected"],
+        "error_count": len(errors),
+        "raw_inventory_artifact": "pe-inventory.json",
+        "warning": result["warning"],
+    }
 
 
 def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds: int) -> dict[str, Any]:
@@ -287,6 +312,17 @@ def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds
         "start": start, "stop": stop, "process_names_requested": process_names,
         "warning": "PML collection is system-wide unless an operator applies Procmon filters. It may contain paths, usernames and unrelated application activity.",
     }
+
+
+def _process_summary(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep paths and command details on the host; only stable process facts enter the API manifest."""
+    return [{
+        "pid": row.get("pid"),
+        "parent_pid": row.get("parent_pid"),
+        "name": row.get("name"),
+        "created_at": row.get("created_at"),
+        "rss_bytes": row.get("rss_bytes"),
+    } for row in rows]
 
 
 def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
@@ -330,7 +366,8 @@ def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
         "host": {"platform": platform.platform(), "windows_major": windows_major_version(),
                  "windows_build": windows_build_number(),
                  "architecture": platform.machine(), "python": platform.python_version()},
-        "processes_before": initial, "processes_after": final_processes,
+        "processes_before": _process_summary(initial),
+        "processes_after": _process_summary(final_processes),
         "selected_engine_ids": sorted(selected),
         "engine_results": engines,
         "limitations": [
