@@ -146,7 +146,9 @@ def specialist_commands(engine_id: str, apk_path: Path, raw_dir: Path,
         python_value = os.getenv("BLUTTER_PYTHON", "").strip()
         python_candidates = [Path(python_value)] if python_value else []
         python_candidates.extend((home / ".venv" / "bin" / "python", Path(sys.executable)))
-        python_executable = next((str(candidate.resolve()) for candidate in python_candidates if candidate.is_file()), sys.executable)
+        # Do NOT call .resolve() on a venv python executable; following its symlink
+        # to the base interpreter drops the venv's pyvenv.cfg and site-packages.
+        python_executable = next((os.path.abspath(candidate) for candidate in python_candidates if candidate.is_file()), sys.executable)
         libs = extract_native_libraries(apk_path, raw_dir / "native-libs", {"arm64-v8a"})
         by_name = {item.name: item for item in libs}
         if "libapp.so" not in by_name or "libflutter.so" not in by_name:

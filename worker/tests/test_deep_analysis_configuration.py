@@ -89,3 +89,25 @@ def test_resource_wrapper_accepts_deep_analysis_timeouts(tmp_path):
     assert data["limits"]["cpu_seconds"] == 7200
     assert data["limits"]["open_files"] >= 4096
     assert data["limits"]["processes"] >= 512
+
+
+def test_blutter_command_preserves_venv_python_symlink(tmp_path, monkeypatch):
+    import sys
+
+    apk = tmp_path / "flutter.apk"
+    with zipfile.ZipFile(apk, "w") as archive:
+        archive.writestr("classes.dex", b"dex\n035\0")
+        archive.writestr("lib/arm64-v8a/libapp.so", b"\x7fELFapp")
+        archive.writestr("lib/arm64-v8a/libflutter.so", b"\x7fELFflutter")
+
+    blutter_home = tmp_path / "blutter"
+    (blutter_home / ".venv" / "bin").mkdir(parents=True)
+    (blutter_home / "blutter.py").write_text("print('ok')\n", encoding="utf-8")
+    venv_python = blutter_home / ".venv" / "bin" / "python"
+    venv_python.symlink_to(sys.executable)
+
+    monkeypatch.setenv("BLUTTER_HOME", str(blutter_home))
+    monkeypatch.delenv("BLUTTER_PYTHON", raising=False)
+    profile = classify_android_apk(apk)
+    commands = specialist_commands("blutter", apk, tmp_path / "raw", profile)
+    assert commands[0][0] == str(venv_python)
