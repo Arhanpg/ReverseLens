@@ -538,6 +538,12 @@ def run_one_game(package_id: str, slug: str, export_root: Path, stage_root: Path
         shutil.rmtree(dl_dir, ignore_errors=True)
         shutil.rmtree(apk_scratch, ignore_errors=True)
         shutil.rmtree(stage_app_dir, ignore_errors=True)
+        # Clear Ghidra's verbose rolling application.log files between games to save disk space.
+        for glog in Path.home().glob(".config/ghidra/*/application.log*"):
+            try:
+                glog.unlink(missing_ok=True)
+            except OSError:
+                pass
         print(f"[DEL]  Cleaned APK(s), scratch, and stage archives for {slug}", flush=True)
 
 
