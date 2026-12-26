@@ -16,12 +16,12 @@ This is authorized UI/runtime and binary-metadata analysis. It does not recover 
 Run in PowerShell from the repository root:
 
 ~~~powershell
-winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements
+winget install --id Microsoft.WinAppCLI --source winget --accept-source-agreements --accept-package-agreements
 py -m pip install -e .\desktop-runner
 py -m reverselens_desktop doctor
 ~~~
 
-WinApp CLI is currently public preview; record its version in every test bundle.
+WinApp CLI is currently public preview; record its version in every test bundle. If WinGet cannot find the package on a machine, check `winget source update` and `winget search WinAppCLI`, or install the verified release asset from the official [WinApp CLI releases](https://github.com/microsoft/winappCli/releases).
 
 ## Manual inspection
 
