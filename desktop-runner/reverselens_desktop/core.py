@@ -285,6 +285,8 @@ def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
     if not 1 <= duration_seconds <= 180:
         raise DesktopRunnerError("duration_seconds must be between 1 and 180.")
     selected = set(engine_ids or ["winapp-cli", "pywinauto", "pefile"])
+    if capture_procmon:
+        selected.add("sysinternals-procmon")
     allowed = {"winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"}
     if not selected or not selected.issubset(allowed):
         raise DesktopRunnerError("One or more selected desktop engine IDs are invalid.")
