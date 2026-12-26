@@ -43,6 +43,14 @@ If the process name differs, inspect Task Manager's Details tab or use Get-Proce
 .\scripts\desktop-app-lab.ps1 -App Blender
 ~~~
 
+From Git Bash or WSL, the wrapper delegates installation/inspection to native Windows PowerShell (the UIA runner itself still executes on Windows):
+
+~~~bash
+bash scripts/desktop-app-lab.sh CapCut
+bash scripts/desktop-app-lab.sh Filmora
+bash scripts/desktop-app-lab.sh Blender
+~~~
+
 The script checks whether the package existed before the run, installs only if absent, prompts you to open a disposable project, runs the engines, and uninstalls only a package it installed. Use -KeepApplicationInstalled to keep a newly installed app. Existing installs are never removed.
 
 ## Tests
