@@ -636,3 +636,72 @@ This document is a living plan, not a claim that every candidate has been tested
 ReverseLens succeeds when a user can submit an authorized APK or web target, select one or 15 compatible engines, execute them safely and independently, inspect every engine's separate raw output, compare results under a reproducible benchmark, trace normalized claims to evidence, and export an honest technical dossier explaining what was and was not recovered.
 
 **The central differentiator is transparent multi-engine benchmarking plus evidence-linked reconstruction — not a promise of magical 100% source recovery.**
+
+## 21. Phase 10 — Windows desktop application analysis
+
+### Objective
+
+Add a separate Windows-host execution path for inspecting installed desktop applications. The existing Android and browser workers remain unchanged: Windows UI Automation cannot be correctly executed inside the current Linux Docker workers.
+
+### Initial target applications
+
+- CapCut Desktop — WinGet ID ByteDance.CapCut; observed process default CapCut.
+- Wondershare Filmora — WinGet ID Wondershare.Filmora; process default Filmora.
+- Blender — WinGet ID BlenderFoundation.Blender; process default blender.
+
+Package IDs and process names are configuration defaults, not guarantees for all versions or installation channels. Verify the current WinGet manifest and Task Manager Details entry on the test machine before running. The target schema restricts package IDs to these three initial lab apps.
+
+### Desktop engines
+
+| Engine | Role | Initial integration |
+|---|---|---|
+| Microsoft WinApp CLI | Windows UI Automation semantic tree, control properties, screenshots and recordings | Prototype; public preview |
+| pywinauto | Independent UIA/Win32 window and control inventory | Prototype |
+| pefile | EXE/DLL hashing, PE headers, sections and imports | Prototype |
+| Sysinternals Process Monitor | Optional filesystem, registry and process/thread trace | Prototype; current Procmon 4.21 requires Windows 11+ |
+
+UI Automation is not source-code recovery. Some GPU-rendered canvas surfaces expose little semantic metadata; preserve screenshot/recording evidence and mark coverage partial rather than fabricating controls. Process Monitor capture is system-wide unless an operator applies a known filter profile. It is disabled by default and excluded on Windows 10.
+
+### Architecture
+
+- desktop-runner/ is a host-side Python package. It must run on Windows in the interactive desktop session.
+- scripts/desktop-app-lab.ps1 implements the repeatable install → inspect → uninstall workflow for the three allowlisted WinGet packages.
+- desktop-runner/reverselens_desktop/agent.py is a persistent Windows host agent. It polls an authenticated internal API job endpoint, rechecks the authorization expiry before installation, runs selected engines, hashes evidence and reports structured metadata.
+- backend/src/main/java/io/reverselens/api/DesktopControllers.java provides desktop target/session routes and token-authenticated worker routes.
+- Flyway V9 adds desktop_targets, desktop_analysis_sessions, desktop_engine_executions and desktop_evidence.
+- engines/registry.yaml and engine/target JSON Schemas contain desktop engine and target definitions.
+- Windows desktop artifacts stay on the Windows host for this initial phase. The backend stores hashes, sizes, relative artifact names and host-local paths; it does not yet copy raw screenshots, recordings or PML files into Docker storage.
+
+### API contracts
+
+- POST /api/v1/desktop/targets — register an allowlisted app with an authorization basis/reference and expiry.
+- GET /api/v1/desktop/targets — list registered desktop targets.
+- POST /api/v1/desktop/targets/{targetId}/sessions — queue an engine selection and install/uninstall policy.
+- GET /api/v1/desktop/sessions/{sessionId} — inspect status, manifest and engine results.
+- GET /internal/v1/desktop/jobs/next — authenticated Windows runner job poll.
+- PUT /internal/v1/desktop/sessions/{sessionId} — authenticated runner status, manifest and evidence metadata callback.
+
+The Windows agent uses the same REVERSE_LENS_WORKER_TOKEN as the API's internal worker routes. Keep the internal routes on a private network or localhost; do not expose the shared token to a browser or public client.
+
+### Acceptance criteria
+
+1. Windows runner refuses to execute on Linux/WSL/Docker.
+2. doctor reports WinApp CLI, pywinauto, pefile, OS version and optional Procmon availability.
+3. UIA and pywinauto inspection produce structured outputs for an already-running app.
+4. PE engine hashes the EXE/DLL files it can read and records metadata; permission-denied modules are reported as skipped/error.
+5. Procmon is opt-in, bounded, and returns unsupported_platform on Windows 10.
+6. Each desktop session preserves engine status and hashed evidence metadata in Postgres.
+7. Authorization expiry is checked by the Windows worker before installing or inspecting an app.
+8. The lab script uninstalls only the app package it installed in the current run; pre-existing installations are never removed.
+9. CI runs Windows Python unit tests and schema validation. A separate opt-in Windows job smoke-tests WinApp CLI against Notepad.
+10. No app is marked fully integrated until CapCut, Filmora and Blender manual acceptance reports have been reviewed.
+
+### Known limitations / follow-up
+
+- No automated extraction of private or obfuscated application source code is claimed.
+- No decrypted HTTPS capture is implemented by the desktop runner.
+- WinApp CLI is public preview and may change; record its version and update tests when CLI output changes.
+- The initial Procmon adapter saves raw system-wide PML. A follow-up should add a validated filter profile scoped to the target process tree.
+- The initial API persists evidence metadata only. A future desktop evidence upload endpoint should use explicit size quotas, content hashes, retention and authorization checks.
+- Application launch through Windows Start Apps may not match every Store/WinGet package shortcut; keep manual launch as a supported fallback.
+- The runner does not forcibly close user application processes. If an uninstaller refuses to run because the app is still open, close the disposable test app and retry uninstall manually.
