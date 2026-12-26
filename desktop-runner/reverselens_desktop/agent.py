@@ -142,13 +142,14 @@ def process_job(job: dict, workspace: Path) -> dict:
         raise DesktopRunnerError("Procmon opt-in requires sysinternals-procmon in the engine list.")
     installed_here = False
     launched_by_session = False
+    target_was_running_before = bool(process_inventory(process_names))
     manifest: dict[str, Any] = {}
     out = workspace / session_id
     out.mkdir(parents=True, exist_ok=False)
     try:
         if bool(job.get("installIfMissing",True)):
             installed_here = _install_if_missing(package_id)
-        if not process_inventory(process_names):
+        if not target_was_running_before:
             launched_by_session = _launch_from_start_menu(package_id)
         _wait_for_processes(process_names,display_name)
         manifest = run_inspection(display_name,process_names,out,duration,
@@ -162,7 +163,7 @@ def process_job(job: dict, workspace: Path) -> dict:
         return {"status":status,"manifest":manifest,"hostLabel":platform.node(),"errorSummary":None}
     finally:
         if installed_here and bool(job.get("uninstallAfter",True)):
-            close_result = _request_graceful_close(process_names) if launched_by_session else {
+            close_result = _request_graceful_close(process_names) if not target_was_running_before else {
                 "status": "manual_close_required",
                 "note": "The target process was already running before this session. It was left open; close it manually before uninstalling.",
             }
