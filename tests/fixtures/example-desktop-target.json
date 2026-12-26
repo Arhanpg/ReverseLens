@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "target_id": "target-desktop-capcut-001",
+  "target_type": "desktop_application",
+  "display_name": "CapCut Desktop test target",
+  "identifier": "ByteDance.CapCut",
+  "created_at": "2026-12-26T00:00:00Z",
+  "source": {
+    "kind": "installed_desktop_app",
+    "package_id": "ByteDance.CapCut",
+    "process_names": ["CapCut"]
+  },
+  "authorization_record_id": "auth-desktop-lab-001",
+  "labels": ["desktop", "local-lab", "synthetic-media"],
+  "notes": "Example target only; schema validation does not install or launch an application."
+}
