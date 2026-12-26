@@ -49,7 +49,11 @@ class EngineCatalog {
       Map.entry("blutter", new EngineDefinition("blutter","Blutter","pre-provisioned",List.of("apk","apks"),"flutter-aot","Analyze supported Android ARM64 Flutter libapp.so artifacts.","optional")),
       Map.entry("ghidra", new EngineDefinition("ghidra","Ghidra","12.2",List.of("apk","apks"),"native-pseudocode-and-call-graph","Headless native ELF analysis, pseudocode and static call references.","optional")),
       Map.entry("mobsf", new EngineDefinition("mobsf","MobSF","self-hosted",List.of("apk","apks"),"mobile-static-analysis","Submit to a configured private/self-hosted MobSF API.","optional")),
-      Map.entry("exodus-standalone", new EngineDefinition("exodus-standalone","Exodus Standalone","pre-provisioned",List.of("apk","apks"),"tracker-signature-matching","Local tracker-signature matching; not runtime tracking confirmation.","optional"))
+      Map.entry("exodus-standalone", new EngineDefinition("exodus-standalone","Exodus Standalone","pre-provisioned",List.of("apk","apks"),"tracker-signature-matching","Local tracker-signature matching; not runtime tracking confirmation.","optional")),
+      Map.entry("winapp-cli", new EngineDefinition("winapp-cli","Microsoft WinApp CLI","public-preview",List.of("desktop-app"),"windows-uia","Windows UI Automation tree, properties, screenshots and recordings.","prototype")),
+      Map.entry("pywinauto", new EngineDefinition("pywinauto","pywinauto","0.6.9+",List.of("desktop-app"),"windows-uia-fallback","Independent Windows UIA and Win32 window/control inventory.","prototype")),
+      Map.entry("pefile", new EngineDefinition("pefile","PE metadata inspector","2024.8.26+",List.of("desktop-app"),"windows-pe-metadata","Hashes desktop EXE/DLL files and inventories PE headers, sections and imports.","prototype")),
+      Map.entry("sysinternals-procmon", new EngineDefinition("sysinternals-procmon","Sysinternals Process Monitor","4.21",List.of("desktop-app"),"windows-process-observation","Optional short system-wide PML trace; current release requires Windows 11+ and explicit opt-in.","prototype"))
     );
     List<EngineDefinition> all() {
       return engines.values().stream().sorted(Comparator.comparing(EngineDefinition::engineId)).toList();
