@@ -40,11 +40,18 @@ def _install_if_missing(package_id: str) -> bool:
     return True
 
 
-def _launch_from_start_menu(display_name: str) -> bool:
-    # Resolve a Start Apps shortcut through the Windows shell; never execute prompt text as a command.
-    escaped = display_name.replace("'","''")
+def _launch_from_start_menu(package_id: str) -> bool:
+    # Resolve a known app label from the package allowlist; never execute display text as a command.
+    app_labels = {
+        "ByteDance.CapCut": "CapCut",
+        "Wondershare.Filmora": "Filmora",
+        "BlenderFoundation.Blender": "Blender",
+    }
+    label = app_labels.get(package_id)
+    if not label:
+        return False
     script = (
-        "$needle = [regex]::Escape('" + escaped + "'); "
+        "$needle = [regex]::Escape('" + label + "'); "
         "$item = Get-StartApps | Where-Object { $_.Name -match $needle } | Select-Object -First 1; "
         "if ($null -eq $item) { exit 4 }; "
         "Start-Process explorer.exe -ArgumentList ('shell:AppsFolder\\' + $item.AppID);"
@@ -99,7 +106,7 @@ def process_job(job: dict, workspace: Path) -> dict:
         if bool(job.get("installIfMissing",True)):
             installed_here = _install_if_missing(package_id)
         if not process_inventory(process_names):
-            _launch_from_start_menu(display_name)
+            _launch_from_start_menu(package_id)
         _wait_for_processes(process_names,display_name)
         manifest = run_inspection(display_name,process_names,out,duration,
                                    capture_procmon,engine_ids)
