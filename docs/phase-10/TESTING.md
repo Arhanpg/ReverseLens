@@ -77,6 +77,6 @@ A command returning partial/unavailable/unsupported_platform is not treated as e
 5. Procmon is unsupported on Windows 10.
 6. Procmon does not run unless captureProcmon=true.
 7. A preinstalled package is not removed.
-8. A package installed by the current run is removed only when uninstallAfter=true.
+8. A package installed by the current run is removed only when uninstallAfter=true and after the app closes gracefully; no process is force-killed.
 9. Process command lines are not stored in the session manifest.
 10. Evidence paths containing absolute or parent traversal segments are rejected by the backend.
