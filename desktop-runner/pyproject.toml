@@ -16,5 +16,9 @@ test = ["pytest>=8,<10"]
 reverselens-desktop = "reverselens_desktop.cli:main"
 reverselens-desktop-agent = "reverselens_desktop.agent_cli:main"
 
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reverselens_desktop*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
