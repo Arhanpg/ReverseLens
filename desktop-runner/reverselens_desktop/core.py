@@ -58,7 +58,7 @@ def run_command(command: list[str], timeout: int = 60) -> dict[str, Any]:
 def process_inventory(process_names: list[str]) -> list[dict[str, Any]]:
     wanted = {name.lower().removesuffix(".exe") for name in process_names}
     rows = []
-    for proc in psutil.process_iter(["pid", "ppid", "name", "exe", "cmdline", "create_time", "memory_info"]):
+    for proc in psutil.process_iter(["pid", "ppid", "name", "exe", "create_time", "memory_info"]):
         try:
             info = proc.info
             name = (info.get("name") or "").lower().removesuffix(".exe")
@@ -68,7 +68,7 @@ def process_inventory(process_names: list[str]) -> list[dict[str, Any]]:
             mem = info.get("memory_info")
             rows.append({
                 "pid": info["pid"], "parent_pid": info.get("ppid"), "name": info.get("name"),
-                "executable": exe, "command_line": (info.get("cmdline") or [])[:80],
+                "executable": exe,
                 "created_at": datetime.fromtimestamp(info["create_time"], timezone.utc).isoformat()
                     if info.get("create_time") else None,
                 "rss_bytes": getattr(mem, "rss", None),
@@ -276,13 +276,20 @@ def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds
 
 
 def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
-                   duration_seconds: int = 12, capture_procmon: bool = False) -> dict[str, Any]:
+                   duration_seconds: int = 12, capture_procmon: bool = False,
+                   engine_ids: list[str] | None = None) -> dict[str, Any]:
     if not is_windows():
         raise DesktopRunnerError("The desktop runner must execute on Windows, not inside the Linux Docker worker.")
     if not process_names:
         raise DesktopRunnerError("At least one process name is required.")
     if not 1 <= duration_seconds <= 180:
         raise DesktopRunnerError("duration_seconds must be between 1 and 180.")
+    selected = set(engine_ids or ["winapp-cli", "pywinauto", "pefile"])
+    allowed = {"winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"}
+    if not selected or not selected.issubset(allowed):
+        raise DesktopRunnerError("One or more selected desktop engine IDs are invalid.")
+    if capture_procmon and "sysinternals-procmon" not in selected:
+        raise DesktopRunnerError("Procmon capture requires sysinternals-procmon in engine_ids.")
     output_dir.mkdir(parents=True, exist_ok=True)
     initial = process_inventory(process_names)
     if not initial:
@@ -290,12 +297,16 @@ def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
             f"No matching application process is running. Launch {app_name} and retry. "
             f"Expected process names: {', '.join(process_names)}")
     engines: dict[str, Any] = {}
-    engines["winapp-cli"] = winapp_capture(process_names[0], output_dir / "winapp-cli", duration_seconds)
-    engines["pywinauto"] = pywinauto_capture(process_names, output_dir / "pywinauto")
-    engines["pefile"] = inspect_pe_modules(process_names, output_dir / "pefile")
-    engines["sysinternals-procmon"] = (
-        procmon_capture(process_names, output_dir / "procmon", duration_seconds)
-        if capture_procmon else {"status": "not_requested"})
+    if "winapp-cli" in selected:
+        engines["winapp-cli"] = winapp_capture(process_names[0], output_dir / "winapp-cli", duration_seconds)
+    if "pywinauto" in selected:
+        engines["pywinauto"] = pywinauto_capture(process_names, output_dir / "pywinauto")
+    if "pefile" in selected:
+        engines["pefile"] = inspect_pe_modules(process_names, output_dir / "pefile")
+    if "sysinternals-procmon" in selected:
+        engines["sysinternals-procmon"] = (
+            procmon_capture(process_names, output_dir / "procmon", duration_seconds)
+            if capture_procmon else {"status": "not_requested"})
     final_processes = process_inventory(process_names)
     manifest = {
         "schema_version": "1.0.0", "app_name": app_name, "process_names": process_names,
@@ -303,13 +314,35 @@ def run_inspection(app_name: str, process_names: list[str], output_dir: Path,
         "host": {"platform": platform.platform(), "windows_major": windows_major_version(),
                  "architecture": platform.machine(), "python": platform.python_version()},
         "processes_before": initial, "processes_after": final_processes,
+        "selected_engine_ids": sorted(selected),
         "engine_results": engines,
         "limitations": [
             "This is authorized UI/runtime and binary-metadata observation; it does not recover proprietary source code.",
             "UI Automation may not expose GPU-rendered canvas surfaces.",
             "The integrated engines do not capture decrypted network payloads.",
-            "Review screenshots, recordings, PML data and command lines for secrets before sharing.",
+            "Review screenshots, recordings, PML data, window titles and visible control text for secrets before sharing.",
         ],
     }
+    evidence = []
+    engine_folder_to_id = {"procmon": "sysinternals-procmon"}
+    for path in sorted(output_dir.rglob("*")):
+        if not path.is_file() or path.name == "desktop-session.json":
+            continue
+        relative = path.relative_to(output_dir)
+        engine_id = relative.parts[0] if relative.parts else "unknown"
+        engine_id = engine_folder_to_id.get(engine_id, engine_id)
+        digest = hashlib.sha256()
+        with path.open("rb") as handle:
+            for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+                digest.update(chunk)
+        evidence.append({
+            "engine_id": engine_id,
+            "evidence_type": path.suffix.lower().lstrip(".") or "file",
+            "artifact_name": relative.as_posix(),
+            "sha256": digest.hexdigest(),
+            "size_bytes": path.stat().st_size,
+            "host_local_path": str(path.resolve()),
+        })
+    manifest["evidence"] = evidence
     (output_dir / "desktop-session.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return manifest
