@@ -5,6 +5,7 @@ import os
 import platform
 import subprocess
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -77,6 +78,20 @@ def process_job(job: dict, workspace: Path) -> dict:
     duration = int(job.get("durationSeconds",12))
     if not 1 <= duration <= 180:
         raise DesktopRunnerError("Desktop job duration is outside the permitted range.")
+    expiry_text = str(job.get("authorizationExpiresAt", ""))
+    try:
+        expiry = datetime.fromisoformat(expiry_text.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise DesktopRunnerError("Desktop job is missing a valid authorization expiry.") from exc
+    if expiry.tzinfo is None or expiry <= datetime.now(timezone.utc):
+        raise DesktopRunnerError("Desktop target authorization has expired; refusing install or inspection.")
+    engine_ids = [str(value) for value in job.get("engineIds", [])]
+    allowed_engines = {"winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"}
+    if not engine_ids or len(engine_ids) > 4 or not set(engine_ids).issubset(allowed_engines):
+        raise DesktopRunnerError("Desktop job contains invalid engine selections.")
+    capture_procmon = bool(job.get("captureProcmon", False))
+    if capture_procmon and "sysinternals-procmon" not in engine_ids:
+        raise DesktopRunnerError("Procmon opt-in requires sysinternals-procmon in the engine list.")
     installed_here = False
     out = workspace / session_id
     out.mkdir(parents=True, exist_ok=False)
@@ -87,7 +102,7 @@ def process_job(job: dict, workspace: Path) -> dict:
             _launch_from_start_menu(display_name)
         _wait_for_processes(process_names,display_name)
         manifest = run_inspection(display_name,process_names,out,duration,
-                                   bool(job.get("captureProcmon",False)))
+                                   capture_procmon,engine_ids)
         engine_results = manifest.get("engine_results",{})
         states = [detail.get("status","partial") for detail in engine_results.values()
                   if isinstance(detail,dict)]
