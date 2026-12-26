@@ -92,3 +92,28 @@ def test_explicit_procmon_flag_adds_optional_engine(monkeypatch, tmp_path):
                                    engine_ids=["winapp-cli"])
     assert "sysinternals-procmon" in manifest["selected_engine_ids"]
     assert manifest["engine_results"]["sysinternals-procmon"]["status"] == "unsupported_platform"
+
+
+
+def test_winapp_raw_stdout_is_saved_locally_not_returned_to_manifest(monkeypatch, tmp_path):
+    monkeypatch.setattr(core, "find_executable", lambda *names: "C:/tools/winapp.exe")
+
+    def fake_run(command, timeout=60):
+        if command[-1:] == ["--version"]:
+            return {"command": command, "return_code": 0, "stdout": "winapp-test-version", "stderr": ""}
+        if "screenshot" in command:
+            output = Path(command[command.index("--output") + 1])
+            output.write_bytes(b"png-test")
+        if "record" in command:
+            output = Path(command[command.index("--output") + 1])
+            output.write_bytes(b"mp4-test")
+        return {"command": command, "return_code": 0,
+                "stdout": "PRIVATE_PROJECT_LABEL_FOR_LOCAL_TEST", "stderr": ""}
+
+    monkeypatch.setattr(core, "run_command", fake_run)
+    result = core.winapp_capture("CapCut", tmp_path, 2)
+
+    assert result["status"] == "succeeded"
+    assert "PRIVATE_PROJECT_LABEL_FOR_LOCAL_TEST" not in str(result)
+    assert (tmp_path / "logs" / "inspect.stdout.txt").read_text(encoding="utf-8") == "PRIVATE_PROJECT_LABEL_FOR_LOCAL_TEST"
+    assert {"desktop-ui.png", "desktop-ui.mp4"} <= set(result["files"])
