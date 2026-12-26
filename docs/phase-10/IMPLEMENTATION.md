@@ -139,6 +139,13 @@ For a self-contained manual flow that doesn't require the API, use the PowerShel
 .\scripts\desktop-app-lab.ps1 -App Blender
 ~~~
 
+Git Bash / WSL entry point (executes the native PowerShell wrapper; Windows Python performs UI Automation):
+~~~bash
+bash scripts/desktop-app-lab.sh CapCut
+bash scripts/desktop-app-lab.sh Filmora
+bash scripts/desktop-app-lab.sh Blender
+~~~
+
 The wrapper:
 1. Checks whether the WinGet package is already installed.
 2. Installs the application only if missing.
