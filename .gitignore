@@ -22,9 +22,14 @@ private/
 *.p12
 *.pfx
 
+# Local desktop evidence bundles can contain screenshots, recordings, UI trees and PML traces.
+desktop-reports/
+*.pml
+
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
 .pytest_cache/
 .venv/
 venv/

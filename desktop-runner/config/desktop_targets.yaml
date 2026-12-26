@@ -277,8 +277,8 @@ targets:
       ui_tree: true
       process_inventory: true
       pe_inventory: true
-    testing_status: not_tested
-    notes: WinGet package ID and publisher verified via winget show (v5.3.1 on 2026-12-26). Preinstalled locally as Blender 5.3.
+    testing_status: passed_local_acceptance
+    notes: WinGet package ID and publisher verified via winget show (v5.3.1 on 2026-12-26). Passed local Windows 11 build 26300 acceptance (session blender-20261226T135036Z; winapp-cli, pywinauto 1 window/6 controls, pefile 15 files, 0 errors).
 
   # --- CATEGORY B: IMAGE EDITING, GRAPHIC DESIGN AND DIGITAL ART ---
   - application_id: photoshop
@@ -552,8 +552,8 @@ targets:
       ui_tree: true
       process_inventory: true
       pe_inventory: true
-    testing_status: not_tested
-    notes: WinGet package ID and publisher verified via winget show (v1.151.1 on 2026-12-26). Electron multi-process app; preinstalled locally.
+    testing_status: passed_local_acceptance
+    notes: WinGet package ID and publisher verified via winget show (v1.151.1 on 2026-12-26). Passed local Windows 11 build 26300 acceptance (session vscode-20261226T135308Z; winapp-cli 0.9.0, pywinauto 1 window/165 controls, pefile 259 files, 0 errors).
 
   - application_id: android-studio
     display_name: Android Studio
@@ -586,8 +586,8 @@ targets:
       ui_tree: true
       process_inventory: true
       pe_inventory: true
-    testing_status: not_tested
-    notes: WinGet package ID and publisher verified via winget show (v2026.2.3.7 on 2026-12-26). Preinstalled locally.
+    testing_status: passed_local_acceptance
+    notes: WinGet package ID and publisher verified via winget show (v2026.2.3.7 on 2026-12-26). Passed local Windows 11 build 26300 acceptance (session android-studio-20261226T135826Z; winapp-cli 0.9.0, pywinauto 1 window/7 controls, pefile 41 files, 0 errors).
 
   - application_id: unity
     display_name: Unity Editor

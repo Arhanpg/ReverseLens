@@ -28,7 +28,7 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 | Adobe After Effects | `after-effects` | Adobe Inc. | `preinstalled_only` (Adobe Creative Cloud) | `null` | `AfterFX` / `aerender`, `dynamiclinkmanager` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Never | `manual_only` |
 | Shotcut | `shotcut` | Meltytech | `winget_or_preinstalled` | `Meltytech.Shotcut` (`26.11.15`) | `shotcut` / `melt` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` |
 | Kdenlive | `kdenlive` | KDE e.V. | `winget_or_preinstalled` | `KDE.Kdenlive` (`26.12.0`) | `kdenlive` / `melt` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` |
-| Blender | `blender` | Blender Foundation | `winget_or_preinstalled` | `BlenderFoundation.Blender` (`5.3.1`) | `blender` / `blender-launcher` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` (preinstalled locally as Blender 5.3) |
+| Blender | `blender` | Blender Foundation | `winget_or_preinstalled` | `BlenderFoundation.Blender` (`5.3.1`) | `blender` / `blender-launcher` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `passed_local_acceptance` |
 
 ## Category B — Image Editing, Graphic Design and Digital Art
 
@@ -51,8 +51,8 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 
 | Application | ID | Publisher | Install Mechanism | Verified WinGet ID (v on 2026-12-26) | Processes (Primary / Secondary) | Required Engines | Optional Engine | Profile | Auto Uninstall | Testing Status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Visual Studio Code | `vscode` | Microsoft Corporation | `winget_or_preinstalled` | `Microsoft.VisualStudioCode` (`1.151.1`) | `Code` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `code-editor` | Conditional* | `not_tested` (preinstalled locally) |
-| Android Studio | `android-studio` | Google LLC | `winget_or_preinstalled` | `Google.AndroidStudio` (`2026.2.3.7`) | `studio64` / `fsnotifier` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `android-ide` | Conditional* | `not_tested` (preinstalled locally) |
+| Visual Studio Code | `vscode` | Microsoft Corporation | `winget_or_preinstalled` | `Microsoft.VisualStudioCode` (`1.151.1`) | `Code` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `code-editor` | Conditional* | `passed_local_acceptance` |
+| Android Studio | `android-studio` | Google LLC | `winget_or_preinstalled` | `Google.AndroidStudio` (`2026.2.3.7`) | `studio64` / `fsnotifier` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `android-ide` | Conditional* | `passed_local_acceptance` |
 | Unity Editor | `unity` | Unity Technologies Inc. | `preinstalled_only` (Unity Hub) | `null` (hub package: `Unity.UnityHub` `4.0.4.65535`) | `Unity` / `UnityPackageManager`, `UnityShaderCompiler` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `game-engine` | Never | `manual_only` |
 | Unreal Engine Editor | `unreal-engine` | Epic Games | `preinstalled_only` (Epic Games Launcher) | `null` | `UnrealEditor`, `UE4Editor` / `ShaderCompileWorker`, `CrashReportClientEditor` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `game-engine` | Never | `manual_only` |
 
@@ -66,6 +66,16 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 | FreeCAD | `freecad` | FreeCAD Team | `winget_or_preinstalled` | `FreeCAD.FreeCAD` (`26.3`) | `FreeCAD`, `freecad` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `cad-engineering` | Conditional* | `not_tested` |
 
 *\*Conditional auto-uninstall only triggers when ALL six conditions hold: (1) absent before test, (2) installed by ReverseLens during current session, (3) registry permits uninstall, (4) `--keep` not set, (5) graceful UIA close succeeded, and (6) package ID matches recorded installation.*
+
+## Recorded Local Acceptance Runs (Windows 11 build 26300, `2026-12-26`)
+
+| Application | Session ID | Overall | Processes | `winapp-cli` | `pywinauto` | `pefile` | Cleanup | Notes |
+|---|---|---|---|---|---|---|---|---|
+| `blender` | `blender-20261226T135036Z` | `succeeded` | 2 | `succeeded` (all 4 files) | `succeeded` (1 window, 6 controls) | `succeeded` (15 files) | `not_owned_by_session` | GPU-rendered viewport exposes limited UIA tree, as expected. |
+| `vscode` | `vscode-20261226T135308Z` | `succeeded` | 11 | `succeeded` (`v0.9.0`, all 4 files) | `succeeded` (1 window, 165 controls) | `succeeded` (259 files) | `not_owned_by_session` | Rich Electron UIA exposure and multi-process discovery. |
+| `android-studio` | `android-studio-20261226T135826Z` | `succeeded` | 3 | `succeeded` (`v0.9.0`, all 4 files) | `succeeded` (1 window, 7 controls) | `succeeded` (41 files) | `not_owned_by_session` | JetBrains/Swing window exposes limited UIA depth; `studio64.exe` + `fsnotifier.exe` captured. |
+
+Raw screenshots, recordings, UI trees, and PE inventories remain local under `desktop-reports/` (gitignored).
 
 ## Expected Evidence Bundle Structure
 
