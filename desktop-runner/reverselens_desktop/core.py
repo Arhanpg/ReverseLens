@@ -114,16 +114,26 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
     for name, command in commands.items():
         timeout = max(90, duration_seconds + 45) if name == "record" else 90
         results[name] = run_command(command, timeout=timeout)
+    files = [p.name for p in output_dir.iterdir() if p.is_file()]
+    expected_files = {"desktop-ui.png", "desktop-ui.mp4"}
+    missing_files = sorted(expected_files - set(files))
+    command_failures = [name for name, result in results.items() if result["return_code"] != 0]
+    notes = [
+        "UI Automation exposes accessible controls and properties, not private application source.",
+        "GPU-rendered canvas surfaces may expose little or no semantic UIA tree.",
+        "Some screenshot and recording paths require an unlocked interactive desktop.",
+    ]
+    if missing_files:
+        notes.append("Expected capture outputs were not created: " + ", ".join(missing_files))
+    if command_failures:
+        notes.append("WinApp CLI commands with non-zero exit status: " + ", ".join(command_failures))
     return {
-        "status": "succeeded" if results["inspect"]["return_code"] == 0 else "partial",
+        "status": "succeeded" if not command_failures and not missing_files else "partial",
         "tool": "Microsoft WinApp CLI", "tool_version": _version(exe),
         "commands": results,
-        "files": [p.name for p in output_dir.iterdir() if p.is_file()],
-        "notes": [
-            "UI Automation exposes accessible controls and properties, not private application source.",
-            "GPU-rendered canvas surfaces may expose little or no semantic UIA tree.",
-            "Some screenshot and recording paths require an unlocked interactive desktop.",
-        ],
+        "files": files,
+        "missing_expected_files": missing_files,
+        "notes": notes,
     }
 
 
@@ -270,7 +280,7 @@ def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds
     finally:
         stop = run_command([executable, "/Terminate", "/Quiet"], timeout=30)
     return {
-        "status": "succeeded" if backing_file.exists() else "partial",
+        "status": "succeeded" if backing_file.exists() and backing_file.stat().st_size > 0 and stop["return_code"] == 0 else "partial",
         "tool": "Sysinternals Process Monitor",
         "file": backing_file.name if backing_file.exists() else None,
         "size_bytes": backing_file.stat().st_size if backing_file.exists() else 0,
