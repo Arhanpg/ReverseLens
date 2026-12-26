@@ -167,7 +167,7 @@ def _json_resource_observations(engine: str, path: Path, root: Path,
             item_value = value.get("value")
             if name is not None and item_value is not None and not isinstance(item_value, (dict, list)):
                 _add(rows, engine, "android_resources", "resource_value",
-                     "Decoded Android resource", f"{parent_key}/{name}={str(item_value)[:1200]}",
+                     "Decoded Android resource", f"{parent_key}/{name}={_redact(str(item_value)[:1200])}",
                      path, root, "low", {"resource_name": str(name)})
                 count += 1
             for key, child in value.items():
@@ -396,8 +396,8 @@ def _bundletool(root: Path, rows: list[dict]) -> None:
 
 
 _SECRET_VALUE = re.compile(
-    r"(?i)(?:AKIA[0-9A-Z]{16}|(?:gh[pousr]_[A-Za-z0-9_]{20,})|"
-    r"(?:sk-[A-Za-z0-9_-]{20,})|(?:Bearer\s+[A-Za-z0-9._~-]{12,})|"
+    r"(?i)(?:(?-i:AIza[0-9A-Za-z_-]{35})|AKIA[0-9A-Z]{16}|(?:gh[pousr]_[A-Za-z0-9_]{20,})|"
+    r"(?:sk-[A-Za-z0-9_-]{20,})|(?:xox[baprs]-[0-9A-Za-z-]{10,})|(?:Bearer\s+[A-Za-z0-9._~-]{12,})|"
     r"(?:eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{8,}))"
 )
 

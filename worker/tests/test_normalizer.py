@@ -166,3 +166,18 @@ def test_apkleaks_normalizer_falls_back_to_stdout_when_results_json_is_empty(tmp
     assert all("ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZ" not in v for v in values)
     assert any("REDACTED" in v for v in values)
     assert all(row["attributes"]["source"] == "stdout_fallback" for row in rows)
+
+
+def test_normalizer_redacts_google_aiza_api_keys(tmp_path):
+    fake_key = "AIza" + "SyTestKey1234567890abcdefghijklmnop"
+    assert len(fake_key) == 39
+    xml_path = tmp_path / "raw/decoded/res/values/strings.xml"
+    xml_path.parent.mkdir(parents=True)
+    xml_path.write_text(
+        f'<resources><string name="google_api_key">{fake_key}</string></resources>',
+        encoding="utf-8",
+    )
+    rows = normalize_engine("apktool", tmp_path)
+    values = [row["observed_value"] for row in rows]
+    assert all(fake_key not in v for v in values)
+    assert any("REDACTED_CANDIDATE" in v for v in values)

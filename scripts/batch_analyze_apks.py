@@ -22,6 +22,7 @@ if str(WORKER_ROOT) not in sys.path:
 
 from reverselens_worker.android_runtime import classify_android_apk, compatibility  # noqa: E402
 from reverselens_worker.engine_runner import ADAPTER_VERSION, TOOL_VERSIONS, execute  # noqa: E402
+from reverselens_worker.normalizer import _SECRET_VALUE  # noqa: E402
 from reverselens_worker.security import inventory_files, sha256_file  # noqa: E402
 
 CORE_APK_ENGINES = [
@@ -74,11 +75,25 @@ def _write_json_gz(path: Path, data: object) -> None:
         handle.write(raw)
 
 
+def _write_redacted_text_copy(src: Path, dst: Path, max_bytes: int | None = None) -> bool:
+    if not src.is_file():
+        return False
+    if max_bytes is not None and src.stat().st_size > max_bytes:
+        return False
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    text = src.read_text(encoding="utf-8", errors="replace")
+    dst.write_text(_SECRET_VALUE.sub("[REDACTED_CANDIDATE]", text), encoding="utf-8")
+    return True
+
+
 def _retain_compact_raw(engine_id: str, scratch_engine_dir: Path, final_engine_dir: Path) -> list[str]:
     notes: list[str] = []
     logs_src = scratch_engine_dir / "logs"
     if logs_src.is_dir():
-        shutil.copytree(logs_src, final_engine_dir / "logs", dirs_exist_ok=True)
+        for log_file in logs_src.rglob("*"):
+            if log_file.is_file():
+                rel = log_file.relative_to(logs_src)
+                _write_redacted_text_copy(log_file, final_engine_dir / "logs" / rel)
 
     raw_src = scratch_engine_dir / "raw"
     raw_dst = final_engine_dir / "raw"
@@ -86,10 +101,10 @@ def _retain_compact_raw(engine_id: str, scratch_engine_dir: Path, final_engine_d
     copy_if_file(raw_src / "android-runtime-profile.json", raw_dst / "android-runtime-profile.json")
 
     if engine_id == "androguard":
-        copy_if_file(raw_src / "analysis" / "androguard-summary.json",
-                     raw_dst / "analysis" / "androguard-summary.json")
+        _write_redacted_text_copy(raw_src / "analysis" / "androguard-summary.json",
+                                  raw_dst / "analysis" / "androguard-summary.json")
     elif engine_id == "apkid":
-        if not copy_if_file(raw_src / "apkid-summary.json", raw_dst / "apkid-summary.json"):
+        if not _write_redacted_text_copy(raw_src / "apkid-summary.json", raw_dst / "apkid-summary.json"):
             matches_src = raw_src / "matches"
             if matches_src.is_dir():
                 for candidate in matches_src.rglob("*"):
@@ -102,11 +117,11 @@ def _retain_compact_raw(engine_id: str, scratch_engine_dir: Path, final_engine_d
                             pass
     elif engine_id == "apkleaks":
         src = raw_src / "apkleaks" / "results.json"
-        if src.is_file() and not copy_if_file(src, raw_dst / "apkleaks" / "results.json", max_bytes=15 * 1024 * 1024):
+        if src.is_file() and not _write_redacted_text_copy(src, raw_dst / "apkleaks" / "results.json", max_bytes=15 * 1024 * 1024):
             notes.append(f"Skipped retaining raw results.json ({src.stat().st_size} bytes > 15 MiB limit).")
     elif engine_id == "apktool":
-        copy_if_file(raw_src / "decoded" / "AndroidManifest.xml", raw_dst / "decoded" / "AndroidManifest.xml")
-        copy_if_file(raw_src / "decoded" / "apktool.yml", raw_dst / "decoded" / "apktool.yml")
+        _write_redacted_text_copy(raw_src / "decoded" / "AndroidManifest.xml", raw_dst / "decoded" / "AndroidManifest.xml")
+        _write_redacted_text_copy(raw_src / "decoded" / "apktool.yml", raw_dst / "decoded" / "apktool.yml")
         notes.append("Compact retention: pruned raw Smali and res/ assets after normalization; full index kept in raw-output-index.json.gz.")
     elif engine_id == "apkeditor":
         for rel in (
@@ -114,11 +129,11 @@ def _retain_compact_raw(engine_id: str, scratch_engine_dir: Path, final_engine_d
             "apkeditor/decoded-json/AndroidManifest.json",
             "apkeditor/decoded/AndroidManifest.xml",
         ):
-            copy_if_file(raw_src / rel, raw_dst / rel)
+            _write_redacted_text_copy(raw_src / rel, raw_dst / rel)
         notes.append("Compact retention: pruned raw APKEditor decoded XML/JSON trees after normalization; full index kept in raw-output-index.json.gz.")
     elif engine_id == "jadx":
-        copy_if_file(raw_src / "decompiled" / "resources" / "AndroidManifest.xml",
-                     raw_dst / "decompiled" / "resources" / "AndroidManifest.xml")
+        _write_redacted_text_copy(raw_src / "decompiled" / "resources" / "AndroidManifest.xml",
+                                  raw_dst / "decompiled" / "resources" / "AndroidManifest.xml")
         notes.append("Compact retention: pruned raw JADX decompiled .java and resource trees after normalization; full index kept in raw-output-index.json.gz.")
     elif engine_id == "hermes-dec":
         for fname in ("bundle.hasm", "bundle.pseudo.js"):

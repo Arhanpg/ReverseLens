@@ -60,3 +60,32 @@ def test_ghidra_export_budget_rejects_unbounded_values(tmp_path, monkeypatch):
     profile = classify_android_apk(apk)
     with pytest.raises(ValueError, match="between 100"):
         specialist_commands("ghidra", apk, tmp_path / "raw", profile)
+
+
+def test_resource_wrapper_accepts_deep_analysis_timeouts(tmp_path):
+    import json
+    import os
+    import subprocess
+    import sys
+
+    if os.name != "posix":
+        pytest.skip("resource_wrapper requires POSIX resource limits")
+    wrapper = Path(__file__).resolve().parents[1] / "reverselens_worker" / "resource_wrapper.py"
+    metrics = tmp_path / "metrics.json"
+    proc = subprocess.run(
+        [
+            sys.executable, str(wrapper),
+            "--metrics", str(metrics),
+            "--timeout", "9000",
+            "--cpu-seconds", "7200",
+            "--", sys.executable, "-c", "print('ok')",
+        ],
+        capture_output=True, text=True, check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+    assert "ok" in proc.stdout
+    data = json.loads(metrics.read_text(encoding="utf-8"))
+    assert data["limits"]["wall_timeout_seconds"] == 9000
+    assert data["limits"]["cpu_seconds"] == 7200
+    assert data["limits"]["open_files"] >= 4096
+    assert data["limits"]["processes"] >= 512

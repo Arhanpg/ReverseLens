@@ -281,11 +281,10 @@ def execute(job: dict, workspace_root: Path) -> dict:
                 }
             if engine_id == "ghidra":
                 java_home = os.environ.get("GHIDRA_JAVA_HOME", "").strip()
+                command_env = {"HOME": os.environ.get("TMPDIR", "/tmp")}
                 if java_home:
-                    command_env = {
-                        "JAVA_HOME": java_home,
-                        "PATH": str(Path(java_home) / "bin") + os.pathsep + os.environ.get("PATH", ""),
-                    }
+                    command_env["JAVA_HOME"] = java_home
+                    command_env["PATH"] = str(Path(java_home) / "bin") + os.pathsep + os.environ.get("PATH", "")
 
             if engine_id == "jadx":
                 tool_threads = _validated_env_int("REVERSE_LENS_JADX_THREADS", 2, 1, 16)
