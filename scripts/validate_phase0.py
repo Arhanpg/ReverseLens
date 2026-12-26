@@ -22,6 +22,7 @@ REGISTRY_PATH = ROOT / "engines" / "registry.yaml"
 FIXTURE_SCHEMAS = {
     "example-android-target.json": "target.schema.json",
     "example-web-target.json": "target.schema.json",
+    "example-desktop-target.json": "desktop-target.schema.json",
     "example-authorization.json": "authorization.schema.json",
     "example-web-authorization.json": "authorization.schema.json",
     "example-analysis-run.json": "analysis-run.schema.json",
@@ -69,6 +70,8 @@ def validate_all(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     schema_names = [
         "target.schema.json",
+        "desktop-target.schema.json",
+        "desktop-session.schema.json",
         "authorization.schema.json",
         "engine.schema.json",
         "engine-registry.schema.json",
