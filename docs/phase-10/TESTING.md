@@ -21,6 +21,20 @@ cd ..
 
 The repository currently uses Maven; if the wrapper is absent, install Maven and run mvn test from backend.
 
+Run the three-app test matrix using the native PowerShell lab:
+~~~powershell
+.\scripts\desktop-app-lab.ps1 -App CapCut
+.\scripts\desktop-app-lab.ps1 -App Filmora
+.\scripts\desktop-app-lab.ps1 -App Blender
+~~~
+
+Equivalent Git Bash/WSL wrapper (still delegates all desktop work to native Windows PowerShell):
+~~~bash
+bash scripts/desktop-app-lab.sh CapCut
+bash scripts/desktop-app-lab.sh Filmora
+bash scripts/desktop-app-lab.sh Blender
+~~~
+
 ## GitHub Actions
 
 - Push/pull request path filter runs the Windows Python unit/schema validation job.
