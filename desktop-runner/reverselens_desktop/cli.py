@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from .core import DesktopRunnerError, find_executable, is_windows, run_inspection
+from .core import DesktopRunnerError, find_executable, is_windows, windows_build_number, run_inspection
 
 
 def _process_names(args: argparse.Namespace) -> list[str]:
