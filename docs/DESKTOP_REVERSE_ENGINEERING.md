@@ -51,6 +51,13 @@ From PowerShell at the repository root:
 .\scripts\desktop-app-lab.ps1 -App Blender
 ~~~
 
+For Git Bash or WSL, use the thin wrapper that hands off to native Windows PowerShell. The actual WinGet installs and UI Automation run on the Windows host, not inside WSL:
+~~~bash
+bash scripts/desktop-app-lab.sh CapCut
+bash scripts/desktop-app-lab.sh Filmora
+bash scripts/desktop-app-lab.sh Blender
+~~~
+
 The script checks whether the application was already installed; installs it with WinGet only if missing; installs WinApp CLI and the ReverseLens runner; prompts the operator to open the app and a disposable project; runs inspection; saves a local evidence bundle; then uninstalls the application only if the current script installed it. Existing installations are never removed. Use -KeepApplicationInstalled to retain a newly installed app.
 
 ## Functional test cases
