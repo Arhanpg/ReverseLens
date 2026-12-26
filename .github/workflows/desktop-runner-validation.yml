@@ -1,0 +1,72 @@
+name: desktop-runner-validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "desktop-runner/**"
+      - "engines/registry.yaml"
+      - "schemas/**"
+      - "scripts/validate_phase0.py"
+      - "tests/test_phase0_contracts.py"
+      - "backend/src/main/**"
+      - "backend/src/test/**"
+      - ".github/workflows/desktop-runner-validation.yml"
+  pull_request:
+    paths:
+      - "desktop-runner/**"
+      - "engines/registry.yaml"
+      - "schemas/**"
+      - "scripts/validate_phase0.py"
+      - "tests/test_phase0_contracts.py"
+      - "backend/src/main/**"
+      - "backend/src/test/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-desktop-runner:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install desktop runner and development dependencies
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e "desktop-runner[test]"
+      - name: Run host-runner unit tests
+        run: python -m pytest desktop-runner/tests -q
+      - name: Validate schemas and engine registry
+        run: python scripts/validate_phase0.py
+      - name: Compile desktop-runner Python modules
+        run: python -m compileall -q desktop-runner/reverselens_desktop
+
+  winapp-cli-smoke:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install WinApp CLI from WinGet
+        shell: pwsh
+        run: |
+          winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
+          if ($LASTEXITCODE -ne 0) { throw "WinApp CLI installation failed." }
+      - name: Start a harmless Windows test app
+        shell: pwsh
+        run: |
+          Start-Process notepad.exe
+          Start-Sleep -Seconds 5
+      - name: Verify WinApp CLI can inspect a desktop window
+        shell: pwsh
+        run: |
+          winapp --version
+          winapp ui status -a notepad --json
+          if ($LASTEXITCODE -ne 0) { throw "WinApp UI status failed." }
+          winapp ui inspect -a notepad --depth 4 --json
+          if ($LASTEXITCODE -ne 0) { throw "WinApp UI inspect failed." }
