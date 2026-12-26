@@ -10,10 +10,19 @@ def test_windows_gate_is_false_on_non_windows(monkeypatch):
 
 def test_procmon_reports_windows10_unsupported(monkeypatch, tmp_path):
     monkeypatch.setattr(core, "is_windows", lambda: True)
-    monkeypatch.setattr(core, "windows_major_version", lambda: 10)
+    monkeypatch.setattr(core, "windows_build_number", lambda: 19045)
     result = core.procmon_capture(["CapCut"], tmp_path, 5)
     assert result["status"] == "unsupported_platform"
-    assert result["detected_windows_major"] == 10
+    assert result["detected_windows_build"] == 19045
+
+
+def test_windows11_build_passes_procmon_os_gate(monkeypatch, tmp_path):
+    monkeypatch.setattr(core, "is_windows", lambda: True)
+    monkeypatch.setattr(core, "windows_build_number", lambda: 22631)
+    monkeypatch.setattr(core, "find_executable", lambda *names: None)
+    result = core.procmon_capture(["CapCut"], tmp_path, 5)
+    assert result["status"] == "unavailable"
+    assert result["reason"] == "sysinternals_procmon_not_installed"
 
 
 def test_runner_refuses_linux_host(tmp_path, monkeypatch):
