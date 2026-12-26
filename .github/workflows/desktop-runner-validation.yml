@@ -52,11 +52,10 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install WinApp CLI from WinGet
-        shell: pwsh
-        run: |
-          winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements --disable-interactivity
-          if ($LASTEXITCODE -ne 0) { throw "WinApp CLI installation failed." }
+      - name: Set up WinApp CLI (official verified installer)
+        uses: microsoft/setup-WinAppCli@v0.3
+        with:
+          version: latest
       - name: Start a harmless Windows test app
         shell: pwsh
         run: |
