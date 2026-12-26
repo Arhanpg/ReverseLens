@@ -56,6 +56,7 @@ CREATE TABLE desktop_evidence (
   size_bytes BIGINT NOT NULL CHECK (size_bytes >= 0),
   host_local_path VARCHAR(2048),
   metadata_json JSONB NOT NULL DEFAULT '{}'::jsonb,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE(session_id,engine_id,artifact_name)
 );
 CREATE INDEX idx_desktop_evidence_session ON desktop_evidence(session_id,engine_id);
