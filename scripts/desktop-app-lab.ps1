@@ -43,8 +43,8 @@ try {
   if ($LASTEXITCODE -ne 0) { throw "Desktop runner Python dependencies failed to install." }
 
   if ($CaptureProcmon) {
-    if ([Environment]::OSVersion.Version.Major -lt 11) {
-      Write-Warning "Current Procmon 4.21 is documented for Windows 11+. This Windows version will skip Procmon."
+    if ([Environment]::OSVersion.Version.Build -lt 22000) {
+      Write-Warning "Current Procmon 4.21 is documented for Windows 11 build 22000+. This Windows build will skip Procmon."
     } else {
       winget install --id Microsoft.Sysinternals.ProcessMonitor --exact --accept-source-agreements --accept-package-agreements --disable-interactivity
       if ($LASTEXITCODE -ne 0) { throw "Procmon installation failed." }
@@ -56,7 +56,7 @@ try {
   Write-Host "Launch $App and open a disposable sample project."
   Read-Host "When the app is open and ready, press Enter"
   $runnerArgs = @("-m","reverselens_desktop","inspect","--app",$App,"--process",$package.Process,"--out",$out,"--duration",[string]([Math]::Max(1,[Math]::Min(60,$DurationSeconds))))
-  if ($CaptureProcmon -and [Environment]::OSVersion.Version.Major -ge 11) { $runnerArgs += "--procmon" }
+  if ($CaptureProcmon -and [Environment]::OSVersion.Version.Build -ge 22000) { $runnerArgs += "--procmon" }
   py @runnerArgs
   if ($LASTEXITCODE -ne 0) { throw "Desktop inspection did not complete successfully. See $out." }
   Write-Host "Evidence saved to: $out"
