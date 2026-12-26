@@ -83,8 +83,8 @@ final class DesktopTargetValidation {
     }
 
     static List<String> validateEngines(DesktopSessionRequest request) {
-        List<String> selected = request == null || request.engineIds() == null || request.engineIds().isEmpty()
-            ? List.of("winapp-cli","pywinauto","pefile") : request.engineIds().stream().distinct().toList();
+        List<String> selected = new ArrayList<>(request == null || request.engineIds() == null || request.engineIds().isEmpty()
+            ? List.of("winapp-cli","pywinauto","pefile") : request.engineIds().stream().distinct().toList());
         if (selected.isEmpty() || selected.size() > 4 || !ENGINE_IDS.containsAll(selected)) {
             throw new IllegalArgumentException("Select one or more supported desktop engines.");
         }
@@ -145,8 +145,9 @@ class DesktopAnalysisService {
         int duration = request == null || request.durationSeconds() == null ? 12 : request.durationSeconds();
         if (duration < 1 || duration > 180) throw new IllegalArgumentException("durationSeconds must be between 1 and 180.");
         boolean procmon = request != null && Boolean.TRUE.equals(request.captureProcmon());
-        if (procmon && !engines.contains("sysinternals-procmon")) {
-            throw new IllegalArgumentException("captureProcmon requires sysinternals-procmon in engineIds.");
+        if (procmon && !engines.contains("sysinternals-procmon")) engines.add("sysinternals-procmon");
+        if (!procmon && engines.contains("sysinternals-procmon")) {
+            throw new IllegalArgumentException("Selecting sysinternals-procmon requires explicit captureProcmon=true.");
         }
         boolean install = request == null || request.installIfMissing() == null || request.installIfMissing();
         boolean uninstall = request == null || request.uninstallAfter() == null || request.uninstallAfter();
@@ -245,6 +246,34 @@ class DesktopAnalysisService {
                     WHERE session_id=? AND engine_id=?
                     """,engineStatus,mapper.writeValueAsString(detail),
                     truncate(String.valueOf(detail.getOrDefault("error",""))),id,engine);
+            }
+        }
+        Object evidenceValue = manifest.get("evidence");
+        if (evidenceValue instanceof List<?> evidenceList) {
+            for (Object rawEvidence : evidenceList) {
+                if (!(rawEvidence instanceof Map<?,?> rawMap)) continue;
+                Map<String,Object> item = castMap(rawMap);
+                String engineId = String.valueOf(item.getOrDefault("engine_id",""));
+                String artifactName = String.valueOf(item.getOrDefault("artifact_name",""));
+                String hash = String.valueOf(item.getOrDefault("sha256",""));
+                Object sizeValue = item.get("size_bytes");
+                long size = sizeValue instanceof Number number ? number.longValue() : -1L;
+                String evidenceType = String.valueOf(item.getOrDefault("evidence_type","file"));
+                String localPath = String.valueOf(item.getOrDefault("host_local_path",""));
+                if (!current.engineIds().contains(engineId) || artifactName.isBlank() || artifactName.length() > 512
+                    || artifactName.startsWith("/") || artifactName.contains("\\")
+                    || Arrays.asList(artifactName.split("/")).contains("..")
+                    || !hash.matches("(?i)^[a-f0-9]{64}$") || size < 0
+                    || evidenceType.length() > 64 || localPath.length() > 2048) {
+                    throw new IllegalArgumentException("Desktop worker submitted invalid evidence metadata.");
+                }
+                jdbc.update("""
+                    INSERT INTO desktop_evidence(id,session_id,engine_id,evidence_type,artifact_name,
+                      artifact_sha256,size_bytes,host_local_path,metadata_json)
+                    VALUES(?,?,?,?,?,?,?,?,CAST(? AS jsonb))
+                    ON CONFLICT(session_id,engine_id,artifact_name) DO NOTHING
+                    """,UUID.randomUUID(),id,engineId,evidenceType,artifactName,hash,size,
+                    localPath,mapper.writeValueAsString(item));
             }
         }
     }
