@@ -11,6 +11,10 @@ on:
       - "scripts/desktop-app-lab.ps1"
       - "scripts/desktop-app-lab.sh"
       - "scripts/desktop-video-editor-batch.ps1"
+      - "scripts/setup-desktop-automation.ps1"
+      - "scripts/run_desktop_deep_analysis.py"
+      - "scripts/desktop_static_analysis.py"
+      - "scripts/ghidra/**"
       - "tests/test_phase0_contracts.py"
       - "backend/pom.xml"
       - "backend/src/main/**"
@@ -25,6 +29,10 @@ on:
       - "scripts/desktop-app-lab.ps1"
       - "scripts/desktop-app-lab.sh"
       - "scripts/desktop-video-editor-batch.ps1"
+      - "scripts/setup-desktop-automation.ps1"
+      - "scripts/run_desktop_deep_analysis.py"
+      - "scripts/desktop_static_analysis.py"
+      - "scripts/ghidra/**"
       - "tests/test_phase0_contracts.py"
       - "backend/pom.xml"
       - "backend/src/main/**"
@@ -64,7 +72,8 @@ jobs:
         run: |
           $scriptPaths = @(
             "scripts/desktop-app-lab.ps1",
-            "scripts/desktop-video-editor-batch.ps1"
+            "scripts/desktop-video-editor-batch.ps1",
+            "scripts/setup-desktop-automation.ps1"
           )
           foreach ($scriptPath in $scriptPaths) {
             $parseErrors = $null
@@ -101,6 +110,46 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "WinApp UI status failed." }
           winapp ui inspect -a notepad --depth 4 --json
           if ($LASTEXITCODE -ne 0) { throw "WinApp UI inspect failed." }
+
+  wincore-automation-smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.15.0"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Appium 4 and WinCore driver
+        shell: pwsh
+        run: |
+          node --version
+          npm install --global appium@latest
+          appium --version
+          appium driver install wincore
+          appium driver list --installed
+      - name: Install ReverseLens WinCore client
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e "desktop-runner[automation,test]"
+      - name: Launch harmless Windows desktop test app
+        shell: pwsh
+        run: |
+          Start-Process notepad.exe
+          Start-Sleep -Seconds 8
+      - name: Attach WinCore and capture a real UIA tree
+        shell: pwsh
+        run: |
+          python -m reverselens_desktop wincore-smoke --process notepad --out desktop-reports/wincore-ci-smoke
+          if ($LASTEXITCODE -ne 0) { throw "Appium WinCore smoke test failed." }
+      - name: Assert useful smoke artifacts
+        shell: pwsh
+        run: |
+          $summary = Get-Content desktop-reports/wincore-ci-smoke/control-summary.json -Raw | ConvertFrom-Json
+          if ($summary.tree_node_count -lt 1) { throw "WinCore returned an empty UI tree." }
+          if (-not (Test-Path desktop-reports/wincore-ci-smoke/appium-screenshot.png)) { throw "WinCore screenshot missing." }
 
   backend-maven:
     runs-on: ubuntu-latest
