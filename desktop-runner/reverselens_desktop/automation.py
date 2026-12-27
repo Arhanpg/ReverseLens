@@ -135,6 +135,16 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
             evidence_ids = feature.get("evidence_step_ids")
             if not isinstance(evidence_ids, list) or not evidence_ids or not all(isinstance(item, str) for item in evidence_ids):
                 errors.append(f"feature '{feature_id}' must reference evidence_step_ids")
+    known_step_ids = set(seen_step_ids)
+    for feature_id, feature in feature_matrix.items():
+        if not isinstance(feature, dict):
+            errors.append(f"feature_matrix entry '{feature_id}' must be a mapping")
+            continue
+        for evidence_id in feature.get("evidence_step_ids", []):
+            if evidence_id not in known_step_ids:
+                errors.append(
+                    f"feature '{feature_id}' references unknown evidence step '{evidence_id}'"
+                )
     if scenario.get("workflow_class", "ui_smoke") == "editing_workflow":
         required_l3_flags = (
             "project_created",
@@ -302,7 +312,15 @@ def run_scenario(
     if scenario["application_id"] != application_id:
         return {"status": "blocked", "reason": "scenario_application_id_mismatch", "steps": []}
     expected_version = scenario.get("application_version")
-    if expected_version and application_version and expected_version != application_version:
+    if expected_version and not application_version:
+        return {
+            "status": "blocked",
+            "reason": "application_version_unavailable",
+            "expected_version": expected_version,
+            "actual_version": None,
+            "steps": [],
+        }
+    if expected_version and expected_version != application_version:
         return {
             "status": "blocked",
             "reason": "application_version_mismatch",
@@ -329,20 +347,43 @@ def run_scenario(
                 time.sleep(seconds)
             elif action == "capture":
                 result["artifacts"] = _capture_step(driver, output_dir, step_id)
-            elif action in {"wait_for_control", "assert_control", "click", "send_keys"}:
+            elif action == "wait_for_control":
+                timeout = max(0.1, min(float(step.get("timeout_seconds", 15)), 60.0))
+                deadline = time.monotonic() + timeout
+                last_count = 0
+                element = None
+                while time.monotonic() < deadline:
+                    by, value = _locator(driver, step["locator"]["by"], step["locator"]["value"])
+                    matches = driver.find_elements(by, value)
+                    last_count = len(matches)
+                    if last_count > 1:
+                        raise ScenarioError(
+                            f"Wait locator became ambiguous ({last_count} matches); refusing to choose one."
+                        )
+                    if last_count == 1:
+                        candidate = matches[0]
+                        if candidate.is_displayed():
+                            element = candidate
+                            break
+                    time.sleep(0.25)
+                if element is None:
+                    raise ScenarioError(f"Control did not appear within {timeout}s (last match count={last_count}).")
+                result["control_found"] = True
+                result["wait_seconds"] = round(time.monotonic() - started, 3)
+            elif action in {"assert_control", "click", "send_keys"}:
                 element = _unique_element(driver, step["locator"])
-                if action == "wait_for_control":
-                    result["control_found"] = True
-                elif action == "assert_control":
-                    result["displayed"] = bool(element.is_displayed())
-                    result["enabled"] = bool(element.is_enabled())
-                    if step.get("require_enabled", False) and not result["enabled"]:
+                visible = bool(element.is_displayed())
+                enabled = bool(element.is_enabled())
+                if not visible:
+                    raise ScenarioError("Matched control is not displayed.")
+                if not enabled and action in {"click", "send_keys"}:
+                    raise ScenarioError("Refusing to mutate a disabled control.")
+                if action == "assert_control":
+                    result["displayed"] = visible
+                    result["enabled"] = enabled
+                    if step.get("require_enabled", False) and not enabled:
                         raise ScenarioError("Matched control is disabled.")
-                    if step.get("require_displayed", True) and not result["displayed"]:
-                        raise ScenarioError("Matched control is not displayed.")
                 elif action == "click":
-                    if not element.is_displayed() or not element.is_enabled():
-                        raise ScenarioError("Refusing to click a hidden or disabled element.")
                     element.click()
                     result["clicked"] = True
                 elif action == "send_keys":
@@ -372,8 +413,9 @@ def run_scenario(
                     "UP": Keys.ARROW_UP, "DOWN": Keys.ARROW_DOWN,
                 }
                 active = driver.switch_to.active_element
-                for key in step["keys"]:
-                    active.send_keys(key_map[str(key).upper()])
+                # Send the entire chord in one WebDriver call so modifiers stay
+                # depressed while the final key is delivered.
+                active.send_keys(*[key_map[str(key).upper()] for key in step["keys"]])
                 result["keys_sent"] = [str(key).upper() for key in step["keys"]]
             elif action == "assert_file_exists":
                 path = _safe_workspace_path(step["path"], values, workspace)
