@@ -705,28 +705,29 @@ The Windows agent uses the same REVERSE_LENS_WORKER_TOKEN as the API's internal 
 
 ---
 
-## Phase 11 — Product adoption, customer value and sustainable operations
+## Phase 11 — Internal tool quality, evidence reliability and agent integration
 
-**Status rule:** This phase is a product-readiness extension. Completing ReverseLens's engineering phases does not automatically prove customer demand, commercial viability or release readiness.
+**Role boundary:** ReverseLens is an internal authorised reverse-engineering and QA workbench in the owner's agent ecosystem. It is not a consumer-facing product planned for public sale. Do not apply customer acquisition, external retention, revenue, CAC/LTV or go-to-market requirements to ReverseLens itself unless the owner explicitly changes its role.
+
+**Goal:** make ReverseLens safe, reproducible, accurate and interoperable as a technical evidence producer for the owner's downstream target-product research and engineering workflows.
 
 ### Objectives
-- Identify the real user groups and high-value workflows for Android/web reverse-engineering and QA (e.g., authorized app security review, compatibility testing, debugging, software assurance, internal QA).
-- Validate jobs-to-be-done through interviews, workflow observation, usability tests and repeatable benchmark tasks.
-- Compare the product with established open-source tools, commercial suites, manual analysis and in-house scripts. Define the specific advantage: workflow integration, evidence traceability, local-first handling, reproducibility, coverage, usability or cost.
-- Define first-value event (for example, first authorized target imported and first reproducible, evidence-linked finding exported) and time-to-first-value.
-- Instrument only essential, privacy-preserving events; local-first/no telemetry remains default unless an explicit opt-in model is approved.
-- Track activation, repeat successful workflows, analysis completion, time-to-result, failure/recovery, resource footprint, support requests and release upgrade success. Do not equate number of tool runs or raw findings with user value.
-- Assess distribution and acquisition paths: developer/security communities, documentation/tutorials, open-source discovery, technical partnerships and verified customer references. Avoid unsupported security-performance claims.
-- Model maintenance, CI runners, storage, support, release signing, dependency/security updates and optional hosted infrastructure. Show cost per active user/project/run where measured.
-- Maintain source/license inventory, third-party notices, authorized-use terms, privacy notice, vulnerability-reporting path and a support/maintenance plan.
+- Validate the supported target/engine matrix with known synthetic or permissioned fixtures.
+- Measure engine applicability, success/partial/failure, truncation, false positives, false negatives and repeatability.
+- Preserve build identity, hashes, tool versions, logs, exit status, evidence paths and confidence for every finding.
+- Verify authorization, scope, local data handling, secrets redaction, safe execution, sandbox boundaries, retention and deletion.
+- Test deterministic schemas and adapters for downstream App-Analysis-Final-, Reverse-Engineering-Output- and BUSINESS- evidence consumption.
+- Benchmark runtime, CPU/RAM/GPU/VRAM, disk/network footprint, output size and recovery behavior on declared hardware.
+- Maintain dependency, licence, third-party notices, responsible disclosure and security controls.
+- Measure internal operator time saved, handoff correctness and maintenance burden.
 
 ### Exit checklist
-- [ ] At least one representative user workflow has been usability-tested with documented task success and limitations.
-- [ ] Activation and repeat-use definitions are based on user value rather than downloads or activity volume.
-- [ ] Privacy-preserving analytics and telemetry defaults are documented and tested.
-- [ ] Cost-to-serve and maintenance scenarios distinguish measured values from estimates.
-- [ ] Distribution recommendations include an audience-specific experiment and evidence requirements.
-- [ ] Security, IP/licensing, privacy and legal issue-spotting is reviewed by an appropriate owner.
-- [ ] Scale, maintain, pause and sunset criteria have owners and measurable triggers.
+- [ ] Engine results are reproducible on declared fixtures and limitations are explicit.
+- [ ] Evidence chain is complete from target build/hash to observation/report.
+- [ ] Authorization and safe-use gates are tested.
+- [ ] Security/privacy/secret handling and data retention are tested.
+- [ ] Downstream schemas and integrations pass contract tests.
+- [ ] Performance/resource budgets and failure recovery are measured.
+- [ ] No unsupported claim of legal clearance, security certification or exact original source recovery is made.
 
-No product-market-fit, revenue, security certification or legal-clearance claim may be made solely from CI results, a completed phase checklist, benchmark scores or GitHub popularity.
+No external product-market-fit, customer acquisition, revenue or consumer-retention proof is required for this internal workbench. Commercial validation applies to target products that the ecosystem helps develop, not to ReverseLens.
