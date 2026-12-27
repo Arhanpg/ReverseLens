@@ -62,6 +62,10 @@ py -m reverselens_desktop engines
 
 Appium/WinCore requires Windows, Node.js 24.15+ (or a supported 26+ release), Appium 4, the WinCore extension and an unlocked interactive session. Appium binds to loopback only. See [the Appium WinCore guide](https://appium.github.io/appium-wincore-driver/latest/getting-started/).
 
+## AntiGravity autonomous end-to-end task
+
+Use [ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md](../docs/phase-10/ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md) as the complete IDE-agent instruction. It runs discovery for each app, authors a version-pinned YAML workflow from the real UIA tree/screenshot, executes the scenario unattended, performs up to three evidence-led repairs, and reports L3/blocked/failed/not-run per app. It must never invent controls or declare success from passive capture.
+
 ## Unattended automated tests
 
 The old `run` command is a lifecycle/passive-capture mode. Use `auto-test` for unattended scenarios:
