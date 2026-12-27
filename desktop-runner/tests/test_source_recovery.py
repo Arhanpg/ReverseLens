@@ -267,13 +267,27 @@ def test_benchmark_token_similarity_is_whitespace_independent(tmp_path: Path) ->
 
 def test_benchmark_marks_unmeasured_runtime_and_ground_truth_explicitly(tmp_path: Path) -> None:
     report = build_benchmark(
-        {"input": "sample.exe", "status": "partial", "decompilers": {
-            "legacy-engine": {"status": "succeeded", "results": [{"output": str(tmp_path)}]}
-        }},
+        {
+            "input": "sample.exe",
+            "status": "partial",
+            "archive_files_extracted": 3,
+            "archive_bytes_extracted": 1234,
+            "reconstructed_source_files": 0,
+            "reconstruction_status": "blocked_missing_dependencies",
+            "reconstruction": {"engines_applicable": 1, "engines_ready": 0, "engines_unavailable": 1},
+            "scan_completeness": {"status": "partial", "scan_limit_reached": True},
+            "decompilers": {
+                "legacy-engine": {"status": "succeeded", "results": [{"output": str(tmp_path)}]}
+            },
+        },
         tmp_path,
     )
     assert report["engines"][0]["duration_seconds"] is None
     assert report["engines"][0]["ground_truth_lexical_similarity"]["status"] == "not_measured"
+    assert report["archive_files_extracted"] == 3
+    assert report["archive_bytes_extracted"] == 1234
+    assert report["reconstruction_status"] == "blocked_missing_dependencies"
+    assert report["scan_completeness"]["status"] == "partial"
 
 
 def test_extensionless_elf_binary_is_classified_for_native_analysis(tmp_path: Path) -> None:
