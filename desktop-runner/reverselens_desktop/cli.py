@@ -62,27 +62,18 @@ def doctor() -> dict[str, Any]:
     try:
         catalog = load_catalog()
         catalog_count = len(catalog.targets)
-        engines = engine_availability()
     except RegistryValidationError as exc:
         registry_error = str(exc)
+        engine_rows = []
 
+    engine_rows = engine_availability()
+    engine_status = {row["engine_id"]: row for row in engine_rows}
     appium_client = _module_available("appium")
-    wincore_driver = False
-    if appium:
-        try:
-            import subprocess
-            result = subprocess.run(
-                [appium, "driver", "list", "--installed"],
-                capture_output=True,
-                text=True,
-                errors="replace",
-                timeout=30,
-                check=False,
-                shell=False,
-            )
-            wincore_driver = result.returncode == 0 and "wincore" in (result.stdout + result.stderr).lower()
-        except Exception:
-            wincore_driver = False
+    wincore_driver = bool(
+        engine_status.get("appium-wincore", {}).get("ready")
+        and appium_client
+        and appium
+    )
 
     required_ready = bool(appium and appium_client and wincore_driver and registry_error is None)
     return {
@@ -107,7 +98,7 @@ def doctor() -> dict[str, Any]:
         "tesseract": find_executable("tesseract.exe", "tesseract"),
         "ilspycmd": find_executable("ilspycmd.exe", "ilspycmd"),
         "registered_applications": catalog_count,
-        "engine_availability": engines,
+        "engine_availability": engine_rows,
         "registry_error": registry_error,
         "note": "A locked desktop cannot be automated. Keep Appium bound to 127.0.0.1; WinCore uses UIA3 and MSAA fallback, with WebView2 support when enabled.",
     }
