@@ -46,10 +46,12 @@ Run this in Windows PowerShell on an unlocked Windows desktop:
 The setup checks Node.js compatibility, verifies the OpenJS publisher before installing Node.js if needed, installs Appium 4 and the WinCore extension, and installs ReverseLens automation/static/webview Python extras. Optional tools:
 
 ```powershell
-.\scripts\setup-desktop-automation.ps1 -InstallWinAppCli -InstallTesseract -InstallIlSpy
+.\scripts\setup-desktop-automation.ps1 -InstallWinAppCli -InstallTesseract -InstallIlSpy -InstallMediaTools
 ```
 
-Ghidra and FFmpeg are deliberately not downloaded blindly. Install them from their official distribution after checking system requirements and package publisher; then set `GHIDRA_HOME` or add `ffmpeg.exe`/`ffprobe.exe` to PATH.
+`-InstallMediaTools` verifies and installs the exact WinGet package `Gyan.FFmpeg` from publisher Gyan, providing both `ffmpeg` and `ffprobe`. Its current WinGet manifest declares GPL-3.0; review redistribution obligations before bundling it.
+
+Ghidra remains a manual opt-in. Install it from its official distribution after checking system requirements and set `GHIDRA_HOME`.
 
 Verify:
 
