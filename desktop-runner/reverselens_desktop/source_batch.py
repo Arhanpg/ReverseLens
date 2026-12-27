@@ -26,6 +26,53 @@ ICON_PATH_RE = re.compile(r'^\s*"?([^",]+?\.exe)"?(?:\s*,\s*-?\d+)?\s*$', re.IGN
 REJECT_NAME_TOKENS = ("installer", "setup", "updater", "uninstall", "uninstaller", "redistributable", "runtime", "sdk", "rpc")
 
 
+def _paths_overlap(left: Path, right: Path) -> bool:
+    """Return true when either resolved path contains the other."""
+    a = left.expanduser().resolve()
+    b = right.expanduser().resolve()
+    return a == b or a in b.parents or b in a.parents
+
+
+def _repository_root() -> Path | None:
+    """Find the checkout root when running from a Git working tree."""
+    for parent in Path(__file__).resolve().parents:
+        if (parent / ".git").exists():
+            return parent
+    return None
+
+
+def _validate_batch_output(output: Path, discoveries: list[dict[str, Any]]) -> None:
+    """Fail before creating files if reports could touch source or target installations."""
+    if output.exists() and not output.is_dir():
+        raise SourceRecoveryError(f"Batch output path exists and is not a directory: {output}")
+
+    repository_root = _repository_root()
+    if repository_root is not None and _paths_overlap(output, repository_root):
+        raise SourceRecoveryError(
+            f"Batch output must be outside the ReverseLens repository tree: {repository_root}"
+        )
+
+    if output.exists():
+        try:
+            if next(output.iterdir(), None) is not None:
+                raise SourceRecoveryError(
+                    f"Batch output directory must be empty to prevent stale-result mixing: {output}"
+                )
+        except OSError as exc:
+            raise SourceRecoveryError(f"Cannot inspect batch output directory: {output}: {exc}") from exc
+
+    for discovery in discoveries:
+        if discovery.get("status") != "discovered" or not discovery.get("path"):
+            continue
+        application_path = Path(discovery["path"]).expanduser().resolve()
+        application_root = application_path.parent if application_path.is_file() else application_path
+        if _paths_overlap(output, application_root):
+            raise SourceRecoveryError(
+                f"Batch output must not overlap an application installation: "
+                f"{discovery.get('application_id')} ({application_root})"
+            )
+
+
 def _clean_install_path(raw: str | None) -> Path | None:
     if not raw or not isinstance(raw, str):
         return None
@@ -376,29 +423,58 @@ def run_source_batch(
     """Run source-benchmark sequentially across discovered local desktop applications."""
     cat = catalog or load_catalog()
     pmap = load_path_map(path_map_file)
+
+    if not preinstalled_only:
+        raise SourceRecoveryError(
+            "source-batch is always read-only; pass --preinstalled-only to acknowledge this safety mode."
+        )
+    if not 1 <= max_files <= 100_000 or not 64 <= max_total_mb <= 32_768:
+        raise SourceRecoveryError("Batch scan limits must be max-files 1..100000 and max-total-mb 64..32768.")
+
     if apps:
-        targets = [cat.get(a) for a in apps if a and a.strip()]
+        targets = []
+        seen_ids: set[str] = set()
+        for requested_app in apps:
+            if not requested_app or not requested_app.strip():
+                continue
+            target = cat.get(requested_app)
+            if target.application_id not in seen_ids:
+                targets.append(target)
+                seen_ids.add(target.application_id)
     elif all_installed:
         targets = list(cat.targets)
     else:
         raise SourceRecoveryError("Specify --all-installed or --apps <id1,id2,...>.")
 
+    if not targets:
+        raise SourceRecoveryError("No application targets were selected.")
+
+    unknown_path_map_ids = sorted(set(pmap) - set(cat.by_id()))
+    if unknown_path_map_ids:
+        raise SourceRecoveryError(
+            "Unknown application IDs in path-map: " + ", ".join(unknown_path_map_ids)
+        )
+
     out = output_dir.expanduser().resolve()
-    out.mkdir(parents=True, exist_ok=True)
-    started_iso = datetime.now(timezone.utc).isoformat()
-    started_perf = time.perf_counter()
-
     engine_info = check_source_engines()
-    (out / "engine-availability.json").write_text(json.dumps(engine_info, indent=2), encoding="utf-8")
-    ready_engines = [e["engine_id"] for e in engine_info["engines"] if e["ready"]]
-    unavailable_engines = [e["engine_id"] for e in engine_info["engines"] if not e["ready"]]
-
     discoveries = resolve_target_installations(
         targets,
         path_map=pmap,
         registry_entries=registry_entries,
         shortcut_entries=shortcut_entries,
     )
+    # Validate every destination before creating the first report file. This
+    # prevents an accidental --out under Program Files or inside the checkout
+    # from mutating an installed application or polluting Git status.
+    _validate_batch_output(out, discoveries)
+
+    out.mkdir(parents=True, exist_ok=True)
+    started_iso = datetime.now(timezone.utc).isoformat()
+    started_perf = time.perf_counter()
+
+    (out / "engine-availability.json").write_text(json.dumps(engine_info, indent=2), encoding="utf-8")
+    ready_engines = [e["engine_id"] for e in engine_info["engines"] if e["ready"]]
+    unavailable_engines = [e["engine_id"] for e in engine_info["engines"] if not e["ready"]]
     target_by_id = cat.by_id()
     runner = benchmark_fn or run_source_benchmark
 
@@ -428,6 +504,8 @@ def run_source_batch(
             "engines_unavailable": unavailable_engines,
             "engines_failed": [],
             "engines_timed_out": [],
+            "engines_skipped": [],
+            "engine_statuses": {},
             "output_directory": None,
             "error": disc.get("reason"),
             "limitations": [
@@ -462,22 +540,38 @@ def run_source_batch(
             entry["reconstructed_source_files"] = report.get("reconstructed_source_files", 0)
             entry["error"] = None
 
-            executed, unsupported, failed, timed_out = [], [], [], []
+            executed, unsupported, failed, timed_out, skipped = [], [], [], [], []
+            engine_statuses: dict[str, str] = {}
+            runtime_unavailable: list[str] = []
             for eng in report.get("engines", []):
-                eid = eng["engine_id"]
-                st = eng.get("status")
+                if not isinstance(eng, dict):
+                    continue
+                eid = eng.get("engine_id")
+                if not isinstance(eid, str) or not eid:
+                    continue
+                st = str(eng.get("status") or "unknown")
+                engine_statuses[eid] = st
                 if st in {"succeeded", "partial", "empty"}:
                     executed.append(eid)
-                elif st == "not_applicable":
+                elif st in {"not_applicable", "unsupported", "unsupported_format"}:
                     unsupported.append(eid)
-                elif st == "failed":
+                elif st in {"unavailable", "not_available"}:
+                    runtime_unavailable.append(eid)
+                elif st in {"failed", "error"}:
                     failed.append(eid)
-                elif st == "timed_out":
+                elif st in {"timed_out", "timeout"}:
                     timed_out.append(eid)
-            entry["engines_executed"] = executed
-            entry["engines_unsupported"] = unsupported
-            entry["engines_failed"] = failed
-            entry["engines_timed_out"] = timed_out
+                elif st in {"skipped", "not_requested", "not_run"}:
+                    skipped.append(eid)
+                else:
+                    skipped.append(eid)
+            entry["engines_executed"] = sorted(set(executed))
+            entry["engines_unsupported"] = sorted(set(unsupported))
+            entry["engines_unavailable"] = sorted(set(entry["engines_unavailable"]) | set(runtime_unavailable))
+            entry["engines_failed"] = sorted(set(failed))
+            entry["engines_timed_out"] = sorted(set(timed_out))
+            entry["engines_skipped"] = sorted(set(skipped))
+            entry["engine_statuses"] = engine_statuses
         except Exception as exc:
             entry["duration_seconds"] = round(time.perf_counter() - t0, 4)
             entry["benchmark_status"] = "failed"
@@ -523,19 +617,27 @@ def run_source_batch(
         f"- **Ready engines:** `{', '.join(ready_engines) or 'none'}`",
         f"- **Native enabled:** `{native}` | **Binary triage enabled:** `{analysis}` | **Preinstalled-only:** `{preinstalled_only}`",
         "",
-        "| App ID | Version | Discovery | Status | Files | Orig Src | Extracted | Reconstructed | Executed | Duration (s) | Note |",
+        "| App ID | Version | Discovery | Status | Files | Orig Src | Extracted | Reconstructed | Engine outcomes | Duration (s) | Note |",
         "|---|---|---|---|---:|---:|---:|---:|---|---:|---|",
     ]
     for r in app_results:
         note = r.get("error") or ""
         if len(note) > 80:
             note = note[:77] + "..."
+        outcomes = (
+            f"{len(r['engines_executed'])} run / "
+            f"{len(r['engines_unsupported'])} unsupported / "
+            f"{len(r['engines_unavailable'])} unavailable / "
+            f"{len(r['engines_failed'])} failed / "
+            f"{len(r['engines_timed_out'])} timed out / "
+            f"{len(r['engines_skipped'])} skipped"
+        )
         md.append(
             f"| `{r['application_id']}` | `{r.get('detected_version') or 'n/a'}` "
             f"| `{r['installation_status']}` | `{r['benchmark_status']}` "
             f"| {r['files_inventoried']} | {r['original_source_copied']} "
             f"| {r['archive_files_extracted']} | {r['reconstructed_source_files']} "
-            f"| `{', '.join(r['engines_executed']) or '—'}` | {r['duration_seconds']:.2f} | {note} |"
+            f"| {outcomes} | {r['duration_seconds']:.2f} | {note} |"
         )
     md.extend([
         "",
