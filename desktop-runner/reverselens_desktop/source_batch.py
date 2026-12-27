@@ -16,7 +16,7 @@ from typing import Any
 
 from .registry import DesktopCatalog, DesktopTarget, load_catalog
 from .source_benchmark import run_source_benchmark
-from .source_recovery import SourceRecoveryError, check_source_engines
+from .source_recovery import SourceRecoveryError, check_source_engines, source_revision_metadata
 
 UNINSTALL_REG_ROOTS = (
     r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall",
@@ -610,6 +610,7 @@ def run_source_batch(
     summary = {
         "schema_version": "1.0.0",
         "batch_type": "source-recovery-batch",
+        "source_revision": source_revision_metadata(),
         "preinstalled_only": preinstalled_only,
         "native_enabled": native,
         "analysis_enabled": analysis,
