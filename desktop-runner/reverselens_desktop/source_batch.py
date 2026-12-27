@@ -512,7 +512,11 @@ def run_source_batch(
             "original_source_detected": 0,
             "original_source_copied": 0,
             "archive_files_extracted": 0,
+            "archive_bytes_extracted": 0,
             "reconstructed_source_files": 0,
+            "reconstruction_status": "not_run",
+            "reconstruction": {},
+            "scan_completeness": {"status": "not_run"},
             "bytes_scanned": 0,
             "files_inventoried": 0,
             "engines_available": ready_engines,
@@ -556,7 +560,11 @@ def run_source_batch(
             entry["original_source_detected"] = report.get("original_source_detected", 0)
             entry["original_source_copied"] = report.get("original_source_copied", 0)
             entry["archive_files_extracted"] = report.get("archive_files_extracted", 0)
+            entry["archive_bytes_extracted"] = report.get("archive_bytes_extracted", 0)
             entry["reconstructed_source_files"] = report.get("reconstructed_source_files", 0)
+            entry["reconstruction_status"] = report.get("reconstruction_status", "unknown")
+            entry["reconstruction"] = report.get("reconstruction", {})
+            entry["scan_completeness"] = report.get("scan_completeness", {"status": "unknown"})
             entry["error"] = None
 
             executed, unsupported, unavailable, failed, timed_out, skipped, unknown = [], [], [], [], [], [], []
@@ -614,6 +622,15 @@ def run_source_batch(
         "targets_discovered": sum(1 for r in app_results if r["installation_status"] == "discovered"),
         "targets_skipped": sum(1 for r in app_results if r["installation_status"] != "discovered"),
         "targets_failed": sum(1 for r in app_results if r["benchmark_status"] == "failed"),
+        "apps_with_reconstruction_output": sum(
+            1 for r in app_results if r["reconstruction_status"] in {"output_generated", "partial_output"}
+        ),
+        "apps_blocked_missing_dependencies": sum(
+            1 for r in app_results if r["reconstruction_status"] == "blocked_missing_dependencies"
+        ),
+        "apps_with_limited_scans": sum(
+            1 for r in app_results if r.get("scan_completeness", {}).get("status") == "partial"
+        ),
         "engines_ready": ready_engines,
         "engines_unavailable": unavailable_engines,
         "applications": app_results,
@@ -633,11 +650,14 @@ def run_source_batch(
         f"- **Finished:** `{finished_iso}`",
         f"- **Total duration:** {summary['total_duration_seconds']:.2f} s",
         f"- **Targets requested / discovered / skipped / failed:** {summary['targets_requested']} / {summary['targets_discovered']} / {summary['targets_skipped']} / {summary['targets_failed']}",
+        f"- **Apps with reconstruction output / blocked by missing tools / limited scans:** {summary['apps_with_reconstruction_output']} / {summary['apps_blocked_missing_dependencies']} / {summary['apps_with_limited_scans']}",
         f"- **Ready engines:** `{', '.join(ready_engines) or 'none'}`",
         f"- **Native enabled:** `{native}` | **Binary triage enabled:** `{analysis}` | **Preinstalled-only:** `{preinstalled_only}`",
         "",
-        "| App ID | Version | Discovery | Status | Files | Orig Src | Extracted | Reconstructed | Engine outcomes | Duration (s) | Note |",
-        "|---|---|---|---|---:|---:|---:|---:|---|---:|---|",
+        "> Benchmark Status describes inventory/package processing. Reconstruction and Scan columns state whether compatible decompilers emitted output and whether the configured scan limits truncated coverage.",
+        "",
+        "| App ID | Version | Discovery | Inventory | Reconstruction | Scan | Files | Orig Src | Extracted | Reconstructed | Engine outcomes | Duration (s) | Note |",
+        "|---|---|---|---|---|---|---:|---:|---:|---:|---|---:|---|",
     ]
     for r in app_results:
         note = r.get("error") or ""
@@ -655,6 +675,7 @@ def run_source_batch(
         md.append(
             f"| `{r['application_id']}` | `{r.get('detected_version') or 'n/a'}` "
             f"| `{r['installation_status']}` | `{r['benchmark_status']}` "
+            f"| `{r['reconstruction_status']}` | `{r.get('scan_completeness', {}).get('status', 'unknown')}` "
             f"| {r['files_inventoried']} | {r['original_source_copied']} "
             f"| {r['archive_files_extracted']} | {r['reconstructed_source_files']} "
             f"| {outcomes} | {r['duration_seconds']:.2f} | {note} |"
@@ -665,6 +686,9 @@ def run_source_batch(
         "",
         "- Discovery uses explicit `--path-map`, Windows Uninstall Registry entries, and Start Menu shortcut targets; paths are never guessed.",
         "- Each discovered app runs `run_source_benchmark` once (no duplicate `source-extract` pass).",
+        "- Inventory success is not proof of code reconstruction; inspect `reconstruction_status` and per-engine output counts.",
+        "- ZIP/JAR archive members are inventoried after extraction and share the aggregate file/byte scan budget.",
+        "- A partial scan must be rerun with higher limits before treating the application inventory as complete.",
         "- Do not commit recovered vendor source, extracted binaries, screenshots, or local batch directories to Git.",
         "",
     ])
