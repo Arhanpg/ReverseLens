@@ -168,6 +168,7 @@ def engine_availability() -> list[dict[str, Any]]:
         "ghidra-headless": ("analyzeHeadless.bat", "analyzeHeadless"),
         "tesseract-ocr": ("tesseract", "tesseract.exe"),
         "ffmpeg": ("ffmpeg", "ffmpeg.exe"),
+        "ffmpeg": ("ffmpeg", "ffmpeg.exe"),
         "ffprobe": ("ffprobe", "ffprobe.exe"),
         "sysinternals-procmon": ("Procmon64.exe", "Procmon.exe"),
     }
@@ -213,6 +214,11 @@ def engine_availability() -> list[dict[str, Any]]:
 
         if engine.engine_id == "playwright-cdp" and not os.getenv("REVERSE_LENS_CDP_URL"):
             missing.append("config:REVERSE_LENS_CDP_URL")
+
+        if engine.engine_id == "ilspycmd":
+            command = shutil.which("ilspycmd") or shutil.which("ilspycmd.exe")
+            if not command:
+                missing.append("command:ilspycmd")
 
         if engine.engine_id == "appium-wincore" and executable:
             try:
