@@ -1,52 +1,95 @@
 schema_version: "1.0.0"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 profiles:
   - profile_id: video-editing
     display_name: Video Editing and Production
-    description: Inspect timeline-based desktop video editors using disposable synthetic media and a throwaway project.
-    required_app_state: Blank or disposable project open with a synthetic sample video imported on the timeline.
+    description: Profiled, evidence-first inspection of timeline editors, compositors and media production tools using disposable synthetic media.
+    required_app_state: Unlocked interactive desktop with a blank or disposable project open, synthetic video/audio/image assets available, and no personal projects loaded.
     required_engines:
       - winapp-cli
       - pywinauto
       - pefile
     optional_engines:
       - sysinternals-procmon
-    recommended_duration_seconds: 15
+    recommended_duration_seconds: 30
     required_screenshots:
-      - main-window
-      - timeline-and-preview
+      - launch-or-home-screen
+      - main-workspace
+      - media-bin-or-project-browser
+      - timeline-multitrack-overview
+      - preview-and-inspector
+      - transition-or-effect-panel
+      - title-or-caption-editor
       - export-dialog
+      - saved-project-reopen
     expected_ui_controls:
-      - project browser or media bin
-      - timeline track area
-      - video preview panel
-      - audio tracks and volume controls
-      - menus and toolbars
-      - export/render dialog
-      - file-open and file-save dialogs
+      - project creation and project settings
+      - media bin, project browser, asset library or source monitor
+      - import/open media dialog and supported media filter
+      - video preview/source monitor and transport controls
+      - timeline ruler, playhead, zoom and scroll controls
+      - video, audio, overlay, title and subtitle track controls when supported
+      - clip selection, trim, split, ripple, snapping and move controls
+      - transition, effect, filter and keyframe controls
+      - transform/crop/scale/rotation/position inspector
+      - audio gain, mute, fade and waveform controls
+      - title, text, subtitle and caption controls
+      - undo/redo and save/project settings
+      - render/export dialog, codec, container, resolution, frame-rate and quality options
+      - file-open, file-save and overwrite confirmation dialogs
     expected_files:
       - winapp-cli/status.json
       - winapp-cli/ui-tree.json
+      - winapp-cli/interactive-elements.json
+      - winapp-cli/focused-element.json
       - winapp-cli/screenshot.png
       - winapp-cli/recording.mp4
+      - winapp-cli/recording.mp4.frames/manifest.json
+      - winapp-cli/search-buttons.json
+      - winapp-cli/search-menu-items.json
+      - winapp-cli/search-tabs.json
+      - winapp-cli/search-editors.json
+      - winapp-cli/search-sliders.json
+      - winapp-cli/search-panes.json
       - pywinauto/windows.json
       - pywinauto/controls.json
       - pefile/pe-inventory.json
+      - reports/coverage-assessment.md
+      - reports/binary-analysis.md
     operator_workflow:
-      - Open the application on an unlocked interactive Windows desktop.
-      - Create a blank disposable project.
-      - Import a synthetic sample video containing no personal content.
-      - Place the clip on the timeline and add a basic transition or adjustment.
-      - Inspect relevant interface controls and dialogs.
-      - Save the disposable project locally.
-      - Close the application normally when inspection completes.
+      - Use an unlocked Windows desktop. Close unrelated windows and suspend other UI automation agents during this app's test.
+      - Record whether the app was already installed and already running before the run; do not overwrite or open an existing personal project.
+      - Skip sign-in, subscriptions, trials, activation, cloud sync, stock libraries and online publishing; use offline/local features only.
+      - Open the app and create a new disposable project named ReverseLens_Test_<app>_<date> in a dedicated scratch directory.
+      - Capture the welcome/home workspace before loading media; dismiss only non-essential update or promotional banners manually.
+      - Set a known project profile when supported (1920x1080, 30 fps, progressive); record the actual setting rather than assuming it was applied.
+      - Import a synthetic 10–15 second 1080p test clip, one synthetic WAV tone, one PNG test card and one short SRT captions file; record exact fixture hashes.
+      - Place the video and audio on separate tracks; add a second video/overlay track if supported.
+      - Perform one ordinary trim, one split, one move and one undo/redo cycle manually; capture the UI before and after each workflow state.
+      - Add one transition and one built-in effect/filter, then adjust a numeric property. If keyframes are supported, create and inspect a single keyframe without relying on automatic clicking.
+      - Inspect transform/crop, audio gain/fade, title/caption/subtitle and track mute/visibility controls where those features exist.
+      - Inspect keyboard shortcuts and menu entries for save, undo, redo, split, delete, zoom timeline and playback; record the visible labels and shortcut strings.
+      - Open the export/render dialog and record supported containers, codecs, encoder options, resolution, frame rate, quality controls and estimated output settings. Do not publish or upload.
+      - Save the disposable project, close it normally, reopen the saved copy and verify that track count, clip arrangement, effect state and project settings persist.
+      - Render a short local output only after manual review; verify duration, dimensions, frame rate, audio stream and codec with ffprobe when available.
+      - Close the app normally, preserve the disposable project and rendered output until the evidence bundle has been reviewed, then remove only the scratch directory created for this test.
     known_limitations:
-      - GPU-rendered video preview and custom-drawn timeline surfaces may expose limited UI Automation metadata.
-      - Do not automate logins, licensing, subscriptions, cloud uploads or publishing workflows.
+      - GPU-rendered previews, custom-drawn timelines, OpenGL/DirectX canvases and proprietary panels may expose generic panes or no UIA children.
+      - Electron UIA is often limited; Flutter UIA may be basic or minimal. A screenshot or a successful UIA command is not proof of complete interaction coverage.
+      - Passive capture does not reveal every menu, hidden state, context menu, drag gesture, keyboard shortcut or export preset. Profiled operator checkpoints are mandatory for workflow claims.
+      - PE metadata can identify hashes, headers, imports, exports, resources, version strings and PDB references; it is not source decompilation or proof of internal runtime behavior.
+      - Project formats may be proprietary, version-bound or binary. Parse them only through documented formats and keep raw copies; never infer internal semantics from file extensions alone.
+      - Avoid collecting arbitrary editable text, personal filenames, credentials, tokens, license data, private footage or cloud account data.
+      - Do not automate logins, licensing, subscriptions, cloud uploads, stock asset downloads, online collaboration or publishing workflows.
     acceptance_criteria:
-      - Target process inventory matches registry process names without ambiguity.
-      - At least one UIA window record and executable PE hash are recorded, or partial status explains the limitation.
-      - Visual evidence (screenshot/recording) is preserved locally when desktop capture succeeds.
+      - Exact target process inventory is recorded; ambiguous or missing process discovery is partial, not passed.
+      - UI tree, interactive element list, typed UIA searches and pywinauto control inventory are all reported independently with match/control counts.
+      - Screenshot, recording and frame bundle are present and non-empty, or the relevant evidence layer is explicitly marked partial with its error.
+      - PE inventory has executable/library hashes, PE headers, import/export symbol metadata and available version/debug/resource records; no source-code recovery claim is made.
+      - Every profiled workflow state is supported by timestamped screenshot/frame evidence and an operator note; unsupported controls are marked unsupported, not failed or passed.
+      - Saved project reopen confirms persistence of the observed project state; export is verified with ffprobe where an output was created.
+      - Evidence manifest hashes every raw artifact and generated report; report counts are nonzero when capture artifacts exist.
+      - Cleanup never uninstalls a pre-existing app; a newly installed WinGet package may be removed only after exact ownership, package identity and graceful-close checks succeed.
 
   - profile_id: image-editing
     display_name: Image Editing and Digital Art
