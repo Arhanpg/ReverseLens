@@ -14,7 +14,7 @@ from typing import Any
 DEFAULT_APPS = ["capcut", "filmora", "openshot", "shotcut", "kdenlive"]
 DEFAULT_ENGINES = [
     "appium-wincore", "winapp-cli", "pywinauto", "pefile",
-    "lief", "ilspycmd", "ffprobe", "tesseract-ocr", "playwright-cdp",
+    "lief", "ilspycmd", "ffmpeg", "ffprobe", "tesseract-ocr", "playwright-cdp",
 ]
 
 
