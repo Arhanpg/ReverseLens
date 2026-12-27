@@ -10,6 +10,7 @@ profiles:
       - winapp-cli
       - pywinauto
       - pefile
+      - ffmpeg
       - ffprobe
     optional_engines:
       - lief
