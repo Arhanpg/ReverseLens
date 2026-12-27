@@ -191,7 +191,7 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
         application_id="demo-editor",
         application_version="1.2.3",
     )
-    assert result["status"] == "passed", result.get("steps")
+    assert result["status"] == "passed", [(step.get("id"), step.get("error"), step.get("status")) for step in result.get("steps", []) if step.get("status") != "passed"]
     assert result["l3_ready"] is True
     assert result["analysis_maturity"] == "L3"
     assert all(item["passed"] for item in result["workflow_evidence"].values())
