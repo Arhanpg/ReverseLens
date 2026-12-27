@@ -731,3 +731,96 @@ The Windows agent uses the same REVERSE_LENS_WORKER_TOKEN as the API's internal 
 - [ ] No unsupported claim of legal clearance, security certification or exact original source recovery is made.
 
 No external product-market-fit, customer acquisition, revenue or consumer-retention proof is required for this internal workbench. Commercial validation applies to target products that the ecosystem helps develop, not to ReverseLens.
+
+
+## Mandatory phase-by-phase test gates
+
+Every listed phase must execute the cases below before it can close. Use synthetic or explicitly authorized fixtures. Follow the local [testing guide](docs/TESTING_GUIDE.md) and the [ecosystem testing governance](https://github.com/Arhanpg/BUSINESS-/blob/main/AGENT_TESTING_GOVERNANCE.md); the links supplement rather than replace these phase cases.
+
+### Phase 0 — Repository, research and architecture freeze
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Use official, stale, redirected, unavailable, contradictory and irrelevant source fixtures. Check identity, publication date versus event date, geography/time window, claim entailment, duplicates, confidence and evidence gaps; unsupported claims must not be repeated as fact.
+- **Domain challenge:** Test valid request, missing/null/wrong-type/unknown fields, malformed/oversized payload, unsupported schema version, serialization round-trip, duplicate/idempotency key, concurrent mutation and migration.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 1 — Core platform and Android static MVP
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 2 — Benchmark engine and Android report quality
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Test complete/sparse/malformed/contradictory input, broken citations, secret/private-asset leakage, duplicate publish, wrong branch/path, size cap, denied approval and failed/uncertain publish. No cleanup or external side effect on failure.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 3 — Web capture and JavaScript reconstruction
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 4 — Specialist Android and native engines
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 5 — Architecture explorer and professional dossier
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Test complete/sparse/malformed/contradictory input, broken citations, secret/private-asset leakage, duplicate publish, wrong branch/path, size cap, denied approval and failed/uncertain publish. No cleanup or external side effect on failure.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 6 — Hardening, reproducibility and release
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Run clean install/upgrade/rollback, supported-platform matrix, dependency/secret/license scans, bounded load/soak, resource ceilings, crash/restart, network degradation, backup/restore and prior-phase regression.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 7 — End-to-end operational readiness
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 8 — Product expansion and research-grade benchmark corpus (initial slice merged; follow-on acceptance continues in Phase 9)
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Use official, stale, redirected, unavailable, contradictory and irrelevant source fixtures. Check identity, publication date versus event date, geography/time window, claim entailment, duplicates, confidence and evidence gaps; unsupported claims must not be repeated as fact.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 9 — End-to-end integration and remaining-work closure (under review)
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+### Phase 11 — Internal tool quality, evidence reliability and agent integration
+- **Positive / black-box:** execute the phase's primary deliverable from a clean fixture through its public interface; verify exact output/state. Then exercise empty, missing, malformed, unsupported and maximum-boundary inputs; require controlled errors and no unintended side effects.
+- **White-box / contract:** inspect critical code branches, data flow, state transitions, calculations, permissions and invariants; verify schema/serialization, persistence and backward compatibility with preceding and consuming phases.
+- **User scenarios:** first-time, returning, partially complete, duplicate/repeated action, correction, cancellation, undo/delete, configuration/locale change and an unexpected but plausible action sequence.
+- **Domain challenge:** Use official, stale, redirected, unavailable, contradictory and irrelevant source fixtures. Check identity, publication date versus event date, geography/time window, claim entailment, duplicates, confidence and evidence gaps; unsupported claims must not be repeated as fact.
+- **Resilience / regression:** inject timeout, offline, rate limit, cancellation, restart, partial success and uncertain retry where applicable. Verify bounded retry, idempotency, checkpoint recovery and cleanup; rerun all prior critical journeys and fixed-defect tests.
+- **Evidence / exit:** record case IDs, commit/build, environment/tool versions, exact commands/actions, PASS/FAIL/BLOCKED/NOT RUN/FLAKY status, logs/traces/screenshots/reports and deterministic replay. P0/P1 blocks closure; disclose mocked/fixture/manual limitations.
+
+## Phase completion rule
+
+A phase passes only when every acceptance criterion maps to executed reproducible evidence and relevant prior-phase regression is green. Include positive, negative, boundary, black-box, white-box, integration/contract, scenario, regression and applicable security/reliability/performance tests. Bound exploratory depth, duration, requests and resources; never flood public systems or mutate production data.
