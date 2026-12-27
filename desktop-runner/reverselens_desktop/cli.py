@@ -16,7 +16,7 @@ from .core import (
     run_inspection,
     windows_build_number,
 )
-from .engine_registry import engine_availability, load_engine_registry
+from .engine_registry import EngineRegistryError, engine_availability, load_engine_registry
 from .test_runner import run_auto_test
 from .wincore import wincore_capture
 from .discovery import wait_for_target_processes
@@ -58,15 +58,14 @@ def doctor() -> dict[str, Any]:
     build = windows_build_number()
     catalog_count = 0
     registry_error = None
-    engines = []
+    engine_rows: list[dict[str, Any]] = []
     try:
         catalog = load_catalog()
         catalog_count = len(catalog.targets)
-    except RegistryValidationError as exc:
+        engine_rows = engine_availability()
+    except (RegistryValidationError, EngineRegistryError) as exc:
         registry_error = str(exc)
-        engine_rows = []
 
-    engine_rows = engine_availability()
     engine_status = {row["engine_id"]: row for row in engine_rows}
     appium_client = _module_available("appium")
     wincore_driver = bool(
