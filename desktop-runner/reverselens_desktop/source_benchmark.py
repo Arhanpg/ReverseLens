@@ -228,6 +228,7 @@ def build_benchmark(
         "benchmark_type": "local-source-recovery",
         "input": source_manifest.get("input"),
         "source_recovery_status": source_manifest.get("status"),
+        "source_revision": source_manifest.get("source_revision", {"status": "not_recorded"}),
         "source_output_directory": str(source_output),
         "ground_truth_directory": str(reference) if reference else None,
         "ground_truth_scoring": "token-overlap proxy only" if reference else "not measured",
