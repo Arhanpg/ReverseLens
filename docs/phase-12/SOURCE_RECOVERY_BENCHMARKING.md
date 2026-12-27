@@ -108,7 +108,7 @@ When a licensed original-source tree is available, pass it as ground truth:
 
 Artifacts:
 
-- engine-benchmark.json — machine-readable results.
+- engine-benchmark.json — machine-readable results, including source commit/branch/dirty-tree provenance.
 - engine-benchmark.md — concise engine comparison table.
 - source-recovery/ — normal source-recovery output and tool-specific logs.
 
