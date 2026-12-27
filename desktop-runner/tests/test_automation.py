@@ -65,13 +65,6 @@ def _scenario(**overrides):
             "no_publishing": True,
             "allow_ui_mutation": True,
         },
-        "workflow_assertions": {
-            "project_created": True,
-            "synthetic_media_imported": True,
-            "timeline_operation_verified": True,
-            "save_reopen_verified": True,
-            "export_verified": True,
-        },
         "required_workflow_features": [
             "project-created",
             "media-imported",
@@ -80,17 +73,36 @@ def _scenario(**overrides):
             "local-export",
         ],
         "feature_matrix": {
-            "project-created": {"expected_status": "supported", "evidence_step_ids": ["assert-project"]},
-            "media-imported": {"expected_status": "supported", "evidence_step_ids": ["import-media"]},
-            "timeline-edit": {"expected_status": "supported", "evidence_step_ids": ["trim-clip"]},
-            "project-reopened": {"expected_status": "supported", "evidence_step_ids": ["verify-project"]},
-            "local-export": {"expected_status": "supported", "evidence_step_ids": ["verify-export"]},
+            "project-created": {"expected_status": "supported", "evidence_step_ids": ["create-project", "project-file-created"]},
+            "media-imported": {"expected_status": "supported", "evidence_step_ids": ["import-media", "media-count"]},
+            "timeline-edit": {"expected_status": "supported", "evidence_step_ids": ["before-trim", "trim-clip", "after-trim", "timeline-diff"]},
+            "project-reopened": {"expected_status": "supported", "evidence_step_ids": ["save-project", "project-file-saved", "reopen-project", "reopen-file-path", "reopened-workspace"]},
+            "local-export": {"expected_status": "supported", "evidence_step_ids": ["export-click", "export-path", "export-confirm", "verify-export"]},
+        },
+        "workflow_evidence": {
+            "project_created": {"step_ids": ["create-project", "project-file-created"]},
+            "synthetic_media_imported": {"step_ids": ["import-media", "media-count"]},
+            "timeline_operation_verified": {"step_ids": ["before-trim", "trim-clip", "after-trim", "timeline-diff"]},
+            "save_reopen_verified": {"step_ids": ["save-project", "project-file-saved", "reopen-project", "reopen-file-path", "reopened-workspace"]},
+            "export_verified": {"step_ids": ["export-click", "export-path", "export-confirm", "verify-export"]},
         },
         "steps": [
-            {"id": "assert-project", "action": "assert_control", "locator": {"by": "accessibility_id", "value": "workspace"}},
-            {"id": "import-media", "action": "click", "locator": {"by": "accessibility_id", "value": "import"}},
-            {"id": "trim-clip", "action": "click", "locator": {"by": "accessibility_id", "value": "trim"}},
-            {"id": "verify-project", "action": "assert_file_exists", "path": "{project_file}", "min_size_bytes": 1},
+            {"id": "create-project", "action": "click", "operation": "create_project", "locator": {"by": "accessibility_id", "value": "new-project"}},
+            {"id": "project-file-created", "action": "assert_file_exists", "path": "{project_file}", "min_size_bytes": 1},
+            {"id": "import-media", "action": "click", "operation": "import_media", "locator": {"by": "accessibility_id", "value": "import"}},
+            {"id": "media-count", "action": "assert_count", "locator": {"by": "accessibility_id", "value": "media-count"}, "minimum": 1, "maximum": 20},
+            {"id": "before-trim", "action": "capture"},
+            {"id": "trim-clip", "action": "click", "operation": "trim", "locator": {"by": "accessibility_id", "value": "trim"}},
+            {"id": "after-trim", "action": "capture"},
+            {"id": "timeline-diff", "action": "assert_screenshot_diff", "before_step_id": "before-trim", "after_step_id": "after-trim", "minimum_changed_percent": 0.1},
+            {"id": "save-project", "action": "press_shortcut", "operation": "save_project", "keys": ["CTRL", "S"]},
+            {"id": "project-file-saved", "action": "assert_file_exists", "path": "{project_file}", "min_size_bytes": 1},
+            {"id": "reopen-project", "action": "press_shortcut", "operation": "reopen_project", "keys": ["CTRL", "O"]},
+            {"id": "reopen-file-path", "action": "send_keys", "operation": "reopen_project", "locator": {"by": "accessibility_id", "value": "open-path"}, "text": "{project_file}"},
+            {"id": "reopened-workspace", "action": "assert_control", "locator": {"by": "accessibility_id", "value": "workspace"}, "require_displayed": True},
+            {"id": "export-click", "action": "click", "operation": "export_media", "locator": {"by": "accessibility_id", "value": "export"}},
+            {"id": "export-path", "action": "send_keys", "operation": "export_media", "locator": {"by": "accessibility_id", "value": "export-path"}, "text": "{export}"},
+            {"id": "export-confirm", "action": "click", "operation": "export_media", "locator": {"by": "accessibility_id", "value": "export-confirm"}},
             {"id": "verify-export", "action": "assert_media", "path": "{export}", "expected": {"min_duration_seconds": 1, "min_width": 640}},
         ],
     }
@@ -118,11 +130,26 @@ def test_feature_matrix_rejects_unknown_evidence_step_ids():
     assert any("unknown evidence step" in error for error in errors)
 
 
-def test_editing_workflow_must_declare_l3_assertions():
+def test_editing_workflow_requires_step_linked_l3_evidence():
     scenario = _scenario()
-    scenario["workflow_assertions"]["save_reopen_verified"] = False
+    scenario["workflow_evidence"].pop("save_reopen_verified")
     errors = automation.validate_scenario(scenario)
-    assert any("workflow_assertions.save_reopen_verified" in error for error in errors)
+    assert any("workflow_evidence.save_reopen_verified" in error for error in errors)
+
+
+def test_legacy_booleans_cannot_replace_workflow_evidence():
+    scenario = _scenario()
+    scenario.pop("workflow_evidence")
+    # Even if a scenario author adds self-asserted booleans, evidence mapping is mandatory.
+    scenario["workflow_assertions"] = {
+        "project_created": True,
+        "synthetic_media_imported": True,
+        "timeline_operation_verified": True,
+        "save_reopen_verified": True,
+        "export_verified": True,
+    }
+    errors = automation.validate_scenario(scenario)
+    assert any("workflow_evidence mapping" in error for error in errors)
 
 
 def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
@@ -130,6 +157,9 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
     workspace.mkdir()
     (workspace / "project.json").write_text('{"synthetic":true}', encoding="utf-8")
     (workspace / "export.mp4").write_bytes(b"synthetic-video")
+    monkeypatch.setattr(automation, "_assert_screenshot_diff", lambda output_dir, before, after, minimum_changed_percent=0.2, maximum_changed_percent=95.0: {
+        "passed": True, "before_step_id": before, "after_step_id": after, "changed_percent": 3.0,
+    })
     monkeypatch.setattr(automation, "_assert_media", lambda path, expected: {
         "passed": True,
         "duration_seconds": 2.0,
@@ -140,9 +170,15 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
     })
 
     driver = DummyDriver({
+        ("-accessibility id", "new-project"): [DummyElement()],
         ("-accessibility id", "workspace"): [DummyElement()],
         ("-accessibility id", "import"): [DummyElement()],
+        ("-accessibility id", "media-count"): [DummyElement()],
         ("-accessibility id", "trim"): [DummyElement()],
+        ("-accessibility id", "open-path"): [DummyElement()],
+        ("-accessibility id", "export"): [DummyElement()],
+        ("-accessibility id", "export-path"): [DummyElement()],
+        ("-accessibility id", "export-confirm"): [DummyElement()],
     })
     scenario_path = tmp_path / "scenario.yaml"
     _write_scenario(scenario_path, _scenario())
@@ -160,7 +196,8 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
     assert result["analysis_maturity"] == "L3"
     assert result["steps_failed"] == 0
     assert not result["missing_required_features"]
-    assert (tmp_path / "automation" / "steps" / "trim-clip.png").is_file()
+    assert (tmp_path / "automation" / "steps" / "before-trim.png").is_file()
+    assert (tmp_path / "automation" / "steps" / "after-trim.png").is_file()
     saved = json.loads((tmp_path / "automation" / "scenario-results.json").read_text(encoding="utf-8"))
     assert saved["conclusion_allowed"] if "conclusion_allowed" in saved else saved["l3_ready"]
 
