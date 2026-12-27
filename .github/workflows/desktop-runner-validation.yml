@@ -10,6 +10,7 @@ on:
       - "scripts/validate_phase0.py"
       - "scripts/desktop-app-lab.ps1"
       - "scripts/desktop-app-lab.sh"
+      - "scripts/desktop-video-editor-batch.ps1"
       - "tests/test_phase0_contracts.py"
       - "backend/pom.xml"
       - "backend/src/main/**"
@@ -60,13 +61,19 @@ jobs:
       - name: Validate PowerShell wrapper syntax
         shell: pwsh
         run: |
-          $errors = $null
-          [System.Management.Automation.Language.Parser]::ParseFile(
-            (Resolve-Path "scripts/desktop-app-lab.ps1"), [ref]$null, [ref]$errors
-          ) | Out-Null
-          if ($errors -and $errors.Count -gt 0) {
-            $errors | ForEach-Object { Write-Error $_.ToString() }
-            throw "PowerShell syntax validation failed."
+          $scriptPaths = @(
+            "scripts/desktop-app-lab.ps1",
+            "scripts/desktop-video-editor-batch.ps1"
+          )
+          foreach ($scriptPath in $scriptPaths) {
+            $parseErrors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile(
+              (Resolve-Path $scriptPath), [ref]$null, [ref]$parseErrors
+            ) | Out-Null
+            if ($parseErrors -and $parseErrors.Count -gt 0) {
+              $parseErrors | ForEach-Object { Write-Error $_.ToString() }
+              throw "PowerShell syntax validation failed for $scriptPath."
+            }
           }
       - name: Validate Bash wrapper syntax
         shell: bash
