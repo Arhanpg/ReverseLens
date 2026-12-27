@@ -951,10 +951,9 @@ def run_inspection(
         ],
     }
 
-    # Seed the report's artifact count with real evidence already created. The first
-    # report pass then becomes part of the final hashed evidence inventory.
-    manifest["evidence"] = collect_evidence_inventory(output_dir)
-    write_session_reports(output_dir, manifest, initial_discovery)
+    # Seed report counts with real engine/log artifacts, then create reports once.
+    # The final manifest inventory is refreshed afterwards so it also hashes every
+    # generated report without making test-results.md count its own report files.
     manifest["evidence"] = collect_evidence_inventory(output_dir)
     write_session_reports(output_dir, manifest, initial_discovery)
     manifest["evidence"] = collect_evidence_inventory(output_dir)
