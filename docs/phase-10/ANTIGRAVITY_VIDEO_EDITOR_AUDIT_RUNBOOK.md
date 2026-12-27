@@ -107,7 +107,44 @@ Then inspect already-available specialist tools as useful: Blender Video Sequenc
 
 Finally, test licensed/vendor-managed applications only when already available: Premiere Pro, DaVinci Resolve, After Effects and Clipchamp. These must use -PreinstalledOnly; ReverseLens must not attempt to manage their installation.
 
-## 5. One-session install → inspect → auto-uninstall workflow
+## 5. Batch install → inspect → auto-cleanup workflow
+
+For the first broad pass, use the sequential PowerShell batch runner. It defaults to CapCut, Filmora, OpenShot, Shotcut and Kdenlive:
+
+    .\scripts\desktop-video-editor-batch.ps1
+
+Equivalent explicit command:
+
+    .\scripts\desktop-video-editor-batch.ps1 -Applications @("capcut", "filmora", "openshot", "shotcut", "kdenlive") -DurationSeconds 60
+
+The script:
+
+1. saves a pre-test WinGet package-list snapshot under desktop-reports;
+2. validates the ReverseLens catalog and profiles before installing anything;
+3. processes one app at a time, never in parallel;
+4. passes --install-if-missing for the WinGet-enabled targets by default;
+5. waits for the operator's disposable-project setup prompt unless -NonInteractive is explicitly supplied;
+6. runs the registered capture engines and relies on the per-session ownership guard for cleanup;
+7. writes a batch CSV with each application's exit status.
+
+The script does not force-delete anything. If an app was installed before the batch, ReverseLens records it as pre-existing and leaves it installed. If WinGet cannot find the exact package or the publisher does not match the catalog, stop and review rather than substituting another package.
+
+For applications that must already be installed (Premiere Pro, DaVinci Resolve, After Effects, Clipchamp or Blender), run a separate preinstalled-only batch:
+
+    .\scripts\desktop-video-editor-batch.ps1 -PreinstalledOnly -Applications @("premiere-pro", "davinci-resolve", "after-effects", "clipchamp", "blender")
+
+For a multi-stage test where applications must remain installed after the first capture, use:
+
+    .\scripts\desktop-video-editor-batch.ps1 -KeepApplicationInstalled
+
+A package deliberately kept after its first session becomes pre-existing to later independent sessions. The batch script does not silently claim ownership across sessions. Use the manual installation journal and cleanup section below before removing a kept package.
+
+Optional flags:
+- -CaptureProcmon explicitly opts into a system-wide short Process Monitor trace. Leave it off for the standard desktop-editor batch.
+- -NonInteractive skips the operator setup prompt and should be used only for a prepared, unattended baseline capture.
+- -DurationSeconds is capped at 60 seconds by the WinApp recorder in this runner.
+
+## 6. One-session install → inspect → auto-uninstall workflow
 
 For a package that was confirmed absent before this test, and only when you are happy with a single capture session:
 
@@ -121,7 +158,7 @@ When the run ends, ReverseLens requests a graceful close. It only attempts WinGe
 
 If the package was already present before the run, it will be left installed. This is intentional.
 
-## 6. Multi-stage workflow inspection
+## 7. Multi-stage workflow inspection
 
 A single passive capture cannot prove every editing feature. For a deep study, keep the test package installed across several manually prepared states:
 
@@ -144,7 +181,7 @@ Repeat with a new output folder for each prepared state. The inspect subcommand 
 
 **Important ownership distinction:** once a managed install has been deliberately kept after its first run (or installed separately), a later independent ReverseLens session treats it as pre-existing. It will not auto-uninstall it. This prevents a later session from deleting an app without owning its installation. If a multi-stage test began with an absent package and the package was installed solely for this test, use the exact package ID recorded in your own installation journal for the final removal step below.
 
-## 7. Manual cleanup for a multi-stage batch
+## 8. Manual cleanup for a multi-stage batch
 
 Keep an explicit journal with one row per package:
 
@@ -161,7 +198,7 @@ Before removing anything, confirm the application is closed and the journal prov
 
 Substitute only the exact package ID recorded in your journal. Never use a broad wildcard uninstall command. Never remove Clipchamp, Adobe, Blackmagic, Unity, Unreal, or any app that existed before this audit. If ownership or initial state is uncertain, keep the application and ask the owner before removal.
 
-## 8. Disposable test fixture
+## 9. Disposable test fixture
 
 Use only synthetic content made specifically for this test:
 
@@ -174,7 +211,7 @@ Create a scratch folder such as $env:TEMP\ReverseLensVideoTests. Record hashes f
 
 Use a project name such as ReverseLens_Test_capcut_20261227. Set 1920×1080/30 fps only if the app supports it and record the actual project settings.
 
-## 9. Required operator workflow for each editor
+## 10. Required operator workflow for each editor
 
 At minimum, record whether the feature is supported, the UI label/shortcut as displayed, and the evidence file for each step:
 
@@ -194,7 +231,7 @@ At minimum, record whether the feature is supported, the UI label/shortcut as di
 
 Do not mark a feature as failed merely because it is not present in a particular application. Use unsupported_by_product, not_observed, blocked or not_run as appropriate.
 
-## 10. Review criteria and final artifacts
+## 11. Review criteria and final artifacts
 
 For each app/session, review:
 
@@ -207,7 +244,7 @@ For each app/session, review:
 
 Only publish sanitized summaries. Keep raw local artifacts out of Git unless individually reviewed and explicitly approved for publication.
 
-## 11. AntiGravity instruction block
+## 12. AntiGravity instruction block
 
 Use the following as the execution prompt after checking out the feature branch:
 
