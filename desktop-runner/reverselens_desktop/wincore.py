@@ -238,6 +238,65 @@ def _parse_page_source(xml_text: str) -> dict[str, Any]:
     }
 
 
+def attach_wincore_session(
+    process_names: list[str],
+    output_dir: Path,
+    *,
+    appium_url: str | None = None,
+    webview_enabled: bool = False,
+    server_timeout_seconds: int = 45,
+) -> tuple[Any, AppiumServer, dict[str, Any]]:
+    """Attach an Appium session to one visible target HWND for a scenario run.
+
+    The caller owns driver.quit() and server.stop(). The target app is protected by
+    appium:shouldCloseApp=false.
+    """
+    try:
+        from appium import webdriver
+        from appium.options.common import AppiumOptions
+    except ImportError as exc:
+        raise RuntimeError("Appium-Python-Client is not installed.") from exc
+
+    selected_url = _local_appium_url(appium_url or os.getenv("REVERSE_LENS_APPIUM_URL", DEFAULT_APPIUM_URL))
+    window_match = find_app_window(process_names)
+    if window_match.get("status") != "matched":
+        raise RuntimeError(window_match.get("reason", "Target window not found."))
+    server = AppiumServer(output_dir, selected_url)
+    server_result = server.start(server_timeout_seconds)
+    if server_result.get("status") not in {"started", "reused_loopback_server"}:
+        server.stop()
+        raise RuntimeError(f"Appium server is not ready: {server_result}")
+    try:
+        hwnd = str(window_match["selected"]["hwnd_hex"])
+        capabilities = {
+            "platformName": "Windows",
+            "appium:automationName": "Wincore",
+            "appium:appTopLevelWindow": hwnd,
+            "appium:shouldCloseApp": False,
+            "appium:perfMetrics": True,
+            "appium:logFile": str((output_dir / "wincore-session.log").resolve()),
+            "appium:webviewEnabled": bool(webview_enabled),
+            "appium:newCommandTimeout": 180,
+        }
+        options = AppiumOptions()
+        options.load_capabilities(capabilities)
+        driver = webdriver.Remote(command_executor=selected_url, options=options)
+        meta = {
+            "server": server_result,
+            "window_match": window_match,
+            "session_id": str(driver.session_id),
+            "server_url": selected_url,
+            "attached_hwnd": hwnd,
+            "capabilities": capabilities,
+        }
+        _json_write(output_dir / "driver-session.json", meta)
+        _json_write(output_dir / "windows.json", window_match)
+        return driver, server, meta
+    except Exception:
+        server.stop()
+        raise
+
+
 def wincore_capture(
     process_names: list[str],
     output_dir: Path,
