@@ -68,6 +68,8 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Source-recovery engine discovery failed." }
           python -m reverselens_desktop source-benchmark --help
           if ($LASTEXITCODE -ne 0) { throw "Source benchmark CLI help failed." }
+          python -m reverselens_desktop source-batch --help
+          if ($LASTEXITCODE -ne 0) { throw "Source batch CLI help failed." }
       - name: Validate schemas, engine registry and desktop catalog
         run: python scripts/validate_phase0.py
       - name: Run Phase 0 contract tests
