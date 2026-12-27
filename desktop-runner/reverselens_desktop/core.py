@@ -278,8 +278,8 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
     quality_gaps: list[str] = []
     if tree_nodes == 0 and interactive_nodes == 0:
         quality_gaps.append("no_machine_readable_ui_tree")
-    if semantic_search_count == 0:
-        quality_gaps.append("no_semantic_search_matches")
+    if semantic_search_count == 0 and interactive_nodes == 0:
+        quality_gaps.append("no_actionable_semantic_controls")
     if "screenshot.png" in missing_files:
         quality_gaps.append("screenshot_missing")
     if "recording.mp4" in missing_files:
@@ -300,7 +300,7 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
             "semantic_search_match_total": semantic_search_count,
             "all_search_match_total": all_search_match_count,
             "accessibility_status": (
-                "observed" if tree_nodes or interactive_nodes or semantic_search_count
+                "observed" if interactive_nodes or semantic_search_count
                 else "limited_or_unavailable"
             ),
             "quality_gaps": quality_gaps,
