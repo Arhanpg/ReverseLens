@@ -259,7 +259,20 @@ def test_source_batch_path_map_and_failure_isolation(tmp_path: Path) -> None:
             "original_source_detected": 1,
             "original_source_copied": 1,
             "archive_files_extracted": 0,
+            "archive_bytes_extracted": 0,
             "reconstructed_source_files": 0,
+            "reconstruction_status": "blocked_missing_dependencies",
+            "reconstruction": {
+                "engines_applicable": 3,
+                "engines_ready": 0,
+                "engines_unavailable": 3,
+                "engines_not_requested": 0,
+                "engines_attempted": 0,
+                "engines_failed": 0,
+                "engines_timed_out": 0,
+                "reconstructed_source_files": 0,
+            },
+            "scan_completeness": {"status": "partial", "scan_limit_reached": True},
             "engines": [
                 {"engine_id": "asar", "status": "not_applicable"},
                 {"engine_id": "jadx", "status": "unavailable"},
@@ -292,6 +305,14 @@ def test_source_batch_path_map_and_failure_isolation(tmp_path: Path) -> None:
     assert by_app["vscode"]["engine_statuses"] == {"asar": "not_applicable", "jadx": "unavailable"}
     assert "asar" in by_app["vscode"]["engines_unsupported"]
     assert "jadx" in by_app["vscode"]["engines_unavailable"]
+    assert by_app["vscode"]["benchmark_status"] == "succeeded"
+    assert by_app["vscode"]["reconstruction_status"] == "blocked_missing_dependencies"
+    assert by_app["vscode"]["scan_completeness"]["status"] == "partial"
+    assert summary["apps_blocked_missing_dependencies"] == 1
+    assert summary["apps_with_limited_scans"] == 1
+    batch_markdown = (out_dir / "batch-summary.md").read_text(encoding="utf-8")
+    assert "Inventory" in batch_markdown
+    assert "Reconstruction" in batch_markdown
 
 
 def test_cli_source_batch_parses_all_flags() -> None:
@@ -440,3 +461,63 @@ def test_appx_resolution_rejects_mismatched_publisher(tmp_path: Path) -> None:
     )
     assert accepted[0]["status"] == "discovered"
     assert accepted[0]["source"] == "appx_package"
+
+
+def test_source_batch_carries_reconstruction_and_scan_outcomes(tmp_path: Path) -> None:
+    app_dir = tmp_path / "Blender"
+    app_dir.mkdir()
+    path_map = tmp_path / "paths.json"
+    path_map.write_text(json.dumps({"blender": str(app_dir)}), encoding="utf-8")
+
+    def fake_benchmark(input_path, output_dir, **kwargs):
+        output_dir.mkdir(parents=True, exist_ok=True)
+        return {
+            "source_recovery_status": "succeeded",
+            "files_inventoried": 10,
+            "bytes_scanned": 1024,
+            "original_source_detected": 2,
+            "original_source_copied": 2,
+            "archive_files_extracted": 7,
+            "archive_bytes_extracted": 4096,
+            "reconstructed_source_files": 0,
+            "reconstruction_status": "blocked_missing_dependencies",
+            "reconstruction": {
+                "engines_applicable": 2,
+                "engines_ready": 0,
+                "engines_unavailable": 2,
+                "engines_not_requested": 0,
+                "engines_attempted": 0,
+                "engines_failed": 0,
+                "engines_timed_out": 0,
+                "reconstructed_source_files": 0,
+            },
+            "scan_completeness": {
+                "status": "partial",
+                "scan_limit_reached": True,
+                "max_files": 10,
+                "max_total_mb": 64,
+            },
+            "engines": [],
+        }
+
+    output = tmp_path / "batch"
+    summary = source_batch.run_source_batch(
+        output,
+        apps=["blender"],
+        path_map_file=path_map,
+        registry_entries=[],
+        shortcut_entries=[],
+        benchmark_fn=fake_benchmark,
+    )
+
+    row = summary["applications"][0]
+    assert row["benchmark_status"] == "succeeded"
+    assert row["reconstruction_status"] == "blocked_missing_dependencies"
+    assert row["reconstruction"]["engines_applicable"] == 2
+    assert row["archive_bytes_extracted"] == 4096
+    assert row["scan_completeness"]["scan_limit_reached"] is True
+    assert summary["apps_blocked_missing_dependencies"] == 1
+    assert summary["apps_with_limited_scans"] == 1
+    markdown = (output / "batch-summary.md").read_text(encoding="utf-8")
+    assert "blocked_missing_dependencies" in markdown
+    assert "| partial |" in markdown
