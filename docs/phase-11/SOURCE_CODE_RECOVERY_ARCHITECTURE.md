@@ -35,7 +35,15 @@ The output path must be outside the application directory. The target is not lau
         ghidra/                     native pseudocode
         rizin/                      native pseudocode
       asar/                         Electron package files
+      decompiled/additional/
+        apktool/                    Android resources and Smali
+        procyon/                    alternate Java reconstruction
+        pylingual/                  alternate Python reconstruction
+        pyinstxtractor-ng/          PyInstaller payloads and bytecode
+        angr/                       native CFG / bounded pseudocode
+        reko/                       native C-like reconstruction
       analysis/                     DIE/FLOSS/capa reports
+      engine-benchmark.json         runtime / output coverage metrics
 
 ## Engine selection
 
@@ -53,7 +61,7 @@ The output path must be outside the application directory. The target is not lau
 | Binary triage | FLOSS | Integrated optional | Static and obfuscated strings |
 | Binary triage | capa | Integrated optional | Rule-based capability hypotheses |
 
-The full machine-readable registry is desktop-runner/config/source_engines.yaml. Candidate-only projects include Apktool, pyinstxtractor, PyLingual, Recaf, Binary Ninja and Reko; they are not invoked by the current orchestrator.
+The full machine-readable registry is desktop-runner/config/source_engines.yaml. Six additional optional adapters are active: Apktool, Procyon, PyLingual, pyinstxtractor-ng, angr and Reko. RetDec remains candidate-only because its upstream repository reports limited-maintenance mode. Recaf and Binary Ninja are also catalogue candidates, not executable adapters.
 
 ## Exact source vs reconstructed source
 
@@ -79,3 +87,54 @@ Install Rizin with rz-ghidra for native pseudocode. pycdc, JADX and binary-triag
 ## Verification
 
 Tests create synthetic source files and a JAR containing a traversal attempt. They verify source copy, output manifests/browser, safe extraction and output-root restrictions. CI test success does not assert that a specific proprietary application can be decompiled. Real application results are reported per engine with unavailable, not_applicable, partial or succeeded statuses.
+
+## Phase 12 — six additional engines and benchmarking
+
+The following six optional engines are invoked by the source-recovery orchestrator when their dependencies are present:
+
+| Engine | Input class | Capability |
+|---|---|---|
+| Apktool | Android APK | Resource tables, binary XML, manifest and Smali output; complements JADX |
+| Procyon | Java class/JAR | Alternative JVM Java decompiler, independent of Vineflower and CFR |
+| PyLingual | CPython bytecode | Alternative Python source reconstruction |
+| pyinstxtractor-ng | PyInstaller PE/ELF | Extracts bundled Python bytecode and resources; extracted bytecode is then sent to pycdc and PyLingual where available |
+| angr | Native PE/ELF/Mach-O | CFG recovery, function inventory and bounded decompiler pseudocode |
+| Reko | Native executable formats | Independent multi-architecture disassembly/decompilation pipeline |
+
+The tool registry includes repository URLs, licenses, required commands/environment and explicit limitations. These tools are optional and are not bundled into ReverseLens. Upstream licenses differ: Apktool and Procyon Apache-2.0, angr BSD-2-Clause, PyLingual and pyinstxtractor-ng GPL-3.0, and Reko GPL-2.0. Review each project's current license and dependency notices before distributing binaries or incorporating code.
+
+### Install / configure optional tools
+
+- Apktool: install Java and the official Apktool CLI wrapper/JAR; ensure apktool is on PATH.
+- Procyon: download the upstream decompiler JAR and set REVERSE_LENS_PROCYON_JAR.
+- PyLingual: clone its upstream repository, then run uv tool install ./pylingual. Its local CLI accepts .pyc files and writes output with --out-dir; the local pipeline may differ in control-flow quality from the hosted service.
+- pyinstxtractor-ng: install its Windows/Linux release executable and put pyinstxtractor-ng on PATH. ReverseLens stages a copy of the input executable before extraction to keep the installed application untouched.
+- angr: install the optional Python dependency in an isolated environment with py -m pip install -e ".\desktop-runner[native-analysis]". It is heavyweight and is not a required desktop-runner dependency.
+- Reko: install the upstream command-line package/MSI and put the reko command on PATH.
+
+Verify availability:
+
+    py -m reverselens_desktop source-engines
+
+### Benchmark runs
+
+Run against a local application directory, package or executable:
+
+    py -m reverselens_desktop source-benchmark --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App-Benchmark"
+
+Include native engines and supporting binary triage:
+
+    py -m reverselens_desktop source-benchmark --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App-Benchmark" --native --analysis
+
+When original source is available (for example, a vendor-provided sample corpus you are licensed to use), supply it as a ground-truth directory:
+
+    py -m reverselens-desktop source-benchmark --path "D:\ReverseLens\Fixtures\sample.exe" --out "D:\ReverseLens\Sample-Benchmark" --native --ground-truth "D:\ReverseLens\Fixtures\original-source"
+
+The benchmark writes engine-benchmark.json and engine-benchmark.md. It reports per-engine status, measured wall-clock time where available, input count, generated source file count and bytes. When ground truth is supplied, it computes token-multiset precision, recall and F1 for matching file extensions. The token score is a lexical similarity proxy, not semantic correctness, compile success or proof that recovered code is identical.
+
+For defensible comparisons, use the same input corpus, tool releases, configuration, hardware, power mode and timeouts. Compare only engines that support the same input format. The six engines cover different formats, so one aggregate ranking across all applications would be misleading.
+
+### RetDec decision
+
+RetDec is documented as a native decompiler and remains listed as a candidate, but it is not part of the six integrations. Its upstream repository explicitly says development is in limited-maintenance mode. Re-evaluate it only if a maintained release/toolchain becomes available and an acceptance benchmark demonstrates a benefit over Ghidra and Reko.
+

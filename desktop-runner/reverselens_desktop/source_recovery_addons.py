@@ -1,0 +1,384 @@
+"""Optional cross-runtime source-recovery engines added in Phase 12.
+
+Adapters are local-only: they inspect caller-selected binaries/packages and write
+only beneath the requested output directory. No target application is launched.
+"""
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+from typing import Any
+
+
+SOURCE_SUFFIXES = {".java", ".cs", ".py", ".c", ".h", ".smali", ".xml", ".kt", ".ts", ".js"}
+
+
+def _slug(value: str) -> str:
+    return "".join(ch if ch.isalnum() or ch in "-_." else "_" for ch in value)[:80] or "item"
+
+
+def _run(command: list[str], *, timeout: int = 300, cwd: Path | None = None) -> dict[str, Any]:
+    """Run without a shell; explicitly route Windows batch wrappers through cmd.exe."""
+    invocation = command
+    if os.name == "nt" and command and Path(command[0]).suffix.lower() in {".bat", ".cmd"}:
+        invocation = [os.getenv("COMSPEC", "cmd.exe"), "/d", "/s", "/c", subprocess.list2cmdline(command)]
+    started = time.perf_counter()
+    try:
+        result = subprocess.run(
+            invocation, cwd=str(cwd) if cwd else None, capture_output=True,
+            text=True, errors="replace", timeout=timeout, shell=False, check=False,
+        )
+        return {
+            "return_code": result.returncode,
+            "stdout": result.stdout[:1_000_000],
+            "stderr": result.stderr[-4_000:],
+            "duration_seconds": round(time.perf_counter() - started, 4),
+        }
+    except subprocess.TimeoutExpired:
+        return {"return_code": None, "status": "timed_out", "duration_seconds": round(time.perf_counter() - started, 4)}
+    except OSError as exc:
+        return {"return_code": None, "status": "failed", "error": f"{type(exc).__name__}: {exc}", "duration_seconds": round(time.perf_counter() - started, 4)}
+
+
+def _is_native_binary(path: Path) -> bool:
+    if path.suffix.lower() in {".exe", ".dll", ".sys", ".ocx", ".so", ".dylib", ".elf"}:
+        return True
+    try:
+        with path.open("rb") as stream:
+            magic = stream.read(4)
+        return (
+            magic == b"MZ" or magic == b"\x7fELF"
+            or magic in {b"\xfe\xed\xfa\xce", b"\xfe\xed\xfa\xcf",
+                         b"\xce\xfa\xed\xfe", b"\xcf\xfa\xed\xfe"}
+        )
+    except OSError:
+        return False
+
+
+def _is_pyinstaller_candidate(path: Path) -> bool:
+    suffix = path.suffix.lower()
+    if suffix in {".dll", ".sys", ".ocx", ".so", ".dylib"}:
+        return False
+    if suffix in {".exe", ".elf"}:
+        return True
+    try:
+        with path.open("rb") as stream:
+            magic = stream.read(4)
+        return magic == b"MZ" or magic == b"\x7fELF"
+    except OSError:
+        return False
+
+
+def _files(directory: Path, suffixes: set[str] | None = None) -> list[Path]:
+    if not directory.exists():
+        return []
+    return [
+        path for path in directory.rglob("*")
+        if path.is_file() and (suffixes is None or path.suffix.lower() in suffixes)
+    ]
+
+
+def _summary(engine_id: str, rows: list[dict[str, Any]], *, available: bool, selected: int, role: str) -> dict[str, Any]:
+    statuses = [row.get("status") for row in rows]
+    status = (
+        "unavailable" if not available else
+        "not_requested" if selected == 0 else
+        "not_applicable" if statuses and all(item == "not_applicable" for item in statuses) else
+        "succeeded" if "succeeded" in statuses else
+        "timed_out" if statuses and all(item == "timed_out" for item in statuses) else
+        "partial"
+    )
+    return {
+        "engine_id": engine_id,
+        "role": role,
+        "status": status,
+        "inputs_detected": selected,
+        "inputs_attempted": len(rows),
+        "duration_seconds": round(sum(float(row.get("duration_seconds", 0.0)) for row in rows), 4),
+        "output_file_count": sum(int(row.get("output_file_count", 0)) for row in rows),
+        "output_bytes": sum(int(row.get("output_bytes", 0)) for row in rows),
+        "results": rows,
+    }
+
+
+def run_additional_engines(
+    files: list[Path],
+    output_dir: Path,
+    tools: dict[str, Any],
+    *,
+    native: bool = False,
+) -> dict[str, Any]:
+    """Run six complementary engine adapters and return normalized benchmark records."""
+    output_dir.mkdir(parents=True, exist_ok=True)
+    results: dict[str, Any] = {}
+
+    # 1. Apktool: Android resources, binary XML and smali (complements JADX Java output).
+    apk_candidates = [path for path in files if path.suffix.lower() == ".apk"][:8]
+    rows: list[dict[str, Any]] = []
+    for index, source in enumerate(apk_candidates if tools.get("apktool") else []):
+        target = output_dir / "apktool" / f"{index + 1:02d}-{_slug(source.stem)}"
+        target.mkdir(parents=True, exist_ok=True)
+        run = _run([tools["apktool"], "d", "-f", "-o", str(target), str(source)], timeout=600)
+        emitted = _files(target)
+        smali_count = len(_files(target, {".smali"}))
+        rows.append({
+            "input": str(source),
+            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "duration_seconds": run["duration_seconds"],
+            "output": str(target),
+            "output_file_count": len(emitted),
+            "output_bytes": sum(path.stat().st_size for path in emitted),
+            "smali_file_count": smali_count,
+            "stderr": run.get("stderr", ""),
+        })
+    results["apktool"] = _summary(
+        "apktool", rows, available=bool(tools.get("apktool")), selected=len(apk_candidates),
+        role="android_resource_and_smali_decoder",
+    )
+
+    # 2. Procyon: an independent Java decompiler for JVM artifacts.
+    java_candidates = [path for path in files if path.suffix.lower() in {".jar", ".class"}][:10]
+    rows = []
+    for index, source in enumerate(java_candidates if tools.get("procyon") and tools.get("java") else []):
+        target = output_dir / "procyon" / f"{index + 1:02d}-{_slug(source.stem)}"
+        target.mkdir(parents=True, exist_ok=True)
+        if source.suffix.lower() == ".jar":
+            command = [tools["java"], "-jar", tools["procyon"], "-jar", str(source), "-o", str(target)]
+            run = _run(command, timeout=300)
+            emitted = _files(target, {".java"})
+        else:
+            run = _run([tools["java"], "-jar", tools["procyon"], str(source)], timeout=180)
+            output_file = target / f"{_slug(source.stem)}.java"
+            if run.get("stdout", "").strip():
+                output_file.write_text(run["stdout"], encoding="utf-8")
+            emitted = [output_file] if output_file.is_file() and output_file.stat().st_size else []
+        rows.append({
+            "input": str(source),
+            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "duration_seconds": run["duration_seconds"],
+            "output": str(target),
+            "output_file_count": len(emitted),
+            "output_bytes": sum(path.stat().st_size for path in emitted),
+            "stderr": run.get("stderr", ""),
+        })
+    results["procyon"] = _summary(
+        "procyon", rows, available=bool(tools.get("procyon") and tools.get("java")),
+        selected=len(java_candidates), role="jvm_java_decompiler_alternative",
+    )
+
+    # 3. PyLingual: alternative CPython bytecode reconstruction pipeline.
+    pyc_candidates = [path for path in files if path.suffix.lower() == ".pyc"][:30]
+    rows = []
+    for index, source in enumerate(pyc_candidates if tools.get("pylingual") else []):
+        target = output_dir / "pylingual" / f"{index + 1:02d}-{_slug(source.stem)}"
+        target.mkdir(parents=True, exist_ok=True)
+        run = _run([tools["pylingual"], "--quiet", "--out-dir", str(target), str(source)], timeout=900)
+        emitted = _files(target, {".py"})
+        rows.append({
+            "input": str(source),
+            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "duration_seconds": run["duration_seconds"],
+            "output": str(target),
+            "output_file_count": len(emitted),
+            "output_bytes": sum(path.stat().st_size for path in emitted),
+            "stderr": run.get("stderr", ""),
+        })
+    results["pylingual"] = _summary(
+        "pylingual", rows, available=bool(tools.get("pylingual")),
+        selected=len(pyc_candidates), role="python_bytecode_decompiler_alternative",
+    )
+
+    # 4. PyInstaller Extractor NG. The input is copied to disposable staging because
+    # the upstream tool writes <exe>_extracted beside its input.
+    pyinstaller_candidates = [path for path in files if _is_pyinstaller_candidate(path)][:8]
+    rows = []
+    for index, source in enumerate(pyinstaller_candidates if tools.get("pyinstxtractor-ng") else []):
+        stage = output_dir / "pyinstxtractor-ng" / f"{index + 1:02d}-{_slug(source.stem)}"
+        stage.mkdir(parents=True, exist_ok=True)
+        staged_input = stage / source.name
+        try:
+            shutil.copy2(source, staged_input)
+            run = _run([tools["pyinstxtractor-ng"], str(staged_input)], timeout=360, cwd=stage)
+            extracted = stage / f"{source.name}_extracted"
+            emitted = _files(extracted)
+            pyc_count = len(_files(extracted, {".pyc"}))
+            rows.append({
+                "input": str(source),
+                "status": "succeeded" if run.get("return_code") == 0 and emitted else "not_applicable" if not emitted else run.get("status", "partial"),
+                "duration_seconds": run["duration_seconds"],
+                "output": str(extracted) if extracted.is_dir() else str(stage),
+                "output_file_count": len(emitted),
+                "output_bytes": sum(path.stat().st_size for path in emitted),
+                "pyc_file_count": pyc_count,
+                "stderr": run.get("stderr", ""),
+            })
+        except OSError as exc:
+            rows.append({"input": str(source), "status": "failed", "duration_seconds": 0.0, "output_file_count": 0, "output_bytes": 0, "error": str(exc)})
+    results["pyinstxtractor-ng"] = _summary(
+        "pyinstxtractor-ng", rows, available=bool(tools.get("pyinstxtractor-ng")),
+        selected=len(pyinstaller_candidates), role="pyinstaller_package_extractor",
+    )
+
+    # Feed newly extracted PyInstaller .pyc files into both Python decompilers.
+    extracted_pyc = [
+        path for row in rows if row.get("status") == "succeeded" and row.get("output")
+        for path in _files(Path(row["output"]), {".pyc"})
+    ]
+    if extracted_pyc:
+        pycdc_rows = []
+        for index, source in enumerate(extracted_pyc[:30]):
+            target = output_dir / "pycdc-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}.py"
+            target.parent.mkdir(parents=True, exist_ok=True)
+            run = _run([tools["pycdc"], str(source)], timeout=180) if tools.get("pycdc") else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
+            if run.get("stdout", "").strip():
+                target.write_text(run["stdout"], encoding="utf-8")
+            pycdc_rows.append({
+                "input": str(source), "status": "succeeded" if run.get("return_code") == 0 and target.is_file() else run.get("status", "partial"),
+                "duration_seconds": run["duration_seconds"], "output": str(target) if target.is_file() else None,
+                "output_file_count": int(target.is_file()), "output_bytes": target.stat().st_size if target.is_file() else 0,
+            })
+        results["pycdc-pyinstaller"] = _summary(
+            "pycdc-pyinstaller", pycdc_rows, available=bool(tools.get("pycdc")),
+            selected=len(extracted_pyc[:30]), role="python_bytecode_decompiler_on_pyinstaller_payload",
+        )
+        pylingual_rows = []
+        for index, source in enumerate(extracted_pyc[:30]):
+            target = output_dir / "pylingual-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}"
+            target.mkdir(parents=True, exist_ok=True)
+            run = _run([tools["pylingual"], "--quiet", "--out-dir", str(target), str(source)], timeout=900) if tools.get("pylingual") else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
+            emitted = _files(target, {".py"})
+            pylingual_rows.append({
+                "input": str(source), "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+                "duration_seconds": run["duration_seconds"], "output": str(target),
+                "output_file_count": len(emitted), "output_bytes": sum(path.stat().st_size for path in emitted),
+            })
+        results["pylingual-pyinstaller"] = _summary(
+            "pylingual-pyinstaller", pylingual_rows, available=bool(tools.get("pylingual")),
+            selected=len(extracted_pyc[:30]), role="pylingual_on_pyinstaller_payload",
+        )
+
+    # 5. angr: control-flow graph and bounded function pseudocode. Run in a child
+    # interpreter so crashes, native dependencies and long analyses are contained.
+    native_candidates = [path for path in files if _is_native_binary(path)][:3]
+    rows = []
+    if native and tools.get("angr"):
+        script = r'''
+import json, pathlib, sys, traceback
+source = pathlib.Path(sys.argv[1])
+out = pathlib.Path(sys.argv[2])
+out.mkdir(parents=True, exist_ok=True)
+payload = {"input": str(source), "functions": [], "errors": [], "function_count": 0}
+try:
+    import angr
+    project = angr.Project(str(source), auto_load_libs=False)
+    cfg = project.analyses.CFGFast(normalize=True, data_references=False)
+    functions = sorted(cfg.kb.functions.values(), key=lambda item: item.addr)[:5000]
+    payload["function_count"] = len(cfg.kb.functions)
+    payload["architecture"] = str(project.arch)
+    payload["entry"] = hex(project.entry)
+    emitted = 0
+    attempted = 0
+    skipped_large = 0
+    for function in functions:
+        block_count = len(function.block_addrs_set) if function.block_addrs_set else 0
+        row = {"name": function.name, "address": hex(function.addr), "size": function.size, "blocks": block_count}
+        if (function.size and function.size > 65536) or block_count > 256:
+            row["decompilation_status"] = "skipped_large"
+            skipped_large += 1
+        elif attempted < 120 and emitted < 80:
+            try:
+                attempted += 1
+                decomp = project.analyses.Decompiler(function, cfg=cfg.model, fail_fast=False)
+                if decomp.codegen and decomp.codegen.text:
+                    safe = "".join(ch if ch.isalnum() or ch in "-_." else "_" for ch in function.name)[:60]
+                    target = out / (hex(function.addr)[2:] + "-" + safe + ".c")
+                    code = decomp.codegen.text[:20000]
+                    target.write_text(code, encoding="utf-8", errors="replace")
+                    row["pseudocode_file"] = str(target)
+                    row["pseudocode_truncated"] = len(decomp.codegen.text) > 20000
+                    row["decompilation_status"] = "succeeded"
+                    emitted += 1
+                else:
+                    row["decompilation_status"] = "no_pseudocode"
+            except Exception as ex:
+                row["decompilation_status"] = "failed"
+                row["decompiler_error"] = type(ex).__name__ + ": " + str(ex)[:300]
+        else:
+            row["decompilation_status"] = "decompilation_limit_reached"
+        payload["functions"].append(row)
+    payload["decompilation_attempted"] = attempted
+    payload["functions_skipped_large"] = skipped_large
+    payload["pseudocode_files_written"] = emitted
+except Exception as ex:
+    payload["errors"].append(type(ex).__name__ + ": " + str(ex)[:1000])
+    payload["traceback_tail"] = traceback.format_exc()[-4000:]
+(out / "angr-analysis.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+'''
+        for index, source in enumerate(native_candidates):
+            target = output_dir / "angr" / f"{index + 1:02d}-{_slug(source.stem)}"
+            target.mkdir(parents=True, exist_ok=True)
+            run = _run([sys.executable, "-c", script, str(source), str(target)], timeout=600)
+            emitted = _files(target, {".c"})
+            report = target / "angr-analysis.json"
+            try:
+                analysis = json.loads(report.read_text(encoding="utf-8")) if report.is_file() else {}
+            except (OSError, json.JSONDecodeError):
+                analysis = {}
+            cfg_functions = int(analysis.get("function_count", 0) or 0)
+            rows.append({
+                "input": str(source),
+                "status": "succeeded" if run.get("return_code") == 0 and report.is_file() and cfg_functions > 0 else run.get("status", "partial"),
+                "duration_seconds": run["duration_seconds"],
+                "output": str(target),
+                "output_file_count": len(emitted) + int(report.is_file()),
+                "output_bytes": sum(path.stat().st_size for path in emitted) + (report.stat().st_size if report.is_file() else 0),
+                "function_count": cfg_functions,
+                "decompilation_attempted": int(analysis.get("decompilation_attempted", 0) or 0),
+                "pseudocode_file_count": len(emitted),
+                "errors": analysis.get("errors", []),
+                "stderr": run.get("stderr", ""),
+            })
+    results["angr"] = _summary(
+        "angr", rows, available=bool(tools.get("angr")), selected=len(native_candidates) if native else 0,
+        role="native_cfg_symbolic_and_pseudocode_analysis",
+    )
+    if not native:
+        results["angr"]["status"] = "not_requested"
+
+    # 6. Reko: a second native decompiler with an independent analysis pipeline.
+    rows = []
+    if native and tools.get("reko"):
+        for index, source in enumerate(native_candidates):
+            target = output_dir / "reko" / f"{index + 1:02d}-{_slug(source.stem)}"
+            target.mkdir(parents=True, exist_ok=True)
+            run = _run([tools["reko"], "decompile", str(source)], timeout=900, cwd=target)
+            emitted = _files(target, {".c", ".h"})
+            transcript = None
+            if run.get("stdout", "").strip():
+                transcript = target / "reko-output.txt"
+                transcript.write_text(run["stdout"], encoding="utf-8", errors="replace")
+            has_output = bool(emitted or transcript)
+            rows.append({
+                "input": str(source),
+                "status": "succeeded" if run.get("return_code") == 0 and has_output else run.get("status", "failed"),
+                "duration_seconds": run["duration_seconds"],
+                "output": str(target),
+                "output_file_count": len(emitted) + int(transcript is not None),
+                "output_bytes": sum(path.stat().st_size for path in emitted) + (transcript.stat().st_size if transcript else 0),
+                "c_source_count": len(emitted),
+                "transcript": str(transcript) if transcript else None,
+                "note": "The documented CLI output is captured as a transcript; no C file is assumed unless the CLI emits one.",
+                "stderr": run.get("stderr", ""),
+            })
+    results["reko"] = _summary(
+        "reko", rows, available=bool(tools.get("reko")), selected=len(native_candidates) if native else 0,
+        role="native_multi_architecture_decompiler",
+    )
+    if not native:
+        results["reko"]["status"] = "not_requested"
+    return results
