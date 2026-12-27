@@ -17,6 +17,7 @@ def test_desktop_engine_catalog_loads_and_exposes_integrated_adapters():
         "tesseract-ocr",
         "playwright-cdp",
         "sysinternals-procmon",
+        "ffmpeg",
         "ffprobe",
         "flaui",
     }.issubset(ids)
