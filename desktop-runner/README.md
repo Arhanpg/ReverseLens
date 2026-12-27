@@ -234,6 +234,7 @@ Outputs written to `--out`:
 
 Safety gates: `--preinstalled-only` is required. The command is always read-only: it never installs, launches, uninstalls or modifies target applications. The report directory must be empty, outside the ReverseLens checkout, and must not overlap any discovered installation path. Use a fresh report directory for every batch so prior artifacts cannot contaminate metrics. Duplicate application aliases are collapsed to one canonical target.
 Per-application `engines_unavailable` lists engines that reported unavailable for that input. Global dependencies not ready at startup are recorded separately in `engines_not_ready` and in `engine-availability.json`, so a missing unrelated engine does not inflate an application's unsupported/unavailable counts.
+Each source-recovery manifest, engine benchmark and batch summary records `source_revision` (Git commit, branch and whether the working tree was dirty, without publishing changed filenames or local repository paths). Runs performed outside a Git checkout are explicitly marked `not_git_checkout`; a failed Git metadata probe is marked `unavailable`.
 
 The report distinguishes three different outcomes:
 
