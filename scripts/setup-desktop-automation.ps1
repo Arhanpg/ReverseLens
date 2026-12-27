@@ -111,7 +111,15 @@ if ($InstallTesseract) {
     Invoke-VerifiedWinGetInstall "UB-Mannheim.TesseractOCR" "UB-Mannheim"
 }
 if ($InstallMediaTools) {
-    throw "Review the current WinGet FFmpeg publisher and choose an exact package ID before installing. Use winget search FFmpeg, then winget show --id <exact-id> --exact."
+    # Gyan.FFmpeg is a portable WinGet package. Its current manifest declares
+    # Publisher=Gyan and License=GPL-3.0; verify that before allowing install.
+    Invoke-VerifiedWinGetInstall "Gyan.FFmpeg" "Gyan"
+    $env:PATH = [Environment]::GetEnvironmentVariable("PATH", "Machine") + ";" +
+                [Environment]::GetEnvironmentVariable("PATH", "User")
+    if (-not (Get-CommandPath "ffmpeg") -or -not (Get-CommandPath "ffprobe")) {
+        throw "FFmpeg package installed, but ffmpeg/ffprobe are not yet on PATH. Open a new PowerShell session and rerun setup."
+    }
+    Write-Warning "Gyan FFmpeg is GPL-3.0 licensed. Review its license/redistribution obligations before packaging or redistributing it."
 }
 if ($InstallIlSpy) {
     if (-not (Get-CommandPath "dotnet")) {
