@@ -48,6 +48,38 @@ def test_zip_extraction_rejects_traversal(tmp_path: Path) -> None:
     assert result["skipped"]
 
 
+def test_source_revision_metadata_records_commit_and_dirty_state(monkeypatch, tmp_path: Path) -> None:
+    import subprocess
+    from reverselens_desktop.source_recovery import source_revision_metadata
+
+    (tmp_path / ".git").mkdir()
+    outputs = {
+        "rev-parse": "abc123def456\n",
+        "branch": "feature/pilot\n",
+        "status": " M desktop-runner/source_recovery.py\n?? local-notes.txt\n",
+    }
+
+    def fake_run(command, **kwargs):
+        if command[1] == "rev-parse":
+            stdout = outputs["rev-parse"]
+        elif command[1] == "branch":
+            stdout = outputs["branch"]
+        else:
+            stdout = outputs["status"]
+        return subprocess.CompletedProcess(command, 0, stdout, "")
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery.subprocess.run", fake_run)
+    result = source_revision_metadata(tmp_path)
+
+    assert result == {
+        "status": "recorded",
+        "commit": "abc123def456",
+        "branch": "feature/pilot",
+        "working_tree_dirty": True,
+        "uncommitted_entry_count": 2,
+    }
+
+
 def test_zip_extraction_respects_file_budget(tmp_path: Path) -> None:
     package = tmp_path / "bounded.jar"
     with zipfile.ZipFile(package, "w") as archive:
