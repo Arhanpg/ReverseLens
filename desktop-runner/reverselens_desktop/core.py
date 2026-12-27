@@ -877,23 +877,42 @@ def run_inspection(
         warnings.append("Target application exited during inspection.")
 
     finished_at = datetime.now(timezone.utc).isoformat()
-    statuses = [detail.get("status", "partial") for detail in engines.values() if isinstance(detail, dict)]
     winapp_result = engines.get("winapp-cli", {})
     uia_coverage = winapp_result.get("ui_coverage", {}) if isinstance(winapp_result, dict) else {}
+    wincore_result = engines.get("appium-wincore", {})
     pywinauto_result = engines.get("pywinauto", {})
     pe_result = engines.get("pefile", {})
-    visual_files = set(winapp_result.get("files", [])) if isinstance(winapp_result, dict) else set()
-    has_visual_evidence = (
-        "screenshot.png" in visual_files
-        and "recording.mp4" in visual_files
+    lief_result = engines.get("lief", {})
+    ilspy_result = engines.get("ilspycmd", {})
+
+    winapp_files = set(winapp_result.get("files", [])) if isinstance(winapp_result, dict) else set()
+    wincore_files = set(wincore_result.get("artifacts", [])) if isinstance(wincore_result, dict) else set()
+    has_screenshot = bool(
+        wincore_result.get("screenshot_present")
+        or "appium-screenshot.png" in wincore_files
+        or "screenshot.png" in winapp_files
     )
+    has_recording = "recording.mp4" in winapp_files
+    has_visual_evidence = has_screenshot or has_recording
+    wincore_actionable = int(wincore_result.get("actionable_control_count", 0) or 0) if isinstance(wincore_result, dict) else 0
     has_semantic_uia = bool(
-        uia_coverage.get("interactive_node_count")
+        wincore_actionable
+        or uia_coverage.get("interactive_node_count")
         or uia_coverage.get("semantic_search_match_total")
         or (
             isinstance(pywinauto_result, dict)
             and pywinauto_result.get("meaningful_control_count", 0)
         )
+    )
+    loaded_binary_count = (
+        int(pe_result.get("files_inspected", 0) or 0)
+        + int(lief_result.get("files_inspected", 0) or 0)
+    )
+    capture_status = "succeeded" if has_visual_evidence or has_semantic_uia or loaded_binary_count else "partial"
+    analysis_maturity = (
+        "L2" if has_semantic_uia
+        else "L1" if has_visual_evidence or loaded_binary_count
+        else "L0"
     )
     coverage_assessment = {
         "process_discovery": {
@@ -902,24 +921,32 @@ def run_inspection(
         },
         "visual_evidence": {
             "status": "observed" if has_visual_evidence else "incomplete",
-            "screenshot_present": "screenshot.png" in visual_files,
-            "recording_present": "recording.mp4" in visual_files,
+            "screenshot_present": has_screenshot,
+            "recording_present": has_recording,
         },
         "semantic_ui_automation": {
             "status": "observed" if has_semantic_uia else "limited_or_unavailable",
+            "appium_wincore_tree_nodes": wincore_result.get("tree_node_count", 0) if isinstance(wincore_result, dict) else 0,
+            "appium_wincore_actionable_controls": wincore_actionable,
             "winapp_tree_nodes": uia_coverage.get("tree_node_count", 0),
             "winapp_interactive_nodes": uia_coverage.get("interactive_node_count", 0),
             "winapp_search_matches": uia_coverage.get("semantic_search_match_total", 0),
             "pywinauto_controls": pywinauto_result.get("control_count", 0) if isinstance(pywinauto_result, dict) else 0,
             "pywinauto_meaningful_controls": pywinauto_result.get("meaningful_control_count", 0) if isinstance(pywinauto_result, dict) else 0,
         },
-        "binary_metadata": {
-            "status": "observed" if isinstance(pe_result, dict) and pe_result.get("files_inspected", 0) else "limited_or_unavailable",
-            "loaded_pe_files": pe_result.get("files_inspected", 0) if isinstance(pe_result, dict) else 0,
+        "binary_analysis": {
+            "status": "observed" if loaded_binary_count else "limited_or_unavailable",
+            "pefile_modules": pe_result.get("files_inspected", 0) if isinstance(pe_result, dict) else 0,
+            "lief_modules": lief_result.get("files_inspected", 0) if isinstance(lief_result, dict) else 0,
+            "dotnet_source_files": ilspy_result.get("source_file_count", 0) if isinstance(ilspy_result, dict) else 0,
         },
         "application_workflow_semantics": {
-            "status": "requires_profiled_operator_test",
-            "note": "A generic passive capture does not establish timeline editing, export behavior, keyboard workflows, plugin semantics or project-file structure.",
+            "status": "not_run",
+            "note": "No version-pinned Appium scenario was executed during this capture-only inspection. UI trees, screenshots and binary inventories do not prove editing workflows.",
+        },
+        "media_output_validation": {
+            "status": "not_run",
+            "note": "No editor export was created or validated by a workflow scenario.",
         },
         "runtime_system_trace": {
             "status": engines.get("sysinternals-procmon", {}).get("status", "not_selected")
@@ -931,35 +958,29 @@ def run_inspection(
     if not has_visual_evidence:
         quality_gaps.append("visual_evidence_incomplete")
     if not has_semantic_uia:
-        quality_gaps.append("semantic_uia_limited_or_unavailable")
-    if not isinstance(pe_result, dict) or not pe_result.get("files_inspected", 0):
-        quality_gaps.append("binary_metadata_limited_or_unavailable")
+        quality_gaps.append("semantic_ui_automation_limited_or_unavailable")
+    if loaded_binary_count == 0:
+        quality_gaps.append("binary_analysis_limited_or_unavailable")
     if initial_discovery.get("status") == "ambiguous":
         quality_gaps.append("ambiguous_process_discovery")
+    if wincore_result.get("status") != "succeeded":
+        quality_gaps.append("appium_wincore_capture_not_successful")
+    quality_gaps.extend([
+        "workflow_scenario_not_executed",
+        "project_save_reopen_not_verified",
+        "editor_export_not_verified",
+    ])
     if not any(
-        isinstance(profile_result, dict) and profile_result.get("status") == "succeeded"
-        for profile_result in [engines.get("winapp-cli"), engines.get("pywinauto"), engines.get("pefile")]
+        isinstance(detail, dict) and detail.get("status") in {"succeeded", "partial"}
+        for detail in engines.values()
     ):
-        quality_gaps.append("no_engine_produced_successful_evidence")
+        quality_gaps.append("no_engine_produced_evidence")
 
-    # Distinguish command success from analytical completeness. Sparse UIA is a
-    # partial analysis even if all tools returned exit code 0.
-    critical_engine_statuses = [
-        detail.get("status", "partial")
-        for key, detail in engines.items()
-        if key != "sysinternals-procmon" and isinstance(detail, dict)
-    ]
-    engine_execution_complete = bool(critical_engine_statuses) and all(
-        status == "succeeded" for status in critical_engine_statuses
-    )
-    overall_status = (
-        "succeeded"
-        if engine_execution_complete
-        and initial_discovery["status"] != "ambiguous"
-        and has_visual_evidence
-        and has_semantic_uia
-        else "partial"
-    )
+    # A capture-only pass is never a complete reverse-engineering conclusion.
+    # L3 requires a separate version-pinned workflow scenario with export oracles.
+    overall_status = "partial"
+    workflow_suite_status = "not_run"
+    conclusion_allowed = False
     if quality_gaps:
         warnings.append("Evidence completeness gaps: " + ", ".join(quality_gaps) + ".")
     for eng_id, detail in engines.items():
@@ -1005,6 +1026,11 @@ def run_inspection(
         "started_at": started_at,
         "finished_at": finished_at,
         "overall_status": overall_status,
+        "capture_status": capture_status,
+        "workflow_suite_status": workflow_suite_status,
+        "analysis_maturity": analysis_maturity,
+        "conclusion_allowed": conclusion_allowed,
+        "workflow_suite": None,
         "host": {
             "platform": platform.platform(),
             "windows_major": windows_major_version(),
