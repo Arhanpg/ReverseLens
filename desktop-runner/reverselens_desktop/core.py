@@ -118,11 +118,26 @@ def _try_write_json_stdout(raw_stdout: str, target_path: Path) -> bool:
     return True
 
 
-def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -> dict[str, Any]:
-    """Capture a layered, read-only WinApp CLI evidence set.
+def _json_node_count(value: Any) -> int:
+    """Count UIA nodes in documented WinApp inspect/search JSON envelopes."""
+    if isinstance(value, list):
+        return sum(_json_node_count(item) for item in value)
+    if not isinstance(value, dict):
+        return 0
+    count = 1 if any(key in value for key in ("type", "controlType", "control_type", "automationId", "automation_id")) else 0
+    for key in ("children", "elements", "windows", "matches"):
+        child = value.get(key)
+        if isinstance(child, (list, dict)):
+            count += _json_node_count(child)
+    return count
 
-    This deliberately separates command execution from evidence quality. A zero exit
-    code means the command ran; it does not imply the UI was semantically understood.
+
+def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -> dict[str, Any]:
+    """Capture layered, read-only WinApp CLI evidence from a running desktop app.
+
+    Command completion and semantic coverage are assessed separately. Searches read
+    UIA structure; this adapter deliberately avoids get-value/TextPattern reads so
+    visible user content is not copied wholesale into evidence.
     """
     exe = find_executable("winapp.exe", "winapp")
     if not exe:
@@ -135,19 +150,19 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
     duration = max(1, min(duration_seconds, 60))
     recording_path = output_dir / "recording.mp4"
 
-    # Observe several independent UIA facets. No actions are invoked and no values
-    # are changed. Search queries are bounded and avoid capturing entire text buffers.
     commands: dict[str, list[str]] = {
         "status": [exe, "ui", "status", "-a", app, "--json"],
         "inspect": [exe, "ui", "inspect", "-a", app, "--depth", "12", "--json"],
         "inspect-interactive": [exe, "ui", "inspect", "-a", app, "--interactive", "--json"],
         "list-windows": [exe, "ui", "list-windows", "-a", app],
-        "search-buttons": [exe, "ui", "search", "--type", "Button", "-a", app, "--max", "100"],
-        "search-menu-items": [exe, "ui", "search", "--type", "MenuItem", "-a", app, "--max", "100"],
-        "search-tabs": [exe, "ui", "search", "--type", "TabItem", "-a", app, "--max", "100"],
-        "search-editors": [exe, "ui", "search", "--type", "Edit", "-a", app, "--max", "100"],
-        "search-sliders": [exe, "ui", "search", "--type", "Slider", "-a", app, "--max", "100"],
-        "search-panes": [exe, "ui", "search", "--type", "Pane", "-a", app, "--max", "150"],
+        "get-focused": [exe, "ui", "get-focused", "-a", app, "--json"],
+        "search-buttons": [exe, "ui", "search", "Button", "--max", "100", "-a", app, "--json"],
+        "search-menu-items": [exe, "ui", "search", "MenuItem", "--max", "100", "-a", app, "--json"],
+        "search-tabs": [exe, "ui", "search", "TabItem", "--max", "100", "-a", app, "--json"],
+        "search-editors": [exe, "ui", "search", "Edit", "--max", "100", "-a", app, "--json"],
+        "search-sliders": [exe, "ui", "search", "Slider", "--max", "100", "-a", app, "--json"],
+        "search-panes": [exe, "ui", "search", "Pane", "--max", "150", "-a", app, "--json"],
+        "search-scrollable": [exe, "ui", "search", "scroll", "--max", "100", "-a", app, "--json"],
         "screenshot": [
             exe, "ui", "screenshot", "-a", app,
             "--output", str(output_dir / "screenshot.png"), "--json",
@@ -170,71 +185,81 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
         stdout_path.write_text(stdout_text, encoding="utf-8")
         stderr_path.write_text(raw.get("stderr", ""), encoding="utf-8")
 
+        return_code = raw.get("return_code")
         entry: dict[str, Any] = {
-            "status": "succeeded" if raw.get("return_code") == 0 else (
-                "timed_out" if raw.get("return_code") == 124 else "failed"
+            "status": "succeeded" if return_code == 0 else (
+                "timed_out" if return_code == 124 else "failed"
             ),
-            "return_code": raw.get("return_code"),
+            "return_code": return_code,
             "stdout_artifact": stdout_path.relative_to(output_dir).as_posix(),
             "stderr_artifact": stderr_path.relative_to(output_dir).as_posix(),
             "stdout_bytes": len(stdout_text.encode("utf-8", errors="replace")),
         }
-        if name in {"status", "inspect", "inspect-interactive"} and raw.get("return_code") == 0:
+
+        if name in {"status", "inspect", "inspect-interactive", "get-focused"} and return_code == 0:
             artifact_name = {
                 "status": "status.json",
                 "inspect": "ui-tree.json",
                 "inspect-interactive": "interactive-elements.json",
+                "get-focused": "focused-element.json",
             }[name]
             if _try_write_json_stdout(stdout_text, output_dir / artifact_name):
                 entry["structured_artifact"] = artifact_name
                 try:
-                    structured[name] = json.loads((output_dir / artifact_name).read_text(encoding="utf-8"))
+                    structured[name] = json.loads(
+                        (output_dir / artifact_name).read_text(encoding="utf-8")
+                    )
                 except (OSError, json.JSONDecodeError):
                     pass
-        elif name.startswith("search-") and raw.get("return_code") == 0:
-            # Search results may be human-readable in some CLI builds. Preserve them
-            # locally and keep a small machine-readable summary in the manifest.
-            search_file = output_dir / f"{name}.txt"
-            search_file.write_text(stdout_text, encoding="utf-8")
-            entry["search_artifact"] = search_file.relative_to(output_dir).as_posix()
-            entry["match_count_estimate"] = sum(
-                1 for line in stdout_text.splitlines() if line.strip() and not line.lstrip().startswith(("Found ", "No "))
-            )
-
+        elif name.startswith("search-") and return_code in {0, 1}:
+            search_file = output_dir / f"{name}.json"
+            parsed_search: dict[str, Any] | None = None
+            try:
+                parsed_search = json.loads(stdout_text) if stdout_text.strip() else None
+            except json.JSONDecodeError:
+                parsed_search = None
+            if isinstance(parsed_search, dict):
+                write_json(search_file, parsed_search)
+                structured[name] = parsed_search
+                entry["search_artifact"] = search_file.relative_to(output_dir).as_posix()
+                entry["match_count"] = int(parsed_search.get("matchCount", 0) or 0)
+                entry["has_more"] = bool(parsed_search.get("hasMore", False))
+                # A zero-match search is an informative successful observation,
+                # although WinApp returns exit code 1 for this documented case.
+                if entry["match_count"] == 0 and return_code == 1:
+                    entry["status"] = "succeeded"
+            else:
+                search_file = output_dir / f"{name}.txt"
+                search_file.write_text(stdout_text, encoding="utf-8")
+                entry["search_artifact"] = search_file.relative_to(output_dir).as_posix()
+                entry["parse_warning"] = "search_output_not_json"
         results[name] = entry
 
-    all_files = sorted(p.relative_to(output_dir).as_posix() for p in output_dir.rglob("*") if p.is_file())
-    file_sizes = {
-        relative: (output_dir / relative).stat().st_size
-        for relative in all_files
-    }
+    all_files = sorted(
+        path.relative_to(output_dir).as_posix()
+        for path in output_dir.rglob("*") if path.is_file()
+    )
+    file_sizes = {name: (output_dir / name).stat().st_size for name in all_files}
     required_files = ["screenshot.png", "recording.mp4"]
     missing_files = [name for name in required_files if not file_sizes.get(name)]
-    command_failures = [name for name, result in results.items() if result["status"] != "succeeded"]
-    search_names = [name for name in results if name.startswith("search-")]
+    command_failures = [
+        name for name, result in results.items()
+        if result["status"] not in {"succeeded"}
+    ]
+
     search_counts = {
-        name.removeprefix("search-"): int(results[name].get("match_count_estimate", 0))
-        for name in search_names
+        name.removeprefix("search-"): int(results[name].get("match_count", 0))
+        for name in results if name.startswith("search-")
     }
+    tree_nodes = _json_node_count(structured.get("inspect", {}))
+    interactive_nodes = _json_node_count(structured.get("inspect-interactive", {}))
     semantic_search_count = sum(search_counts.values())
-    tree_text = json.dumps(structured.get("inspect", {}), ensure_ascii=False)
-    interactive_text = json.dumps(structured.get("inspect-interactive", {}), ensure_ascii=False)
-    tree_node_estimate = max(
-        structured.get("inspect", {}).get("elementCount", 0) if isinstance(structured.get("inspect"), dict) else 0,
-        tree_text.count('"controlType"'),
-        tree_text.count('"control_type"'),
-    )
-    interactive_node_estimate = max(
-        structured.get("inspect-interactive", {}).get("elementCount", 0) if isinstance(structured.get("inspect-interactive"), dict) else 0,
-        interactive_text.count('"controlType"'),
-        interactive_text.count('"control_type"'),
-    )
     notes = [
-        "WinApp CLI records UI Automation observations; it does not recover proprietary source code or undocumented internals.",
-        "UIA element counts are estimates when the installed CLI output schema does not expose a stable count field.",
-        "Custom-drawn/GPU timeline and preview canvases may expose little semantic UIA metadata; use frame captures and operator checkpoints.",
-        "Search stdout, raw UI trees, screenshots and recordings may contain visible project names or paths; keep raw artifacts local and redact before sharing.",
-        "Search and inspect calls are read-only. No click, invoke, keyboard, drag, export, sign-in or publishing action is performed.",
+        "WinApp CLI records Windows UI Automation observations; it does not recover proprietary source code or undocumented implementation details.",
+        "UIA node counts are derived from the documented JSON envelope; custom-drawn/GPU canvases can remain opaque.",
+        "The runner reads control structure and focus metadata but does not bulk-read editable text, document text, project names, credentials or user-entered values.",
+        "Screenshot/video/frame artifacts may expose visible private information; keep raw artifacts local and review/redact before sharing.",
+        "All UIA discovery commands in this pass are read-only. No click, invoke, drag, typing, export, sign-in or publishing action is performed.",
     ]
     if missing_files:
         notes.append("Missing or empty visual capture outputs: " + ", ".join(missing_files))
@@ -242,7 +267,7 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
         notes.append("Commands did not complete successfully: " + ", ".join(command_failures))
 
     quality_gaps: list[str] = []
-    if tree_node_estimate == 0 and interactive_node_estimate == 0:
+    if tree_nodes == 0 and interactive_nodes == 0:
         quality_gaps.append("no_machine_readable_ui_tree")
     if semantic_search_count == 0:
         quality_gaps.append("no_semantic_search_matches")
@@ -250,11 +275,9 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
         quality_gaps.append("screenshot_missing")
     if "recording.mp4" in missing_files:
         quality_gaps.append("recording_missing")
-    # A low UIA score does not fail the entire desktop capture: it records a partial
-    # accessibility view rather than pretending custom-rendered surfaces are decoded.
-    status = "succeeded" if not command_failures and not missing_files else "partial"
+
     return {
-        "status": status,
+        "status": "succeeded" if not command_failures and not missing_files else "partial",
         "tool": "Microsoft WinApp CLI",
         "tool_version": _version(exe),
         "commands": results,
@@ -262,16 +285,18 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
         "file_sizes_bytes": file_sizes,
         "missing_expected_files": missing_files,
         "ui_coverage": {
-            "tree_node_estimate": tree_node_estimate,
-            "interactive_node_estimate": interactive_node_estimate,
-            "search_match_estimates": search_counts,
+            "tree_node_count": tree_nodes,
+            "interactive_node_count": interactive_nodes,
+            "search_match_counts": search_counts,
             "semantic_search_match_total": semantic_search_count,
-            "accessibility_status": "observed" if tree_node_estimate or interactive_node_estimate or semantic_search_count else "limited_or_unavailable",
+            "accessibility_status": (
+                "observed" if tree_nodes or interactive_nodes or semantic_search_count
+                else "limited_or_unavailable"
+            ),
             "quality_gaps": quality_gaps,
         },
         "notes": notes,
     }
-
 
 def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, Any]:
     output_dir.mkdir(parents=True, exist_ok=True)
