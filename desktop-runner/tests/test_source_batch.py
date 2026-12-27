@@ -520,4 +520,4 @@ def test_source_batch_carries_reconstruction_and_scan_outcomes(tmp_path: Path) -
     assert summary["apps_with_limited_scans"] == 1
     markdown = (output / "batch-summary.md").read_text(encoding="utf-8")
     assert "blocked_missing_dependencies" in markdown
-    assert "| partial |" in markdown
+    assert "`partial`" in markdown
