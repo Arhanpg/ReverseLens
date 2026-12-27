@@ -66,7 +66,7 @@ def test_evidence_structure_hashing_and_reports(monkeypatch, tmp_path):
     assert manifest["installed_by_runner"] is False
 
     report_text = (session_dir / "reports" / "test-results.md").read_text(encoding="utf-8")
-    assert "Evidence artifacts recorded before report files: `" in report_text
+    assert "Evidence artifacts recorded before report files:** `" in report_text
     assert "Evidence artifacts recorded before report files: `0`" not in report_text
     assert "coverage-assessment.md" in (session_dir / "reports" / "coverage-assessment.md").read_text(encoding="utf-8")
 
