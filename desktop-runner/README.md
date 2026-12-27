@@ -234,6 +234,17 @@ Outputs written to `--out`:
 
 Safety gates: `--preinstalled-only` is required. The command is always read-only: it never installs, launches, uninstalls or modifies target applications. The report directory must be empty, outside the ReverseLens checkout, and must not overlap any discovered installation path. Use a fresh report directory for every batch so prior artifacts cannot contaminate metrics. Duplicate application aliases are collapsed to one canonical target.
 Per-application `engines_unavailable` lists engines that reported unavailable for that input. Global dependencies not ready at startup are recorded separately in `engines_not_ready` and in `engine-availability.json`, so a missing unrelated engine does not inflate an application's unsupported/unavailable counts.
+Each source-recovery manifest, engine benchmark and batch summary records `source_revision` (Git commit, branch and whether the working tree was dirty, without publishing changed filenames or local repository paths). Runs performed outside a Git checkout are explicitly marked `not_git_checkout`; a failed Git metadata probe is marked `unavailable`.
+
+The report distinguishes three different outcomes:
+
+- `benchmark_status` describes the static inventory/package pass. It can be `succeeded` while no source decompiler has run.
+- `reconstruction_status` states the source-recovery outcome: `blocked_missing_dependencies`, `no_compatible_inputs`, `not_requested`, `not_run`, `attempted_no_output`, `output_generated`, or `partial_output`.
+- `scan_completeness.status` is `complete` or `partial`; the JSON records file/byte/ archive limits and the truncation reason.
+
+ZIP/JAR package members are extracted to the report workspace, inventoried from that explicit subtree, and routed to compatible engines. Extracted members consume the same aggregate `--max-files` and `--max-total-mb` budgets as installed application files. The extractor reports per-archive truncation and never treats an extraction count as decompiler output.
+
+**Recommended evaluation sequence:** first install and verify the existing engines, then run a small format-aware pilot (VS Code/Electron, Android Studio/JVM or a separately supplied APK/DEX, OpenShot/Python/native, and one native-heavy editor such as Filmora or CapCut). Do not expand the application catalog or add more decompilers until this pilot demonstrates a format family that the current integrations cannot handle.
 
 ### Benchmark all engines against an application
 

@@ -48,6 +48,157 @@ def test_zip_extraction_rejects_traversal(tmp_path: Path) -> None:
     assert result["skipped"]
 
 
+def test_source_revision_metadata_records_commit_and_dirty_state(monkeypatch, tmp_path: Path) -> None:
+    import subprocess
+    from reverselens_desktop.source_recovery import source_revision_metadata
+
+    (tmp_path / ".git").mkdir()
+    outputs = {
+        "rev-parse": "abc123def456\n",
+        "branch": "feature/pilot\n",
+        "status": " M desktop-runner/source_recovery.py\n?? local-notes.txt\n",
+    }
+
+    def fake_run(command, **kwargs):
+        if command[1] == "rev-parse":
+            stdout = outputs["rev-parse"]
+        elif command[1] == "branch":
+            stdout = outputs["branch"]
+        else:
+            stdout = outputs["status"]
+        return subprocess.CompletedProcess(command, 0, stdout, "")
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery.subprocess.run", fake_run)
+    result = source_revision_metadata(tmp_path)
+
+    assert result == {
+        "status": "recorded",
+        "commit": "abc123def456",
+        "branch": "feature/pilot",
+        "working_tree_dirty": True,
+        "uncommitted_entry_count": 2,
+    }
+
+
+def test_zip_extraction_respects_file_budget(tmp_path: Path) -> None:
+    package = tmp_path / "bounded.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("A.class", b"A")
+        archive.writestr("B.class", b"BB")
+        archive.writestr("C.class", b"CCC")
+    output = tmp_path / "bounded"
+
+    result = extract_zip(package, output, max_files=1, max_bytes=64)
+
+    assert result["files_extracted"] == 1
+    assert result["status"] == "partial"
+    assert result["truncated"] is True
+    assert result["limit_reason"] == "file_limit_reached"
+    assert (output / "A.class").is_file()
+    assert not (output / "B.class").exists()
+
+
+def test_extracted_archive_members_are_inventoried_and_counted(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("com/example/Widget.class", b"\xca\xfe\xba\xbe" + b"\x00" * 8)
+    output = tmp_path / "report"
+
+    result = run_source_recovery(app, output, max_files=100, max_total_mb=64, decompile=False)
+
+    inventory = json.loads((output / "file-inventory.json").read_text(encoding="utf-8"))
+    extracted_rows = [row for row in inventory if row["origin"].startswith("archive-")]
+    assert result["files_inventoried"] == 2
+    assert result["archive_files_extracted"] == 1
+    assert result["kind_counts"]["bytecode"] == 1
+    assert result["scan_completeness"]["status"] == "complete"
+    assert any(row["name"] == "Widget.class" for row in extracted_rows)
+    assert list((output / "extracted").rglob("Widget.class"))
+
+
+def test_extracted_archive_members_reach_decompiler_inputs(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop import source_recovery
+
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("com/example/Widget.class", b"\xca\xfe\xba\xbe" + b"\x00" * 16)
+
+    captured: list[str] = []
+
+    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None):
+        captured.extend(path.name for path in files)
+        return {
+            "fake-jvm": {
+                "status": "unavailable",
+                "inputs_detected": sum(path.suffix.lower() == ".class" for path in files),
+                "inputs_attempted": 0,
+                "results": [],
+            }
+        }
+
+    monkeypatch.setattr(source_recovery, "_tools", lambda: {})
+    monkeypatch.setattr(source_recovery, "_decompile", fake_decompile)
+
+    result = run_source_recovery(
+        app,
+        tmp_path / "report",
+        max_files=100,
+        max_total_mb=64,
+        decompile=True,
+    )
+
+    assert "Widget.class" in captured
+    assert result["archive_files_extracted"] == 1
+    assert result["reconstruction_status"] == "blocked_missing_dependencies"
+    assert result["reconstruction"]["engines_applicable"] == 1
+
+
+def test_archive_extraction_uses_remaining_batch_file_budget(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("A.class", b"A")
+        archive.writestr("B.class", b"B")
+        archive.writestr("C.class", b"C")
+    output = tmp_path / "report"
+
+    result = run_source_recovery(app, output, max_files=2, max_total_mb=64, decompile=False)
+
+    assert result["files_inventoried"] == 2
+    assert result["archive_files_extracted"] == 1
+    assert result["scan_completeness"]["status"] == "partial"
+    assert result["scan_completeness"]["scan_limit_reached"] is True
+    assert "archive_file_limit_reached" in result["scan_completeness"]["limit_markers"]
+
+
+def test_reconstruction_status_reports_missing_compatible_tools(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop import source_recovery
+
+    app = tmp_path / "application"
+    app.mkdir()
+    (app / "Main.class").write_bytes(b"\xca\xfe\xba\xbe" + b"\x00" * 32)
+    unavailable_tools = {
+        "ilspy": None, "jadx": None, "asar": None, "pycdc": None, "rizin": None,
+        "apktool": None, "pylingual": None, "pyinstxtractor-ng": None, "reko": None,
+        "die": None, "floss": None, "capa": None, "java": None,
+        "vineflower": None, "cfr": None, "procyon": None, "angr": None, "ghidra": None,
+    }
+    monkeypatch.setattr(source_recovery, "_tools", lambda: unavailable_tools)
+
+    result = run_source_recovery(app, tmp_path / "report", max_files=100, max_total_mb=64)
+
+    assert result["reconstructed_source_files"] == 0
+    assert result["reconstruction_status"] == "blocked_missing_dependencies"
+    assert result["reconstruction"]["engines_applicable"] >= 1
+    assert result["reconstruction"]["engines_ready"] == 0
+    assert result["scan_completeness"]["status"] == "complete"
+
+
 def test_output_cannot_be_inside_application(tmp_path: Path) -> None:
     app = tmp_path / "application"
     app.mkdir()
@@ -60,6 +211,27 @@ def test_invalid_scan_limits_are_rejected(tmp_path: Path) -> None:
     app.mkdir()
     with pytest.raises(SourceRecoveryError, match="safe range"):
         run_source_recovery(app, tmp_path / "report", max_total_mb=1, decompile=False)
+
+
+def test_archive_count_cap_marks_scan_partial(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    for index in range(41):
+        package = app / f"library-{index:02d}.jar"
+        with zipfile.ZipFile(package, "w") as archive:
+            archive.writestr(f"pkg/Item{index}.class", b"\xca\xfe\xba\xbe")
+
+    result = run_source_recovery(
+        app,
+        tmp_path / "report",
+        max_files=200,
+        max_total_mb=64,
+        decompile=False,
+    )
+
+    assert result["archive_files_extracted"] == 40
+    assert result["scan_completeness"]["status"] == "partial"
+    assert "archive_count_limit_reached" in result["scan_completeness"]["limit_markers"]
 
 
 def test_embedded_source_map_content_is_materialized(tmp_path: Path) -> None:
@@ -127,13 +299,27 @@ def test_benchmark_token_similarity_is_whitespace_independent(tmp_path: Path) ->
 
 def test_benchmark_marks_unmeasured_runtime_and_ground_truth_explicitly(tmp_path: Path) -> None:
     report = build_benchmark(
-        {"input": "sample.exe", "status": "partial", "decompilers": {
-            "legacy-engine": {"status": "succeeded", "results": [{"output": str(tmp_path)}]}
-        }},
+        {
+            "input": "sample.exe",
+            "status": "partial",
+            "archive_files_extracted": 3,
+            "archive_bytes_extracted": 1234,
+            "reconstructed_source_files": 0,
+            "reconstruction_status": "blocked_missing_dependencies",
+            "reconstruction": {"engines_applicable": 1, "engines_ready": 0, "engines_unavailable": 1},
+            "scan_completeness": {"status": "partial", "scan_limit_reached": True},
+            "decompilers": {
+                "legacy-engine": {"status": "succeeded", "results": [{"output": str(tmp_path)}]}
+            },
+        },
         tmp_path,
     )
     assert report["engines"][0]["duration_seconds"] is None
     assert report["engines"][0]["ground_truth_lexical_similarity"]["status"] == "not_measured"
+    assert report["archive_files_extracted"] == 3
+    assert report["archive_bytes_extracted"] == 1234
+    assert report["reconstruction_status"] == "blocked_missing_dependencies"
+    assert report["scan_completeness"]["status"] == "partial"
 
 
 def test_extensionless_elf_binary_is_classified_for_native_analysis(tmp_path: Path) -> None:
