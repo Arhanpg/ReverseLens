@@ -155,15 +155,19 @@ def engine_availability() -> list[dict[str, Any]]:
 
     module_map = {
         "appium-wincore": "appium",
+        "pywinauto": "pywinauto",
+        "pefile": "pefile",
         "lief": "lief",
+        "ilspycmd": None,
         "playwright-cdp": "playwright",
     }
     command_map = {
-        "appium-wincore": ("appium",),
+        "appium-wincore": ("appium", "appium.cmd"),
         "winapp-cli": ("winapp", "winapp.exe"),
-        "ilspycmd": ("ilspycmd",),
+        "ilspycmd": ("ilspycmd", "ilspycmd.exe"),
         "ghidra-headless": ("analyzeHeadless.bat", "analyzeHeadless"),
         "tesseract-ocr": ("tesseract", "tesseract.exe"),
+        "ffmpeg": ("ffmpeg", "ffmpeg.exe"),
         "ffprobe": ("ffprobe", "ffprobe.exe"),
         "sysinternals-procmon": ("Procmon64.exe", "Procmon.exe"),
     }
@@ -180,6 +184,35 @@ def engine_availability() -> list[dict[str, Any]]:
                 break
         if command_map.get(engine.engine_id) and not executable:
             missing.append("command:" + "/".join(command_map[engine.engine_id]))
+
+        if engine.engine_id == "appium-wincore":
+            node = shutil.which("node") or shutil.which("node.exe")
+            if not node:
+                missing.append("command:node")
+            else:
+                try:
+                    node_result = subprocess.run(
+                        [node, "-p", "process.versions.node"],
+                        capture_output=True, text=True, errors="replace",
+                        timeout=10, check=False, shell=False,
+                    )
+                    import re
+                    match = re.fullmatch(r"\s*(\d+)\.(\d+)\.(\d+)\s*", node_result.stdout)
+                    supported = False
+                    if match:
+                        major, minor, patch = map(int, match.groups())
+                        supported = (
+                            (major == 22 and (minor, patch) >= (22, 2))
+                            or (major == 24 and (minor, patch) >= (15, 0))
+                            or major >= 26
+                        )
+                    if not supported:
+                        missing.append("node:require_22.22.2_or_24.15_or_26_plus")
+                except (OSError, subprocess.TimeoutExpired):
+                    missing.append("node:version_check_failed")
+
+        if engine.engine_id == "playwright-cdp" and not os.getenv("REVERSE_LENS_CDP_URL"):
+            missing.append("config:REVERSE_LENS_CDP_URL")
 
         if engine.engine_id == "appium-wincore" and executable:
             try:
