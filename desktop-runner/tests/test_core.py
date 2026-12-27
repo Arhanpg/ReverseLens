@@ -209,7 +209,7 @@ def test_winapp_capture_uses_documented_read_only_uia_commands(monkeypatch, tmp_
     assert " click " not in flat
     assert " set-value " not in flat
     for command in invoked:
-        if command[2] == "search":
+        if len(command) > 2 and command[2] == "search":
             assert "--json" in command
             assert "--max" in command
 
