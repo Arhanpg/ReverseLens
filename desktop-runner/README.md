@@ -4,7 +4,7 @@ This component runs on the **Windows host**, not inside the Linux Docker worker.
 
 ## Central Catalog & Profiles
 
-- `config/desktop_targets.yaml` — single source of truth for **23 Windows desktop applications** across 5 categories (`video-editing`, `image-editing`, `media-audio-recording`, `development`, `utilities-engineering`).
+- `config/desktop_targets.yaml` — single source of truth for **25 Windows desktop applications** across 5 categories (`video-editing`, `image-editing`, `media-audio-recording`, `development`, `utilities-engineering`).
 - `config/test_profiles.yaml` — **10 application-specific test profiles**.
 - Full verified matrix: [`../docs/phase-10/APPLICATION_TEST_MATRIX.md`](../docs/phase-10/APPLICATION_TEST_MATRIX.md).
 
