@@ -308,6 +308,25 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
         "notes": notes,
     }
 
+MEANINGFUL_CONTROL_TYPES = frozenset({
+    "Button", "MenuItem", "TabItem", "Edit", "Slider", "ComboBox",
+    "CheckBox", "RadioButton", "ListItem", "TreeItem", "SplitButton",
+    "Hyperlink", "DataItem", "Spinner", "Toolbar",
+})
+
+
+def summarize_control_types(controls: list[dict[str, Any]]) -> tuple[dict[str, int], int]:
+    counts: dict[str, int] = {}
+    for item in controls:
+        control_type = str(item.get("control_type") or "Unknown")
+        counts[control_type] = counts.get(control_type, 0) + 1
+    actionable = sum(
+        count for control_type, count in counts.items()
+        if control_type in MEANINGFUL_CONTROL_TYPES
+    )
+    return counts, actionable
+
+
 def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, Any]:
     output_dir.mkdir(parents=True, exist_ok=True)
     try:
@@ -399,19 +418,7 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
         except Exception as exc:
             errors.append(f"window: {type(exc).__name__}")
 
-    control_type_counts: dict[str, int] = {}
-    for item in controls_records:
-        control_type = str(item.get("control_type") or "Unknown")
-        control_type_counts[control_type] = control_type_counts.get(control_type, 0) + 1
-    meaningful_control_types = {
-        "Button", "MenuItem", "TabItem", "Edit", "Slider", "ComboBox",
-        "CheckBox", "RadioButton", "ListItem", "TreeItem", "SplitButton",
-        "Hyperlink", "DataItem", "Spinner", "Toolbar",
-    }
-    meaningful_control_count = sum(
-        count for control_type, count in control_type_counts.items()
-        if control_type in meaningful_control_types
-    )
+    control_type_counts, meaningful_control_count = summarize_control_types(controls_records)
 
     status = "succeeded" if windows_summary else "partial"
     write_json(output_dir / "windows.json", {
