@@ -307,10 +307,17 @@ def ghidra_capture(
     project_dir = output_dir / "project"
     project_name = "ReverseLens_Desktop_Analysis"
     project_dir.mkdir(parents=True, exist_ok=True)
+    script_dir = Path(__file__).resolve().parents[2] / "scripts" / "ghidra"
+    script_file = script_dir / "ExportFunctions.java"
+    functions_json = output_dir / "ghidra-functions.json"
+    if not script_file.is_file():
+        return {"status": "blocked", "reason": "ExportFunctions.java_script_missing"}
     command = [
         str(analyzer), str(project_dir), project_name,
         "-import", str(executable),
         "-analysisTimeoutPerFile", "900",
+        "-scriptPath", str(script_dir),
+        "-postScript", "ExportFunctions.java", str(functions_json), "300",
         "-deleteProject",
     ]
     try:
@@ -331,9 +338,11 @@ def ghidra_capture(
             "tool": "Ghidra Headless Analyzer",
             "return_code": result.returncode,
             "primary_executable": executable.name,
+            "function_export_present": functions_json.is_file(),
+            "function_export_artifact": "ghidra-functions.json" if functions_json.is_file() else None,
             "stdout_artifact": "ghidra-stdout.log",
             "stderr_artifact": "ghidra-stderr.log",
-            "warning": "The headless project/import log is not a source-code recovery claim. Add ExportFunctions.java for bounded pseudocode exports.",
+            "warning": "Ghidra pseudocode is machine-code-derived reconstruction, not original source code, original comments or proof of runtime behavior.",
         }
     except subprocess.TimeoutExpired:
         return {"status": "timed_out", "tool": "Ghidra Headless Analyzer", "primary_executable": executable.name}
