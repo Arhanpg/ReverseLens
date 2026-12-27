@@ -149,6 +149,7 @@ def engine_availability() -> list[dict[str, Any]]:
     """Return static adapter status plus dependency/tool availability hints."""
     catalog = load_engine_registry()
     import importlib.util
+    import os
     import shutil
     import subprocess
 
@@ -182,8 +183,14 @@ def engine_availability() -> list[dict[str, Any]]:
 
         if engine.engine_id == "appium-wincore" and executable:
             try:
+                command = [executable, "driver", "list", "--installed"]
+                invocation = (
+                    [os.getenv("COMSPEC", "cmd.exe"), "/d", "/s", "/c", subprocess.list2cmdline(command)]
+                    if Path(executable).suffix.lower() in {".cmd", ".bat"}
+                    else command
+                )
                 result = subprocess.run(
-                    [executable, "driver", "list", "--installed"],
+                    invocation,
                     capture_output=True, text=True, errors="replace",
                     timeout=30, check=False, shell=False,
                 )
