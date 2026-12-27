@@ -243,6 +243,9 @@ def test_source_batch_path_map_and_failure_isolation(tmp_path: Path) -> None:
     assert by_app["vscode"]["detected_version"] is None
     assert by_app["shotcut"]["installation_status"] == "unresolved"
     assert by_app["shotcut"]["benchmark_status"] == "skipped"
+    assert by_app["vscode"]["engine_statuses"] == {"asar": "not_applicable", "jadx": "unavailable"}
+    assert "asar" in by_app["vscode"]["engines_unsupported"]
+    assert "jadx" in by_app["vscode"]["engines_unavailable"]
 
 
 def test_cli_source_batch_parses_all_flags() -> None:
@@ -259,3 +262,103 @@ def test_cli_source_batch_parses_all_flags() -> None:
     assert args.preinstalled_only is True
     assert args.max_files == 5000
     assert args.max_total_mb == 1024
+
+
+def test_source_batch_rejects_output_overlapping_application_before_writing(monkeypatch, tmp_path: Path) -> None:
+    app_dir = tmp_path / "Blender"
+    app_dir.mkdir()
+    path_map = tmp_path / "paths.json"
+    path_map.write_text(json.dumps({"blender": str(app_dir)}), encoding="utf-8")
+    monkeypatch.setattr(source_batch, "read_appx_packages", lambda: [])
+    output = app_dir / "reverse-lens-reports"
+
+    with pytest.raises(source_recovery.SourceRecoveryError, match="overlap an application installation"):
+        source_batch.run_source_batch(
+            output,
+            apps=["blender"],
+            path_map_file=path_map,
+            registry_entries=[],
+            shortcut_entries=[],
+        )
+
+    assert not output.exists(), "The batch must reject unsafe output before creating any files."
+
+
+def test_source_batch_rejects_output_inside_repository(monkeypatch, tmp_path: Path) -> None:
+    repository = tmp_path / "ReverseLens"
+    repository.mkdir()
+    (repository / ".git").mkdir()
+    monkeypatch.setattr(source_batch, "_repository_root", lambda: repository)
+    monkeypatch.setattr(source_batch, "read_appx_packages", lambda: [])
+    output = repository / "source-recovery-batch"
+
+    with pytest.raises(source_recovery.SourceRecoveryError, match="outside the ReverseLens repository tree"):
+        source_batch.run_source_batch(
+            output,
+            apps=["blender"],
+            registry_entries=[],
+            shortcut_entries=[],
+        )
+
+    assert not output.exists()
+
+
+def test_source_batch_refuses_nonempty_output_directory(tmp_path: Path) -> None:
+    output = tmp_path / "existing-report"
+    output.mkdir()
+    marker = output / "keep.txt"
+    marker.write_text("previous report", encoding="utf-8")
+
+    with pytest.raises(source_recovery.SourceRecoveryError, match="must be empty"):
+        source_batch.run_source_batch(
+            output,
+            apps=["blender"],
+            registry_entries=[],
+            shortcut_entries=[],
+        )
+
+    assert marker.read_text(encoding="utf-8") == "previous report"
+
+
+def test_source_batch_deduplicates_application_aliases(monkeypatch, tmp_path: Path) -> None:
+    app_dir = tmp_path / "Blender"
+    app_dir.mkdir()
+    path_map = tmp_path / "paths.json"
+    path_map.write_text(json.dumps({"blender": str(app_dir)}), encoding="utf-8")
+    monkeypatch.setattr(source_batch, "read_appx_packages", lambda: [])
+    calls = []
+
+    def fake_benchmark(input_path, output_dir, **kwargs):
+        calls.append(input_path)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        return {
+            "source_recovery_status": "succeeded",
+            "files_inventoried": 0,
+            "bytes_scanned": 0,
+            "original_source_detected": 0,
+            "original_source_copied": 0,
+            "archive_files_extracted": 0,
+            "reconstructed_source_files": 0,
+            "engines": [],
+        }
+
+    summary = source_batch.run_source_batch(
+        tmp_path / "fresh-output",
+        apps=["blender", "Blender"],
+        path_map_file=path_map,
+        registry_entries=[],
+        shortcut_entries=[],
+        benchmark_fn=fake_benchmark,
+    )
+
+    assert summary["targets_requested"] == 1
+    assert len(calls) == 1
+    assert summary["targets_failed"] == 0
+
+
+def test_source_batch_requires_explicit_read_only_flag() -> None:
+    parser = cli.build_parser()
+    with pytest.raises(SystemExit):
+        parser.parse_args([
+            "source-batch", "--all-installed", "--out", "D:/Reports/batch"
+        ])
