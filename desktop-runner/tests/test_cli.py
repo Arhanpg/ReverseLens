@@ -15,19 +15,19 @@ def test_cli_validate_registry_succeeds(capsys):
     assert rc == 0
     out = json.loads(capsys.readouterr().out)
     assert out["status"] == "valid"
-    assert out["application_count"] == 23
+    assert out["application_count"] == 25
     assert out["profile_count"] == 10
 
 
 def test_cli_list_all_and_by_category(capsys):
     assert cli.main(["list"]) == 0
     all_data = json.loads(capsys.readouterr().out)
-    assert all_data["count"] == 23
+    assert all_data["count"] == 25
 
     assert cli.main(["list", "--category", "video-editing"]) == 0
     vid = json.loads(capsys.readouterr().out)
     ids = {item["application_id"] for item in vid["applications"]}
-    assert {"capcut", "filmora", "premiere-pro", "davinci-resolve", "after-effects", "shotcut", "kdenlive", "blender"} == ids
+    assert {"capcut", "clipchamp", "openshot", "filmora", "premiere-pro", "davinci-resolve", "after-effects", "shotcut", "kdenlive", "blender"} == ids
 
 
 def test_cli_info_returns_target_and_profile(capsys):

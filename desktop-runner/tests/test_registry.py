@@ -59,10 +59,10 @@ def _base_valid_catalog():
 
 def test_default_catalog_and_profiles_load_cleanly():
     catalog = registry.load_catalog()
-    assert len(catalog.targets) == 23
+    assert len(catalog.targets) == 25
     assert len(catalog.profiles) == 10
     expected_ids = {
-        "capcut", "filmora", "premiere-pro", "davinci-resolve", "after-effects",
+        "capcut", "filmora", "clipchamp", "openshot", "premiere-pro", "davinci-resolve", "after-effects",
         "shotcut", "kdenlive", "blender",
         "photoshop", "gimp", "krita", "inkscape",
         "obs-studio", "audacity", "vlc",
@@ -73,9 +73,13 @@ def test_default_catalog_and_profiles_load_cleanly():
     # Preserved legacy mappings
     assert catalog.get("CapCut").installation.package_id == "ByteDance.CapCut"
     assert catalog.get("Filmora").installation.package_id == "Wondershare.Filmora"
+    assert catalog.get("OpenShot").installation.package_id == "OpenShot.OpenShot"
+    assert catalog.get("Clipchamp").installation.mode == "preinstalled_only"
+    assert catalog.get("Clipchamp").installation.package_id is None
+    assert not catalog.get("Clipchamp").installation.permits_uninstall
     assert catalog.get("Blender").installation.package_id == "BlenderFoundation.Blender"
     # Preinstalled-only targets
-    for aid in ("premiere-pro", "davinci-resolve", "after-effects", "photoshop", "unity", "unreal-engine", "autocad"):
+    for aid in ("premiere-pro", "davinci-resolve", "after-effects", "photoshop", "unity", "unreal-engine", "autocad", "clipchamp"):
         target = catalog.get(aid)
         assert target.installation.mode == "preinstalled_only"
         assert target.installation.package_id is None
@@ -160,6 +164,6 @@ def test_unknown_application_lookup_raises_helpful_error():
 def test_list_targets_filters_by_category():
     catalog = registry.load_catalog()
     video = catalog.list_targets("video-editing")
-    assert len(video) == 8
+    assert len(video) == 10
     with pytest.raises(KeyError):
         catalog.list_targets("invalid-cat")

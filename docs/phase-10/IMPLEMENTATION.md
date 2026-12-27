@@ -7,7 +7,7 @@ ReverseLens Windows Desktop Analysis runs on the operator's Windows host in an i
 ### Core components
 
 1. **Central Catalog & Profiles (`desktop-runner/config/`)**
-   - `desktop_targets.yaml`: Single source of truth for 23 Windows desktop applications across 5 categories (`video-editing`, `image-editing`, `media-audio-recording`, `development`, `utilities-engineering`).
+   - `desktop_targets.yaml`: Single source of truth for 25 Windows desktop applications across 5 categories (`video-editing`, `image-editing`, `media-audio-recording`, `development`, `utilities-engineering`).
    - `test_profiles.yaml`: 10 application-specific profiles (`video-editing`, `image-editing`, `screen-recording`, `audio-editing`, `media-player`, `code-editor`, `android-ide`, `game-engine`, `archive-manager`, `cad-engineering`).
    - Validated by `schemas/desktop-target-catalog.schema.json`, `schemas/desktop-test-profiles.schema.json`, `scripts/validate_phase0.py`, and `reverselens_desktop validate-registry`.
 

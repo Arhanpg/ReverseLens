@@ -133,6 +133,88 @@ def test_explicit_procmon_flag_adds_optional_engine(monkeypatch, tmp_path):
     assert manifest["engine_results"]["sysinternals-procmon"]["status"] == "unsupported_platform"
 
 
+def test_actionable_control_scoring_excludes_generic_panes():
+    counts, actionable = core.summarize_control_types([
+        {"control_type": "Pane"},
+        {"control_type": "Window"},
+        {"control_type": "Button"},
+        {"control_type": "MenuItem"},
+        {"control_type": "Edit"},
+    ])
+    assert counts == {"Pane": 1, "Window": 1, "Button": 1, "MenuItem": 1, "Edit": 1}
+    assert actionable == 3
+
+
+def test_json_node_count_reads_nested_winapp_inspect_envelope():
+    payload = {
+        "windows": [{
+            "elements": [{
+                "type": "Window",
+                "children": [
+                    {"type": "Button", "name": "Save"},
+                    {"type": "Pane", "children": [{"type": "Slider"}]},
+                ],
+            }],
+        }],
+    }
+    assert core._json_node_count(payload) == 4
+
+
+def test_winapp_capture_uses_documented_read_only_uia_commands(monkeypatch, tmp_path):
+    monkeypatch.setattr(core, "find_executable", lambda *names: "C:/tools/winapp.exe")
+    invoked = []
+
+    def fake_run(command, timeout=60):
+        invoked.append(command)
+        if command[-1:] == ["--version"]:
+            return {"command": command, "return_code": 0, "stdout": "winapp-0.9.0", "stderr": ""}
+        if command[2] == "status":
+            stdout = '{"ready":true}'
+        elif command[2] == "inspect":
+            stdout = '{"windows":[{"elements":[{"type":"Window","children":[{"type":"Button"}]}]}]}'
+        elif command[2] == "search":
+            if "Pane" in command:
+                return {"command": command, "return_code": 1,
+                        "stdout": '{"matchCount":0,"hasMore":false,"matches":[]}', "stderr": ""}
+            stdout = '{"matchCount":1,"hasMore":false,"matches":[{"slug":"btn-save-a1b2"}]}'
+        elif command[2] == "get-focused":
+            stdout = '{"hasFocus":true,"element":{"type":"Button"}}'
+        elif command[2] == "list-windows":
+            stdout = 'HWND 12345: "Main Window" (DemoWindow, PID 42)'
+        elif command[2] == "screenshot":
+            Path(command[command.index("--output") + 1]).write_bytes(b"png")
+            stdout = '{"path":"screenshot.png"}'
+        elif command[2] == "record":
+            Path(command[command.index("--output") + 1]).write_bytes(b"mp4")
+            stdout = '{"status":"complete"}'
+        else:
+            raise AssertionError(f"Unexpected WinApp command: {command}")
+        return {"command": command, "return_code": 0, "stdout": stdout, "stderr": ""}
+
+    monkeypatch.setattr(core, "run_command", fake_run)
+    result = core.winapp_capture("Demo", tmp_path, 3)
+
+    assert result["status"] == "succeeded"
+    assert result["ui_coverage"]["tree_node_count"] == 2
+    assert result["ui_coverage"]["interactive_node_count"] == 2
+    assert result["ui_coverage"]["search_match_counts"]["panes"] == 0
+    assert result["commands"]["search-panes"]["status"] == "succeeded"
+    assert result["commands"]["search-panes"]["match_count"] == 0
+    assert (tmp_path / "screenshot.png").is_file()
+    assert (tmp_path / "recording.mp4").is_file()
+
+    # The adapter performs discovery only; it must not invoke or mutate controls.
+    flat = " ".join(" ".join(map(str, command)) for command in invoked)
+    assert " invoke " not in flat
+    assert " click " not in flat
+    assert " set-value " not in flat
+    for command in invoked:
+        if len(command) > 2 and command[2] == "search":
+            assert "--json" in command
+            assert "--max" in command
+            assert "--type" in command
+
+
 def test_winapp_missing_returns_unavailable(monkeypatch, tmp_path):
     monkeypatch.setattr(core, "find_executable", lambda *names: None)
     assert core.winapp_capture("CapCut", tmp_path, 5) == {

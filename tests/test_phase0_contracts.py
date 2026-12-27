@@ -129,7 +129,7 @@ def test_desktop_target_catalog_and_profiles_validate():
     profiles = yaml.safe_load((ROOT / "desktop-runner" / "config" / "test_profiles.yaml").read_text(encoding="utf-8"))
     app_ids = [item["application_id"] for item in catalog["targets"]]
     profile_ids = [item["profile_id"] for item in profiles["profiles"]]
-    assert len(app_ids) == len(set(app_ids)) == 23
+    assert len(app_ids) == len(set(app_ids)) == 25
     assert len(profile_ids) == len(set(profile_ids)) == 10
     assert "capcut" in app_ids
     assert "premiere-pro" in app_ids

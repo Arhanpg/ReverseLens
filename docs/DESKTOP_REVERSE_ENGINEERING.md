@@ -10,7 +10,7 @@ The host runner is a separate execution boundary and must not be moved into the 
 
 ReverseLens uses a single source of truth for desktop targets and test profiles:
 
-- **Application catalog:** `desktop-runner/config/desktop_targets.yaml` (23 applications across 5 categories)
+- **Application catalog:** `desktop-runner/config/desktop_targets.yaml` (25 applications across 5 categories)
 - **Test profiles:** `desktop-runner/config/test_profiles.yaml` (10 specialized profiles)
 - **JSON Schemas:** `schemas/desktop-target-catalog.schema.json` and `schemas/desktop-test-profiles.schema.json`
 

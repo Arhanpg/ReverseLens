@@ -3,7 +3,7 @@
 ## Product and architecture
 - [x] Separate Windows host runner; do not run UI Automation from the Linux worker.
 - [x] Register WinApp CLI, pywinauto, PE metadata and optional Procmon engines.
-- [x] Expand central single-source-of-truth catalog to 23 desktop targets across 5 categories (`desktop-runner/config/desktop_targets.yaml`).
+- [x] Expand central single-source-of-truth catalog to 25 desktop targets across 5 categories (`desktop-runner/config/desktop_targets.yaml`).
 - [x] Add 10 specialized test profiles (`desktop-runner/config/test_profiles.yaml`).
 - [x] Add JSON schemas for catalog and test profiles and integrate them into `validate_phase0.py`.
 - [x] Replace hardcoded 3-app CLI wrappers (`desktop-app-lab.ps1` / `.sh`) with universal registry-driven interface.
@@ -16,7 +16,7 @@
 - [x] Document separate web application testing profiles (`docs/phase-10/WEB_TEST_PROFILES.md`).
 - [x] Add comprehensive unit tests (`test_registry`, `test_discovery`, `test_lifecycle`, `test_evidence`, `test_cli`, `test_core`, `test_agent`, `test_phase0_contracts`).
 - [x] Expand `.github/workflows/desktop-runner-validation.yml` with registry validation, PowerShell/Bash syntax checks, and Phase 0 contracts.
-- [x] Verify all 16 WinGet package IDs, publishers, and versions read-only on `2026-12-26`; classify remaining 7 vendor-managed apps as `preinstalled_only`.
+- [x] Retain 16 previously checked WinGet packages; add OpenShot as a WinGet-managed candidate whose exact publisher is rechecked before install; classify 8 vendor/Store-managed targets as `preinstalled_only`.
 - [ ] Run backend Maven tests (`mvn -B -f backend/pom.xml test`) in an environment with Java 21 + Maven (CI workflow covers this).
 - [ ] Run GitHub Actions `desktop-runner-validation` and `winapp-cli-smoke` after pushing to `main`.
 - [ ] Run real interactive Windows acceptance tests on disposable projects for target applications and review evidence bundles before updating `testing_status`.

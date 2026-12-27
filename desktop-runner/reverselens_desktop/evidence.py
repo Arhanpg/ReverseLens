@@ -106,12 +106,60 @@ def write_session_reports(
         f"- **pywinauto status:** `{pyw_res.get('status', 'not_selected')}`",
         f"- **pywinauto window count:** `{pyw_res.get('window_count', 'n/a')}`",
         f"- **pywinauto control count:** `{pyw_res.get('control_count', 'n/a')}`",
+        f"- **pywinauto actionable controls:** `{pyw_res.get('meaningful_control_count', 'n/a')}`",
+        f"- **pywinauto control types:** `{pyw_res.get('control_type_counts', {})}`",
+        f"- **WinApp UI tree nodes:** `{winapp_res.get('ui_coverage', {}).get('tree_node_count', 'n/a')}`",
+        f"- **Interactive elements:** `{winapp_res.get('ui_coverage', {}).get('interactive_node_count', 'n/a')}`",
+        f"- **Typed search matches:** `{winapp_res.get('ui_coverage', {}).get('semantic_search_match_total', 'n/a')}`",
+        f"- **Accessibility assessment:** `{winapp_res.get('ui_coverage', {}).get('accessibility_status', 'not_measured')}`",
         "",
         "GPU-rendered or owner-drawn surfaces may expose only generic panes in UI Automation.",
+        "A successful command is not proof of adequate semantic coverage. Inspect coverage-assessment.md and per-command statuses.",
         "Raw UI trees remain local to the Windows host and are not embedded in this summary.",
         "",
     ]
     (reports_dir / "accessibility-analysis.md").write_text("\n".join(acc_lines), encoding="utf-8")
+
+    # coverage-assessment.md
+    coverage = manifest.get("coverage_assessment", {})
+    coverage_lines = [
+        f"# Evidence Coverage Assessment — {display}",
+        "",
+        f"- **Overall analysis status:** `{manifest.get('overall_status', 'partial')}`",
+        f"- **Quality gaps:** {', '.join(manifest.get('quality_gaps', [])) or 'None reported'}",
+        "",
+        "| Evidence layer | Status | Details |",
+        "|---|---|---|",
+    ]
+    for layer, details in sorted(coverage.items()):
+        status = details.get("status", "unknown") if isinstance(details, dict) else "unknown"
+        detail_text = "; ".join(
+            f"{key}={value}" for key, value in details.items()
+            if key != "status"
+        ) if isinstance(details, dict) else ""
+        coverage_lines.append(f"| `{layer}` | `{status}` | {detail_text} |")
+    coverage_lines.extend([
+        "",
+        "A succeeded engine status means the adapter completed its required capture steps. It does not prove that the application workflow was fully understood.",
+        "Profiled workflow semantics (timeline editing, effect behavior, export behavior, project-file format, keyboard operations and plugin contracts) require separate reproducible operator scenarios.",
+        "",
+    ])
+    (reports_dir / "coverage-assessment.md").write_text("\n".join(coverage_lines), encoding="utf-8")
+
+    # binary-analysis.md
+    pe_result = engine_results.get("pefile", {})
+    binary_lines = [
+        f"# Loaded Binary and Dependency Analysis — {display}",
+        "",
+        f"- **PE adapter status:** `{pe_result.get('status', 'not_selected')}`",
+        f"- **Loaded executable/DLL files inspected:** `{pe_result.get('files_inspected', 'n/a')}`",
+        f"- **Warning:** {pe_result.get('warning', 'PE metadata does not establish runtime behavior.')}",
+        "",
+        "The detailed local pe-inventory.json artifact records file hashes, PE headers, section entropy, version metadata, imports/imported symbols, exports, resource types and debug/PDB records where those structures exist.",
+        "This is not a decompiler and does not recover proprietary source code, comments, original project files or developer intent.",
+        "",
+    ]
+    (reports_dir / "binary-analysis.md").write_text("\n".join(binary_lines), encoding="utf-8")
 
     # process-analysis.md
     proc_lines = [
@@ -144,7 +192,7 @@ def write_session_reports(
         f"- **Started:** `{manifest.get('started_at', 'n/a')}`",
         f"- **Finished:** `{manifest.get('finished_at', 'n/a')}`",
         f"- **Cleanup status:** `{cleanup.get('status', 'not_applicable')}`",
-        f"- **Evidence artifacts recorded:** `{len(manifest.get('evidence', []))}`",
+        f"- **Evidence artifacts recorded before report files:** `{len(manifest.get('evidence', []))}`",
         "",
         "## Warnings",
         "",
@@ -161,6 +209,7 @@ def write_session_reports(
     else:
         tr_lines.append("- None")
     tr_lines.append("")
+    tr_lines.append("Note: the final manifest contains hashes for the generated reports as well; this count is the real artifact inventory before the report files themselves were written.")
     (reports_dir / "test-results.md").write_text("\n".join(tr_lines), encoding="utf-8")
 
 
