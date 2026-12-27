@@ -1,0 +1,550 @@
+"""Sequential multi-application source-recovery discovery and benchmarking batch runner.
+
+Never guesses installation paths, never launches/installs/uninstalls/modifies targets,
+and calls `run_source_benchmark` once per discovered application (no duplicate extraction).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+from .registry import DesktopCatalog, DesktopTarget, load_catalog
+from .source_benchmark import run_source_benchmark
+from .source_recovery import SourceRecoveryError, check_source_engines
+
+UNINSTALL_REG_ROOTS = (
+    r"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall",
+    r"SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall",
+)
+ICON_PATH_RE = re.compile(r'^\s*"?([^",]+?\.exe)"?(?:\s*,\s*-?\d+)?\s*$', re.IGNORECASE)
+REJECT_NAME_TOKENS = ("installer", "setup", "updater", "uninstall", "uninstaller", "redistributable", "runtime", "sdk", "rpc")
+
+
+def _clean_install_path(raw: str | None) -> Path | None:
+    if not raw or not isinstance(raw, str):
+        return None
+    cleaned = os.path.expandvars(raw.strip().strip('"'))
+    if not cleaned:
+        return None
+    m = ICON_PATH_RE.match(cleaned)
+    candidate_str = m.group(1).strip() if m else cleaned
+    path = Path(candidate_str)
+    if path.exists():
+        return path
+    return None
+
+
+def read_windows_uninstall_entries() -> list[dict[str, Any]]:
+    """Read HKLM/WOW6432Node/HKCU Uninstall keys cleanly on Windows."""
+    if os.name != "nt":
+        return []
+    import winreg
+
+    rows: list[dict[str, Any]] = []
+    hives = (
+        (winreg.HKEY_LOCAL_MACHINE, UNINSTALL_REG_ROOTS[0]),
+        (winreg.HKEY_LOCAL_MACHINE, UNINSTALL_REG_ROOTS[1]),
+        (winreg.HKEY_CURRENT_USER, UNINSTALL_REG_ROOTS[0]),
+    )
+    for hive, subkey in hives:
+        try:
+            with winreg.OpenKey(hive, subkey) as root_key:
+                count, _, _ = winreg.QueryInfoKey(root_key)
+                for idx in range(count):
+                    try:
+                        name = winreg.EnumKey(root_key, idx)
+                        with winreg.OpenKey(root_key, name) as item_key:
+                            def _val(key_name: str) -> str | None:
+                                try:
+                                    v, _ = winreg.QueryValueEx(item_key, key_name)
+                                    return str(v).strip() if v is not None else None
+                                except OSError:
+                                    return None
+
+                            display_name = _val("DisplayName")
+                            if not display_name:
+                                continue
+                            rows.append({
+                                "source": "registry",
+                                "display_name": display_name,
+                                "display_version": _val("DisplayVersion"),
+                                "publisher": _val("Publisher"),
+                                "install_location": _val("InstallLocation"),
+                                "display_icon": _val("DisplayIcon"),
+                            })
+                    except OSError:
+                        continue
+        except OSError:
+            continue
+    return rows
+
+
+def read_start_menu_shortcuts() -> list[dict[str, Any]]:
+    """Resolve Start Menu .lnk targets safely via PowerShell WScript.Shell."""
+    if os.name != "nt":
+        return []
+    script = (
+        "$ErrorActionPreference='SilentlyContinue';"
+        "$shell = New-Object -ComObject WScript.Shell;"
+        "$roots = @(\"$env:ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\","
+        "\"$env:APPDATA\\Microsoft\\Windows\\Start Menu\\Programs\") | Where-Object { Test-Path $_ };"
+        "$out = @();"
+        "foreach ($r in $roots) {"
+        "  Get-ChildItem -Path $r -Filter '*.lnk' -Recurse -ErrorAction SilentlyContinue | ForEach-Object {"
+        "    $lnk = $shell.CreateShortcut($_.FullName);"
+        "    if ($lnk.TargetPath) {"
+        "      $out += [pscustomobject]@{ shortcut_name=$_.BaseName; target_path=$lnk.TargetPath }"
+        "    }"
+        "  }"
+        "};"
+        "$out | ConvertTo-Json -Compress"
+    )
+    try:
+        proc = subprocess.run(
+            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", script],
+            capture_output=True, text=True, errors="replace", timeout=30, check=False, shell=False,
+        )
+        if proc.returncode != 0 or not proc.stdout.strip():
+            return []
+        data = json.loads(proc.stdout)
+        items = data if isinstance(data, list) else [data]
+        return [
+            {
+                "source": "start_menu_shortcut",
+                "display_name": str(item.get("shortcut_name") or ""),
+                "target_path": str(item.get("target_path") or ""),
+            }
+            for item in items
+            if isinstance(item, dict) and item.get("target_path")
+        ]
+    except (OSError, subprocess.TimeoutExpired, json.JSONDecodeError):
+        return []
+
+
+def _app_root_from_exe(exe_path: Path) -> Path:
+    parent = exe_path.parent
+    # Standard app layouts place launchers in <install-root>\bin\app.exe (e.g. Android Studio).
+    if parent.name.lower() == "bin" and parent.parent != parent and parent.parent.is_dir():
+        return parent.parent
+    return parent
+
+
+def read_appx_packages() -> list[dict[str, Any]]:
+    """Read installed MSIX/Store packages safely (e.g. Microsoft Clipchamp)."""
+    if os.name != "nt":
+        return []
+    script = (
+        "$ErrorActionPreference='SilentlyContinue';"
+        "Get-AppxPackage | Where-Object { $_.InstallLocation } | "
+        "Select-Object Name, Version, Publisher, InstallLocation | "
+        "ConvertTo-Json -Compress"
+    )
+    try:
+        proc = subprocess.run(
+            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", script],
+            capture_output=True, text=True, errors="replace", timeout=30, check=False, shell=False,
+        )
+        if proc.returncode != 0 or not proc.stdout.strip():
+            return []
+        data = json.loads(proc.stdout)
+        items = data if isinstance(data, list) else [data]
+        return [
+            {
+                "source": "appx_package",
+                "display_name": str(item.get("Name") or ""),
+                "display_version": str(item.get("Version") or "") or None,
+                "publisher": str(item.get("Publisher") or "") or None,
+                "install_location": str(item.get("InstallLocation") or ""),
+            }
+            for item in items
+            if isinstance(item, dict) and item.get("InstallLocation")
+        ]
+    except (OSError, subprocess.TimeoutExpired, json.JSONDecodeError):
+        return []
+
+
+def _name_matches_target(display_name: str, target: DesktopTarget) -> bool:
+    norm = display_name.strip().lower()
+    if not norm:
+        return False
+    if any(tok in norm for tok in REJECT_NAME_TOKENS):
+        return False
+    # Normalize common Uninstall Registry prefixes/suffixes (e.g. "Microsoft Visual Studio Code (User)",
+    # "Wondershare Filmora 16(Build 16.2.11.23778)").
+    cleaned = re.sub(r"\s*\((?:user|machine|64-bit|32-bit|x64|x86|build\s+[^)]+)\)\s*$", "", norm).strip()
+    variants = {norm, cleaned}
+    if target.publisher:
+        pub_first = target.publisher.lower().split()[0].rstrip(".,")
+        if len(pub_first) >= 4 and cleaned.startswith(pub_first + " "):
+            variants.add(cleaned[len(pub_first) + 1:].strip())
+    candidates = {target.display_name.lower(), *(a.lower() for a in target.aliases)}
+    for variant in variants:
+        for cand in candidates:
+            if len(cand) < 3:
+                if variant == cand:
+                    return True
+                continue
+            pattern = r"^" + re.escape(cand) + r"(?:\s+v?\d[\w.]*|\s+desktop|\s+editor|\s+file manager|\s+pro|\s+studio|\s+community)?$"
+            if variant == cand or re.match(pattern, variant):
+                return True
+    return False
+
+
+def _publisher_compatible(entry_pub: str | None, target: DesktopTarget) -> bool:
+    if not entry_pub or not target.publisher:
+        return True
+    ep = entry_pub.lower()
+    tp = target.publisher.lower()
+    first_word = tp.split()[0] if tp.split() else ""
+    return tp in ep or ep in tp or (len(first_word) >= 4 and first_word in ep)
+
+
+def load_path_map(path_map_file: Path | None) -> dict[str, dict[str, str | None]]:
+    if path_map_file is None:
+        return {}
+    raw = json.loads(path_map_file.expanduser().read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        raise SourceRecoveryError("path-map file must contain a JSON object mapping application_id to path.")
+    parsed: dict[str, dict[str, str | None]] = {}
+    for app_id, val in raw.items():
+        if isinstance(val, str):
+            parsed[app_id.strip().lower()] = {"path": val, "version": None}
+        elif isinstance(val, dict) and isinstance(val.get("path"), str):
+            parsed[app_id.strip().lower()] = {
+                "path": val["path"],
+                "version": str(val["version"]) if val.get("version") else None,
+            }
+        else:
+            raise SourceRecoveryError(f"Invalid path-map entry for '{app_id}'.")
+    return parsed
+
+
+def resolve_target_installations(
+    targets: list[DesktopTarget],
+    *,
+    path_map: dict[str, dict[str, str | None]] | None = None,
+    registry_entries: list[dict[str, Any]] | None = None,
+    shortcut_entries: list[dict[str, Any]] | None = None,
+    appx_entries: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    """Resolve authoritative local installation paths without ever guessing."""
+    pmap = path_map or {}
+    reg = registry_entries if registry_entries is not None else read_windows_uninstall_entries()
+    shortcuts = shortcut_entries if shortcut_entries is not None else read_start_menu_shortcuts()
+    appx = appx_entries if appx_entries is not None else read_appx_packages()
+    resolved: list[dict[str, Any]] = []
+
+    for target in targets:
+        aid = target.application_id.lower()
+        # 1. Explicit user path-map override
+        if aid in pmap:
+            override = _clean_install_path(pmap[aid]["path"])
+            if override is not None:
+                resolved.append({
+                    "application_id": target.application_id,
+                    "display_name": target.display_name,
+                    "status": "discovered",
+                    "source": "path_map",
+                    "path": str(override),
+                    "version": pmap[aid].get("version"),
+                    "publisher": target.publisher,
+                    "reason": None,
+                })
+            else:
+                resolved.append({
+                    "application_id": target.application_id,
+                    "display_name": target.display_name,
+                    "status": "unresolved",
+                    "source": "path_map",
+                    "path": pmap[aid]["path"],
+                    "version": pmap[aid].get("version"),
+                    "publisher": target.publisher,
+                    "reason": "path_map_target_does_not_exist",
+                })
+            continue
+
+        # 2. Windows Uninstall Registry (InstallLocation or DisplayIcon exe)
+        found: dict[str, Any] | None = None
+        for entry in reg:
+            if not _name_matches_target(entry.get("display_name", ""), target):
+                continue
+            if not _publisher_compatible(entry.get("publisher"), target):
+                continue
+            loc = _clean_install_path(entry.get("install_location"))
+            icon = _clean_install_path(entry.get("display_icon"))
+            chosen = loc if (loc and loc.is_dir()) else (_app_root_from_exe(icon) if (icon and icon.is_file()) else None)
+            if chosen is not None:
+                found = {
+                    "application_id": target.application_id,
+                    "display_name": target.display_name,
+                    "status": "discovered",
+                    "source": "uninstall_registry",
+                    "path": str(chosen),
+                    "version": entry.get("display_version"),
+                    "publisher": entry.get("publisher") or target.publisher,
+                    "reason": None,
+                }
+                break
+
+        # 3. Start Menu shortcut target resolution
+        if found is None:
+            for sc in shortcuts:
+                if not _name_matches_target(sc.get("display_name", ""), target):
+                    continue
+                target_path = _clean_install_path(sc.get("target_path"))
+                if target_path is None:
+                    continue
+                stem = target_path.stem.lower()
+                primary_stems = {p.lower().removesuffix(".exe") for p in (*target.processes.primary, *target.processes.secondary)}
+                if stem not in primary_stems:
+                    continue
+                # Avoid pointing at C:\Windows\System32 or launcher stubs without app dir
+                if "windows\\system32" in str(target_path).lower():
+                    continue
+                found = {
+                    "application_id": target.application_id,
+                    "display_name": target.display_name,
+                    "status": "discovered",
+                    "source": "start_menu_shortcut",
+                    "path": str(_app_root_from_exe(target_path) if target_path.is_file() else target_path),
+                    "version": None,
+                    "publisher": target.publisher,
+                    "reason": None,
+                }
+                break
+
+        # 4. Windows Store / MSIX package lookup (e.g. Microsoft Clipchamp)
+        if found is None:
+            for pkg in appx:
+                pkg_name = str(pkg.get("display_name") or "").lower()
+                pkg_id_tokens = {target.application_id.lower(), *(a.lower() for a in target.aliases)}
+                if not any(pkg_name == tok or pkg_name.endswith("." + tok) for tok in pkg_id_tokens):
+                    continue
+                loc = _clean_install_path(pkg.get("install_location"))
+                if loc is not None and loc.is_dir():
+                    found = {
+                        "application_id": target.application_id,
+                        "display_name": target.display_name,
+                        "status": "discovered",
+                        "source": "appx_package",
+                        "path": str(loc),
+                        "version": pkg.get("display_version"),
+                        "publisher": target.publisher,
+                        "reason": None,
+                    }
+                    break
+
+        if found is not None:
+            resolved.append(found)
+        else:
+            resolved.append({
+                "application_id": target.application_id,
+                "display_name": target.display_name,
+                "status": "not_installed_or_unresolved",
+                "source": None,
+                "path": None,
+                "version": None,
+                "publisher": target.publisher,
+                "reason": "no_verified_registry_shortcut_or_path_map_entry",
+            })
+
+    return resolved
+
+
+def run_source_batch(
+    output_dir: Path,
+    *,
+    all_installed: bool = False,
+    apps: list[str] | None = None,
+    path_map_file: Path | None = None,
+    native: bool = False,
+    analysis: bool = False,
+    preinstalled_only: bool = True,
+    max_files: int = 20_000,
+    max_total_mb: int = 4_096,
+    catalog: DesktopCatalog | None = None,
+    registry_entries: list[dict[str, Any]] | None = None,
+    shortcut_entries: list[dict[str, Any]] | None = None,
+    benchmark_fn=None,
+) -> dict[str, Any]:
+    """Run source-benchmark sequentially across discovered local desktop applications."""
+    cat = catalog or load_catalog()
+    pmap = load_path_map(path_map_file)
+    if apps:
+        targets = [cat.get(a) for a in apps if a and a.strip()]
+    elif all_installed:
+        targets = list(cat.targets)
+    else:
+        raise SourceRecoveryError("Specify --all-installed or --apps <id1,id2,...>.")
+
+    out = output_dir.expanduser().resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    started_iso = datetime.now(timezone.utc).isoformat()
+    started_perf = time.perf_counter()
+
+    engine_info = check_source_engines()
+    (out / "engine-availability.json").write_text(json.dumps(engine_info, indent=2), encoding="utf-8")
+    ready_engines = [e["engine_id"] for e in engine_info["engines"] if e["ready"]]
+    unavailable_engines = [e["engine_id"] for e in engine_info["engines"] if not e["ready"]]
+
+    discoveries = resolve_target_installations(
+        targets,
+        path_map=pmap,
+        registry_entries=registry_entries,
+        shortcut_entries=shortcut_entries,
+    )
+    target_by_id = cat.by_id()
+    runner = benchmark_fn or run_source_benchmark
+
+    app_results: list[dict[str, Any]] = []
+    for disc in discoveries:
+        aid = disc["application_id"]
+        target = target_by_id[aid]
+        entry: dict[str, Any] = {
+            "application_id": aid,
+            "display_name": disc["display_name"],
+            "category": target.category,
+            "detected_version": disc.get("version"),
+            "discovery_source": disc.get("source"),
+            "resolved_path": disc.get("path"),
+            "installation_status": disc["status"],
+            "benchmark_status": "skipped",
+            "duration_seconds": 0.0,
+            "original_source_detected": 0,
+            "original_source_copied": 0,
+            "archive_files_extracted": 0,
+            "reconstructed_source_files": 0,
+            "bytes_scanned": 0,
+            "files_inventoried": 0,
+            "engines_available": ready_engines,
+            "engines_executed": [],
+            "engines_unsupported": [],
+            "engines_unavailable": unavailable_engines,
+            "engines_failed": [],
+            "engines_timed_out": [],
+            "output_directory": None,
+            "error": disc.get("reason"),
+            "limitations": [
+                "Read-only static inspection; target application was not launched, installed, or modified.",
+                "Native pseudocode and decompiler outputs are not original proprietary source code.",
+            ],
+        }
+        if disc["status"] != "discovered" or not disc["path"]:
+            app_results.append(entry)
+            continue
+
+        app_out = out / aid
+        t0 = time.perf_counter()
+        try:
+            report = runner(
+                Path(disc["path"]),
+                app_out,
+                max_files=max_files,
+                max_total_mb=max_total_mb,
+                native=native,
+                analysis=analysis,
+                primary_process_names=list(target.processes.primary),
+            )
+            entry["duration_seconds"] = round(time.perf_counter() - t0, 4)
+            entry["benchmark_status"] = report.get("source_recovery_status", "partial")
+            entry["output_directory"] = str(app_out)
+            entry["files_inventoried"] = report.get("files_inventoried", 0)
+            entry["bytes_scanned"] = report.get("bytes_scanned", 0)
+            entry["original_source_detected"] = report.get("original_source_detected", 0)
+            entry["original_source_copied"] = report.get("original_source_copied", 0)
+            entry["archive_files_extracted"] = report.get("archive_files_extracted", 0)
+            entry["reconstructed_source_files"] = report.get("reconstructed_source_files", 0)
+            entry["error"] = None
+
+            executed, unsupported, failed, timed_out = [], [], [], []
+            for eng in report.get("engines", []):
+                eid = eng["engine_id"]
+                st = eng.get("status")
+                if st in {"succeeded", "partial", "empty"}:
+                    executed.append(eid)
+                elif st == "not_applicable":
+                    unsupported.append(eid)
+                elif st == "failed":
+                    failed.append(eid)
+                elif st == "timed_out":
+                    timed_out.append(eid)
+            entry["engines_executed"] = executed
+            entry["engines_unsupported"] = unsupported
+            entry["engines_failed"] = failed
+            entry["engines_timed_out"] = timed_out
+        except Exception as exc:
+            entry["duration_seconds"] = round(time.perf_counter() - t0, 4)
+            entry["benchmark_status"] = "failed"
+            entry["output_directory"] = str(app_out)
+            entry["error"] = f"{type(exc).__name__}: {exc}"
+        app_results.append(entry)
+
+    finished_iso = datetime.now(timezone.utc).isoformat()
+    summary = {
+        "schema_version": "1.0.0",
+        "batch_type": "source-recovery-batch",
+        "preinstalled_only": preinstalled_only,
+        "native_enabled": native,
+        "analysis_enabled": analysis,
+        "max_files": max_files,
+        "max_total_mb": max_total_mb,
+        "started_at": started_iso,
+        "finished_at": finished_iso,
+        "total_duration_seconds": round(time.perf_counter() - started_perf, 4),
+        "targets_requested": len(targets),
+        "targets_discovered": sum(1 for r in app_results if r["installation_status"] == "discovered"),
+        "targets_skipped": sum(1 for r in app_results if r["installation_status"] != "discovered"),
+        "targets_failed": sum(1 for r in app_results if r["benchmark_status"] == "failed"),
+        "engines_ready": ready_engines,
+        "engines_unavailable": unavailable_engines,
+        "applications": app_results,
+        "limitations": [
+            "source-batch never installs, uninstalls, modifies, or launches applications.",
+            "Only engines compatible with detected file formats are executed per target.",
+            "Do not compare unrelated engine format families as competing decompilers.",
+            "Original shipped source files are tracked separately from reconstructed decompiler output.",
+        ],
+    }
+    (out / "batch-summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+    md = [
+        "# ReverseLens Source-Recovery Batch Summary",
+        "",
+        f"- **Started:** `{started_iso}`",
+        f"- **Finished:** `{finished_iso}`",
+        f"- **Total duration:** {summary['total_duration_seconds']:.2f} s",
+        f"- **Targets requested / discovered / skipped / failed:** {summary['targets_requested']} / {summary['targets_discovered']} / {summary['targets_skipped']} / {summary['targets_failed']}",
+        f"- **Ready engines:** `{', '.join(ready_engines) or 'none'}`",
+        f"- **Native enabled:** `{native}` | **Binary triage enabled:** `{analysis}` | **Preinstalled-only:** `{preinstalled_only}`",
+        "",
+        "| App ID | Version | Discovery | Status | Files | Orig Src | Extracted | Reconstructed | Executed | Duration (s) | Note |",
+        "|---|---|---|---|---:|---:|---:|---:|---|---:|---|",
+    ]
+    for r in app_results:
+        note = r.get("error") or ""
+        if len(note) > 80:
+            note = note[:77] + "..."
+        md.append(
+            f"| `{r['application_id']}` | `{r.get('detected_version') or 'n/a'}` "
+            f"| `{r['installation_status']}` | `{r['benchmark_status']}` "
+            f"| {r['files_inventoried']} | {r['original_source_copied']} "
+            f"| {r['archive_files_extracted']} | {r['reconstructed_source_files']} "
+            f"| `{', '.join(r['engines_executed']) or '—'}` | {r['duration_seconds']:.2f} | {note} |"
+        )
+    md.extend([
+        "",
+        "## Interpretation & Limitations",
+        "",
+        "- Discovery uses explicit `--path-map`, Windows Uninstall Registry entries, and Start Menu shortcut targets; paths are never guessed.",
+        "- Each discovered app runs `run_source_benchmark` once (no duplicate `source-extract` pass).",
+        "- Do not commit recovered vendor source, extracted binaries, screenshots, or local batch directories to Git.",
+        "",
+    ])
+    (out / "batch-summary.md").write_text("\n".join(md), encoding="utf-8")
+    return summary

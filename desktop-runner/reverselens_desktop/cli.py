@@ -30,8 +30,9 @@ from .lifecycle import (
     prepare_application,
 )
 from .registry import DesktopCatalog, DesktopTarget, RegistryValidationError, load_catalog
-from .source_recovery import SourceRecoveryError, run_source_recovery
+from .source_recovery import SourceRecoveryError, check_source_engines, run_source_recovery
 from .source_benchmark import run_source_benchmark
+from .source_batch import run_source_batch
 
 
 def _module_available(name: str) -> bool:
@@ -290,6 +291,17 @@ def build_parser() -> argparse.ArgumentParser:
     benchmark_cmd.add_argument("--native", action="store_true", help="Include Ghidra, Rizin, angr and Reko native analysis.")
     benchmark_cmd.add_argument("--analysis", action="store_true", help="Include Detect It Easy, FLOSS and capa binary triage.")
 
+    batch_cmd = sub.add_parser("source-batch", help="Discover installed desktop apps and run source-benchmark sequentially.")
+    batch_cmd.add_argument("--all-installed", action="store_true", help="Discover and benchmark all installed apps from desktop_targets.yaml.")
+    batch_cmd.add_argument("--apps", help="Comma-separated registered application IDs to evaluate.")
+    batch_cmd.add_argument("--out", required=True, help="Output root directory outside any application or repository tree.")
+    batch_cmd.add_argument("--path-map", help="Optional JSON file mapping application_id to explicit install directory or exe.")
+    batch_cmd.add_argument("--native", action="store_true", help="Enable opt-in native analysis (Ghidra, Rizin, angr, Reko).")
+    batch_cmd.add_argument("--analysis", action="store_true", help="Enable optional binary triage (DIE, FLOSS, capa).")
+    batch_cmd.add_argument("--preinstalled-only", action="store_true", help="Explicit read-only mode: never install, uninstall, launch, or modify apps.")
+    batch_cmd.add_argument("--max-files", type=int, default=20000)
+    batch_cmd.add_argument("--max-total-mb", type=int, default=4096)
+
     inspect_cmd = sub.add_parser("inspect", help="Inspect an already-running desktop application.")
     inspect_cmd.add_argument("--app", required=True, help="Application ID, alias, or display name.")
     inspect_cmd.add_argument("--process", help="Optional comma-separated process name override.")
@@ -364,43 +376,20 @@ def main(argv: list[str] | None = None) -> int:
                 native=args.native, analysis=args.analysis,
             )
         elif args.command == "source-engines":
-            import shutil
-            import yaml
-            catalog_path = Path(__file__).resolve().parents[1] / "config" / "source_engines.yaml"
-            catalog = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
-            rows = []
-            import importlib.util
-            for engine in catalog.get("engines", []):
-                commands = engine.get("commands", [])
-                found_command = next((cmd for cmd in commands if shutil.which(cmd)), None)
-                missing = [] if found_command or not commands else list(commands)
-                if engine["engine_id"] == "ghidra" and os.getenv("GHIDRA_HOME"):
-                    ghidra_support = Path(os.environ["GHIDRA_HOME"]) / "support"
-                    if (ghidra_support / "analyzeHeadless.bat").is_file() or (ghidra_support / "analyzeHeadless").is_file():
-                        missing = []
-                missing_required_commands = [
-                    cmd for cmd in engine.get("required_commands", []) if shutil.which(cmd) is None
-                ]
-                missing_env = []
-                for key in engine.get("environment", []):
-                    value = os.getenv(key)
-                    if not value or (key.endswith("_JAR") and not Path(value).expanduser().is_file()):
-                        missing_env.append(key)
-                missing_modules = [
-                    module for module in engine.get("python_modules", [])
-                    if importlib.util.find_spec(module) is None
-                ]
-                available_status = engine["status"] in {"integrated", "integrated_optional"}
-                rows.append({
-                    "engine_id": engine["engine_id"], "name": engine["name"], "status": engine["status"],
-                    "ready": available_status and not missing and not missing_required_commands and not missing_env and not missing_modules,
-                    "found_command": found_command, "missing_commands": missing,
-                    "missing_required_commands": missing_required_commands,
-                    "missing_environment": missing_env, "missing_python_modules": missing_modules,
-                    "purpose": engine.get("purpose", engine.get("output", "")),
-                    "limitations": engine.get("limitations", []),
-                })
-            result = {"schema_version": catalog.get("schema_version"), "engines": rows}
+            result = check_source_engines()
+        elif args.command == "source-batch":
+            app_list = [a.strip() for a in (args.apps or "").split(",") if a.strip()] or None
+            result = run_source_batch(
+                Path(args.out).expanduser(),
+                all_installed=args.all_installed,
+                apps=app_list,
+                path_map_file=Path(args.path_map).expanduser() if args.path_map else None,
+                native=args.native,
+                analysis=args.analysis,
+                preinstalled_only=args.preinstalled_only,
+                max_files=args.max_files,
+                max_total_mb=args.max_total_mb,
+            )
         elif args.command == "source-benchmark":
             result = run_source_benchmark(
                 Path(args.path).expanduser(), Path(args.out).expanduser(),

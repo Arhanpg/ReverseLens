@@ -214,6 +214,24 @@ Check which adapters are ready:
 
     py -m reverselens_desktop source-engines
 
+### Sequential multi-application source batch (`source-batch`)
+
+Discover installed applications from `config/desktop_targets.yaml` using Windows Uninstall Registry entries, Start Menu shortcut targets, and optional explicit `--path-map` overrides — then run `source-benchmark` once per discovered application (sequentially, read-only, never installing/uninstalling/launching apps):
+
+    py -m reverselens_desktop source-batch `
+      --all-installed `
+      --out "D:\ReverseLens-Reports\source-recovery-batch" `
+      --native `
+      --analysis `
+      --preinstalled-only
+
+Optional flags: `--apps blender,vscode`, `--path-map path-map.json`, `--max-files 20000`, `--max-total-mb 4096`.
+
+Outputs written to `--out`:
+- `engine-availability.json` — current readiness of all engines in `config/source_engines.yaml`
+- `batch-summary.json` & `batch-summary.md` — per-app discovery, versions, executed/unsupported/unavailable/failed/timed-out engines, source vs reconstructed counts, and durations
+- `<app-id>/engine-benchmark.json`, `<app-id>/engine-benchmark.md`, and `<app-id>/source-recovery/`
+
 ### Benchmark all engines against an application
 
     py -m reverselens_desktop source-benchmark --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App-Benchmark"

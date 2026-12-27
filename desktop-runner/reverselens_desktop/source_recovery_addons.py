@@ -16,6 +16,8 @@ from typing import Any
 
 
 SOURCE_SUFFIXES = {".java", ".cs", ".py", ".c", ".h", ".smali", ".xml", ".kt", ".ts", ".js"}
+PYINSTALLER_COOKIE = b"MEI\x0c\x0b\x0a\x0b\x0e"
+UNINSTALLER_TOKENS = ("unins", "uninstall", "vc_redist", "vcredist", "crashpad", "elevate")
 
 
 def _slug(value: str) -> str:
@@ -40,9 +42,22 @@ def _run(command: list[str], *, timeout: int = 300, cwd: Path | None = None) -> 
             "duration_seconds": round(time.perf_counter() - started, 4),
         }
     except subprocess.TimeoutExpired:
-        return {"return_code": None, "status": "timed_out", "duration_seconds": round(time.perf_counter() - started, 4)}
+        return {
+            "return_code": None,
+            "status": "timed_out",
+            "stdout": "",
+            "stderr": "command_timeout",
+            "duration_seconds": round(time.perf_counter() - started, 4),
+        }
     except OSError as exc:
-        return {"return_code": None, "status": "failed", "error": f"{type(exc).__name__}: {exc}", "duration_seconds": round(time.perf_counter() - started, 4)}
+        return {
+            "return_code": None,
+            "status": "failed",
+            "stdout": "",
+            "stderr": f"{type(exc).__name__}: {exc}",
+            "error": f"{type(exc).__name__}: {exc}",
+            "duration_seconds": round(time.perf_counter() - started, 4),
+        }
 
 
 def _is_native_binary(path: Path) -> bool:
@@ -53,8 +68,10 @@ def _is_native_binary(path: Path) -> bool:
             magic = stream.read(4)
         return (
             magic == b"MZ" or magic == b"\x7fELF"
-            or magic in {b"\xfe\xed\xfa\xce", b"\xfe\xed\xfa\xcf",
-                         b"\xce\xfa\xed\xfe", b"\xcf\xfa\xed\xfe"}
+            or magic in {
+                b"\xfe\xed\xfa\xce", b"\xfe\xed\xfa\xcf",
+                b"\xce\xfa\xed\xfe", b"\xcf\xfa\xed\xfe",
+            }
         )
     except OSError:
         return False
@@ -74,6 +91,56 @@ def _is_pyinstaller_candidate(path: Path) -> bool:
         return False
 
 
+def _has_pyinstaller_cookie(path: Path) -> bool:
+    try:
+        size = path.stat().st_size
+        if size < len(PYINSTALLER_COOKIE):
+            return False
+        tail_len = min(size, 1024 * 1024)
+        with path.open("rb") as stream:
+            stream.seek(size - tail_len)
+            return PYINSTALLER_COOKIE in stream.read(tail_len)
+    except OSError:
+        return False
+
+
+def _prioritize_binaries(
+    files: list[Path],
+    predicate,
+    primary_process_names: list[str] | None = None,
+    *,
+    limit: int,
+    check_pyinstaller_cookie: bool = False,
+) -> list[Path]:
+    preferred = {
+        n.strip().lower().removesuffix(".exe")
+        for n in (primary_process_names or [])
+        if n and n.strip()
+    }
+    candidates = [p for p in files if predicate(p)]
+
+    def _score(path: Path) -> tuple[int, int, int, int, int, str]:
+        stem = path.stem.lower()
+        suffix = path.suffix.lower()
+        has_cookie = 0 if (check_pyinstaller_cookie and _has_pyinstaller_cookie(path)) else 1
+        is_preferred = 0 if stem in preferred else 1
+        is_uninstaller = 1 if any(tok in stem for tok in UNINSTALLER_TOKENS) else 0
+        is_exe = 0 if suffix in {".exe", ".elf", ""} else 1
+        return (has_cookie, is_preferred, is_uninstaller, is_exe, len(path.parts), str(path).lower())
+
+    seen: set[str] = set()
+    ordered: list[Path] = []
+    for p in sorted(candidates, key=_score):
+        key = str(p).lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        ordered.append(p)
+        if len(ordered) >= limit:
+            break
+    return ordered
+
+
 def _files(directory: Path, suffixes: set[str] | None = None) -> list[Path]:
     if not directory.exists():
         return []
@@ -87,10 +154,11 @@ def _summary(engine_id: str, rows: list[dict[str, Any]], *, available: bool, sel
     statuses = [row.get("status") for row in rows]
     status = (
         "unavailable" if not available else
-        "not_requested" if selected == 0 else
+        "not_applicable" if selected == 0 else
         "not_applicable" if statuses and all(item == "not_applicable" for item in statuses) else
         "succeeded" if "succeeded" in statuses else
         "timed_out" if statuses and all(item == "timed_out" for item in statuses) else
+        "failed" if statuses and all(item == "failed" for item in statuses) else
         "partial"
     )
     return {
@@ -106,12 +174,25 @@ def _summary(engine_id: str, rows: list[dict[str, Any]], *, available: bool, sel
     }
 
 
+def _row_status(run: dict[str, Any], has_output: bool) -> str:
+    if run.get("status") == "timed_out":
+        return "timed_out"
+    if run.get("status") == "failed":
+        return "failed"
+    if run.get("return_code") == 0 and has_output:
+        return "succeeded"
+    if run.get("return_code") != 0 and not has_output:
+        return "failed"
+    return "partial"
+
+
 def run_additional_engines(
     files: list[Path],
     output_dir: Path,
     tools: dict[str, Any],
     *,
     native: bool = False,
+    primary_process_names: list[str] | None = None,
 ) -> dict[str, Any]:
     """Run six complementary engine adapters and return normalized benchmark records."""
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -128,7 +209,8 @@ def run_additional_engines(
         smali_count = len(_files(target, {".smali"}))
         rows.append({
             "input": str(source),
-            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "status": _row_status(run, bool(emitted)),
+            "return_code": run.get("return_code"),
             "duration_seconds": run["duration_seconds"],
             "output": str(target),
             "output_file_count": len(emitted),
@@ -154,12 +236,13 @@ def run_additional_engines(
         else:
             run = _run([tools["java"], "-jar", tools["procyon"], str(source)], timeout=180)
             output_file = target / f"{_slug(source.stem)}.java"
-            if run.get("stdout", "").strip():
+            if run.get("return_code") == 0 and run.get("stdout", "").strip():
                 output_file.write_text(run["stdout"], encoding="utf-8")
             emitted = [output_file] if output_file.is_file() and output_file.stat().st_size else []
         rows.append({
             "input": str(source),
-            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "status": _row_status(run, bool(emitted)),
+            "return_code": run.get("return_code"),
             "duration_seconds": run["duration_seconds"],
             "output": str(target),
             "output_file_count": len(emitted),
@@ -181,7 +264,8 @@ def run_additional_engines(
         emitted = _files(target, {".py"})
         rows.append({
             "input": str(source),
-            "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
+            "status": _row_status(run, bool(emitted)),
+            "return_code": run.get("return_code"),
             "duration_seconds": run["duration_seconds"],
             "output": str(target),
             "output_file_count": len(emitted),
@@ -193,9 +277,11 @@ def run_additional_engines(
         selected=len(pyc_candidates), role="python_bytecode_decompiler_alternative",
     )
 
-    # 4. PyInstaller Extractor NG. The input is copied to disposable staging because
-    # the upstream tool writes <exe>_extracted beside its input.
-    pyinstaller_candidates = [path for path in files if _is_pyinstaller_candidate(path)][:8]
+    # 4. PyInstaller Extractor NG (prioritizes MEI cookie and primary app EXEs).
+    pyinstaller_candidates = _prioritize_binaries(
+        files, _is_pyinstaller_candidate, primary_process_names,
+        limit=8, check_pyinstaller_cookie=True,
+    )
     rows = []
     for index, source in enumerate(pyinstaller_candidates if tools.get("pyinstxtractor-ng") else []):
         stage = output_dir / "pyinstxtractor-ng" / f"{index + 1:02d}-{_slug(source.stem)}"
@@ -207,9 +293,15 @@ def run_additional_engines(
             extracted = stage / f"{source.name}_extracted"
             emitted = _files(extracted)
             pyc_count = len(_files(extracted, {".pyc"}))
+            status = (
+                "succeeded" if run.get("return_code") == 0 and emitted else
+                "not_applicable" if not emitted and run.get("status") not in {"timed_out", "failed"} else
+                _row_status(run, bool(emitted))
+            )
             rows.append({
                 "input": str(source),
-                "status": "succeeded" if run.get("return_code") == 0 and emitted else "not_applicable" if not emitted else run.get("status", "partial"),
+                "status": status,
+                "return_code": run.get("return_code"),
                 "duration_seconds": run["duration_seconds"],
                 "output": str(extracted) if extracted.is_dir() else str(stage),
                 "output_file_count": len(emitted),
@@ -218,7 +310,10 @@ def run_additional_engines(
                 "stderr": run.get("stderr", ""),
             })
         except OSError as exc:
-            rows.append({"input": str(source), "status": "failed", "duration_seconds": 0.0, "output_file_count": 0, "output_bytes": 0, "error": str(exc)})
+            rows.append({
+                "input": str(source), "status": "failed", "return_code": None,
+                "duration_seconds": 0.0, "output_file_count": 0, "output_bytes": 0, "error": str(exc),
+            })
     results["pyinstxtractor-ng"] = _summary(
         "pyinstxtractor-ng", rows, available=bool(tools.get("pyinstxtractor-ng")),
         selected=len(pyinstaller_candidates), role="pyinstaller_package_extractor",
@@ -233,14 +328,23 @@ def run_additional_engines(
         pycdc_rows = []
         for index, source in enumerate(extracted_pyc[:30]):
             target = output_dir / "pycdc-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}.py"
-            target.parent.mkdir(parents=True, exist_ok=True)
-            run = _run([tools["pycdc"], str(source)], timeout=180) if tools.get("pycdc") else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
-            if run.get("stdout", "").strip():
+            run = (
+                _run([tools["pycdc"], str(source)], timeout=180)
+                if tools.get("pycdc")
+                else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
+            )
+            wrote = bool(run.get("return_code") == 0 and run.get("stdout", "").strip())
+            if wrote:
+                target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(run["stdout"], encoding="utf-8")
             pycdc_rows.append({
-                "input": str(source), "status": "succeeded" if run.get("return_code") == 0 and target.is_file() else run.get("status", "partial"),
-                "duration_seconds": run["duration_seconds"], "output": str(target) if target.is_file() else None,
-                "output_file_count": int(target.is_file()), "output_bytes": target.stat().st_size if target.is_file() else 0,
+                "input": str(source),
+                "status": _row_status(run, wrote) if tools.get("pycdc") else "unavailable",
+                "return_code": run.get("return_code"),
+                "duration_seconds": run["duration_seconds"],
+                "output": str(target) if wrote else None,
+                "output_file_count": int(wrote),
+                "output_bytes": target.stat().st_size if wrote else 0,
             })
         results["pycdc-pyinstaller"] = _summary(
             "pycdc-pyinstaller", pycdc_rows, available=bool(tools.get("pycdc")),
@@ -250,21 +354,28 @@ def run_additional_engines(
         for index, source in enumerate(extracted_pyc[:30]):
             target = output_dir / "pylingual-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}"
             target.mkdir(parents=True, exist_ok=True)
-            run = _run([tools["pylingual"], "--quiet", "--out-dir", str(target), str(source)], timeout=900) if tools.get("pylingual") else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
+            run = (
+                _run([tools["pylingual"], "--quiet", "--out-dir", str(target), str(source)], timeout=900)
+                if tools.get("pylingual")
+                else {"return_code": None, "status": "unavailable", "duration_seconds": 0.0}
+            )
             emitted = _files(target, {".py"})
             pylingual_rows.append({
-                "input": str(source), "status": "succeeded" if run.get("return_code") == 0 and emitted else run.get("status", "partial"),
-                "duration_seconds": run["duration_seconds"], "output": str(target),
-                "output_file_count": len(emitted), "output_bytes": sum(path.stat().st_size for path in emitted),
+                "input": str(source),
+                "status": _row_status(run, bool(emitted)) if tools.get("pylingual") else "unavailable",
+                "return_code": run.get("return_code"),
+                "duration_seconds": run["duration_seconds"],
+                "output": str(target),
+                "output_file_count": len(emitted),
+                "output_bytes": sum(path.stat().st_size for path in emitted),
             })
         results["pylingual-pyinstaller"] = _summary(
             "pylingual-pyinstaller", pylingual_rows, available=bool(tools.get("pylingual")),
             selected=len(extracted_pyc[:30]), role="pylingual_on_pyinstaller_payload",
         )
 
-    # 5. angr: control-flow graph and bounded function pseudocode. Run in a child
-    # interpreter so crashes, native dependencies and long analyses are contained.
-    native_candidates = [path for path in files if _is_native_binary(path)][:3]
+    # 5. angr: control-flow graph and bounded function pseudocode in a child process.
+    native_candidates = _prioritize_binaries(files, _is_native_binary, primary_process_names, limit=3)
     rows = []
     if native and tools.get("angr"):
         script = r'''
@@ -330,9 +441,19 @@ except Exception as ex:
             except (OSError, json.JSONDecodeError):
                 analysis = {}
             cfg_functions = int(analysis.get("function_count", 0) or 0)
+            analysis_errors = analysis.get("errors", [])
+            if run.get("status") == "timed_out":
+                status = "timed_out"
+            elif run.get("return_code") == 0 and report.is_file() and cfg_functions > 0:
+                status = "succeeded"
+            elif analysis_errors and cfg_functions == 0:
+                status = "failed"
+            else:
+                status = _row_status(run, bool(emitted))
             rows.append({
                 "input": str(source),
-                "status": "succeeded" if run.get("return_code") == 0 and report.is_file() and cfg_functions > 0 else run.get("status", "partial"),
+                "status": status,
+                "return_code": run.get("return_code"),
                 "duration_seconds": run["duration_seconds"],
                 "output": str(target),
                 "output_file_count": len(emitted) + int(report.is_file()),
@@ -340,7 +461,7 @@ except Exception as ex:
                 "function_count": cfg_functions,
                 "decompilation_attempted": int(analysis.get("decompilation_attempted", 0) or 0),
                 "pseudocode_file_count": len(emitted),
-                "errors": analysis.get("errors", []),
+                "errors": analysis_errors,
                 "stderr": run.get("stderr", ""),
             })
     results["angr"] = _summary(
@@ -365,7 +486,8 @@ except Exception as ex:
             has_output = bool(emitted or transcript)
             rows.append({
                 "input": str(source),
-                "status": "succeeded" if run.get("return_code") == 0 and has_output else run.get("status", "failed"),
+                "status": _row_status(run, has_output),
+                "return_code": run.get("return_code"),
                 "duration_seconds": run["duration_seconds"],
                 "output": str(target),
                 "output_file_count": len(emitted) + int(transcript is not None),

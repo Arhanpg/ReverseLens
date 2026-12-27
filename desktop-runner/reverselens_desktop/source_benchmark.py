@@ -22,6 +22,24 @@ CODE_SUFFIXES = {
     ".js", ".ts", ".tsx", ".jsx", ".go", ".rs", ".swift", ".m", ".mm",
     ".php", ".rb", ".qml", ".lua", ".xml", ".html", ".css",
 }
+FORMAT_FAMILY_BY_ENGINE = {
+    "ilspy": "dotnet",
+    "jadx": "android",
+    "apktool": "android",
+    "vineflower": "jvm",
+    "cfr": "jvm",
+    "procyon": "jvm",
+    "pycdc": "python",
+    "pylingual": "python",
+    "pyinstxtractor-ng": "python-package",
+    "pycdc-pyinstaller": "python",
+    "pylingual-pyinstaller": "python",
+    "asar": "electron",
+    "ghidra": "native",
+    "rizin": "native",
+    "angr": "native",
+    "reko": "native",
+}
 TOKEN_RE = re.compile(r"[A-Za-z_]\w*|0x[0-9A-Fa-f]+|\d+|==|!=|<=|>=|->|::|&&|\|\||[^\s]")
 
 
@@ -122,8 +140,9 @@ def _aggregate_engine(engine_id: str, value: Any, reference: Path | None) -> dic
             if measured_times and all(item is not None for item in measured_times)
             else None
         )
-        input_count = len(records)
+        input_count = int(value.get("inputs_detected", len(records)))
         status = value.get("status", "unknown")
+
     source_paths: list[Path] = []
     all_paths: set[Path] = set()
     for path in paths:
@@ -148,6 +167,7 @@ def _aggregate_engine(engine_id: str, value: Any, reference: Path | None) -> dic
             pass
     row = {
         "engine_id": engine_id,
+        "format_family": FORMAT_FAMILY_BY_ENGINE.get(engine_id, "other"),
         "status": status,
         "inputs": input_count,
         "duration_seconds": round(float(total_duration), 4) if total_duration is not None else None,
@@ -185,10 +205,24 @@ def build_benchmark(
         if isinstance(details, dict)
     ]
     rows.sort(key=lambda row: (
-        row["ground_truth_lexical_similarity"].get("f1", -1.0)
-        if row["ground_truth_lexical_similarity"].get("status") == "scored" else -1.0,
-        row["source_files_emitted"],
-    ), reverse=True)
+        row["format_family"],
+        -(row["ground_truth_lexical_similarity"].get("f1", -1.0)
+          if row["ground_truth_lexical_similarity"].get("status") == "scored" else -1.0),
+        -row["source_files_emitted"],
+    ))
+    triage_raw = source_manifest.get("binary_triage")
+    triage_summary = (
+        {
+            k: {
+                "status": v.get("status"),
+                "inputs_detected": v.get("inputs_detected", len(v.get("results", []))),
+            }
+            for k, v in triage_raw.items()
+            if isinstance(v, dict)
+        }
+        if isinstance(triage_raw, dict)
+        else {}
+    )
     return {
         "schema_version": "1.0.0",
         "benchmark_type": "local-source-recovery",
@@ -197,15 +231,23 @@ def build_benchmark(
         "source_output_directory": str(source_output),
         "ground_truth_directory": str(reference) if reference else None,
         "ground_truth_scoring": "token-overlap proxy only" if reference else "not measured",
+        "files_inventoried": source_manifest.get("files_inventoried", 0),
+        "bytes_scanned": source_manifest.get("bytes_scanned", 0),
+        "original_source_detected": source_manifest.get("original_source_detected", 0),
+        "original_source_copied": source_manifest.get("original_source_copied", 0),
+        "archive_files_extracted": source_manifest.get("archive_files_extracted", 0),
+        "reconstructed_source_files": source_manifest.get("reconstructed_source_files", 0),
+        "kind_counts": source_manifest.get("kind_counts", {}),
         "runtime": {"platform": platform.platform(), "python": sys.version.split()[0]},
         "engine_count": len(rows),
         "engines": rows,
+        "binary_triage": triage_summary,
         "limitations": [
             "Wall-clock times depend on machine, OS, power mode, tool version and concurrent load.",
             "File count and byte count measure output volume, not correctness.",
             "Token overlap is lexical only; identifier renaming and different control-flow representations affect the score.",
             "Use the same corpus, tool versions, configuration, hardware and timeouts when comparing runs.",
-            "Only engines that support the supplied input format can be meaningfully compared.",
+            "Only engines that support the same input format family can be meaningfully compared.",
         ],
     }
 
@@ -219,6 +261,7 @@ def run_source_benchmark(
     max_total_mb: int = 4_096,
     native: bool = False,
     analysis: bool = False,
+    primary_process_names: list[str] | None = None,
 ) -> dict[str, Any]:
     from .source_recovery import run_source_recovery
 
@@ -232,6 +275,7 @@ def run_source_benchmark(
     manifest = run_source_recovery(
         input_path, source_output, max_files=max_files,
         max_total_mb=max_total_mb, native=native, analysis=analysis,
+        primary_process_names=primary_process_names,
     )
     report = build_benchmark(manifest, source_output, ground_truth=ground_truth)
     report["total_duration_seconds"] = round(time.perf_counter() - started, 4)
@@ -240,23 +284,38 @@ def run_source_benchmark(
     lines = [
         "# ReverseLens source-recovery benchmark",
         "",
-        f"- **Input:** {report.get('input')}",
+        f"- **Input:** `{report.get('input')}`",
         f"- **Total time:** {report['total_duration_seconds']:.4f} seconds",
+        f"- **Files inventoried:** {report['files_inventoried']} ({report['bytes_scanned']} bytes)",
+        f"- **Original source detected / copied:** {report['original_source_detected']} / {report['original_source_copied']}",
+        f"- **Archive files extracted:** {report['archive_files_extracted']}",
+        f"- **Reconstructed source files:** {report['reconstructed_source_files']}",
         f"- **Engines reported:** {report['engine_count']}",
         f"- **Ground truth:** {report.get('ground_truth_directory') or 'not supplied'}",
         "",
-        "| Engine | Status | Inputs | Seconds | Source files | Source bytes | All files | All bytes | Token F1 |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Format Family | Engine | Status | Inputs | Seconds | Source files | Source bytes | All files | All bytes | Token F1 |",
+        "|---|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for row in report["engines"]:
         score = row["ground_truth_lexical_similarity"]
         f1 = f"{score['f1']:.4f}" if score.get("status") == "scored" else "—"
         seconds = f"{row['duration_seconds']:.4f}" if row["duration_seconds"] is not None else "n/a"
         lines.append(
-            f"| {row['engine_id']} | {row['status']} | {row['inputs']} | {seconds} | "
+            f"| {row['format_family']} | {row['engine_id']} | {row['status']} | {row['inputs']} | {seconds} | "
             f"{row['source_files_emitted']} | {row['source_bytes_emitted']} | "
             f"{row['all_output_files']} | {row['all_output_bytes']} | {f1} |"
         )
-    lines.extend(["", "## Interpretation", "", "File volume and runtime are operational metrics. Token F1 is a lexical similarity proxy, not a semantic-equivalence score.", ""])
+    if report.get("binary_triage"):
+        lines.extend(["", "## Binary Triage (non-decompilation)", "", "| Tool | Status | Inputs |", "|---|---|---:|"])
+        for tool_id, info in sorted(report["binary_triage"].items()):
+            lines.append(f"| {tool_id} | {info.get('status')} | {info.get('inputs_detected', 0)} |")
+    lines.extend([
+        "",
+        "## Interpretation",
+        "",
+        "File volume and runtime are operational metrics. Token F1 is a lexical similarity proxy, not a semantic-equivalence score.",
+        "Only compare engines within the same format family.",
+        "",
+    ])
     (output / "engine-benchmark.md").write_text("\n".join(lines), encoding="utf-8")
     return report

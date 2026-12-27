@@ -86,7 +86,18 @@ Install Rizin with rz-ghidra for native pseudocode. pycdc, JADX and binary-triag
 
 ## Verification
 
-Tests create synthetic source files and a JAR containing a traversal attempt. They verify source copy, output manifests/browser, safe extraction and output-root restrictions. CI test success does not assert that a specific proprietary application can be decompiled. Real application results are reported per engine with unavailable, not_applicable, partial or succeeded statuses.
+Tests create synthetic source files and a JAR containing a traversal attempt. They verify source copy, output manifests/browser, safe extraction and output-root restrictions. Additional tests cover APK/DEX, JAR/CLASS, .NET, Python `.pyc`, PyInstaller chaining, Electron ASAR, PE/ELF/Mach-O and extensionless native binaries, primary executable prioritization, timeout/empty/stale output handling, missing JARs/invalid env vars, and `source-batch` multi-app discovery and failure isolation. CI test success does not assert that a specific proprietary application can be decompiled. Real application results are reported per engine with `unavailable`, `not_applicable`, `empty`, `failed`, `timed_out`, `partial` or `succeeded` statuses.
+
+## Adapter hardening (Phase 12 audit)
+
+- Windows `.bat`/`.cmd` wrappers (`jadx.bat`, `asar.cmd`, `apktool.bat`, `analyzeHeadless.bat`) are explicitly executed via `cmd.exe /d /s /c` with `shell=False` in both `source_recovery.py` and `source_recovery_addons.py`.
+- Per-invocation stdout/stderr logs are saved under `decompiled/_logs/<engine>/`.
+- `pycdc` no longer emits empty 0-byte `.py` files on failure.
+- Native binary selection (`prioritize_native_binaries`) prioritizes primary app executables matching `desktop_targets.yaml` and skips uninstallers (`unins*`, `vc_redist*`) when real executables exist.
+- `pyinstxtractor-ng` prioritizes executables containing the PyInstaller `MEI` cookie.
+- `check_source_engines()` is shared between `source-engines` and `source-batch` and flags missing JAR files and invalid `GHIDRA_HOME` paths explicitly.
+- Reconstructed source counts exclude raw extracted archive copies and `_logs/`.
+- `source-browser.html` links `recovered/`, `decompiled/`, `extracted/`, and `analysis/` (including `source-maps/`).
 
 ## Phase 12 — six additional engines and benchmarking
 

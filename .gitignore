@@ -24,6 +24,8 @@ private/
 
 # Local desktop evidence bundles can contain screenshots, recordings, UI trees and PML traces.
 desktop-reports/
+source-recovery-batch/
+source-reports/
 *.pml
 
 # Python

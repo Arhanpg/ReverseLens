@@ -75,6 +75,14 @@ Check tool readiness:
 
     py -m reverselens_desktop source-engines
 
+Run sequential multi-app discovery and benchmarking (recommended for all installed apps):
+
+    py -m reverselens_desktop source-batch --all-installed --out "D:\ReverseLens-Reports\source-recovery-batch" --native --analysis --preinstalled-only
+
+Override or supply explicit paths via `--path-map map.json` (JSON object mapping `application_id` to path or `{"path": "...", "version": "..."}`). Discovery uses `--path-map`, Windows Uninstall Registry keys, and Start Menu `.lnk` targets — paths are never guessed, and apps are never installed, uninstalled, launched, or modified. Each discovered app invokes `run_source_benchmark` once (no duplicate `source-extract` pass).
+
+See [`VIDEO_EDITOR_AUDIT_AND_TOOLCHAIN.md`](VIDEO_EDITOR_AUDIT_AND_TOOLCHAIN.md) for the 17-application Video Editor Agent audit matrix and toolchain comparison study.
+
 Run extraction and recovery:
 
     py -m reverselens_desktop source-extract --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App"
