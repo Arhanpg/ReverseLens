@@ -201,3 +201,9 @@ Contributions should add tested adapters, fixtures, normalized evidence types, b
 ## License
 
 See [LICENSE](LICENSE). Third-party engines retain their own licenses; integration does not relicense them. Review compatibility and attribution requirements before redistribution or hosted deployment.
+
+## Role in the internal agent ecosystem
+
+ReverseLens is an internal authorised reverse-engineering and QA workbench, not a product planned for external launch. Its acceptance is based on evidence integrity, engine accuracy, reproducibility, security, authorization, resource use and downstream integration—not external market validation or customer acquisition. Its findings can inform target products, but must never be treated as permission to clone competitor code or protected assets.
+
+See the [Agent Ecosystem Operating Model](https://github.com/Arhanpg/BUSINESS-/blob/main/AGENT_ECOSYSTEM_OPERATING_MODEL.md).
