@@ -40,9 +40,9 @@ public class ExportFunctions extends GhidraScript {
             return;
         }
         File output = new File(args[0]);
-        int maxFunctions = 300;
+        int maxFunctions = 120;
         if (args.length > 1) {
-            try { maxFunctions = Math.max(1, Math.min(2000, Integer.parseInt(args[1]))); }
+            try { maxFunctions = Math.max(1, Math.min(500, Integer.parseInt(args[1]))); }
             catch (NumberFormatException ignored) { }
         }
         File parent = output.getAbsoluteFile().getParentFile();
@@ -91,7 +91,7 @@ public class ExportFunctions extends GhidraScript {
                 writer.write("\"body_bytes\":" + function.getBody().getNumAddresses() + ",");
                 writer.write("\"decompile_error\":\"" + jsonEscape(error) + "\",");
                 // Cap individual pseudocode records. This keeps large binaries bounded.
-                String capped = pseudocode.length() > 40000 ? pseudocode.substring(0, 40000) : pseudocode;
+                String capped = pseudocode.length() > 20000 ? pseudocode.substring(0, 20000) : pseudocode;
                 writer.write("\"pseudocode_truncated\":" + (pseudocode.length() > capped.length()) + ",");
                 writer.write("\"pseudocode\":\"" + jsonEscape(capped) + "\"}");
                 exported++;
