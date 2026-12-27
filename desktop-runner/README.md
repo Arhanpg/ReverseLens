@@ -169,3 +169,19 @@ py -m compileall -q .\desktop-runner\reverselens_desktop
 - Automatic uninstall runs only when all six ownership, policy, `--keep`, graceful-close, and package-match checks pass.
 - No process is ever force-killed.
 - Keep screenshots, recordings, raw UI trees, and PML files local; never commit them to Git.
+
+
+## Application source extraction and code recovery
+
+Use the source-recovery pipeline to inspect the **files and code shipped inside an installed app**, rather than only its UI or currently loaded modules.
+
+    py -m reverselens_desktop source-engines
+    py -m reverselens_desktop source-extract --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App"
+
+Add --native for opt-in Ghidra/Rizin pseudocode and --analysis for Detect It Easy, FLOSS and capa triage. Output includes a SHA-256 file inventory, copied original source files, extracted packages, per-engine decompilation folders, manifest.json, searchable source-browser.html and a VS Code workspace file.
+
+Integrated optional engines: ILSpyCmd (.NET), JADX (Android DEX/APK), Vineflower and CFR (JVM), pycdc (Python bytecode), @electron/asar (Electron packages), Ghidra and Rizin/rz-ghidra (native pseudocode). Detect It Easy, FLOSS and capa provide supporting triage, not source reconstruction. Candidate integrations are listed in config/source_engines.yaml.
+
+Exact source is copied only when the application ships source files or source maps. Decompiled output is reconstructed and can lose comments, names, project files or formatting. Native pseudocode is not original C/C++/Rust/Go. The target is not launched or modified.
+
+See the Phase 11 Source Recovery Architecture document and run scripts/setup-source-recovery.ps1 to install the optional ILSpyCmd and Electron ASAR CLIs.
