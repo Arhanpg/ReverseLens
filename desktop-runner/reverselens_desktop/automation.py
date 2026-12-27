@@ -117,6 +117,41 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
                 errors.append(f"steps[{index}] press_shortcut has unsupported keys")
         if action == "assert_media" and not isinstance(step.get("path"), str):
             errors.append(f"steps[{index}] assert_media requires path")
+    feature_matrix = scenario.get("feature_matrix", {})
+    required_features = scenario.get("required_workflow_features", [])
+    if not isinstance(feature_matrix, dict):
+        errors.append("feature_matrix must be a mapping")
+        feature_matrix = {}
+    if not isinstance(required_features, list) or not all(isinstance(value, str) and value for value in required_features):
+        errors.append("required_workflow_features must be a list of feature IDs")
+    else:
+        for feature_id in required_features:
+            feature = feature_matrix.get(feature_id)
+            if not isinstance(feature, dict):
+                errors.append(f"required workflow feature '{feature_id}' has no feature_matrix entry")
+                continue
+            if feature.get("expected_status") not in {"supported", "unsupported_by_product"}:
+                errors.append(f"feature '{feature_id}' must declare supported or unsupported_by_product")
+            evidence_ids = feature.get("evidence_step_ids")
+            if not isinstance(evidence_ids, list) or not evidence_ids or not all(isinstance(item, str) for item in evidence_ids):
+                errors.append(f"feature '{feature_id}' must reference evidence_step_ids")
+    if scenario.get("workflow_class", "ui_smoke") == "editing_workflow":
+        required_l3_flags = (
+            "project_created",
+            "synthetic_media_imported",
+            "timeline_operation_verified",
+            "save_reopen_verified",
+            "export_verified",
+        )
+        flags = scenario.get("workflow_assertions", {})
+        if not isinstance(flags, dict):
+            errors.append("workflow_assertions must be a mapping")
+        else:
+            for flag in required_l3_flags:
+                if flags.get(flag) is not True:
+                    errors.append(f"editing_workflow requires workflow_assertions.{flag}: true")
+        if "export_verified" in required_features and "save_reopen_verified" in required_features:
+            pass
     if has_mutation:
         required_safety = (
             "disposable_workspace",
@@ -370,6 +405,45 @@ def run_scenario(
 
     if status == "passed" and len(step_results) != len(scenario["steps"]):
         status = "partial"
+    passed_step_ids = {step["id"] for step in step_results if step["status"] == "passed"}
+    feature_matrix = scenario.get("feature_matrix", {})
+    required_features = scenario.get("required_workflow_features", [])
+    feature_results: dict[str, Any] = {}
+    missing_required_features: list[str] = []
+    for feature_id in required_features:
+        feature = feature_matrix.get(feature_id, {})
+        evidence_ids = feature.get("evidence_step_ids", []) if isinstance(feature, dict) else []
+        evidence_passed = bool(evidence_ids) and all(step_id in passed_step_ids for step_id in evidence_ids)
+        expected = feature.get("expected_status") if isinstance(feature, dict) else None
+        evidence_status = "passed" if evidence_passed else "failed"
+        feature_results[feature_id] = {
+            "expected_status": expected,
+            "evidence_step_ids": evidence_ids,
+            "evidence_status": evidence_status,
+            "passed": evidence_passed,
+        }
+        if not evidence_passed:
+            missing_required_features.append(feature_id)
+
+    workflow_class = scenario.get("workflow_class", "ui_smoke")
+    media_assertions = [
+        step for step in step_results
+        if step.get("action") == "assert_media" and step.get("status") == "passed"
+    ]
+    workflow_assertions = scenario.get("workflow_assertions", {})
+    l3_ready = (
+        status == "passed"
+        and workflow_class == "editing_workflow"
+        and bool(required_features)
+        and not missing_required_features
+        and bool(media_assertions)
+        and all(workflow_assertions.get(key) is True for key in (
+            "project_created", "synthetic_media_imported", "timeline_operation_verified",
+            "save_reopen_verified", "export_verified",
+        ))
+    )
+    if workflow_class == "editing_workflow" and not l3_ready and status == "passed":
+        status = "partial"
     report = {
         "schema_version": "1.0.0",
         "scenario_id": scenario["scenario_id"],
@@ -382,7 +456,13 @@ def run_scenario(
         "steps_executed": len(step_results),
         "steps_passed": sum(1 for step in step_results if step["status"] == "passed"),
         "steps_failed": sum(1 for step in step_results if step["status"] == "failed"),
-        "workflow_class": scenario.get("workflow_class", "ui_smoke"),
+        "workflow_class": workflow_class,
+        "analysis_maturity": "L3" if l3_ready else "L2" if status == "passed" else "L1",
+        "l3_ready": l3_ready,
+        "workflow_assertions": workflow_assertions,
+        "required_workflow_features": required_features,
+        "feature_results": feature_results,
+        "missing_required_features": missing_required_features,
         "safety": scenario.get("safety", {}),
         "steps": step_results,
     }
@@ -438,7 +518,9 @@ def write_scenario_authoring_brief(
         "6. Verify saved files and rendered media with ffprobe; use screenshot/XML evidence before and after each meaningful workflow step.",
         "7. If the surface is custom-drawn and WinCore cannot expose controls, try the configured WebView2/Chromium context or Tesseract OCR as a locator hint. Never click low-confidence or ambiguous OCR matches.",
         "8. Do not sign in, upload, publish, subscribe, download stock assets, or open a user's existing project.",
-        "9. If no deterministic safe locator/automation path exists, mark that feature blocked/not_observed. Do not report a workflow as passed.",
+        "9. Fill required_workflow_features and feature_matrix. Every required feature must cite one or more passed evidence_step_ids.",
+        "10. Set workflow_class: editing_workflow and all five workflow_assertions true only after observing project creation, synthetic media import, a timeline edit, save/reopen and a locally exported video that passes ffprobe.",
+        "11. If no deterministic safe locator/automation path exists, mark that feature blocked/not_observed. Do not report a workflow as passed.",
         "",
         "## Scenario safety block (required for mutating tests)",
         "",
