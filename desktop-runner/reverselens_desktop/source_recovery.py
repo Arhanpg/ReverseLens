@@ -44,6 +44,45 @@ def _within(p: Path, root: Path) -> bool:
         return False
 
 
+def source_revision_metadata() -> dict[str, Any]:
+    """Capture Git provenance without exposing local paths or changed filenames."""
+    repository_root = next(
+        (parent for parent in Path(__file__).resolve().parents if (parent / ".git").exists()),
+        None,
+    )
+    if repository_root is None:
+        return {"status": "not_git_checkout"}
+
+    def _git(*arguments: str) -> str:
+        completed = subprocess.run(
+            ["git", *arguments],
+            cwd=repository_root,
+            capture_output=True,
+            text=True,
+            errors="replace",
+            timeout=5,
+            check=False,
+            shell=False,
+        )
+        if completed.returncode != 0:
+            raise RuntimeError("git command failed")
+        return completed.stdout.strip()
+
+    try:
+        revision = _git("rev-parse", "HEAD")
+        branch = _git("branch", "--show-current")
+        working_state = _git("status", "--porcelain=v1")
+        return {
+            "status": "recorded",
+            "commit": revision,
+            "branch": branch or None,
+            "working_tree_dirty": bool(working_state),
+            "uncommitted_entry_count": len(working_state.splitlines()) if working_state else 0,
+        }
+    except (OSError, subprocess.TimeoutExpired, RuntimeError):
+        return {"status": "unavailable"}
+
+
 def _slug(s: str) -> str:
     return "".join(c if c.isalnum() or c in "-_." else "_" for c in s)[:80] or "item"
 
@@ -1065,6 +1104,7 @@ def run_source_recovery(
         "status": "succeeded" if copied_count or reconstructed or archive_files_extracted or maps["embedded_source_files_written"] else "partial",
         "input": str(source),
         "application_root": str(root),
+        "source_revision": source_revision_metadata(),
         "files_inventoried": len(rows),
         "kind_counts": kind_counts,
         "bytes_scanned": scanned,
