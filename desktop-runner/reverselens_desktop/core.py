@@ -791,11 +791,87 @@ def run_inspection(
 
     finished_at = datetime.now(timezone.utc).isoformat()
     statuses = [detail.get("status", "partial") for detail in engines.values() if isinstance(detail, dict)]
+    winapp_result = engines.get("winapp-cli", {})
+    uia_coverage = winapp_result.get("ui_coverage", {}) if isinstance(winapp_result, dict) else {}
+    pywinauto_result = engines.get("pywinauto", {})
+    pe_result = engines.get("pefile", {})
+    visual_files = set(winapp_result.get("files", [])) if isinstance(winapp_result, dict) else set()
+    has_visual_evidence = (
+        "screenshot.png" in visual_files
+        and "recording.mp4" in visual_files
+    )
+    has_semantic_uia = bool(
+        uia_coverage.get("tree_node_count")
+        or uia_coverage.get("interactive_node_count")
+        or uia_coverage.get("semantic_search_match_total")
+        or (isinstance(pywinauto_result, dict) and pywinauto_result.get("control_count", 0))
+    )
+    coverage_assessment = {
+        "process_discovery": {
+            "status": initial_discovery.get("status"),
+            "process_count": len(initial_discovery.get("processes", [])),
+        },
+        "visual_evidence": {
+            "status": "observed" if has_visual_evidence else "incomplete",
+            "screenshot_present": "screenshot.png" in visual_files,
+            "recording_present": "recording.mp4" in visual_files,
+        },
+        "semantic_ui_automation": {
+            "status": "observed" if has_semantic_uia else "limited_or_unavailable",
+            "winapp_tree_nodes": uia_coverage.get("tree_node_count", 0),
+            "winapp_interactive_nodes": uia_coverage.get("interactive_node_count", 0),
+            "winapp_search_matches": uia_coverage.get("semantic_search_match_total", 0),
+            "pywinauto_controls": pywinauto_result.get("control_count", 0) if isinstance(pywinauto_result, dict) else 0,
+        },
+        "binary_metadata": {
+            "status": "observed" if isinstance(pe_result, dict) and pe_result.get("files_inspected", 0) else "limited_or_unavailable",
+            "loaded_pe_files": pe_result.get("files_inspected", 0) if isinstance(pe_result, dict) else 0,
+        },
+        "application_workflow_semantics": {
+            "status": "requires_profiled_operator_test",
+            "note": "A generic passive capture does not establish timeline editing, export behavior, keyboard workflows, plugin semantics or project-file structure.",
+        },
+        "runtime_system_trace": {
+            "status": engines.get("sysinternals-procmon", {}).get("status", "not_selected")
+            if isinstance(engines.get("sysinternals-procmon", {}), dict)
+            else "not_selected",
+        },
+    }
+    quality_gaps: list[str] = []
+    if not has_visual_evidence:
+        quality_gaps.append("visual_evidence_incomplete")
+    if not has_semantic_uia:
+        quality_gaps.append("semantic_uia_limited_or_unavailable")
+    if not isinstance(pe_result, dict) or not pe_result.get("files_inspected", 0):
+        quality_gaps.append("binary_metadata_limited_or_unavailable")
+    if initial_discovery.get("status") == "ambiguous":
+        quality_gaps.append("ambiguous_process_discovery")
+    if not any(
+        isinstance(profile_result, dict) and profile_result.get("status") == "succeeded"
+        for profile_result in [engines.get("winapp-cli"), engines.get("pywinauto"), engines.get("pefile")]
+    ):
+        quality_gaps.append("no_engine_produced_successful_evidence")
+
+    # Distinguish command success from analytical completeness. Sparse UIA is a
+    # partial analysis even if all tools returned exit code 0.
+    critical_engine_statuses = [
+        detail.get("status", "partial")
+        for key, detail in engines.items()
+        if key != "sysinternals-procmon" and isinstance(detail, dict)
+    ]
+    engine_execution_complete = bool(critical_engine_statuses) and all(
+        status == "succeeded" for status in critical_engine_statuses
+    )
     overall_status = (
         "succeeded"
-        if statuses and all(s == "succeeded" for s in statuses) and initial_discovery["status"] != "ambiguous"
+        if engine_execution_complete
+        and initial_discovery["status"] != "ambiguous"
+        and has_visual_evidence
+        and has_semantic_uia
         else "partial"
     )
+    if quality_gaps:
+        warnings.append("Evidence completeness gaps: " + ", ".join(quality_gaps) + ".")
     for eng_id, detail in engines.items():
         if isinstance(detail, dict) and detail.get("status") == "failed":
             errors.append(f"{eng_id}: {detail.get('error', 'failed')}")
@@ -857,6 +933,8 @@ def run_inspection(
         "processes_after": _process_summary(final_discovery["processes"]),
         "selected_engine_ids": sorted(selected),
         "engine_results": engines,
+        "coverage_assessment": coverage_assessment,
+        "quality_gaps": quality_gaps,
         "errors": errors,
         "warnings": warnings,
         "cleanup_result": cleanup_result or {"status": "not_performed"},
@@ -868,6 +946,11 @@ def run_inspection(
         ],
     }
 
+    # Seed the report's artifact count with real evidence already created. The first
+    # report pass then becomes part of the final hashed evidence inventory.
+    manifest["evidence"] = collect_evidence_inventory(output_dir)
+    write_session_reports(output_dir, manifest, initial_discovery)
+    manifest["evidence"] = collect_evidence_inventory(output_dir)
     write_session_reports(output_dir, manifest, initial_discovery)
     manifest["evidence"] = collect_evidence_inventory(output_dir)
     write_json(output_dir / "manifest.json", manifest)
