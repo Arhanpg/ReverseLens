@@ -15,6 +15,12 @@ from typing import Any
 import psutil
 
 from .discovery import discover_processes
+from .engine_registry import load_engine_registry
+from .wincore import wincore_capture
+from .static_engines import lief_capture, ilspy_capture, ghidra_capture
+from .media import ffprobe_capture
+from .ocr import tesseract_capture
+from .webview import playwright_capture
 from .evidence import (
     collect_evidence_inventory,
     generate_session_id,
@@ -26,7 +32,11 @@ from .evidence import (
 PROCMon_MINIMUM_BUILD = 22000
 MAX_UIA_ELEMENTS = 5000
 MAX_MODULES = 300
-ALLOWED_ENGINE_IDS = frozenset({"winapp-cli", "pywinauto", "pefile", "sysinternals-procmon"})
+ALLOWED_ENGINE_IDS = frozenset(load_engine_registry().by_id())
+DEFAULT_DESKTOP_ENGINES = (
+    "appium-wincore", "winapp-cli", "pywinauto", "pefile",
+    "lief", "ilspycmd", "ffprobe",
+)
 
 
 class DesktopRunnerError(RuntimeError):
@@ -768,11 +778,21 @@ def run_inspection(
     if not 1 <= duration_seconds <= 180:
         raise DesktopRunnerError("duration_seconds must be between 1 and 180.")
 
-    selected = set(engine_ids or ["winapp-cli", "pywinauto", "pefile"])
+    selected = set(engine_ids or DEFAULT_DESKTOP_ENGINES)
     if capture_procmon:
         selected.add("sysinternals-procmon")
     if not selected or not selected.issubset(ALLOWED_ENGINE_IDS):
         raise DesktopRunnerError("One or more selected desktop engine IDs are invalid.")
+    engine_catalog = load_engine_registry().by_id()
+    non_executable = sorted(
+        engine_id for engine_id in selected
+        if not engine_catalog[engine_id].executable_adapter
+    )
+    if non_executable:
+        raise DesktopRunnerError(
+            "Selected engine(s) have catalog entries but no executable adapter: "
+            + ", ".join(non_executable)
+        )
     if capture_procmon and "sysinternals-procmon" not in selected:
         raise DesktopRunnerError("Procmon capture requires sysinternals-procmon in engine_ids.")
 
@@ -803,6 +823,13 @@ def run_inspection(
     inspection_logs.append(f"Initial process discovery status: {initial_discovery['status']} ({len(initial_discovery['processes'])} process(es)).")
 
     engines: dict[str, Any] = {}
+    if "appium-wincore" in selected:
+        engines["appium-wincore"] = wincore_capture(
+            combined_names,
+            output_dir / "appium-wincore",
+            webview_enabled=False,
+        )
+        inspection_logs.append(f"appium-wincore status: {engines['appium-wincore'].get('status')}")
     if "winapp-cli" in selected:
         engines["winapp-cli"] = winapp_capture(process_names[0], output_dir / "winapp-cli", duration_seconds)
         inspection_logs.append(f"winapp-cli status: {engines['winapp-cli'].get('status')}")
@@ -819,6 +846,31 @@ def run_inspection(
             else {"status": "not_requested"}
         )
         inspection_logs.append(f"sysinternals-procmon status: {engines['sysinternals-procmon'].get('status')}")
+    if "lief" in selected:
+        engines["lief"] = lief_capture(combined_names, output_dir / "lief")
+        inspection_logs.append(f"lief status: {engines['lief'].get('status')}")
+    if "ilspycmd" in selected:
+        engines["ilspycmd"] = ilspy_capture(combined_names, output_dir / "ilspycmd")
+        inspection_logs.append(f"ilspycmd status: {engines['ilspycmd'].get('status')}")
+    if "ghidra-headless" in selected:
+        engines["ghidra-headless"] = ghidra_capture(
+            combined_names, output_dir / "ghidra-headless", enabled=True
+        )
+        inspection_logs.append(f"ghidra-headless status: {engines['ghidra-headless'].get('status')}")
+    if "ffprobe" in selected:
+        engines["ffprobe"] = ffprobe_capture(output_dir / "ffprobe")
+        inspection_logs.append(f"ffprobe status: {engines['ffprobe'].get('status')}")
+    if "playwright-cdp" in selected:
+        engines["playwright-cdp"] = playwright_capture(output_dir / "playwright-cdp")
+        inspection_logs.append(f"playwright-cdp status: {engines['playwright-cdp'].get('status')}")
+    if "tesseract-ocr" in selected:
+        screenshot = output_dir / "appium-wincore" / "appium-screenshot.png"
+        if not screenshot.is_file():
+            screenshot = output_dir / "winapp-cli" / "screenshot.png"
+        engines["tesseract-ocr"] = tesseract_capture(
+            screenshot, output_dir / "tesseract-ocr"
+        )
+        inspection_logs.append(f"tesseract-ocr status: {engines['tesseract-ocr'].get('status')}")
 
     final_discovery = discover_processes(process_names, secondary_process_names)
     if final_discovery["status"] == "not_found":
