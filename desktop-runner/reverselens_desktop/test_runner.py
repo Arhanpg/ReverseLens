@@ -5,6 +5,7 @@ import json
 import os
 import re
 import time
+import yaml
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -29,7 +30,7 @@ from .lifecycle import (
     prepare_application,
 )
 from .media import generate_synthetic_fixtures
-from .registry import DesktopTarget
+from .registry import DesktopTarget, load_catalog
 from .wincore import attach_wincore_session
 
 
@@ -230,8 +231,30 @@ def run_auto_test(
             launch_logs=launch_logs,
         )
 
-        fixture_result = generate_synthetic_fixtures(test_workspace)
+        app_version = _read_application_version(session_dir)
+        scenario = scenario_path or (
+            Path(__file__).resolve().parents[1] / "config" / "generated_scenarios" / f"{target.application_id}.yaml"
+        )
+        scenario_definition: dict[str, Any] = {}
+        if scenario.is_file():
+            try:
+                loaded = yaml.safe_load(scenario.read_text(encoding="utf-8"))
+                scenario_definition = loaded if isinstance(loaded, dict) else {}
+            except (OSError, yaml.YAMLError) as exc:
+                scenario_definition = {"scenario_load_error": f"{type(exc).__name__}: {exc}"}
+
+        requires_fixtures = (
+            not scenario.is_file()
+            or scenario_definition.get("workflow_class") == "editing_workflow"
+            or scenario_definition.get("requires_synthetic_media") is True
+        )
+        fixture_result = (
+            generate_synthetic_fixtures(test_workspace)
+            if requires_fixtures
+            else {"status": "not_required", "reason": "scenario_does_not_require_media_fixtures"}
+        )
         write_json(session_dir / "test-workspace" / "fixture-status.json", fixture_result)
+
         fixture_vars: dict[str, str] = {"workspace": str(test_workspace.resolve())}
         if fixture_result.get("status") == "succeeded":
             fixture_rows = {
@@ -244,11 +267,6 @@ def run_auto_test(
                 "fixtures_image": fixture_rows.get("image", ""),
                 "fixtures_subtitles": fixture_rows.get("subtitles", ""),
             })
-
-        app_version = _read_application_version(session_dir)
-        scenario = scenario_path or (
-            Path(__file__).resolve().parents[1] / "config" / "generated_scenarios" / f"{target.application_id}.yaml"
-        )
         automation_output = session_dir / "automation"
         scenario_result: dict[str, Any]
         if not scenario.is_file():
@@ -257,7 +275,7 @@ def run_auto_test(
                 application_id=target.application_id,
                 display_name=target.display_name,
                 application_version=app_version,
-                test_profile=target.test_profile.__dict__ if hasattr(target.test_profile, "__dict__") else {},
+                test_profile=load_catalog().get_profile(target.test_profile.profile_id) or {},
                 wincore_result=manifest.get("engine_results", {}).get("appium-wincore", {}),
             )
             scenario_result = {
@@ -269,7 +287,7 @@ def run_auto_test(
                 "steps": [],
                 "l3_ready": False,
             }
-        elif fixture_result.get("status") != "succeeded":
+        elif requires_fixtures and fixture_result.get("status") != "succeeded":
             scenario_result = {
                 "status": "blocked",
                 "reason": "synthetic_media_fixture_generation_failed",
