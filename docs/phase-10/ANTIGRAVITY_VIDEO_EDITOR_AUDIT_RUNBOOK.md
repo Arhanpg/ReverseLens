@@ -261,6 +261,8 @@ Use the following as the execution prompt after checking out the feature branch:
 > At the end, remove only apps that the journal proves were installed solely for this test and that are closed. Use exact package IDs only. If there is uncertainty, keep the package and report it. Never delete pre-existing apps. Do not commit raw evidence or secrets to Git. Finish by producing a concise audit summary and a list of remaining gaps; do not modify testing_status to passed without actual local evidence.
 
 
+For the complete autonomous loop, give AntiGravity [ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md](ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md). The following runbook documents the same commands and safety gates in detail.
+
 # Updated unattended automation workflow (2026-12-27)
 
 This section supersedes the earlier manual-Enter workflow for new desktop tests. The legacy \`run\` command remains available for passive capture; **use \`auto-test\` or the deep-analysis orchestrator for unattended tests.**
