@@ -150,6 +150,7 @@ def engine_availability() -> list[dict[str, Any]]:
     catalog = load_engine_registry()
     import importlib.util
     import shutil
+    import subprocess
 
     module_map = {
         "appium-wincore": "appium",
@@ -163,7 +164,7 @@ def engine_availability() -> list[dict[str, Any]]:
         "ghidra-headless": ("analyzeHeadless.bat", "analyzeHeadless"),
         "tesseract-ocr": ("tesseract", "tesseract.exe"),
         "ffprobe": ("ffprobe", "ffprobe.exe"),
-        "procmon": ("Procmon64.exe", "Procmon.exe"),
+        "sysinternals-procmon": ("Procmon64.exe", "Procmon.exe"),
     }
     rows: list[dict[str, Any]] = []
     for engine in catalog.engines:
@@ -171,12 +172,25 @@ def engine_availability() -> list[dict[str, Any]]:
         module = module_map.get(engine.engine_id)
         if module and importlib.util.find_spec(module) is None:
             missing.append(f"python:{module}")
+        executable = None
         for command in command_map.get(engine.engine_id, ()):
-            if shutil.which(command):
+            executable = shutil.which(command)
+            if executable:
                 break
-        else:
-            if command_map.get(engine.engine_id):
-                missing.append("command:" + "/".join(command_map[engine.engine_id]))
+        if command_map.get(engine.engine_id) and not executable:
+            missing.append("command:" + "/".join(command_map[engine.engine_id]))
+
+        if engine.engine_id == "appium-wincore" and executable:
+            try:
+                result = subprocess.run(
+                    [executable, "driver", "list", "--installed"],
+                    capture_output=True, text=True, errors="replace",
+                    timeout=30, check=False, shell=False,
+                )
+                if result.returncode != 0 or "wincore" not in (result.stdout + result.stderr).lower():
+                    missing.append("appium-driver:wincore")
+            except (OSError, subprocess.TimeoutExpired):
+                missing.append("appium-driver:wincore")
         rows.append({
             "engine_id": engine.engine_id,
             "name": engine.name,
