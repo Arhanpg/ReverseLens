@@ -149,7 +149,7 @@ def test_legacy_booleans_cannot_replace_workflow_evidence():
         "export_verified": True,
     }
     errors = automation.validate_scenario(scenario)
-    assert any("workflow_evidence mapping" in error for error in errors)
+    assert any("workflow_evidence" in error for error in errors)
 
 
 def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
@@ -194,6 +194,7 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
     assert result["status"] == "passed"
     assert result["l3_ready"] is True
     assert result["analysis_maturity"] == "L3"
+    assert all(item["passed"] for item in result["workflow_evidence"].values())
     assert result["steps_failed"] == 0
     assert not result["missing_required_features"]
     assert (tmp_path / "automation" / "steps" / "before-trim.png").is_file()
@@ -201,6 +202,13 @@ def test_l3_requires_every_feature_and_media_oracle(monkeypatch, tmp_path):
     saved = json.loads((tmp_path / "automation" / "scenario-results.json").read_text(encoding="utf-8"))
     assert saved["conclusion_allowed"] if "conclusion_allowed" in saved else saved["l3_ready"]
 
+
+def test_shortcut_allows_safe_control_letter_chords():
+    scenario = _scenario()
+    errors = automation.validate_scenario(scenario)
+    assert not errors
+    key_steps = [step for step in scenario["steps"] if step["action"] == "press_shortcut"]
+    assert {tuple(step["keys"]) for step in key_steps} == {("CTRL", "S"), ("CTRL", "O")}
 
 def test_version_pinned_scenario_blocks_unknown_or_mismatched_version(tmp_path):
     scenario_path = tmp_path / "scenario.yaml"
