@@ -10,7 +10,7 @@ requires-python = ">=3.10"
 dependencies = ["requests>=2.32,<3", "psutil>=6.0,<8", "pywinauto>=0.6.9,<1", "pefile>=2024.8.26", "PyYAML>=6.0,<7"]
 
 [project.optional-dependencies]
-test = ["pytest>=8,<10"]
+test = ["pytest>=8,<10", "selenium>=4.37,<5"]
 automation = ["Appium-Python-Client>=6.0,<7"]
 static-analysis = ["lief>=0.17,<1"]
 webview = ["playwright>=1.55,<2"]
