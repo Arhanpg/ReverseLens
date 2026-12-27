@@ -258,7 +258,11 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
     }
     tree_nodes = _json_node_count(structured.get("inspect", {}))
     interactive_nodes = _json_node_count(structured.get("inspect-interactive", {}))
-    semantic_search_count = sum(search_counts.values())
+    all_search_match_count = sum(search_counts.values())
+    semantic_search_count = sum(
+        count for control_type, count in search_counts.items()
+        if control_type in {"buttons", "menu-items", "tabs", "editors", "sliders"}
+    )
     notes = [
         "WinApp CLI records Windows UI Automation observations; it does not recover proprietary source code or undocumented implementation details.",
         "UIA node counts are derived from the documented JSON envelope; custom-drawn/GPU canvases can remain opaque.",
@@ -294,6 +298,7 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
             "interactive_node_count": interactive_nodes,
             "search_match_counts": search_counts,
             "semantic_search_match_total": semantic_search_count,
+            "all_search_match_total": all_search_match_count,
             "accessibility_status": (
                 "observed" if tree_nodes or interactive_nodes or semantic_search_count
                 else "limited_or_unavailable"
@@ -394,6 +399,20 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
         except Exception as exc:
             errors.append(f"window: {type(exc).__name__}")
 
+    control_type_counts: dict[str, int] = {}
+    for item in controls_records:
+        control_type = str(item.get("control_type") or "Unknown")
+        control_type_counts[control_type] = control_type_counts.get(control_type, 0) + 1
+    meaningful_control_types = {
+        "Button", "MenuItem", "TabItem", "Edit", "Slider", "ComboBox",
+        "CheckBox", "RadioButton", "ListItem", "TreeItem", "SplitButton",
+        "Hyperlink", "DataItem", "Spinner", "Toolbar",
+    }
+    meaningful_control_count = sum(
+        count for control_type, count in control_type_counts.items()
+        if control_type in meaningful_control_types
+    )
+
     status = "succeeded" if windows_summary else "partial"
     write_json(output_dir / "windows.json", {
         "status": status,
@@ -407,6 +426,8 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
         "backend": "pywinauto-uia",
         "element_limit": MAX_UIA_ELEMENTS,
         "control_count": len(controls_records),
+        "control_type_counts": control_type_counts,
+        "meaningful_control_count": meaningful_control_count,
         "controls": controls_records,
         "errors": errors[:100],
     })
@@ -415,6 +436,8 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
         "backend": "pywinauto-uia",
         "window_count": len(windows_summary),
         "control_count": len(controls_records),
+        "control_type_counts": control_type_counts,
+        "meaningful_control_count": meaningful_control_count,
         "error_count": len(errors),
         "windows_artifact": "windows.json",
         "controls_artifact": "controls.json",
@@ -806,10 +829,12 @@ def run_inspection(
         and "recording.mp4" in visual_files
     )
     has_semantic_uia = bool(
-        uia_coverage.get("tree_node_count")
-        or uia_coverage.get("interactive_node_count")
+        uia_coverage.get("interactive_node_count")
         or uia_coverage.get("semantic_search_match_total")
-        or (isinstance(pywinauto_result, dict) and pywinauto_result.get("control_count", 0))
+        or (
+            isinstance(pywinauto_result, dict)
+            and pywinauto_result.get("meaningful_control_count", 0)
+        )
     )
     coverage_assessment = {
         "process_discovery": {
@@ -827,6 +852,7 @@ def run_inspection(
             "winapp_interactive_nodes": uia_coverage.get("interactive_node_count", 0),
             "winapp_search_matches": uia_coverage.get("semantic_search_match_total", 0),
             "pywinauto_controls": pywinauto_result.get("control_count", 0) if isinstance(pywinauto_result, dict) else 0,
+            "pywinauto_meaningful_controls": pywinauto_result.get("meaningful_control_count", 0) if isinstance(pywinauto_result, dict) else 0,
         },
         "binary_metadata": {
             "status": "observed" if isinstance(pe_result, dict) and pe_result.get("files_inspected", 0) else "limited_or_unavailable",
