@@ -275,9 +275,9 @@ This script checks and installs a supported Node.js runtime if required, install
 
 Optional components:
 
-    .\scripts\setup-desktop-automation.ps1 -InstallWinAppCli -InstallTesseract -InstallIlSpy
+    .\scripts\setup-desktop-automation.ps1 -InstallWinAppCli -InstallTesseract -InstallIlSpy -InstallMediaTools
 
-Ghidra and FFmpeg are manual opt-ins. Review the official publisher, licence and system requirements before installation; add their executables to PATH and configure GHIDRA_HOME for Ghidra. Do not install a random FFmpeg/codec repack solely because a package name looks familiar.
+The media option verifies the exact WinGet ID `Gyan.FFmpeg` and publisher `Gyan` before installing the portable FFmpeg/FFprobe build. The current manifest declares GPL-3.0; review redistribution obligations before packaging these binaries. Ghidra remains a manual opt-in and requires `GHIDRA_HOME`.
 
 Then run:
 
