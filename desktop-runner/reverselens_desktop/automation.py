@@ -32,6 +32,7 @@ ALLOWED_ACTIONS = {
     "press_shortcut",
     "assert_file_exists",
     "assert_media",
+    "assert_screenshot_diff",
 }
 LOCATOR_STRATEGIES = {"accessibility_id", "xpath", "name", "class_name", "id", "css_selector", "tag_name"}
 MUTATING_ACTIONS = {"click", "send_keys", "press_shortcut"}
@@ -153,15 +154,68 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
             "save_reopen_verified",
             "export_verified",
         )
+        workflow_evidence = scenario.get("workflow_evidence", {})
+        if not isinstance(workflow_evidence, dict):
+            errors.append("editing_workflow requires workflow_evidence mapping")
+            workflow_evidence = {}
+        step_by_id = {
+            str(step.get("id")): step
+            for step in steps
+            if isinstance(step, dict) and isinstance(step.get("id"), str)
+        }
+        rules = {
+            "project_created": {
+                "required_actions": {"click", "send_keys", "press_shortcut"},
+                "required_operations": {"create_project"},
+                "required_assertions": {"assert_file_exists"},
+            },
+            "synthetic_media_imported": {
+                "required_actions": {"click", "send_keys"},
+                "required_operations": {"import_media"},
+                "required_assertions": {"assert_count"},
+            },
+            "timeline_operation_verified": {
+                "required_actions": {"click", "send_keys", "press_shortcut"},
+                "required_operations": {"trim", "split", "move", "ripple", "transition", "effect", "keyframe"},
+                "required_assertions": {"assert_screenshot_diff"},
+            },
+            "save_reopen_verified": {
+                "required_actions": {"click", "send_keys", "press_shortcut"},
+                "required_operations": {"save_project", "reopen_project"},
+                "required_assertions": {"assert_file_exists", "assert_control"},
+            },
+            "export_verified": {
+                "required_actions": {"click", "send_keys"},
+                "required_operations": {"export_media"},
+                "required_assertions": {"assert_media"},
+            },
+        }
+        for flag in required_l3_flags:
+            evidence = workflow_evidence.get(flag)
+            if not isinstance(evidence, dict):
+                errors.append(f"editing_workflow requires workflow_evidence.{flag} mapping")
+                continue
+            evidence_ids = evidence.get("step_ids")
+            if not isinstance(evidence_ids, list) or not evidence_ids or not all(isinstance(step_id, str) for step_id in evidence_ids):
+                errors.append(f"workflow_evidence.{flag}.step_ids must be a non-empty string list")
+                continue
+            selected_steps = [step_by_id.get(step_id) for step_id in evidence_ids]
+            if any(step is None for step in selected_steps):
+                errors.append(f"workflow_evidence.{flag} references an unknown step id")
+                continue
+            rule = rules[flag]
+            actions = {step.get("action") for step in selected_steps}
+            operations = {step.get("operation") for step in selected_steps}
+            if not actions.intersection(rule["required_actions"]):
+                errors.append(f"workflow_evidence.{flag} must include a workflow action")
+            if not operations.intersection(rule["required_operations"]):
+                errors.append(f"workflow_evidence.{flag} must include a matching operation label")
+            if not actions.intersection(rule["required_assertions"]):
+                errors.append(f"workflow_evidence.{flag} must include the required observable assertion")
+        # Legacy booleans are retained as notes only. They never authorize L3.
         flags = scenario.get("workflow_assertions", {})
-        if not isinstance(flags, dict):
-            errors.append("workflow_assertions must be a mapping")
-        else:
-            for flag in required_l3_flags:
-                if flags.get(flag) is not True:
-                    errors.append(f"editing_workflow requires workflow_assertions.{flag}: true")
-        if "export_verified" in required_features and "save_reopen_verified" in required_features:
-            pass
+        if flags and not isinstance(flags, dict):
+            errors.append("workflow_assertions must be a mapping when supplied")
     if has_mutation:
         required_safety = (
             "disposable_workspace",
@@ -237,6 +291,50 @@ def _capture_step(driver: Any, output_dir: Path, step_id: str) -> list[str]:
     except Exception:
         pass
     return created
+
+
+def _assert_screenshot_diff(
+    output_dir: Path,
+    before_step_id: str,
+    after_step_id: str,
+    minimum_changed_percent: float = 0.2,
+    maximum_changed_percent: float = 95.0,
+) -> dict[str, Any]:
+    """Verify that a workflow action produced an observable UI change."""
+    from PIL import Image, ImageChops
+
+    safe_before = re.sub(r"[^a-zA-Z0-9_.-]", "_", before_step_id)[:80]
+    safe_after = re.sub(r"[^a-zA-Z0-9_.-]", "_", after_step_id)[:80]
+    before_path = output_dir / "steps" / f"{safe_before}.png"
+    after_path = output_dir / "steps" / f"{safe_after}.png"
+    if not before_path.is_file() or not after_path.is_file():
+        raise ScenarioError("Screenshot-diff evidence requires both before and after capture steps.")
+
+    with Image.open(before_path) as before_image:
+        before = before_image.convert("RGB")
+    with Image.open(after_path) as after_image:
+        after = after_image.convert("RGB")
+    if before.size != after.size:
+        raise ScenarioError("Before/after screenshots have different dimensions.")
+    difference = ImageChops.difference(before, after).convert("L")
+    threshold = int(max(0, min(255, 8)))
+    changed = difference.point(lambda pixel: 255 if pixel > threshold else 0)
+    changed_pixels = sum(1 for value in changed.getdata() if value)
+    total_pixels = before.width * before.height
+    percent = (changed_pixels / total_pixels * 100.0) if total_pixels else 0.0
+    passed = minimum_changed_percent <= percent <= maximum_changed_percent
+    return {
+        "passed": passed,
+        "before_step_id": before_step_id,
+        "after_step_id": after_step_id,
+        "width": before.width,
+        "height": before.height,
+        "changed_pixels": changed_pixels,
+        "total_pixels": total_pixels,
+        "changed_percent": round(percent, 4),
+        "minimum_changed_percent": minimum_changed_percent,
+        "maximum_changed_percent": maximum_changed_percent,
+    }
 
 
 def _ffprobe(path: Path, timeout: int = 45) -> dict[str, Any]:
@@ -434,6 +532,23 @@ def run_scenario(
                 result["media"] = media_result
                 if not media_result["passed"]:
                     raise ScenarioError("Media output failed ffprobe validation: " + ", ".join(media_result["failed_checks"]))
+            elif action == "assert_screenshot_diff":
+                before_step_id = str(step.get("before_step_id", ""))
+                after_step_id = str(step.get("after_step_id", ""))
+                if not before_step_id or not after_step_id:
+                    raise ScenarioError("assert_screenshot_diff requires before_step_id and after_step_id.")
+                diff_result = _assert_screenshot_diff(
+                    output_dir,
+                    before_step_id,
+                    after_step_id,
+                    float(step.get("minimum_changed_percent", 0.2)),
+                    float(step.get("maximum_changed_percent", 95.0)),
+                )
+                result["screenshot_diff"] = diff_result
+                if not diff_result["passed"]:
+                    raise ScenarioError(
+                        f"Observed UI change {diff_result['changed_percent']}% is outside the expected range."
+                    )
         except Exception as exc:
             result["status"] = "failed"
             result["error"] = f"{type(exc).__name__}: {exc}"
@@ -468,21 +583,38 @@ def run_scenario(
             missing_required_features.append(feature_id)
 
     workflow_class = scenario.get("workflow_class", "ui_smoke")
+    workflow_evidence = scenario.get("workflow_evidence", {})
+    workflow_evidence_results: dict[str, Any] = {}
+    required_l3_flags = (
+        "project_created",
+        "synthetic_media_imported",
+        "timeline_operation_verified",
+        "save_reopen_verified",
+        "export_verified",
+    )
+    for flag in required_l3_flags:
+        entry = workflow_evidence.get(flag, {}) if isinstance(workflow_evidence, dict) else {}
+        step_ids = entry.get("step_ids", []) if isinstance(entry, dict) else []
+        mapped = [step for step in step_results if step.get("id") in step_ids]
+        passed = bool(step_ids) and len(mapped) == len(step_ids) and all(step.get("status") == "passed" for step in mapped)
+        workflow_evidence_results[flag] = {
+            "step_ids": step_ids,
+            "actions": [step.get("action") for step in mapped],
+            "operations": [step.get("operation") for step in mapped],
+            "passed": passed,
+        }
+
     media_assertions = [
         step for step in step_results
         if step.get("action") == "assert_media" and step.get("status") == "passed"
     ]
-    workflow_assertions = scenario.get("workflow_assertions", {})
     l3_ready = (
         status == "passed"
         and workflow_class == "editing_workflow"
         and bool(required_features)
         and not missing_required_features
         and bool(media_assertions)
-        and all(workflow_assertions.get(key) is True for key in (
-            "project_created", "synthetic_media_imported", "timeline_operation_verified",
-            "save_reopen_verified", "export_verified",
-        ))
+        and all(workflow_evidence_results.get(key, {}).get("passed") for key in required_l3_flags)
     )
     if workflow_class == "editing_workflow" and not l3_ready and status == "passed":
         status = "partial"
@@ -501,7 +633,8 @@ def run_scenario(
         "workflow_class": workflow_class,
         "analysis_maturity": "L3" if l3_ready else "L2" if status == "passed" else "L1",
         "l3_ready": l3_ready,
-        "workflow_assertions": workflow_assertions,
+        "workflow_assertions": scenario.get("workflow_assertions", {}),
+        "workflow_evidence": workflow_evidence_results,
         "required_workflow_features": required_features,
         "feature_results": feature_results,
         "missing_required_features": missing_required_features,
@@ -574,6 +707,7 @@ def write_scenario_authoring_brief(
         "      no_publishing: true",
         "      allow_ui_mutation: true",
         "",
+        "L3 requires workflow_evidence entries to reference passing, typed actions and observable assertions. It does not trust free-standing workflow_assertions booleans.",
         "The test runner rejects mutation scenarios without every safety flag above. It does not execute arbitrary shell commands from a scenario.",
         "",
     ])
