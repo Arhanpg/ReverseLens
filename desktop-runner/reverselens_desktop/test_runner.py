@@ -381,6 +381,83 @@ def run_auto_test(
             "manifest": manifest,
         }
         return result
+    except Exception as exc:
+        # A failed install/launch/process discovery must still yield an auditable
+        # session manifest. Do not leave a directory with logs but no result file.
+        if not manifest:
+            started = datetime.now(timezone.utc).isoformat()
+            manifest = {
+                "schema_version": "1.0.0",
+                "session_id": session_id,
+                "application_id": target.application_id,
+                "app_name": target.display_name,
+                "display_name": target.display_name,
+                "application_version": None,
+                "package_id": target.installation.package_id,
+                "process_names": list(target.processes.primary),
+                "installation_state_before": ownership.state,
+                "installed_by_runner": ownership.installed_by_runner,
+                "created_at": started,
+                "started_at": started,
+                "finished_at": datetime.now(timezone.utc).isoformat(),
+                "overall_status": "partial",
+                "capture_status": "failed",
+                "workflow_suite_status": "blocked",
+                "analysis_maturity": "L0",
+                "conclusion_allowed": False,
+                "workflow_suite": {
+                    "status": "blocked",
+                    "reason": "capture_or_preparation_failed",
+                    "steps": [],
+                    "l3_ready": False,
+                },
+                "engine_results": {},
+                "coverage_assessment": {
+                    "process_discovery": {"status": "not_run", "process_count": 0},
+                    "visual_evidence": {"status": "incomplete", "screenshot_present": False, "recording_present": False},
+                    "semantic_ui_automation": {"status": "limited_or_unavailable", "appium_wincore_actionable_controls": 0},
+                    "binary_analysis": {"status": "not_run", "loaded_pe_files": 0},
+                    "application_workflow_semantics": {
+                        "status": "blocked",
+                        "note": "Application preparation, launch or capture failed before a workflow scenario could execute.",
+                    },
+                    "media_output_validation": {"status": "not_run"},
+                },
+                "quality_gaps": [
+                    "capture_or_preparation_failed",
+                    "workflow_scenario_not_executed",
+                    "no_reverse_engineering_conclusion",
+                ],
+                "errors": [],
+                "warnings": [],
+                "cleanup_result": {"status": "pending"},
+                "limitations": [
+                    "No successful desktop capture or editing workflow was completed.",
+                    "A failed preparation/launch session is not reverse-engineering evidence.",
+                ],
+                "selected_engine_ids": [],
+                "host": {"platform": os.name},
+                "evidence": [],
+            }
+            write_json(session_dir / "application.json", {
+                "application_id": target.application_id,
+                "display_name": target.display_name,
+                "application_version": None,
+                "package_id": target.installation.package_id,
+                "primary_process_names": list(target.processes.primary),
+                "installation_state_before": ownership.state,
+                "installed_by_runner": ownership.installed_by_runner,
+            })
+            write_json(session_dir / "process-inventory.json", {
+                "initial": locals().get("discovery", {"status": "not_run", "processes": [], "primary_matches": [], "secondary_matches": [], "tree": [], "errors": []}),
+                "final": {"status": "not_run", "processes": [], "primary_matches": [], "secondary_matches": [], "tree": [], "errors": []},
+            })
+        manifest.setdefault("errors", []).append(f"{type(exc).__name__}: {exc}")
+        manifest.setdefault("warnings", []).append(
+            "The session did not complete its unattended app/version test; review the failure before retrying."
+        )
+        _refresh_reports(session_dir, manifest)
+        raise
     finally:
         cleanup_result = cleanup_application(
             target,
