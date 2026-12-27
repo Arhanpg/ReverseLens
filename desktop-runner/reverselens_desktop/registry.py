@@ -8,16 +8,14 @@ from typing import Any
 
 import yaml
 
+from .engine_registry import load_engine_registry
+
 APP_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
 PROCESS_NAME_RE = re.compile(r"^[A-Za-z0-9_.+ -]{1,100}$")
 PACKAGE_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]{1,127}$")
 
-ALLOWED_ENGINE_IDS = frozenset({
-    "winapp-cli",
-    "pywinauto",
-    "pefile",
-    "sysinternals-procmon",
-})
+# Engine IDs are maintained centrally in config/desktop_engines.yaml.
+ALLOWED_ENGINE_IDS = frozenset(load_engine_registry().by_id())
 ALLOWED_INSTALL_MODES = frozenset({"winget_or_preinstalled", "preinstalled_only"})
 ALLOWED_PACKAGE_MANAGERS = frozenset({"winget", "none"})
 ALLOWED_INSTALL_METHODS = frozenset({
@@ -530,15 +528,16 @@ def load_catalog(
     c_path = catalog_path or default_catalog_path()
     p_path = profiles_path or default_profiles_path()
     profiles: dict[str, dict[str, Any]] = {}
+    engine_ids = ALLOWED_ENGINE_IDS
     if p_path.is_file():
         raw_profiles = yaml.safe_load(p_path.read_text(encoding="utf-8"))
-        p_errors, profiles = validate_profiles_data(raw_profiles)
+        p_errors, profiles = validate_profiles_data(raw_profiles, engine_ids=engine_ids)
         if p_errors:
             raise RegistryValidationError("; ".join(p_errors))
     if not c_path.is_file():
         raise RegistryValidationError(f"Desktop target catalog not found: {c_path}")
     raw_catalog = yaml.safe_load(c_path.read_text(encoding="utf-8"))
-    errors, catalog = validate_catalog_data(raw_catalog, profiles=profiles)
+    errors, catalog = validate_catalog_data(raw_catalog, engine_ids=engine_ids, profiles=profiles)
     if errors or catalog is None:
         raise RegistryValidationError("; ".join(errors))
     return catalog
