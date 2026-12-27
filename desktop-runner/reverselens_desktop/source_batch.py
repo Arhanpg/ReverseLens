@@ -373,6 +373,8 @@ def resolve_target_installations(
                 pkg_id_tokens = {target.application_id.lower(), *(a.lower() for a in target.aliases)}
                 if not any(pkg_name == tok or pkg_name.endswith("." + tok) for tok in pkg_id_tokens):
                     continue
+                if not _publisher_compatible(pkg.get("publisher"), target):
+                    continue
                 loc = _clean_install_path(pkg.get("install_location"))
                 if loc is not None and loc.is_dir():
                     found = {
@@ -501,10 +503,12 @@ def run_source_batch(
             "engines_available": ready_engines,
             "engines_executed": [],
             "engines_unsupported": [],
-            "engines_unavailable": unavailable_engines,
+            "engines_unavailable": [],
+            "engines_not_ready": unavailable_engines,
             "engines_failed": [],
             "engines_timed_out": [],
             "engines_skipped": [],
+            "engines_unknown": [],
             "engine_statuses": {},
             "output_directory": None,
             "error": disc.get("reason"),
@@ -540,9 +544,8 @@ def run_source_batch(
             entry["reconstructed_source_files"] = report.get("reconstructed_source_files", 0)
             entry["error"] = None
 
-            executed, unsupported, failed, timed_out, skipped = [], [], [], [], []
+            executed, unsupported, unavailable, failed, timed_out, skipped, unknown = [], [], [], [], [], [], []
             engine_statuses: dict[str, str] = {}
-            runtime_unavailable: list[str] = []
             for eng in report.get("engines", []):
                 if not isinstance(eng, dict):
                     continue
@@ -556,7 +559,7 @@ def run_source_batch(
                 elif st in {"not_applicable", "unsupported", "unsupported_format"}:
                     unsupported.append(eid)
                 elif st in {"unavailable", "not_available"}:
-                    runtime_unavailable.append(eid)
+                    unavailable.append(eid)
                 elif st in {"failed", "error"}:
                     failed.append(eid)
                 elif st in {"timed_out", "timeout"}:
@@ -564,13 +567,14 @@ def run_source_batch(
                 elif st in {"skipped", "not_requested", "not_run"}:
                     skipped.append(eid)
                 else:
-                    skipped.append(eid)
+                    unknown.append(eid)
             entry["engines_executed"] = sorted(set(executed))
             entry["engines_unsupported"] = sorted(set(unsupported))
-            entry["engines_unavailable"] = sorted(set(entry["engines_unavailable"]) | set(runtime_unavailable))
+            entry["engines_unavailable"] = sorted(set(unavailable))
             entry["engines_failed"] = sorted(set(failed))
             entry["engines_timed_out"] = sorted(set(timed_out))
             entry["engines_skipped"] = sorted(set(skipped))
+            entry["engines_unknown"] = sorted(set(unknown))
             entry["engine_statuses"] = engine_statuses
         except Exception as exc:
             entry["duration_seconds"] = round(time.perf_counter() - t0, 4)
@@ -630,7 +634,8 @@ def run_source_batch(
             f"{len(r['engines_unavailable'])} unavailable / "
             f"{len(r['engines_failed'])} failed / "
             f"{len(r['engines_timed_out'])} timed out / "
-            f"{len(r['engines_skipped'])} skipped"
+            f"{len(r['engines_skipped'])} skipped / "
+            f"{len(r['engines_unknown'])} unknown"
         )
         md.append(
             f"| `{r['application_id']}` | `{r.get('detected_version') or 'n/a'}` "
