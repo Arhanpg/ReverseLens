@@ -86,6 +86,10 @@ def write_session_reports(
         f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
         f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
         f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
+        f"- **Capture status:** `{manifest.get('capture_status', 'unknown')}`",
+        f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
+        f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
+        f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
         f"- **Host:** `{manifest.get('host', {}).get('platform', 'unknown')}` (build `{manifest.get('host', {}).get('windows_build')}`)",
         "",
         "## Engine Execution Summary",
@@ -225,6 +229,10 @@ def write_session_reports(
 
     # test-results.md
     cleanup = manifest.get("cleanup_result", {})
+    raw_evidence_count = sum(
+        1 for item in manifest.get("evidence", [])
+        if isinstance(item, dict) and not str(item.get("artifact_name", "")).startswith("reports/")
+    )
     tr_lines = [
         f"# Test Results — {display}",
         "",
@@ -236,7 +244,7 @@ def write_session_reports(
         f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
         f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
         f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
-        f"- **Evidence artifacts recorded before report files:** `{len(manifest.get('evidence', []))}`",
+        f"- **Raw evidence artifacts (excluding reports):** `{raw_evidence_count}`",
         "",
         "## Warnings",
         "",
@@ -253,7 +261,7 @@ def write_session_reports(
     else:
         tr_lines.append("- None")
     tr_lines.append("")
-    tr_lines.append("Note: the final manifest contains hashes for the generated reports as well; this count is the real artifact inventory before the report files themselves were written.")
+    tr_lines.append("The manifest evidence array also contains hashes for generated reports; the count above reports the underlying captures and analysis artifacts only.")
     (reports_dir / "test-results.md").write_text("\n".join(tr_lines), encoding="utf-8")
 
 
