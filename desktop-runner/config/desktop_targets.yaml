@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-updated_at: "2026-12-26"
+updated_at: "2026-12-27"
 categories:
   - video-editing
   - image-editing
@@ -41,6 +41,74 @@ targets:
       pe_inventory: true
     testing_status: not_tested
     notes: WinGet package ID and publisher verified via winget show (v10.1.0.4336 on 2026-12-26).
+
+  - application_id: clipchamp
+    display_name: Microsoft Clipchamp
+    aliases: [Clipchamp]
+    category: video-editing
+    platform: windows
+    publisher: Microsoft Corporation
+    installation:
+      mode: preinstalled_only
+      package_manager: none
+      package_id: null
+      expected_publisher: Microsoft Corporation
+      official_install_method: manual_vendor_installer
+      uninstall_policy: never_uninstall_unless_installed_by_runner
+      start_menu_label: Clipchamp
+    processes:
+      primary: [Clipchamp]
+      secondary: []
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: Windows/Store app. ReverseLens inspects an existing installation only; it never auto-installs or uninstalls Clipchamp. Store product ID 9P1J8S7CCWWT may be used manually with winget --source msstore after reviewing Store prompts.
+
+  - application_id: openshot
+    display_name: OpenShot Video Editor
+    aliases: [OpenShot]
+    category: video-editing
+    platform: windows
+    publisher: OpenShot Studios, LLC
+    installation:
+      mode: winget_or_preinstalled
+      package_manager: winget
+      package_id: OpenShot.OpenShot
+      expected_publisher: OpenShot Studios, LLC
+      official_install_method: winget_official
+      uninstall_policy: uninstall_if_installed_by_runner
+      start_menu_label: OpenShot Video Editor
+    processes:
+      primary: [openshot-qt]
+      secondary: [OpenShot]
+    analysis:
+      engines: [winapp-cli, pywinauto, pefile]
+      optional_engines: [sysinternals-procmon]
+    test_profile:
+      profile_id: video-editing
+      requires_interactive_desktop: true
+      requires_disposable_project: true
+      requires_manual_operator: true
+    evidence:
+      screenshots: true
+      recording: true
+      ui_tree: true
+      process_inventory: true
+      pe_inventory: true
+    testing_status: not_tested
+    notes: WinGet package OpenShot.OpenShot; verify package publisher with winget show before install. Process aliases may vary by installer build; use reverselens-desktop info --app openshot to confirm registry metadata and inspect process inventory if discovery is empty.
 
   - application_id: filmora
     display_name: Wondershare Filmora
