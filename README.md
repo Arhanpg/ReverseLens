@@ -207,3 +207,8 @@ See [LICENSE](LICENSE). Third-party engines retain their own licenses; integrati
 ReverseLens is an internal authorised reverse-engineering and QA workbench, not a product planned for external launch. Its acceptance is based on evidence integrity, engine accuracy, reproducibility, security, authorization, resource use and downstream integration—not external market validation or customer acquisition. Its findings can inform target products, but must never be treated as permission to clone competitor code or protected assets.
 
 See the [Agent Ecosystem Operating Model](https://github.com/Arhanpg/BUSINESS-/blob/main/AGENT_ECOSYSTEM_OPERATING_MODEL.md).
+
+
+## Testing and quality gates
+
+See [ReverseLens validation, evidence and engine QA guide](docs/TESTING_GUIDE.md) for domain-specific scenarios, regression and phase-end evidence. Follow the phase/workflow plan and [ecosystem testing governance](https://github.com/Arhanpg/BUSINESS-/blob/main/AGENT_TESTING_GOVERNANCE.md).
