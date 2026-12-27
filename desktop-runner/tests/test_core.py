@@ -212,6 +212,7 @@ def test_winapp_capture_uses_documented_read_only_uia_commands(monkeypatch, tmp_
         if len(command) > 2 and command[2] == "search":
             assert "--json" in command
             assert "--max" in command
+            assert "--type" in command
 
 
 def test_winapp_missing_returns_unavailable(monkeypatch, tmp_path):
