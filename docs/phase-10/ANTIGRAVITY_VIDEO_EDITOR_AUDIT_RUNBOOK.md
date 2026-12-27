@@ -33,11 +33,11 @@ Install Python 3.10 or newer first, then install the runner and test dependencie
 
 Check that WinApp CLI exists in the WinGet source before installing it:
 
-    winget show --id Microsoft.WinAppCli --exact --source winget
+    winget show --id Microsoft.winappcli --exact --source winget
 
 Only if the exact result is the Microsoft WinApp CLI package and the publisher is expected:
 
-    winget install --id Microsoft.WinAppCli --exact --source winget --accept-source-agreements --accept-package-agreements
+    winget install --id Microsoft.winappcli --exact --source winget --accept-source-agreements --accept-package-agreements
 
 Confirm the installed runner and catalog:
 
