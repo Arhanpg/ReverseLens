@@ -107,6 +107,20 @@ The goal of a desktop audit is not to maximize line counts or dump every UI node
 Do not use a count such as "100,000 lines generated" as a quality metric. For a proprietary Windows executable, UI Automation and PE metadata do not reconstruct original source code. Treat a large output without provenance, hashes, parser/version details and successful workflow checks as unverified noise.
 
 
+## Recorded PR #30 Deep-Evidence Video Editor Runs (Windows 11 build 26300, `2026-12-27`)
+
+Executed via `scripts/desktop-video-editor-batch.ps1` (`dab28af`, `winapp-cli 0.9.0`, `pywinauto`, `pefile`, `-DurationSeconds 20 -NonInteractive`). These are **passive non-interactive baseline captures** (L1/L2 observation), not interactive timeline/export workflow audits (L3). Sanitized manifests and summary Markdown reports are published in [`Arhanpg/Reverse-Engineering-Output-`](https://github.com/Arhanpg/Reverse-Engineering-Output-/tree/main/desktop-analysis).
+
+| Application | Session ID | Overall | Procs | WinApp UIA (tree / interactive / typed) | `pywinauto` (win / ctrl / meaningful) | PE Files | Visual | Artifacts | Cleanup / Status |
+|---|---|---|---:|---:|---:|---:|---|---:|---|
+| `shotcut` | `shotcut-20261227T122827Z` | `succeeded` | `2→2` | 244 / 242 / 112 | `1w / 242c / 133m` | 73 | `observed` | 60 | `kept_by_request` |
+| `openshot` | `openshot-20261227T122404Z` | `succeeded` | `1→1` | 185 / 184 / 48 | `1w / 179c / 126m` | 27 | `observed` | 72 | `kept_by_request` |
+| `clipchamp` | `clipchamp-20261227T123230Z` | `succeeded` | `7→7` | 27 / 8 / 7 | `1w / 177c / 74m` | 35 | `observed` | 183 | `not_owned_by_session` |
+| `blender` | `blender-20261227T123343Z` | `succeeded` | `2→2` | 7 / 5 / 4 | `1w / 6c / 4m` | 21 | `observed` | 59 | `not_owned_by_session` |
+| `filmora` | `filmora-20261227T121918Z` | `partial` | `2→2` | 1 / 0 / 0 | `1w / 0c / 0m` | 80 | `observed` (149 frames) | 207 | `kept_by_request` (`semantic_uia_limited_or_unavailable`) |
+| `capcut` | `capcut-20261227T121606Z` | `partial` | `1→0` | 0 / 0 / 0 | `0w / 0c / 0m` | 0 | `incomplete` | 53 | `kept_by_request` (first-run launcher exited mid-run) |
+| `kdenlive` | `kdenlive-20261227T123112Z` | `install_failed` | — | — | — | — | — | 0 | WinGet TLS CA error `0x80072f0d` on `download.kde.org` |
+
 ## Recorded Local Acceptance Runs (Windows 11 build 26300, `2026-12-26`)
 
 > **Historical baseline, not a new-engine acceptance result.** These three sessions were produced by the original capture adapter before the evidence-quality changes in this branch. Their `succeeded` labels mean that the old runner completed its capture commands; they do not prove workflow profiling or complete semantic UI coverage. The output repository now documents them as L1 (observed) only. Rerun each application on the updated branch and review `coverage-assessment.md` before changing any testing status.
