@@ -362,3 +362,35 @@ def test_source_batch_requires_explicit_read_only_flag() -> None:
         parser.parse_args([
             "source-batch", "--all-installed", "--out", "D:/Reports/batch"
         ])
+
+
+def test_appx_resolution_rejects_mismatched_publisher(tmp_path: Path) -> None:
+    clipchamp_dir = tmp_path / "Clipchamp"
+    clipchamp_dir.mkdir()
+    target = load_catalog().get("clipchamp")
+
+    rejected = source_batch.resolve_target_installations(
+        [target],
+        registry_entries=[],
+        shortcut_entries=[],
+        appx_entries=[{
+            "display_name": "Microsoft.Clipchamp",
+            "publisher": "Unrelated Publishing LLC",
+            "install_location": str(clipchamp_dir),
+        }],
+    )
+    assert rejected[0]["status"] == "not_installed_or_unresolved"
+
+    accepted = source_batch.resolve_target_installations(
+        [target],
+        registry_entries=[],
+        shortcut_entries=[],
+        appx_entries=[{
+            "display_name": "Microsoft.Clipchamp",
+            "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation",
+            "install_location": str(clipchamp_dir),
+            "display_version": "1.0.0",
+        }],
+    )
+    assert accepted[0]["status"] == "discovered"
+    assert accepted[0]["source"] == "appx_package"
