@@ -100,7 +100,7 @@ if ($LASTEXITCODE -ne 0 -or $driverList -notmatch "(?i)wincore") {
 }
 
 # Install Python-side adapters. No large AI models or Ghidra archive are downloaded.
-$extrasPath = "$runnerPath[automation,static-analysis,webview,test]"
+$extrasPath = "${runnerPath}[automation,static-analysis,webview,test]"
 py -m pip install -e $extrasPath
 if ($LASTEXITCODE -ne 0) { throw "ReverseLens Python desktop extras installation failed." }
 
