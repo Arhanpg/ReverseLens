@@ -181,6 +181,27 @@ def test_invalid_scan_limits_are_rejected(tmp_path: Path) -> None:
         run_source_recovery(app, tmp_path / "report", max_total_mb=1, decompile=False)
 
 
+def test_archive_count_cap_marks_scan_partial(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    for index in range(41):
+        package = app / f"library-{index:02d}.jar"
+        with zipfile.ZipFile(package, "w") as archive:
+            archive.writestr(f"pkg/Item{index}.class", b"\\xca\\xfe\\xba\\xbe")
+
+    result = run_source_recovery(
+        app,
+        tmp_path / "report",
+        max_files=200,
+        max_total_mb=64,
+        decompile=False,
+    )
+
+    assert result["archive_files_extracted"] == 40
+    assert result["scan_completeness"]["status"] == "partial"
+    assert "archive_count_limit_reached" in result["scan_completeness"]["limit_markers"]
+
+
 def test_embedded_source_map_content_is_materialized(tmp_path: Path) -> None:
     app = tmp_path / "electron-app"
     app.mkdir()
