@@ -3,7 +3,7 @@
 Single source of truth: [`desktop-runner/config/desktop_targets.yaml`](../../desktop-runner/config/desktop_targets.yaml)
 Test profiles: [`desktop-runner/config/test_profiles.yaml`](../../desktop-runner/config/test_profiles.yaml)
 
-All WinGet package identifiers, publishers, and versions listed below were verified via read-only `winget show --id <ID> --exact --source winget` on `2026-12-26`. Applications with no official standalone WinGet package are marked `preinstalled_only`.
+Existing WinGet package identifiers, publishers, and versions were checked via read-only `winget show --id <ID> --exact --source winget` on `2026-12-26`. OpenShot is a new WinGet-managed candidate: its package identity is catalogued, and the ReverseLens lifecycle repeats exact package/publisher verification on the test host before installation. Clipchamp is registered as preinstalled/Store-managed and is intentionally outside automatic install/uninstall.
 
 > **Honesty policy:** No application is marked `passed_local_acceptance` or `integrated` merely because its registry entry exists. Unit tests mock Windows UI/WinGet behavior. Real desktop acceptance requires reviewed evidence bundles from a real Windows host.
 
@@ -23,6 +23,8 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 |---|---|---|---|---|---|---|---|---|---|---|
 | CapCut Desktop | `capcut` | Bytedance Pte. Ltd. | `winget_or_preinstalled` | `ByteDance.CapCut` (`10.1.0.4336`) | `CapCut` / `CapCutHelper`, `VECrashHandler` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` |
 | Wondershare Filmora | `filmora` | Wondershare Software | `winget_or_preinstalled` | `Wondershare.Filmora` (`16.2.11.23778`) | `Filmora` / `Wondershare Filmora`, `WsToastNotification` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` |
+| Microsoft Clipchamp | `clipchamp` | Microsoft Corporation | `preinstalled_only` (Windows/Store) | `null` (Store product ID `9P1J8S7CCWWT`; not ReverseLens-managed) | `Clipchamp` / — | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Never | `not_tested` |
+| OpenShot Video Editor | `openshot` | OpenShot Studios, LLC | `winget_or_preinstalled` | `OpenShot.OpenShot` (host verifies current version/publisher before install) | `openshot-qt` / `OpenShot` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Conditional* | `not_tested` |
 | Adobe Premiere Pro | `premiere-pro` | Adobe Inc. | `preinstalled_only` (Adobe Creative Cloud) | `null` | `Adobe Premiere Pro` / `GPUSniffer`, `dynamiclinkmanager` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Never | `manual_only` |
 | DaVinci Resolve | `davinci-resolve` | Blackmagic Design | `preinstalled_only` (Blackmagic installer) | `null` | `Resolve` / `fuscript`, `DPDecoder` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Never | `manual_only` |
 | Adobe After Effects | `after-effects` | Adobe Inc. | `preinstalled_only` (Adobe Creative Cloud) | `null` | `AfterFX` / `aerender`, `dynamiclinkmanager` | `winapp-cli`, `pywinauto`, `pefile` | `sysinternals-procmon` | `video-editing` | Never | `manual_only` |
@@ -67,6 +69,44 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 
 *\*Conditional auto-uninstall only triggers when ALL six conditions hold: (1) absent before test, (2) installed by ReverseLens during current session, (3) registry permits uninstall, (4) `--keep` not set, (5) graceful UIA close succeeded, and (6) package ID matches recorded installation.*
 
+## Expanded Desktop Engine Evidence and Quality Assessment
+
+The new WinApp CLI adapter uses documented read-only UI Automation commands: process status, a depth-12 UI tree, interactive-element inspection, window enumeration, focused-element inspection, typed searches for Button/MenuItem/TabItem/Edit/Slider/Pane and scrollable elements, screenshot capture, and short MP4 recording with timestamped JPEG frames. It intentionally does not bulk-read editable field values or document text. This avoids copying project names, credentials or user-entered content into raw evidence.
+
+The PE inventory records SHA-256, PE headers, section entropy, version-resource strings, imported DLLs and symbols, exports, resource-type counts, debug records and PDB paths when exposed by the binaries. It is static binary metadata—not recovered source code or a decompilation.
+
+coverage-assessment.md distinguishes process discovery, visual evidence, semantic UIA coverage, loaded-binary metadata, profiled application workflow and optional runtime tracing. A tool command returning exit code 0 is not enough to call the application reverse-engineered. The overall session is partial if visual evidence or semantic UIA coverage is missing. Custom-drawn GPU canvases and some Electron/Flutter interfaces can remain semantically opaque; operator-profiled tests and screenshots are required for workflow claims.
+
+### Additional Windows products to consider (manual/candidate tier)
+
+These are valuable products for the Video Editor Agent's research matrix, but they are not all safe or appropriate for automatic WinGet lifecycle management. Add them to the target catalog only after exact package identity, publisher, install scope, process name and uninstall behavior are checked on the Windows host.
+
+| Product | Category / role | Handling |
+|---|---|---|
+| LosslessCut | Lossless trim/remux utility | Candidate only; known WinGet manifest uses a portable ZIP installer. Do not put it on the auto-uninstall path until portable package purge semantics are explicitly handled. |
+| Descript | Text-based video/audio editing | Vendor account and installer; manual-only. No sign-in or cloud uploads during audit. |
+| Lightworks | Professional nonlinear editing | Vendor installer/licensing; manual-only. |
+| VSDC Free Video Editor | Windows video editor | Vendor installer; manual-only until package identity/publisher is verified. |
+| Avidemux | Basic editing/remuxing | Candidate; verify current WinGet package before catalog inclusion. |
+| HandBrake | Transcoding / encoding pipeline | Separate media-processing target, not a nonlinear timeline editor; candidate package and workflow should be validated separately. |
+| Final Cut Pro | macOS nonlinear editor | Research reference only; not a Windows desktop target. |
+| Apple Motion / Compressor | macOS motion graphics / encoding | Research reference only; not Windows install targets. |
+
+## Reliability Rules for Real Desktop Reverse Engineering
+
+The goal of a desktop audit is not to maximize line counts or dump every UI node. The goal is to create a traceable evidence set from which an analyst can independently verify application capabilities and workflows.
+
+| Evidence level | Meaning | Can we claim product workflow understanding? |
+|---|---|---|
+| 0 — discovered | Process/window/package was detected | No |
+| 1 — observed | Screenshots, UI tree, recording and loaded modules were captured | No; only passive observation |
+| 2 — semantically mapped | UI controls, menus, tabs, sliders, state and process modules were mapped with explicit coverage counts | Limited; describe only observed controls |
+| 3 — workflow-profiled | Synthetic project workflows were manually exercised with before/after evidence and reopen/export verification | Yes, but only for the tested workflow and app version |
+| 4 — source-correlated | Observed workflow is correlated with legally available symbols, documented file formats or open-source source code | Only for the correlated components; do not infer proprietary source |
+
+Do not use a count such as "100,000 lines generated" as a quality metric. For a proprietary Windows executable, UI Automation and PE metadata do not reconstruct original source code. Treat a large output without provenance, hashes, parser/version details and successful workflow checks as unverified noise.
+
+
 ## Recorded Local Acceptance Runs (Windows 11 build 26300, `2026-12-26`)
 
 | Application | Session ID | Overall | Processes | `winapp-cli` | `pywinauto` | `pefile` | Cleanup | Notes |
@@ -75,7 +115,7 @@ All WinGet package identifiers, publishers, and versions listed below were verif
 | `vscode` | `vscode-20261226T135308Z` | `succeeded` | 11 | `succeeded` (`v0.9.0`, all 4 files) | `succeeded` (1 window, 165 controls) | `succeeded` (259 files) | `not_owned_by_session` | Rich Electron UIA exposure and multi-process discovery. |
 | `android-studio` | `android-studio-20261226T135826Z` | `succeeded` | 3 | `succeeded` (`v0.9.0`, all 4 files) | `succeeded` (1 window, 7 controls) | `succeeded` (41 files) | `not_owned_by_session` | JetBrains/Swing window exposes limited UIA depth; `studio64.exe` + `fsnotifier.exe` captured. |
 
-Raw screenshots, recordings, UI trees, and PE inventories remain local under `desktop-reports/` (gitignored).
+Raw screenshots, recordings, frame bundles, UI trees, search output and PE inventories remain local under `desktop-reports/` (gitignored). Generated reports include coverage-assessment.md and binary-analysis.md; the final manifest hashes the generated reports, and test-results.md counts existing evidence before its own report files are emitted.
 
 ## Expected Evidence Bundle Structure
 
