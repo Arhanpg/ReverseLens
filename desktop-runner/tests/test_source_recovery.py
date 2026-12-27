@@ -187,7 +187,7 @@ def test_archive_count_cap_marks_scan_partial(tmp_path: Path) -> None:
     for index in range(41):
         package = app / f"library-{index:02d}.jar"
         with zipfile.ZipFile(package, "w") as archive:
-            archive.writestr(f"pkg/Item{index}.class", b"\\xca\\xfe\\xba\\xbe")
+            archive.writestr(f"pkg/Item{index}.class", b"\xca\xfe\xba\xbe")
 
     result = run_source_recovery(
         app,
