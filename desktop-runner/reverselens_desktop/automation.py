@@ -114,7 +114,12 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
             errors.append(f"steps[{index}] send_keys requires text")
         if action == "press_shortcut":
             keys = step.get("keys")
-            if not isinstance(keys, list) or not keys or not all(str(k).upper() in SAFE_KEYS for k in keys):
+            valid_keys = isinstance(keys, list) and bool(keys) and all(
+                str(key).upper() in SAFE_KEYS
+                or re.fullmatch(r"[A-Z0-9]|F(?:[1-9]|1[0-2])", str(key).upper()) is not None
+                for key in keys
+            )
+            if not valid_keys:
                 errors.append(f"steps[{index}] press_shortcut has unsupported keys")
         if action == "assert_media" and not isinstance(step.get("path"), str):
             errors.append(f"steps[{index}] assert_media requires path")
@@ -506,7 +511,8 @@ def run_scenario(
             elif action == "press_shortcut":
                 from selenium.webdriver.common.keys import Keys
                 key_map = {
-                    "CTRL": Keys.CONTROL, "ALT": Keys.ALT, "SHIFT": Keys.SHIFT,
+                    "CTRL": Keys.CONTROL, "CONTROL": Keys.CONTROL,
+                    "ALT": Keys.ALT, "SHIFT": Keys.SHIFT,
                     "ENTER": Keys.ENTER, "ESC": Keys.ESCAPE, "ESCAPE": Keys.ESCAPE,
                     "TAB": Keys.TAB, "SPACE": Keys.SPACE, "DELETE": Keys.DELETE,
                     "BACKSPACE": Keys.BACKSPACE, "HOME": Keys.HOME, "END": Keys.END,
@@ -514,9 +520,20 @@ def run_scenario(
                     "UP": Keys.ARROW_UP, "DOWN": Keys.ARROW_DOWN,
                 }
                 active = driver.switch_to.active_element
-                # Send the entire chord in one WebDriver call so modifiers stay
-                # depressed while the final key is delivered.
-                active.send_keys(*[key_map[str(key).upper()] for key in step["keys"]])
+                mapped_keys = []
+                for raw_key in step["keys"]:
+                    key_name = str(raw_key).upper()
+                    if key_name in key_map:
+                        mapped_keys.append(key_map[key_name])
+                    elif re.fullmatch(r"[A-Z0-9]", key_name):
+                        mapped_keys.append(key_name)
+                    elif re.fullmatch(r"F(?:[1-9]|1[0-2])", key_name):
+                        mapped_keys.append(getattr(Keys, key_name))
+                    else:
+                        raise ScenarioError(f"Unsupported keyboard key: {key_name}")
+                # Send the entire chord in one WebDriver call so modifiers remain
+                # held while the shortcut's letter/digit key is delivered.
+                active.send_keys(*mapped_keys)
                 result["keys_sent"] = [str(key).upper() for key in step["keys"]]
             elif action == "assert_file_exists":
                 path = _safe_workspace_path(step["path"], values, workspace)
