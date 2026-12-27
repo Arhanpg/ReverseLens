@@ -30,8 +30,8 @@ from .evidence import (
 )
 
 PROCMon_MINIMUM_BUILD = 22000
-MAX_UIA_ELEMENTS = 5000
-MAX_MODULES = 300
+MAX_UIA_ELEMENTS = 2500
+MAX_MODULES = 80
 ALLOWED_ENGINE_IDS = frozenset(load_engine_registry().by_id())
 DEFAULT_DESKTOP_ENGINES = (
     "appium-wincore", "winapp-cli", "pywinauto", "pefile",
