@@ -45,7 +45,7 @@ if ($LASTEXITCODE -ne 0) {
 
 $engineIds = @(
     "appium-wincore", "winapp-cli", "pywinauto", "pefile",
-    "lief", "ilspycmd", "ffprobe", "tesseract-ocr", "playwright-cdp"
+    "lief", "ilspycmd", "ffmpeg", "ffprobe", "tesseract-ocr", "playwright-cdp"
 )
 if ($CaptureProcmon) { $engineIds += "sysinternals-procmon" }
 if ($EnableGhidra) { $engineIds += "ghidra-headless" }
