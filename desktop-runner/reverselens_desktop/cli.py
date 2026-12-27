@@ -30,6 +30,7 @@ from .lifecycle import (
     prepare_application,
 )
 from .registry import DesktopCatalog, DesktopTarget, RegistryValidationError, load_catalog
+from .source_recovery import SourceRecoveryError, run_source_recovery
 
 
 def _module_available(name: str) -> bool:
@@ -267,6 +268,18 @@ def build_parser() -> argparse.ArgumentParser:
     smoke_cmd.add_argument("--out", default="desktop-reports/wincore-smoke", help="Smoke-test evidence directory.")
     smoke_cmd.add_argument("--webview", action="store_true", help="Enable WebView mode.")
 
+    source_cmd = sub.add_parser("source-extract", help="Inventory application files and reconstruct recoverable source.")
+    source_cmd.add_argument("--path", required=True, help="Application directory, package, or executable path.")
+    source_cmd.add_argument("--out", required=True, help="Output directory outside the application directory.")
+    source_cmd.add_argument("--max-files", type=int, default=20000)
+    source_cmd.add_argument("--max-total-mb", type=int, default=4096)
+    source_cmd.add_argument("--no-extract-archives", dest="extract_archives", action="store_false")
+    source_cmd.set_defaults(extract_archives=True, decompile=True)
+    source_cmd.add_argument("--no-decompile", dest="decompile", action="store_false")
+    source_cmd.add_argument("--native", action="store_true", help="Opt into bounded Ghidra and Rizin pseudocode.")
+    source_cmd.add_argument("--analysis", action="store_true", help="Run optional DIE, FLOSS and capa triage.")
+    sub.add_parser("source-engines", help="Show installed source-recovery tools and candidates.")
+
     inspect_cmd = sub.add_parser("inspect", help="Inspect an already-running desktop application.")
     inspect_cmd.add_argument("--app", required=True, help="Application ID, alias, or display name.")
     inspect_cmd.add_argument("--process", help="Optional comma-separated process name override.")
@@ -333,6 +346,38 @@ def main(argv: list[str] | None = None) -> int:
                 "target": target.to_dict(),
                 "profile": catalog.get_profile(target.test_profile.profile_id),
             }
+        elif args.command == "source-extract":
+            result = run_source_recovery(
+                Path(args.path).expanduser(), Path(args.out).expanduser(),
+                max_files=args.max_files, max_total_mb=args.max_total_mb,
+                extract_archives=args.extract_archives, decompile=args.decompile,
+                native=args.native, analysis=args.analysis,
+            )
+        elif args.command == "source-engines":
+            import shutil
+            import yaml
+            catalog_path = Path(__file__).resolve().parents[1] / "config" / "source_engines.yaml"
+            catalog = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
+            rows = []
+            for engine in catalog.get("engines", []):
+                commands = engine.get("commands", [])
+                found_command = next((cmd for cmd in commands if shutil.which(cmd)), None)
+                missing = [] if found_command or not commands else list(commands)
+                if engine["engine_id"] == "ghidra" and os.getenv("GHIDRA_HOME"):
+                    ghidra_support = Path(os.environ["GHIDRA_HOME"]) / "support"
+                    if (ghidra_support / "analyzeHeadless.bat").is_file() or (ghidra_support / "analyzeHeadless").is_file():
+                        missing = []
+                missing_env = [key for key in engine.get("environment", []) if not os.getenv(key)]
+                available_status = engine["status"] in {"integrated", "integrated_optional"}
+                rows.append({
+                    "engine_id": engine["engine_id"], "name": engine["name"], "status": engine["status"],
+                    "ready": available_status and not missing and not missing_env,
+                    "found_command": found_command, "missing_commands": missing,
+                    "missing_environment": missing_env,
+                    "purpose": engine.get("purpose", engine.get("output", "")),
+                    "limitations": engine.get("limitations", []),
+                })
+            result = {"schema_version": catalog.get("schema_version"), "engines": rows}
         elif args.command == "inspect":
             target: DesktopTarget | None = None
             try:
@@ -398,7 +443,7 @@ def main(argv: list[str] | None = None) -> int:
         if result.get("strict_l3_failed"):
             return 3
         return 0 if result.get("status") not in {"failed", "unsupported_platform"} else 1
-    except (DesktopRunnerError, RegistryValidationError, KeyError) as exc:
+    except (DesktopRunnerError, RegistryValidationError, SourceRecoveryError, KeyError) as exc:
         print(f"ReverseLens Desktop: {exc}", file=sys.stderr)
         return 2
     except KeyboardInterrupt:
