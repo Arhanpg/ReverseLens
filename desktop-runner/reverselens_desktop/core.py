@@ -18,7 +18,7 @@ from .discovery import discover_processes
 from .engine_registry import load_engine_registry
 from .wincore import wincore_capture
 from .static_engines import lief_capture, ilspy_capture, ghidra_capture
-from .media import ffprobe_capture
+from .media import ffmpeg_capture, ffprobe_capture
 from .ocr import tesseract_capture
 from .webview import playwright_capture
 from .evidence import (
@@ -35,7 +35,7 @@ MAX_MODULES = 300
 ALLOWED_ENGINE_IDS = frozenset(load_engine_registry().by_id())
 DEFAULT_DESKTOP_ENGINES = (
     "appium-wincore", "winapp-cli", "pywinauto", "pefile",
-    "lief", "ilspycmd", "ffprobe",
+    "lief", "ilspycmd", "ffmpeg", "ffprobe",
 )
 
 
@@ -857,6 +857,9 @@ def run_inspection(
             combined_names, output_dir / "ghidra-headless", enabled=True
         )
         inspection_logs.append(f"ghidra-headless status: {engines['ghidra-headless'].get('status')}")
+    if "ffmpeg" in selected:
+        engines["ffmpeg"] = ffmpeg_capture(output_dir / "ffmpeg")
+        inspection_logs.append(f"ffmpeg status: {engines['ffmpeg'].get('status')}")
     if "ffprobe" in selected:
         engines["ffprobe"] = ffprobe_capture(output_dir / "ffprobe")
         inspection_logs.append(f"ffprobe status: {engines['ffprobe'].get('status')}")
