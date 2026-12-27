@@ -53,7 +53,7 @@ def test_evidence_structure_hashing_and_reports(monkeypatch, tmp_path):
     assert (session_dir / "logs" / "launch.log").is_file()
     assert (session_dir / "logs" / "inspection.log").is_file()
     assert (session_dir / "logs" / "cleanup.log").is_file()
-    for rep in ("application-analysis.md", "accessibility-analysis.md", "process-analysis.md", "limitations.md", "test-results.md"):
+    for rep in ("application-analysis.md", "accessibility-analysis.md", "coverage-assessment.md", "binary-analysis.md", "process-analysis.md", "limitations.md", "test-results.md"):
         assert (session_dir / "reports" / rep).is_file()
     # Unselected engine folders must NOT be created
     assert not (session_dir / "pywinauto").exists()
@@ -64,6 +64,11 @@ def test_evidence_structure_hashing_and_reports(monkeypatch, tmp_path):
     assert manifest["session_id"] == "session-001"
     assert manifest["application_id"] == "blender"
     assert manifest["installed_by_runner"] is False
+
+    report_text = (session_dir / "reports" / "test-results.md").read_text(encoding="utf-8")
+    assert "Evidence artifacts recorded before report files: `" in report_text
+    assert "Evidence artifacts recorded before report files: `0`" not in report_text
+    assert "coverage-assessment.md" in (session_dir / "reports" / "coverage-assessment.md").read_text(encoding="utf-8")
 
     # Verify SHA-256 and size for screenshot
     png_ev = [e for e in manifest["evidence"] if e["artifact_name"] == "winapp-cli/screenshot.png"]
