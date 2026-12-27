@@ -222,12 +222,17 @@ def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -
                 write_json(search_file, parsed_search)
                 structured[name] = parsed_search
                 entry["search_artifact"] = search_file.relative_to(output_dir).as_posix()
-                entry["match_count"] = int(parsed_search.get("matchCount", 0) or 0)
-                entry["has_more"] = bool(parsed_search.get("hasMore", False))
-                # A zero-match search is an informative successful observation,
-                # although WinApp returns exit code 1 for this documented case.
-                if entry["match_count"] == 0 and return_code == 1:
-                    entry["status"] = "succeeded"
+                if "matchCount" in parsed_search:
+                    entry["match_count"] = int(parsed_search.get("matchCount", 0) or 0)
+                    entry["has_more"] = bool(parsed_search.get("hasMore", False))
+                    # A zero-match search is informative success: WinApp documents
+                    # exit code 1 for this envelope. Error envelopes without this key
+                    # remain failed and are not silently classified as no matches.
+                    if entry["match_count"] == 0 and return_code == 1:
+                        entry["status"] = "succeeded"
+                else:
+                    entry["status"] = "failed"
+                    entry["parse_warning"] = "search_json_missing_matchCount"
             else:
                 search_file = output_dir / f"{name}.txt"
                 search_file.write_text(stdout_text, encoding="utf-8")
