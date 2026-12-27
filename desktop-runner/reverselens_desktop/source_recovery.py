@@ -127,7 +127,21 @@ def prioritize_native_binaries(
     return ordered
 
 
-def _scan(root: Path, out: Path, origin: str, max_files: int, max_bytes: int):
+def _scan(
+    root: Path,
+    out: Path,
+    origin: str,
+    max_files: int,
+    max_bytes: int,
+    *,
+    include_output_tree: bool = False,
+):
+    """Inventory one tree with per-call limits.
+
+    Normal application scans exclude the report directory. A caller scanning a
+    specific extracted folder beneath the report directory must opt in, otherwise
+    every extracted member would be incorrectly filtered as generated output.
+    """
     rows: list[dict[str, Any]] = []
     archives: list[Path] = []
     total = copybytes = 0
@@ -143,7 +157,7 @@ def _scan(root: Path, out: Path, origin: str, max_files: int, max_bytes: int):
         for e in entries:
             p = Path(e.path)
             try:
-                if e.is_symlink() or _within(p.resolve(), out_resolved):
+                if e.is_symlink() or (not include_output_tree and _within(p.resolve(), out_resolved)):
                     continue
                 if e.is_dir(follow_symlinks=False):
                     stack.append(p)
@@ -183,16 +197,32 @@ def _scan(root: Path, out: Path, origin: str, max_files: int, max_bytes: int):
     return rows, archives, total, copybytes, errors
 
 
-def extract_zip(archive: Path, out: Path) -> dict[str, Any]:
-    """Safe ZIP package extraction: rejects path traversal, drive paths and symlinks."""
+def extract_zip(
+    archive: Path,
+    out: Path,
+    *,
+    max_files: int = 8_000,
+    max_bytes: int = 512 * 1024 * 1024,
+) -> dict[str, Any]:
+    """Safely extract ZIP packages under explicit file and uncompressed-byte budgets."""
     out.mkdir(parents=True, exist_ok=True)
     n = total = 0
     skipped: list[str] = []
     errors: list[str] = []
+    limit_reason: str | None = None
+    if max_files <= 0 or max_bytes <= 0:
+        return {
+            "status": "empty",
+            "files_extracted": 0,
+            "bytes_extracted": 0,
+            "skipped": ["budget_exhausted"],
+            "errors": [],
+            "truncated": True,
+            "limit_reason": "budget_exhausted",
+        }
     try:
         with zipfile.ZipFile(archive) as z:
-            members = z.infolist()[:8000]
-            for m in members:
+            for m in z.infolist():
                 raw = m.filename.replace("\\", "/")
                 rel = PurePosixPath(raw)
                 if not raw or rel.is_absolute() or any(x in {"", ".", ".."} for x in rel.parts) or (rel.parts and ":" in rel.parts[0]):
@@ -201,8 +231,13 @@ def extract_zip(archive: Path, out: Path) -> dict[str, Any]:
                 mode = (m.external_attr >> 16) & 65535
                 if stat.S_ISLNK(mode) or m.is_dir():
                     continue
-                if m.file_size > 512 * 1024 * 1024 or total + m.file_size > 512 * 1024 * 1024:
+                if n >= max_files:
+                    skipped.append("file_limit_reached")
+                    limit_reason = "file_limit_reached"
+                    break
+                if m.file_size > max_bytes or total + m.file_size > max_bytes:
                     skipped.append("size_limit")
+                    limit_reason = "size_limit"
                     break
                 dst = out.joinpath(*rel.parts)
                 if not _within(dst.resolve(), out.resolve()):
@@ -213,19 +248,30 @@ def extract_zip(archive: Path, out: Path) -> dict[str, Any]:
                     copied = 0
                     for block in iter(lambda: src.read(1024 * 1024), b""):
                         copied += len(block)
-                        if copied > m.file_size or total + copied > 512 * 1024 * 1024:
+                        if copied > m.file_size or total + copied > max_bytes:
                             raise SourceRecoveryError("archive size limit")
                         target.write(block)
                 n += 1
                 total += copied
-    except (OSError, zipfile.BadZipFile) as ex:
-        return {"status": "failed", "error": str(ex)}
+    except (OSError, zipfile.BadZipFile, SourceRecoveryError) as ex:
+        return {
+            "status": "failed",
+            "error": str(ex),
+            "files_extracted": n,
+            "bytes_extracted": total,
+            "skipped": skipped[:100],
+            "errors": errors,
+            "truncated": bool(limit_reason),
+            "limit_reason": limit_reason,
+        }
     return {
-        "status": "succeeded" if n else "empty",
+        "status": "partial" if limit_reason else ("succeeded" if n else "empty"),
         "files_extracted": n,
         "bytes_extracted": total,
         "skipped": skipped[:100],
         "errors": errors,
+        "truncated": bool(limit_reason),
+        "limit_reason": limit_reason,
     }
 
 
@@ -753,6 +799,75 @@ def _extract_source_maps(files: list[Path], out: Path) -> dict[str, Any]:
     return {"reports": reports, "embedded_source_files_written": extracted, "embedded_source_bytes": total_bytes}
 
 
+def _reconstruction_summary(
+    decompilers: dict[str, Any],
+    reconstructed_source_files: int,
+    *,
+    requested: bool,
+) -> dict[str, Any]:
+    """Separate real decompiler execution from inventory and package extraction."""
+    if not requested:
+        return {
+            "status": "not_requested",
+            "engines_applicable": 0,
+            "engines_ready": 0,
+            "engines_attempted": 0,
+            "engines_failed": 0,
+            "engines_timed_out": 0,
+            "reconstructed_source_files": reconstructed_source_files,
+        }
+
+    applicable = ready = attempted = failed = timed_out = 0
+    for details in decompilers.values():
+        if not isinstance(details, dict):
+            continue
+        input_count = int(details.get("inputs_detected", details.get("inputs_attempted", 0)) or 0)
+        status = str(details.get("status") or "unknown")
+        results = details.get("results") if isinstance(details.get("results"), list) else []
+        if input_count > 0:
+            applicable += 1
+            if status != "unavailable":
+                ready += 1
+        attempted_rows = [
+            row for row in results
+            if isinstance(row, dict) and row.get("status") not in {"unavailable", "not_applicable", "not_requested"}
+        ]
+        attempted += len(attempted_rows)
+        failed += sum(1 for row in attempted_rows if row.get("status") in {"failed", "error"})
+        timed_out += sum(1 for row in attempted_rows if row.get("status") in {"timed_out", "timeout"})
+        if not results and int(details.get("inputs_attempted", 0) or 0) > 0 and status != "unavailable":
+            attempted += int(details.get("inputs_attempted", 0) or 0)
+        if status == "timed_out":
+            timed_out += 1
+        elif status == "failed":
+            failed += 1
+
+    if reconstructed_source_files:
+        status = "partial_output" if failed or timed_out else "output_generated"
+    elif attempted:
+        status = "attempted_no_output"
+    elif applicable and ready == 0:
+        status = "blocked_missing_dependencies"
+    elif applicable == 0:
+        status = "no_compatible_inputs"
+    else:
+        status = "not_run"
+
+    return {
+        "status": status,
+        "engines_applicable": applicable,
+        "engines_ready": ready,
+        "engines_attempted": attempted,
+        "engines_failed": failed,
+        "engines_timed_out": timed_out,
+        "reconstructed_source_files": reconstructed_source_files,
+        "interpretation": (
+            "Inventory and package extraction are not code reconstruction. "
+            "Only decompiler-emitted source/pseudocode files count here."
+        ),
+    }
+
+
 def run_source_recovery(
     input_path: Path,
     output_dir: Path,
@@ -782,25 +897,56 @@ def run_source_recovery(
     out.mkdir(parents=True, exist_ok=True)
     started = time.time()
 
-    rows, archives, scanned, copied, errors = _scan(root, out, "application", max_files, max_total_mb * 1024 * 1024)
+    max_bytes = max_total_mb * 1024 * 1024
+    rows, archives, scanned, copied, errors = _scan(root, out, "application", max_files, max_bytes)
     files = [root / r["path"] for r in rows if (root / r["path"]).is_file()]
     archive_reports: list[dict[str, Any]] = []
     extracted: list[Path] = []
+    archive_files_extracted = 0
+    archive_bytes_extracted = 0
     if extract_archives:
         for i, p in enumerate(archives[:40]):
             if p.suffix.lower() == ".asar":
                 continue
+            remaining_files = max_files - len(rows)
+            remaining_bytes = max_bytes - scanned
+            if remaining_files <= 0:
+                errors.append("archive_file_limit_reached")
+                break
+            if remaining_bytes <= 0:
+                errors.append("archive_size_limit_reached")
+                break
             d = out / "extracted" / f"{i + 1:02d}-{_slug(p.stem)}"
-            r = extract_zip(p, d)
+            r = extract_zip(
+                p,
+                d,
+                max_files=min(8_000, remaining_files),
+                max_bytes=min(512 * 1024 * 1024, remaining_bytes),
+            )
             archive_reports.append({"archive": str(p), **r})
+            archive_files_extracted += int(r.get("files_extracted", 0) or 0)
+            archive_bytes_extracted += int(r.get("bytes_extracted", 0) or 0)
+            if r.get("limit_reason") == "file_limit_reached":
+                errors.append("archive_file_limit_reached")
+            elif r.get("limit_reason") == "size_limit":
+                errors.append("archive_size_limit_reached")
             if r.get("files_extracted"):
                 extracted.append(d)
-    for d in extracted:
-        extra, _, _, n, errs = _scan(d, out, "archive-" + d.name, max_files, max_total_mb * 1024 * 1024)
-        rows.extend(extra)
-        copied += n
-        errors.extend(errs)
-        files.extend(d / r["path"] for r in extra if (d / r["path"]).is_file())
+                # Extracted directories live under the report directory. Scan only
+                # this explicit subtree rather than treating it as generated output.
+                extra, _, extra_scanned, n, errs = _scan(
+                    d,
+                    out,
+                    "archive-" + d.name,
+                    max_files=int(r["files_extracted"]),
+                    max_bytes=max(1, int(r.get("bytes_extracted", 0) or 0)),
+                    include_output_tree=True,
+                )
+                rows.extend(extra)
+                scanned += extra_scanned
+                copied += n
+                errors.extend(errs)
+                files.extend(d / row["path"] for row in extra if (d / row["path"]).is_file())
 
     tools = _tools()
     dec = (
@@ -814,11 +960,31 @@ def run_source_recovery(
         if r.get("output") and r.get("status") == "succeeded"
     ]
     for d in asar_dirs:
-        extra, _, _, n, errs = _scan(d, out, "asar-" + d.name, max_files, max_total_mb * 1024 * 1024)
+        remaining_files = max_files - len(rows)
+        remaining_bytes = max_bytes - scanned
+        if remaining_files <= 0:
+            errors.append("asar_file_limit_reached")
+            break
+        if remaining_bytes <= 0:
+            errors.append("asar_size_limit_reached")
+            break
+        extra, _, extra_scanned, n, errs = _scan(
+            d,
+            out,
+            "asar-" + d.name,
+            remaining_files,
+            remaining_bytes,
+            include_output_tree=True,
+        )
         rows.extend(extra)
+        scanned += extra_scanned
         copied += n
         errors.extend(errs)
-        files.extend(d / r["path"] for r in extra if (d / r["path"]).is_file())
+        if "file_limit_reached" in errs:
+            errors.append("asar_file_limit_reached")
+        if "scan_size_limit_reached" in errs:
+            errors.append("asar_size_limit_reached")
+        files.extend(d / row["path"] for row in extra if (d / row["path"]).is_file())
 
     triage = (
         _triage(files, out / "analysis", tools, primary_process_names=primary_process_names)
@@ -829,7 +995,7 @@ def run_source_recovery(
 
     original = sum(r["kind"] == "source" for r in rows)
     copied_count = sum(bool(r.get("copied_source")) for r in rows)
-    archive_files_extracted = sum(int(r.get("files_extracted", 0) or 0) for r in archive_reports)
+    archive_bytes_extracted = sum(int(r.get("bytes_extracted", 0) or 0) for r in archive_reports)
     # Count only decompiler-emitted files (exclude raw extracted archive copies and _logs).
     reconstructed = 0
     dec_dir = out / "decompiled"
@@ -843,6 +1009,33 @@ def run_source_recovery(
         k = r["kind"]
         kind_counts[k] = kind_counts.get(k, 0) + 1
 
+    reconstruction = _reconstruction_summary(
+        dec if isinstance(dec, dict) else {},
+        reconstructed,
+        requested=decompile,
+    )
+    limit_markers = {
+        "file_limit_reached", "scan_size_limit_reached",
+        "archive_file_limit_reached", "archive_size_limit_reached",
+        "asar_file_limit_reached", "asar_size_limit_reached",
+    }
+    archive_limit_rows = [
+        row for row in archive_reports
+        if row.get("truncated") or row.get("limit_reason")
+    ]
+    scan_limit_reached = bool(limit_markers.intersection(errors) or archive_limit_rows)
+    scan_completeness = {
+        "status": "partial" if errors or scan_limit_reached else "complete",
+        "max_files": max_files,
+        "max_total_mb": max_total_mb,
+        "files_inventoried": len(rows),
+        "bytes_scanned": scanned,
+        "scan_limit_reached": scan_limit_reached,
+        "limit_markers": sorted(limit_markers.intersection(errors)),
+        "archive_limit_count": len(archive_limit_rows),
+        "errors": errors[:200],
+    }
+
     result: dict[str, Any] = {
         "status": "succeeded" if copied_count or reconstructed or archive_files_extracted or maps["embedded_source_files_written"] else "partial",
         "input": str(source),
@@ -853,7 +1046,11 @@ def run_source_recovery(
         "original_source_detected": original,
         "original_source_copied": copied_count,
         "archive_files_extracted": archive_files_extracted,
+        "archive_bytes_extracted": archive_bytes_extracted,
         "reconstructed_source_files": reconstructed,
+        "reconstruction_status": reconstruction["status"],
+        "reconstruction": reconstruction,
+        "scan_completeness": scan_completeness,
         "source_maps_extracted": maps["embedded_source_files_written"],
         "archive_extraction": archive_reports,
         "source_maps": maps,
@@ -868,6 +1065,8 @@ def run_source_recovery(
             "Decompiler output is reconstructed; comments, names and project metadata may be lost.",
             "Native pseudocode is not original C/C++/Rust/Go source.",
             "Protected or obfuscated code may remain unavailable; target is scanned read-only.",
+            "A successful inventory status does not imply source reconstruction; consult reconstruction_status.",
+            "ZIP/JAR content is inventoried from the extracted report subtree under the same aggregate file and byte budgets.",
         ],
     }
     (out / "file-inventory.json").write_text(json.dumps(rows, indent=2), encoding="utf-8")
