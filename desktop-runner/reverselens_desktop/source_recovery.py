@@ -914,12 +914,16 @@ def run_source_recovery(
     extracted: list[Path] = []
     archive_files_extracted = 0
     archive_bytes_extracted = 0
+    # Reserve budget for every extracted member, even if a later filesystem scan
+    # cannot read that member. This keeps the aggregate cap conservative.
+    budget_files_used = len(rows)
+    budget_bytes_used = scanned
     if extract_archives:
         for i, p in enumerate(archives[:40]):
             if p.suffix.lower() == ".asar":
                 continue
-            remaining_files = max_files - len(rows)
-            remaining_bytes = max_bytes - scanned
+            remaining_files = max_files - budget_files_used
+            remaining_bytes = max_bytes - budget_bytes_used
             if remaining_files <= 0:
                 errors.append("archive_file_limit_reached")
                 break
@@ -934,8 +938,12 @@ def run_source_recovery(
                 max_bytes=min(512 * 1024 * 1024, remaining_bytes),
             )
             archive_reports.append({"archive": str(p), **r})
-            archive_files_extracted += int(r.get("files_extracted", 0) or 0)
-            archive_bytes_extracted += int(r.get("bytes_extracted", 0) or 0)
+            extracted_file_count = int(r.get("files_extracted", 0) or 0)
+            extracted_byte_count = int(r.get("bytes_extracted", 0) or 0)
+            archive_files_extracted += extracted_file_count
+            archive_bytes_extracted += extracted_byte_count
+            budget_files_used += extracted_file_count
+            budget_bytes_used += extracted_byte_count
             if r.get("limit_reason") == "file_limit_reached":
                 errors.append("archive_file_limit_reached")
             elif r.get("limit_reason") == "size_limit":
@@ -970,8 +978,8 @@ def run_source_recovery(
         if r.get("output") and r.get("status") == "succeeded"
     ]
     for d in asar_dirs:
-        remaining_files = max_files - len(rows)
-        remaining_bytes = max_bytes - scanned
+        remaining_files = max_files - budget_files_used
+        remaining_bytes = max_bytes - budget_bytes_used
         if remaining_files <= 0:
             errors.append("asar_file_limit_reached")
             break
@@ -988,6 +996,8 @@ def run_source_recovery(
         )
         rows.extend(extra)
         scanned += extra_scanned
+        budget_files_used += len(extra)
+        budget_bytes_used += extra_scanned
         copied += n
         errors.extend(errs)
         if "file_limit_reached" in errs:
