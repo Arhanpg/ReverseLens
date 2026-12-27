@@ -44,12 +44,13 @@ def _within(p: Path, root: Path) -> bool:
         return False
 
 
-def source_revision_metadata() -> dict[str, Any]:
+def source_revision_metadata(repository_root: Path | None = None) -> dict[str, Any]:
     """Capture Git provenance without exposing local paths or changed filenames."""
-    repository_root = next(
-        (parent for parent in Path(__file__).resolve().parents if (parent / ".git").exists()),
-        None,
-    )
+    if repository_root is None:
+        repository_root = next(
+            (parent for parent in Path(__file__).resolve().parents if (parent / ".git").exists()),
+            None,
+        )
     if repository_root is None:
         return {"status": "not_git_checkout"}
 
