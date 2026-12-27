@@ -701,3 +701,32 @@ The Windows agent uses the same REVERSE_LENS_WORKER_TOKEN as the API's internal 
 - The initial API persists evidence metadata only. A future desktop evidence upload endpoint should use explicit size quotas, content hashes, retention and authorization checks.
 - Application launch through Windows Start Apps may not match every Store/WinGet package shortcut; keep manual launch as a supported fallback.
 - The runner does not forcibly close user application processes. If an uninstaller refuses to run because the app is still open, close the disposable test app and retry uninstall manually.
+
+
+---
+
+## Phase 11 — Product adoption, customer value and sustainable operations
+
+**Status rule:** This phase is a product-readiness extension. Completing ReverseLens's engineering phases does not automatically prove customer demand, commercial viability or release readiness.
+
+### Objectives
+- Identify the real user groups and high-value workflows for Android/web reverse-engineering and QA (e.g., authorized app security review, compatibility testing, debugging, software assurance, internal QA).
+- Validate jobs-to-be-done through interviews, workflow observation, usability tests and repeatable benchmark tasks.
+- Compare the product with established open-source tools, commercial suites, manual analysis and in-house scripts. Define the specific advantage: workflow integration, evidence traceability, local-first handling, reproducibility, coverage, usability or cost.
+- Define first-value event (for example, first authorized target imported and first reproducible, evidence-linked finding exported) and time-to-first-value.
+- Instrument only essential, privacy-preserving events; local-first/no telemetry remains default unless an explicit opt-in model is approved.
+- Track activation, repeat successful workflows, analysis completion, time-to-result, failure/recovery, resource footprint, support requests and release upgrade success. Do not equate number of tool runs or raw findings with user value.
+- Assess distribution and acquisition paths: developer/security communities, documentation/tutorials, open-source discovery, technical partnerships and verified customer references. Avoid unsupported security-performance claims.
+- Model maintenance, CI runners, storage, support, release signing, dependency/security updates and optional hosted infrastructure. Show cost per active user/project/run where measured.
+- Maintain source/license inventory, third-party notices, authorized-use terms, privacy notice, vulnerability-reporting path and a support/maintenance plan.
+
+### Exit checklist
+- [ ] At least one representative user workflow has been usability-tested with documented task success and limitations.
+- [ ] Activation and repeat-use definitions are based on user value rather than downloads or activity volume.
+- [ ] Privacy-preserving analytics and telemetry defaults are documented and tested.
+- [ ] Cost-to-serve and maintenance scenarios distinguish measured values from estimates.
+- [ ] Distribution recommendations include an audience-specific experiment and evidence requirements.
+- [ ] Security, IP/licensing, privacy and legal issue-spotting is reviewed by an appropriate owner.
+- [ ] Scale, maintain, pause and sunset criteria have owners and measurable triggers.
+
+No product-market-fit, revenue, security certification or legal-clearance claim may be made solely from CI results, a completed phase checklist, benchmark scores or GitHub popularity.
