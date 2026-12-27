@@ -79,6 +79,30 @@ foreach ($app in $Applications) {
     $exitCode = $LASTEXITCODE
     $finished = Get-Date
 
+    $manifestPath = $null
+    $manifest = $null
+    $appOutput = Join-Path $reportRoot $app
+    if (Test-Path $appOutput) {
+        $manifestFile = Get-ChildItem -Path $appOutput -Filter "manifest.json" -File -Recurse -ErrorAction SilentlyContinue |
+            Where-Object { $_.LastWriteTime -ge $started.AddSeconds(-2) } |
+            Sort-Object LastWriteTime -Descending |
+            Select-Object -First 1
+        if ($manifestFile) {
+            $manifestPath = $manifestFile.FullName
+            try {
+                $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+            } catch {
+                Write-Warning "Could not parse the session manifest for $app. Preserve the session folder for review."
+            }
+        }
+    }
+
+    $cleanupStatus = if ($manifest -and $manifest.cleanup_result) {
+        $manifest.cleanup_result.status
+    } else {
+        "not_recorded"
+    }
+
     $results.Add([pscustomobject]@{
         application_id = $app
         started_at = $started.ToString("o")
@@ -86,7 +110,12 @@ foreach ($app in $Applications) {
         duration_seconds = [math]::Round(($finished - $started).TotalSeconds, 1)
         process_exit_code = $exitCode
         run_status = if ($exitCode -eq 0) { "completed" } else { "needs_review" }
-        ownership_source = "session_manifest_is_source_of_truth"
+        session_id = if ($manifest) { $manifest.session_id } else { $null }
+        analysis_status = if ($manifest) { $manifest.overall_status } else { "no_manifest" }
+        installed_by_runner = if ($manifest) { $manifest.installed_by_runner } else { $null }
+        installation_state_before = if ($manifest) { $manifest.installation_state_before } else { "not_recorded" }
+        cleanup_status = $cleanupStatus
+        session_manifest = $manifestPath
         report_root = $reportRoot
     })
 
