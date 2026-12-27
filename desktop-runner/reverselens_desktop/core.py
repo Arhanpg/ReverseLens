@@ -417,7 +417,78 @@ def pywinauto_capture(process_names: list[str], output_dir: Path) -> dict[str, A
     }
 
 
+def _pe_version_strings(pe: Any) -> dict[str, str]:
+    """Extract selected VERSIONINFO strings without reading arbitrary file strings."""
+    wanted = {
+        "CompanyName", "ProductName", "FileDescription", "FileVersion",
+        "ProductVersion", "OriginalFilename", "InternalName", "LegalCopyright",
+    }
+    found: dict[str, str] = {}
+    for file_info in getattr(pe, "FileInfo", []) or []:
+        for block in file_info if isinstance(file_info, (list, tuple)) else [file_info]:
+            for string_table in getattr(block, "StringTable", []) or []:
+                for key, value in (getattr(string_table, "entries", {}) or {}).items():
+                    key_text = key.decode("utf-8", errors="replace") if isinstance(key, bytes) else str(key)
+                    if key_text in wanted:
+                        value_text = value.decode("utf-8", errors="replace") if isinstance(value, bytes) else str(value)
+                        found[key_text] = value_text[:500]
+    return found
+
+
+def _pe_resource_type_counts(pe: Any) -> dict[str, int]:
+    """Count PE resource leaf entries grouped by resource type."""
+    root = getattr(pe, "DIRECTORY_ENTRY_RESOURCE", None)
+    counts: dict[str, int] = {}
+
+    def walk(node: Any, type_name: str | None = None) -> None:
+        for entry in getattr(node, "entries", []) or []:
+            current_type = type_name
+            if type_name is None:
+                raw_id = getattr(entry, "id", None)
+                name = getattr(getattr(entry, "name", None), "string", None)
+                if isinstance(name, bytes):
+                    current_type = name.decode("utf-8", errors="replace")
+                elif name:
+                    current_type = str(name)
+                else:
+                    current_type = str(raw_id if raw_id is not None else "unknown")
+            child = getattr(entry, "directory", None)
+            if child is not None:
+                walk(child, current_type)
+            else:
+                counts[current_type or "unknown"] = counts.get(current_type or "unknown", 0) + 1
+
+    if root is not None:
+        try:
+            walk(root)
+        except Exception:
+            return {}
+    return counts
+
+
+def _pe_debug_records(pe: Any) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    for entry in getattr(pe, "DIRECTORY_ENTRY_DEBUG", []) or []:
+        raw = getattr(entry, "entry", None)
+        record: dict[str, Any] = {"type": getattr(raw, "Type", None)}
+        pdb_name = getattr(raw, "PdbFileName", None)
+        if isinstance(pdb_name, bytes):
+            record["pdb_path"] = pdb_name.rstrip(b"\0").decode("utf-8", errors="replace")[:1000]
+        guid = getattr(raw, "Signature", None)
+        if isinstance(guid, bytes):
+            record["signature_hex"] = guid.hex()
+        if getattr(raw, "Age", None) is not None:
+            record["age"] = raw.Age
+        records.append(record)
+    return records
+
+
 def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, Any]:
+    """Inventory loaded PE files with metadata useful for dependency analysis.
+
+    This is static binary metadata, not decompilation. It intentionally avoids
+    arbitrary string extraction and keeps all module paths host-local in raw output.
+    """
     output_dir.mkdir(parents=True, exist_ok=True)
     try:
         import pefile
@@ -427,6 +498,8 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
     processes = process_inventory(process_names)
     inspected: list[dict[str, Any]] = []
     errors: list[dict[str, Any]] = []
+    seen_global: set[str] = set()
+    process_module_counts: dict[str, int] = {}
 
     for process in processes:
         candidates = [process["executable"]] if process.get("executable") else []
@@ -440,22 +513,27 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
         except (psutil.NoSuchProcess, psutil.AccessDenied, OSError) as exc:
             errors.append({"pid": process["pid"], "error": f"module_enum: {type(exc).__name__}"})
 
-        seen: set[str] = set()
+        process_key = str(process.get("pid", "unknown"))
+        inspected_for_process = 0
         for raw_path in candidates[:MAX_MODULES]:
             path = Path(raw_path)
             key = str(path).lower()
-            if key in seen or not path.is_file():
+            if key in seen_global or not path.is_file():
                 continue
-            seen.add(key)
+            seen_global.add(key)
             pe = None
             try:
+                stat = path.stat()
                 digest = hashlib.sha256()
                 with path.open("rb") as handle:
                     for chunk in iter(lambda: handle.read(1024 * 1024), b""):
                         digest.update(chunk)
+
                 record: dict[str, Any] = {
                     "path": str(path),
-                    "size_bytes": path.stat().st_size,
+                    "file_name": path.name,
+                    "extension": path.suffix.lower(),
+                    "size_bytes": stat.st_size,
                     "sha256": digest.hexdigest(),
                 }
                 pe = pefile.PE(str(path), fast_load=True)
@@ -467,6 +545,9 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
                     "subsystem": pe.OPTIONAL_HEADER.Subsystem,
                     "image_base": hex(pe.OPTIONAL_HEADER.ImageBase),
                     "entry_point_rva": hex(pe.OPTIONAL_HEADER.AddressOfEntryPoint),
+                    "dll_characteristics": hex(getattr(pe.OPTIONAL_HEADER, "DllCharacteristics", 0)),
+                    "size_of_image": getattr(pe.OPTIONAL_HEADER, "SizeOfImage", None),
+                    "size_of_headers": getattr(pe.OPTIONAL_HEADER, "SizeOfHeaders", None),
                     "sections": [{
                         "name": section.Name.rstrip(b"\0").decode("ascii", errors="replace"),
                         "virtual_size": section.Misc_VirtualSize,
@@ -474,17 +555,63 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
                         "entropy": round(section.get_entropy(), 3),
                     } for section in pe.sections[:96]],
                 })
-                try:
-                    pe.parse_data_directories(
-                        directories=[pefile.DIRECTORY_ENTRY["IMAGE_DIRECTORY_ENTRY_IMPORT"]]
-                    )
-                    record["imports"] = [
-                        entry.dll.decode("utf-8", errors="replace")
-                        for entry in getattr(pe, "DIRECTORY_ENTRY_IMPORT", [])[:300]
-                    ]
-                except Exception:
-                    record["imports"] = []
+
+                directory_names = (
+                    "IMAGE_DIRECTORY_ENTRY_IMPORT",
+                    "IMAGE_DIRECTORY_ENTRY_EXPORT",
+                    "IMAGE_DIRECTORY_ENTRY_RESOURCE",
+                    "IMAGE_DIRECTORY_ENTRY_DEBUG",
+                    "IMAGE_DIRECTORY_ENTRY_DELAY_IMPORT",
+                )
+                directory_indexes = [
+                    pefile.DIRECTORY_ENTRY[name]
+                    for name in directory_names
+                    if name in getattr(pefile, "DIRECTORY_ENTRY", {})
+                ]
+                if directory_indexes:
+                    try:
+                        pe.parse_data_directories(directories=directory_indexes)
+                    except Exception as exc:
+                        errors.append({"path": str(path), "error": f"directory_parse: {type(exc).__name__}"})
+
+                import_dlls: list[str] = []
+                import_symbols: list[dict[str, Any]] = []
+                for import_entry in getattr(pe, "DIRECTORY_ENTRY_IMPORT", []) or []:
+                    dll_name = import_entry.dll.decode("utf-8", errors="replace") if isinstance(import_entry.dll, bytes) else str(import_entry.dll)
+                    import_dlls.append(dll_name)
+                    symbols = []
+                    for symbol in (getattr(import_entry, "imports", []) or [])[:500]:
+                        raw_name = getattr(symbol, "name", None)
+                        symbol_name = raw_name.decode("utf-8", errors="replace") if isinstance(raw_name, bytes) else (str(raw_name) if raw_name else None)
+                        item = {
+                            "name": symbol_name,
+                            "ordinal": getattr(symbol, "ordinal", None),
+                            "hint": getattr(symbol, "hint", None),
+                        }
+                        symbols.append(item)
+                    import_symbols.append({"dll": dll_name, "symbols": symbols, "symbol_count": len(getattr(import_entry, "imports", []) or [])})
+                record["imports"] = import_dlls[:300]
+                record["import_symbols"] = import_symbols[:300]
+                record["exports"] = [
+                    {
+                        "name": symbol.name.decode("utf-8", errors="replace") if isinstance(symbol.name, bytes) else (str(symbol.name) if symbol.name else None),
+                        "ordinal": getattr(symbol, "ordinal", None),
+                        "address": getattr(symbol, "address", None),
+                        "forwarder": getattr(symbol, "forwarder", None).decode("utf-8", errors="replace") if isinstance(getattr(symbol, "forwarder", None), bytes) else getattr(symbol, "forwarder", None),
+                    }
+                    for symbol in (getattr(getattr(pe, "DIRECTORY_ENTRY_EXPORT", None), "symbols", []) or [])[:1000]
+                ]
+                record["version_info"] = _pe_version_strings(pe)
+                record["resource_type_counts"] = _pe_resource_type_counts(pe)
+                record["debug_records"] = _pe_debug_records(pe)
+                data_directories = getattr(pe.OPTIONAL_HEADER, "DATA_DIRECTORY", []) or []
+                security_directory = data_directories[4] if len(data_directories) > 4 else None
+                record["certificate_table_present"] = bool(getattr(security_directory, "Size", 0))
+                record["clr_header_present"] = bool(
+                    len(data_directories) > 14 and getattr(data_directories[14], "Size", 0)
+                )
                 inspected.append(record)
+                inspected_for_process += 1
             except Exception as exc:
                 errors.append({"path": str(path), "error": f"{type(exc).__name__}: {exc}"})
             finally:
@@ -493,23 +620,32 @@ def inspect_pe_modules(process_names: list[str], output_dir: Path) -> dict[str, 
                         pe.close()
                     except Exception:
                         pass
+        process_module_counts[process_key] = inspected_for_process
 
     result = {
         "status": "succeeded" if inspected else "partial",
+        "process_count": len(processes),
         "files_inspected": len(inspected),
+        "process_module_counts": process_module_counts,
+        "module_limit_per_process": MAX_MODULES,
         "files": inspected,
         "errors": errors[:100],
-        "warning": "PE metadata is not decompilation and does not prove runtime behavior.",
+        "analysis_scope": [
+            "PE headers, sections, hashes, version-resource strings, import/export symbols, resources and debug metadata.",
+            "Only executable and DLL files discovered as loaded process modules are examined.",
+            "User documents, project source files and arbitrary strings are not collected.",
+        ],
+        "warning": "PE metadata is not source decompilation, reconstructed source code, or proof of runtime behavior.",
     }
     write_json(output_dir / "pe-inventory.json", result)
     return {
         "status": result["status"],
+        "process_count": result["process_count"],
         "files_inspected": result["files_inspected"],
         "error_count": len(errors),
         "raw_inventory_artifact": "pe-inventory.json",
         "warning": result["warning"],
     }
-
 
 def procmon_capture(process_names: list[str], output_dir: Path, duration_seconds: int) -> dict[str, Any]:
     if not is_windows():
