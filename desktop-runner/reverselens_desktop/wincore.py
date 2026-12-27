@@ -142,10 +142,19 @@ class AppiumServer:
         log_path = self.output_dir / "appium-server.log"
         self._log_handle = log_path.open("w", encoding="utf-8", errors="replace")
         command = [appium, "--address", "127.0.0.1", "--port", str(port)]
+        # npm installs Appium on Windows as appium.cmd; cmd.exe must execute the
+        # shim explicitly when shell=False is used.
+        if Path(appium).suffix.lower() in {".cmd", ".bat"}:
+            launch_command = [
+                os.getenv("COMSPEC", "cmd.exe"), "/d", "/s", "/c",
+                subprocess.list2cmdline(command),
+            ]
+        else:
+            launch_command = command
         creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
         try:
             self.process = subprocess.Popen(
-                command,
+                launch_command,
                 stdout=self._log_handle,
                 stderr=subprocess.STDOUT,
                 stdin=subprocess.DEVNULL,
