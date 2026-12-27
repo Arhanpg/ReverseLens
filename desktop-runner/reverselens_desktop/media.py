@@ -46,6 +46,34 @@ def probe_media(path: Path, timeout_seconds: int = 45) -> dict[str, Any]:
     }
 
 
+def ffmpeg_capture(output_dir: Path) -> dict[str, Any]:
+    """Check the local FFmpeg executable used to create disposable test fixtures."""
+    output_dir.mkdir(parents=True, exist_ok=True)
+    exe = shutil.which("ffmpeg")
+    if not exe:
+        return {"status": "unavailable", "reason": "ffmpeg_not_installed"}
+    try:
+        result = subprocess.run(
+            [exe, "-version"],
+            capture_output=True,
+            text=True,
+            errors="replace",
+            timeout=10,
+            check=False,
+            shell=False,
+        )
+        lines = (result.stdout or result.stderr).splitlines()
+        return {
+            "status": "succeeded" if result.returncode == 0 else "failed",
+            "tool": "FFmpeg",
+            "version": lines[0][:250] if lines else "unknown",
+            "executable": exe,
+            "license_note": "Gyan WinGet builds are GPL-3.0 licensed; review redistribution obligations separately.",
+        }
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        return {"status": "failed", "error": f"{type(exc).__name__}: {exc}"}
+
+
 def ffprobe_capture(output_dir: Path) -> dict[str, Any]:
     output_dir.mkdir(parents=True, exist_ok=True)
     exe = shutil.which("ffprobe")
