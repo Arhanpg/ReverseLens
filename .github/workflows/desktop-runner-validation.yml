@@ -24,6 +24,7 @@ on:
       - "scripts/validate_phase0.py"
       - "scripts/desktop-app-lab.ps1"
       - "scripts/desktop-app-lab.sh"
+      - "scripts/desktop-video-editor-batch.ps1"
       - "tests/test_phase0_contracts.py"
       - "backend/pom.xml"
       - "backend/src/main/**"
