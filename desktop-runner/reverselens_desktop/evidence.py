@@ -82,6 +82,10 @@ def write_session_reports(
         f"- **Installation state before test:** `{manifest.get('installation_state_before', 'unknown')}`",
         f"- **Installed by runner:** `{manifest.get('installed_by_runner', False)}`",
         f"- **Overall status:** `{manifest.get('overall_status', 'partial')}`",
+        f"- **Capture status:** `{manifest.get('capture_status', 'unknown')}`",
+        f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
+        f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
+        f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
         f"- **Host:** `{manifest.get('host', {}).get('platform', 'unknown')}` (build `{manifest.get('host', {}).get('windows_build')}`)",
         "",
         "## Engine Execution Summary",
@@ -95,6 +99,38 @@ def write_session_reports(
         lines.append(f"| `{eng_id}` | `{status}` | {note} |")
     lines.append("")
     (reports_dir / "application-analysis.md").write_text("\n".join(lines), encoding="utf-8")
+
+    # workflow-results.md
+    workflow = manifest.get("workflow_suite")
+    workflow_lines = [
+        f"# Automated Workflow Results — {display}",
+        "",
+        f"- **Suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
+        f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
+        f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
+        "",
+    ]
+    if not isinstance(workflow, dict):
+        workflow_lines.append("No version-pinned automated workflow scenario was executed. Passive capture is not workflow verification.")
+    else:
+        workflow_lines.extend([
+            f"- **Scenario ID:** `{workflow.get('scenario_id', 'unknown')}`",
+            f"- **Steps executed:** `{workflow.get('steps_executed', 0)} / {workflow.get('step_count', 0)}`",
+            f"- **Passed:** `{workflow.get('steps_passed', 0)}`",
+            f"- **Failed:** `{workflow.get('steps_failed', 0)}`",
+            f"- **Workflow class:** `{workflow.get('workflow_class', 'ui_smoke')}`",
+            "",
+        ])
+        for step in workflow.get("steps", []):
+            workflow_lines.append(
+                f"- `{step.get('id')}` — `{step.get('status')}` — {step.get('error', '')}"
+            )
+    workflow_lines.extend([
+        "",
+        "Only a passed, version-pinned editing_workflow scenario with all required feature assertions and verified save/reopen/export evidence can reach L3 maturity. A passive UI snapshot or a short smoke test cannot.",
+        "",
+    ])
+    (reports_dir / "workflow-results.md").write_text("\n".join(workflow_lines), encoding="utf-8")
 
     # accessibility-analysis.md
     winapp_res = engine_results.get("winapp-cli", {})
@@ -126,6 +162,10 @@ def write_session_reports(
         f"# Evidence Coverage Assessment — {display}",
         "",
         f"- **Overall analysis status:** `{manifest.get('overall_status', 'partial')}`",
+        f"- **Capture status:** `{manifest.get('capture_status', 'unknown')}`",
+        f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
+        f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
+        f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
         f"- **Quality gaps:** {', '.join(manifest.get('quality_gaps', [])) or 'None reported'}",
         "",
         "| Evidence layer | Status | Details |",
@@ -141,7 +181,7 @@ def write_session_reports(
     coverage_lines.extend([
         "",
         "A succeeded engine status means the adapter completed its required capture steps. It does not prove that the application workflow was fully understood.",
-        "Profiled workflow semantics (timeline editing, effect behavior, export behavior, project-file format, keyboard operations and plugin contracts) require separate reproducible operator scenarios.",
+        "This capture-only pass always remains partial. A conclusion is forbidden until an app-version-pinned editing_workflow scenario passes and validates project save/reopen plus a local media export.",
         "",
     ])
     (reports_dir / "coverage-assessment.md").write_text("\n".join(coverage_lines), encoding="utf-8")
@@ -192,6 +232,10 @@ def write_session_reports(
         f"- **Started:** `{manifest.get('started_at', 'n/a')}`",
         f"- **Finished:** `{manifest.get('finished_at', 'n/a')}`",
         f"- **Cleanup status:** `{cleanup.get('status', 'not_applicable')}`",
+        f"- **Capture status:** `{manifest.get('capture_status', 'unknown')}`",
+        f"- **Workflow suite status:** `{manifest.get('workflow_suite_status', 'not_run')}`",
+        f"- **Analysis maturity:** `{manifest.get('analysis_maturity', 'L0')}`",
+        f"- **Conclusion allowed:** `{manifest.get('conclusion_allowed', False)}`",
         f"- **Evidence artifacts recorded before report files:** `{len(manifest.get('evidence', []))}`",
         "",
         "## Warnings",
