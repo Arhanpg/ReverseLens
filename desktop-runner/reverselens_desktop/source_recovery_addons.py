@@ -25,10 +25,15 @@ def _slug(value: str) -> str:
 
 
 def _run(command: list[str], *, timeout: int = 300, cwd: Path | None = None) -> dict[str, Any]:
-    """Run without a shell; explicitly route Windows batch wrappers through cmd.exe."""
-    invocation = command
+    """Run without a shell; explicitly route Windows batch wrappers through cmd.exe.
+
+    Pass a single string for .bat/.cmd wrappers so CreateProcessW preserves quotes
+    around paths containing spaces without double-escaping.
+    """
+    invocation: list[str] | str = command
     if os.name == "nt" and command and Path(command[0]).suffix.lower() in {".bat", ".cmd"}:
-        invocation = [os.getenv("COMSPEC", "cmd.exe"), "/d", "/s", "/c", subprocess.list2cmdline(command)]
+        comspec = os.getenv("COMSPEC", "cmd.exe")
+        invocation = f'"{comspec}" /d /s /c "{subprocess.list2cmdline(command)}"'
     started = time.perf_counter()
     try:
         result = subprocess.run(

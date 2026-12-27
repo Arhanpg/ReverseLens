@@ -252,6 +252,21 @@ def _publisher_compatible(entry_pub: str | None, target: DesktopTarget) -> bool:
     return tp in ep or ep in tp or (len(first_word) >= 4 and first_word in ep)
 
 
+# Microsoft Store MSIX packages often carry a GUID CN subject DN instead of the display publisher name.
+KNOWN_APPX_PUBLISHERS: dict[str, set[str]] = {
+    "clipchamp": {"cn=33f0f141-36f3-4ec2-a77d-51b53d0ba0e4"},
+}
+
+
+def _appx_publisher_compatible(entry_pub: str | None, target: DesktopTarget) -> bool:
+    if _publisher_compatible(entry_pub, target):
+        return True
+    if not entry_pub:
+        return False
+    allowed = KNOWN_APPX_PUBLISHERS.get(target.application_id.lower(), set())
+    return entry_pub.strip().lower() in allowed
+
+
 def load_path_map(path_map_file: Path | None) -> dict[str, dict[str, str | None]]:
     if path_map_file is None:
         return {}
@@ -373,7 +388,7 @@ def resolve_target_installations(
                 pkg_id_tokens = {target.application_id.lower(), *(a.lower() for a in target.aliases)}
                 if not any(pkg_name == tok or pkg_name.endswith("." + tok) for tok in pkg_id_tokens):
                     continue
-                if not _publisher_compatible(pkg.get("publisher"), target):
+                if not _appx_publisher_compatible(pkg.get("publisher"), target):
                     continue
                 loc = _clean_install_path(pkg.get("install_location"))
                 if loc is not None and loc.is_dir():

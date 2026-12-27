@@ -238,10 +238,16 @@ def _which(*names: str) -> str | None:
 
 
 def _run(cmd: list[str], timeout: int = 300) -> dict[str, Any]:
-    """Run without a shell; explicitly wrap Windows .bat/.cmd launchers via cmd.exe."""
-    invocation = cmd
+    """Run without a shell; explicitly wrap Windows .bat/.cmd launchers via cmd.exe.
+
+    Passing a pre-quoted string inside a list causes Python's list2cmdline to escape
+    inner quotes and breaks paths containing spaces. Passing a single command string
+    directly to CreateProcessW avoids double-quoting while keeping shell=False.
+    """
+    invocation: list[str] | str = cmd
     if os.name == "nt" and cmd and Path(cmd[0]).suffix.lower() in {".bat", ".cmd"}:
-        invocation = [os.getenv("COMSPEC", "cmd.exe"), "/d", "/s", "/c", subprocess.list2cmdline(cmd)]
+        comspec = os.getenv("COMSPEC", "cmd.exe")
+        invocation = f'"{comspec}" /d /s /c "{subprocess.list2cmdline(cmd)}"'
     started = time.perf_counter()
     try:
         r = subprocess.run(

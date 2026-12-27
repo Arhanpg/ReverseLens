@@ -182,6 +182,52 @@ def test_app_root_steps_up_from_bin_folder(tmp_path: Path) -> None:
     assert source_batch._app_root_from_exe(exe) == tmp_path / "Android Studio"
 
 
+def test_clipchamp_appx_guid_dn_publisher_is_accepted_and_spoof_rejected(tmp_path: Path) -> None:
+    clip_dir = tmp_path / "Clipchamp.Clipchamp"
+    clip_dir.mkdir()
+    clip = load_catalog().get("clipchamp")
+    res_ok = source_batch.resolve_target_installations(
+        [clip],
+        registry_entries=[],
+        shortcut_entries=[],
+        appx_entries=[{
+            "display_name": "Clipchamp.Clipchamp",
+            "display_version": "4.8.10320.0",
+            "publisher": "CN=33F0F141-36F3-4EC2-A77D-51B53D0BA0E4",
+            "install_location": str(clip_dir),
+        }],
+    )
+    assert res_ok[0]["status"] == "discovered"
+    assert res_ok[0]["source"] == "appx_package"
+
+    res_bad = source_batch.resolve_target_installations(
+        [clip],
+        registry_entries=[],
+        shortcut_entries=[],
+        appx_entries=[{
+            "display_name": "Clipchamp.Clipchamp",
+            "display_version": "1.0.0",
+            "publisher": "CN=DEADBEEF-FAKE-PUBLISHER",
+            "install_location": str(clip_dir),
+        }],
+    )
+    assert res_bad[0]["status"] == "not_installed_or_unresolved"
+
+
+def test_windows_cmd_wrapper_preserves_spaces_in_paths(tmp_path: Path) -> None:
+    import os
+    if os.name != "nt":
+        pytest.skip("Windows .cmd quoting regression test")
+    spaced_dir = tmp_path / "Folder With Spaces"
+    spaced_dir.mkdir()
+    cmd_file = spaced_dir / "echo_arg.cmd"
+    cmd_file.write_text("@echo off\r\necho %~1\r\n", encoding="utf-8")
+    target_arg = str(spaced_dir / "Microsoft VS Code" / "node_modules.asar")
+    res = source_recovery._run([str(cmd_file), target_arg], timeout=15)
+    assert res["code"] == 0, res
+    assert res["stdout"].strip() == target_arg
+
+
 def test_source_batch_path_map_and_failure_isolation(tmp_path: Path) -> None:
     blender_dir = tmp_path / "Blender"
     blender_dir.mkdir()

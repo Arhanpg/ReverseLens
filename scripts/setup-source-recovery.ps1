@@ -15,8 +15,10 @@ function Get-CommandPath([string]$Name) {
 Write-Host "ReverseLens source-recovery tool setup" -ForegroundColor Cyan
 
 if ($InstallILSpy) {
-    if (-not (Get-CommandPath "dotnet")) {
-        Write-Warning ".NET SDK is missing. Install it, then rerun with -InstallILSpy."
+    $dotnetCmd = Get-CommandPath "dotnet"
+    $dotnetSdks = if ($dotnetCmd) { (& $dotnetCmd --list-sdks 2>$null | Out-String).Trim() } else { "" }
+    if (-not $dotnetCmd -or -not $dotnetSdks) {
+        Write-Warning ".NET SDK is missing (only runtime or no dotnet found). Install a .NET SDK, then rerun with -InstallILSpy."
     } elseif (Get-CommandPath "ilspycmd") {
         Write-Host "ILSpyCmd already available."
     } else {
