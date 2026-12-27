@@ -109,6 +109,9 @@ Do not use a count such as "100,000 lines generated" as a quality metric. For a 
 
 ## Recorded Local Acceptance Runs (Windows 11 build 26300, `2026-12-26`)
 
+> **Historical baseline, not a new-engine acceptance result.** These three sessions were produced by the original capture adapter before the evidence-quality changes in this branch. Their `succeeded` labels mean that the old runner completed its capture commands; they do not prove workflow profiling or complete semantic UI coverage. The output repository now documents them as L1 (observed) only. Rerun each application on the updated branch and review `coverage-assessment.md` before changing any testing status.
+
+
 | Application | Session ID | Overall | Processes | `winapp-cli` | `pywinauto` | `pefile` | Cleanup | Notes |
 |---|---|---|---|---|---|---|---|---|
 | `blender` | `blender-20261226T135036Z` | `succeeded` | 2 | `succeeded` (all 4 files) | `succeeded` (1 window, 6 controls) | `succeeded` (15 files) | `not_owned_by_session` | GPU-rendered viewport exposes limited UIA tree, as expected. |
@@ -132,6 +135,10 @@ desktop-reports/
         ui-tree.json
         screenshot.png
         recording.mp4
+        recording.mp4.frames/  # timestamped JPEGs + frame manifest
+        interactive-elements.json
+        focused-element.json
+        search-*.json
         logs/
       pywinauto/             # created only when pywinauto selected
         windows.json
@@ -148,6 +155,8 @@ desktop-reports/
       reports/
         application-analysis.md
         accessibility-analysis.md
+        coverage-assessment.md
+        binary-analysis.md
         process-analysis.md
         limitations.md
         test-results.md
