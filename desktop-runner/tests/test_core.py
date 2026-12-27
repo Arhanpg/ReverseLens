@@ -133,6 +133,18 @@ def test_explicit_procmon_flag_adds_optional_engine(monkeypatch, tmp_path):
     assert manifest["engine_results"]["sysinternals-procmon"]["status"] == "unsupported_platform"
 
 
+def test_actionable_control_scoring_excludes_generic_panes():
+    counts, actionable = core.summarize_control_types([
+        {"control_type": "Pane"},
+        {"control_type": "Window"},
+        {"control_type": "Button"},
+        {"control_type": "MenuItem"},
+        {"control_type": "Edit"},
+    ])
+    assert counts == {"Pane": 1, "Window": 1, "Button": 1, "MenuItem": 1, "Edit": 1}
+    assert actionable == 3
+
+
 def test_json_node_count_reads_nested_winapp_inspect_envelope():
     payload = {
         "windows": [{
