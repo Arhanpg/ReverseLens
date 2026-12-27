@@ -138,7 +138,7 @@ engines:
     capabilities: [chromium_dom, accessibility_snapshot, screenshot, cdp]
     limitations:
       - "Only works when the app exposes an authenticated local CDP endpoint; it is not a universal native desktop driver."
-  - engine_id: procmon
+  - engine_id: sysinternals-procmon
     name: Sysinternals Process Monitor
     category: runtime-observation
     role: process_file_registry_trace
