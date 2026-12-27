@@ -26,8 +26,8 @@ targets:
       primary: [CapCut]
       secondary: [CapCutHelper, VECrashHandler]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -60,8 +60,8 @@ targets:
       primary: [Clipchamp]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -94,8 +94,8 @@ targets:
       primary: [openshot-qt]
       secondary: [OpenShot]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -128,8 +128,8 @@ targets:
       primary: [Filmora]
       secondary: [Wondershare Filmora, WsToastNotification]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -162,8 +162,8 @@ targets:
       primary: [Adobe Premiere Pro]
       secondary: [GPUSniffer, dynamiclinkmanager]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -196,8 +196,8 @@ targets:
       primary: [Resolve]
       secondary: [fuscript, DPDecoder]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -230,8 +230,8 @@ targets:
       primary: [AfterFX]
       secondary: [aerender, dynamiclinkmanager]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -264,8 +264,8 @@ targets:
       primary: [shotcut]
       secondary: [melt]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -298,8 +298,8 @@ targets:
       primary: [kdenlive]
       secondary: [melt]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -332,8 +332,8 @@ targets:
       primary: [blender]
       secondary: [blender-launcher]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: video-editing
       requires_interactive_desktop: true
@@ -367,8 +367,8 @@ targets:
       primary: [Photoshop]
       secondary: [AdobeSpacesHelper]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: image-editing
       requires_interactive_desktop: true
@@ -401,8 +401,8 @@ targets:
       primary: [gimp-3, gimp-3.0, gimp-2.10, gimp]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: image-editing
       requires_interactive_desktop: true
@@ -435,8 +435,8 @@ targets:
       primary: [krita]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: image-editing
       requires_interactive_desktop: true
@@ -469,8 +469,8 @@ targets:
       primary: [inkscape]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: image-editing
       requires_interactive_desktop: true
@@ -504,8 +504,8 @@ targets:
       primary: [obs64]
       secondary: [obs-browser-page]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: screen-recording
       requires_interactive_desktop: true
@@ -538,8 +538,8 @@ targets:
       primary: [Audacity]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: audio-editing
       requires_interactive_desktop: true
@@ -572,8 +572,8 @@ targets:
       primary: [vlc]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: media-player
       requires_interactive_desktop: true
@@ -607,8 +607,8 @@ targets:
       primary: [Code]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: code-editor
       requires_interactive_desktop: true
@@ -641,8 +641,8 @@ targets:
       primary: [studio64]
       secondary: [fsnotifier]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: android-ide
       requires_interactive_desktop: true
@@ -675,8 +675,8 @@ targets:
       primary: [Unity]
       secondary: [UnityPackageManager, UnityShaderCompiler]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: game-engine
       requires_interactive_desktop: true
@@ -709,8 +709,8 @@ targets:
       primary: [UnrealEditor, UE4Editor]
       secondary: [ShaderCompileWorker, CrashReportClientEditor]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: game-engine
       requires_interactive_desktop: true
@@ -744,8 +744,8 @@ targets:
       primary: [notepad++]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: code-editor
       requires_interactive_desktop: true
@@ -778,8 +778,8 @@ targets:
       primary: [7zFM]
       secondary: [7zG]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: archive-manager
       requires_interactive_desktop: true
@@ -812,8 +812,8 @@ targets:
       primary: [acad]
       secondary: [AcCefSubprocess]
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: cad-engineering
       requires_interactive_desktop: true
@@ -846,8 +846,8 @@ targets:
       primary: [FreeCAD, freecad]
       secondary: []
     analysis:
-      engines: [winapp-cli, pywinauto, pefile]
-      optional_engines: [sysinternals-procmon]
+      engines: [appium-wincore, winapp-cli, pywinauto, pefile]
+      optional_engines: [lief, ilspycmd, ffprobe, tesseract-ocr, playwright-cdp, ghidra-headless, sysinternals-procmon]
     test_profile:
       profile_id: cad-engineering
       requires_interactive_desktop: true
