@@ -151,6 +151,23 @@ engines:
     capabilities: [process_events, filesystem_events, registry_events]
     limitations:
       - "Capture must be bounded and filtered to the target process; raw PML files may contain private paths."
+  - engine_id: ffmpeg
+    name: FFmpeg
+    category: media-fixtures
+    role: synthetic_fixture_generator
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.media:ffmpeg_capture
+    installation:
+      method: winget_verified_or_official_manual
+      package_id: Gyan.FFmpeg
+      expected_publisher: Gyan
+      license: GPL-3.0
+    capabilities: [synthetic_video, synthetic_audio, synthetic_image, transcoding, frame_extraction]
+    limitations:
+      - "The Gyan WinGet package is a portable build; verify the installed executable is on PATH."
+      - "GPL-3.0 implications must be reviewed before redistributing FFmpeg binaries or a product that incorporates them."
   - engine_id: ffprobe
     name: FFprobe
     category: media-validation
