@@ -165,7 +165,7 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
         }
         rules = {
             "project_created": {
-                "required_actions": {"click", "send_keys", "press_shortcut"},
+                "required_actions": {"click"},
                 "required_operations": {"create_project"},
                 "required_assertions": {"assert_file_exists"},
             },
@@ -177,7 +177,7 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
             "timeline_operation_verified": {
                 "required_actions": {"click", "send_keys", "press_shortcut"},
                 "required_operations": {"trim", "split", "move", "ripple", "transition", "effect", "keyframe"},
-                "required_assertions": {"assert_screenshot_diff"},
+                "required_assertions": {"capture", "assert_screenshot_diff"},
             },
             "save_reopen_verified": {
                 "required_actions": {"click", "send_keys", "press_shortcut"},
@@ -210,8 +210,11 @@ def validate_scenario(scenario: dict[str, Any]) -> list[str]:
                 errors.append(f"workflow_evidence.{flag} must include a workflow action")
             if not operations.intersection(rule["required_operations"]):
                 errors.append(f"workflow_evidence.{flag} must include a matching operation label")
-            if not actions.intersection(rule["required_assertions"]):
-                errors.append(f"workflow_evidence.{flag} must include the required observable assertion")
+            if not rule["required_assertions"].issubset(actions):
+                errors.append(
+                    f"workflow_evidence.{flag} must include assertions/actions: "
+                    + ", ".join(sorted(rule["required_assertions"]))
+                )
         # Legacy booleans are retained as notes only. They never authorize L3.
         flags = scenario.get("workflow_assertions", {})
         if flags and not isinstance(flags, dict):
