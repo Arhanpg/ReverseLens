@@ -71,7 +71,7 @@ def test_extracted_archive_members_are_inventoried_and_counted(tmp_path: Path) -
     app.mkdir()
     package = app / "library.jar"
     with zipfile.ZipFile(package, "w") as archive:
-        archive.writestr("com/example/Widget.class", b"\\xca\\xfe\\xba\\xbe" + b"\\x00" * 8)
+        archive.writestr("com/example/Widget.class", b"\xca\xfe\xba\xbe" + b"\x00" * 8)
     output = tmp_path / "report"
 
     result = run_source_recovery(app, output, max_files=100, max_total_mb=64, decompile=False)
@@ -110,7 +110,7 @@ def test_reconstruction_status_reports_missing_compatible_tools(monkeypatch, tmp
 
     app = tmp_path / "application"
     app.mkdir()
-    (app / "Main.class").write_bytes(b"\\xca\\xfe\\xba\\xbe" + b"\\x00" * 32)
+    (app / "Main.class").write_bytes(b"\xca\xfe\xba\xbe" + b"\x00" * 32)
     unavailable_tools = {
         "ilspy": None, "jadx": None, "asar": None, "pycdc": None, "rizin": None,
         "apktool": None, "pylingual": None, "pyinstxtractor-ng": None, "reko": None,
