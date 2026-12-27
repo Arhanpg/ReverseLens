@@ -13,6 +13,7 @@ dependencies = ["requests>=2.32,<3", "psutil>=6.0,<8", "pywinauto>=0.6.9,<1", "p
 test = ["pytest>=8,<10", "selenium>=4.37,<5", "Pillow>=10,<13"]
 automation = ["Appium-Python-Client>=6.0,<7", "Pillow>=10,<13"]
 static-analysis = ["lief>=0.17,<1"]
+native-analysis = ["angr>=9.2,<11"]
 webview = ["playwright>=1.55,<2"]
 all-desktop = [
   "Appium-Python-Client>=6.0,<7",

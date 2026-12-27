@@ -124,3 +124,20 @@ def test_cli_parses_wincore_smoke():
     args = parser.parse_args(["wincore-smoke", "--process", "notepad"])
     assert args.command == "wincore-smoke"
     assert args.process == "notepad"
+
+
+def test_cli_parses_source_benchmark_options():
+    parser = cli.build_parser()
+    args = parser.parse_args([
+        "source-benchmark", "--path", "C:/apps/sample",
+        "--out", "D:/reports/sample", "--ground-truth", "D:/fixtures/original",
+        "--native", "--analysis", "--max-files", "3000", "--max-total-mb", "2048",
+    ])
+    assert args.command == "source-benchmark"
+    assert args.path == "C:/apps/sample"
+    assert args.out == "D:/reports/sample"
+    assert args.ground_truth == "D:/fixtures/original"
+    assert args.native is True
+    assert args.analysis is True
+    assert args.max_files == 3000
+    assert args.max_total_mb == 2048

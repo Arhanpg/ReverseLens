@@ -1,11 +1,15 @@
 from __future__ import annotations
 
+import json
 import zipfile
 from pathlib import Path
 
 import pytest
+import yaml
 
 from reverselens_desktop.source_recovery import SourceRecoveryError, extract_zip, run_source_recovery
+from reverselens_desktop.source_recovery_addons import run_additional_engines
+from reverselens_desktop.source_benchmark import build_benchmark, lexical_similarity
 
 
 def test_source_inventory_copies_original_files_and_writes_browser(tmp_path: Path) -> None:
@@ -14,7 +18,9 @@ def test_source_inventory_copies_original_files_and_writes_browser(tmp_path: Pat
     (app / "src" / "Main.java").write_text("class Main {}", encoding="utf-8")
     (app / "worker.py").write_text("print('hello')", encoding="utf-8")
     output = tmp_path / "report"
+
     result = run_source_recovery(app, output, decompile=False)
+
     assert result["status"] == "succeeded"
     assert result["original_source_detected"] == 2
     assert result["original_source_copied"] == 2
@@ -32,7 +38,9 @@ def test_zip_extraction_rejects_traversal(tmp_path: Path) -> None:
         archive.writestr("../outside.java", "must not escape")
         archive.writestr("C:/outside.java", "must not escape")
     output = tmp_path / "unpacked"
+
     result = extract_zip(package, output)
+
     assert result["files_extracted"] == 1
     assert (output / "com" / "example" / "Good.java").is_file()
     assert not (tmp_path / "outside.java").exists()
@@ -62,7 +70,6 @@ def test_embedded_source_map_content_is_materialized(tmp_path: Path) -> None:
         "sources": ["webpack:///src/App.ts", "../src/utils.ts"],
         "sourcesContent": ["export const app = true;", "export const util = 1;"],
     }
-    import json
     (app / "bundle.js.map").write_text(json.dumps(source_map), encoding="utf-8")
     output = tmp_path / "report"
 
@@ -73,3 +80,105 @@ def test_embedded_source_map_content_is_materialized(tmp_path: Path) -> None:
     assert len(written) == 2
     assert any("export const app = true;" in path.read_text(encoding="utf-8") for path in written)
     assert any("export const util = 1;" in path.read_text(encoding="utf-8") for path in written)
+
+
+def test_six_additional_engine_adapters_are_catalogued() -> None:
+    catalog_path = Path(__file__).parents[1] / "config" / "source_engines.yaml"
+    catalog = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
+    entries = {row["engine_id"]: row for row in catalog["engines"]}
+    expected = {"apktool", "procyon", "pylingual", "pyinstxtractor-ng", "angr", "reko"}
+    assert expected.issubset(entries)
+    assert len(entries) == len(catalog["engines"]), "source engine IDs must be unique"
+    assert all(entries[engine]["status"] == "integrated_optional" for engine in expected)
+    assert entries["angr"]["python_modules"] == ["angr"]
+    assert entries["pylingual"]["repository"].endswith("/pylingual")
+
+
+def test_additional_engines_fail_closed_when_optional_tools_are_missing(tmp_path: Path) -> None:
+    files = []
+    for name in ("test.apk", "test.jar", "test.class", "test.pyc", "test.exe", "test.dll"):
+        path = tmp_path / name
+        path.write_bytes(b"synthetic fixture")
+        files.append(path)
+
+    report = run_additional_engines(files, tmp_path / "out", {}, native=True)
+
+    for engine_id in ("apktool", "procyon", "pylingual", "pyinstxtractor-ng", "angr", "reko"):
+        assert report[engine_id]["status"] == "unavailable"
+        assert report[engine_id]["inputs_attempted"] == 0
+
+
+def test_benchmark_token_similarity_is_whitespace_independent(tmp_path: Path) -> None:
+    reference = tmp_path / "reference"
+    output = tmp_path / "output"
+    reference.mkdir()
+    output.mkdir()
+    (reference / "Main.java").write_text("class Main { int add(int a, int b) { return a + b; } }", encoding="utf-8")
+    (output / "Main.java").write_text("class Main{int add(int a,int b){return a+b;}}", encoding="utf-8")
+
+    score = lexical_similarity([output / "Main.java"], reference)
+
+    assert score["status"] == "scored"
+    assert score["precision"] == 1.0
+    assert score["recall"] == 1.0
+    assert score["f1"] == 1.0
+    assert "semantic correctness" in score["interpretation"]
+
+
+def test_benchmark_marks_unmeasured_runtime_and_ground_truth_explicitly(tmp_path: Path) -> None:
+    report = build_benchmark(
+        {"input": "sample.exe", "status": "partial", "decompilers": {
+            "legacy-engine": {"status": "succeeded", "results": [{"output": str(tmp_path)}]}
+        }},
+        tmp_path,
+    )
+    assert report["engines"][0]["duration_seconds"] is None
+    assert report["engines"][0]["ground_truth_lexical_similarity"]["status"] == "not_measured"
+
+
+def test_extensionless_elf_binary_is_classified_for_native_analysis(tmp_path: Path) -> None:
+    from reverselens_desktop.source_recovery import _kind
+
+    binary = tmp_path / "native-program"
+    binary.write_bytes(b"\x7fELF" + b"\x00" * 28)
+    assert _kind(binary) == "native-binary"
+
+
+def test_additional_native_engines_detect_extensionless_elf(tmp_path: Path) -> None:
+    from reverselens_desktop.source_recovery_addons import run_additional_engines
+
+    binary = tmp_path / "linux-program"
+    binary.write_bytes(b"\x7fELF" + b"\x00" * 28)
+    library = tmp_path / "module.dll"
+    library.write_bytes(b"MZ" + b"\x00" * 30)
+    report = run_additional_engines([binary, library], tmp_path / "out", {}, native=True)
+
+    assert report["angr"]["inputs_detected"] == 2
+    assert report["reko"]["inputs_detected"] == 2
+    assert report["pyinstxtractor-ng"]["inputs_detected"] == 1
+
+def test_benchmark_rejects_overlapping_ground_truth_and_output(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import build_benchmark
+
+    ground_truth = tmp_path / "ground-truth"
+    ground_truth.mkdir()
+    output_inside_ground_truth = ground_truth / "reports"
+    with pytest.raises(SourceRecoveryError, match="must not overlap"):
+        build_benchmark(
+            {"decompilers": {}},
+            output_inside_ground_truth,
+            ground_truth=ground_truth,
+        )
+
+
+def test_source_benchmark_refuses_reused_output_with_stale_files(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import run_source_benchmark
+
+    app = tmp_path / "app"
+    app.mkdir()
+    output = tmp_path / "benchmark"
+    (output / "source-recovery").mkdir(parents=True)
+    (output / "source-recovery" / "old-result.py").write_text("stale = True", encoding="utf-8")
+
+    with pytest.raises(SourceRecoveryError, match="Use a fresh --out directory"):
+        run_source_benchmark(app, output)

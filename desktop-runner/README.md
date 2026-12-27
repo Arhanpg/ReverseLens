@@ -185,3 +185,47 @@ Integrated optional engines: ILSpyCmd (.NET), JADX (Android DEX/APK), Vineflower
 Exact source is copied only when the application ships source files or source maps. Decompiled output is reconstructed and can lose comments, names, project files or formatting. Native pseudocode is not original C/C++/Rust/Go. The target is not launched or modified.
 
 See the Phase 11 Source Recovery Architecture document and run scripts/setup-source-recovery.ps1 to install the optional ILSpyCmd and Electron ASAR CLIs.
+
+## Phase 12 — six additional source-recovery engines
+
+The following optional engines complement ILSpy, JADX, Vineflower, CFR, pycdc, Ghidra and Rizin:
+
+| Engine | Runtime / package | Output |
+|---|---|---|
+| Apktool | Android APK | Resources, binary XML, manifest and Smali; complements JADX |
+| Procyon | JVM class/JAR | Alternative Java reconstruction |
+| PyLingual | CPython .pyc | Alternative Python reconstruction |
+| pyinstxtractor-ng | PyInstaller PE/ELF | Extracts packaged Python bytecode; then pycdc/PyLingual can run on extracted .pyc |
+| angr | Native PE/ELF/Mach-O | CFG, function inventory and bounded pseudocode |
+| Reko | Native executable formats | Independent multi-architecture disassembly/decompilation |
+
+The machine-readable registry is config/source_engines.yaml. It includes exact upstream repository URLs, license labels, expected commands/environment and per-engine limitations. All six are optional and are not bundled. RetDec is kept as a candidate only because its upstream repository reports limited-maintenance mode.
+
+### Configure tools
+
+- Apktool: install Java and the official Apktool CLI wrapper/JAR; place apktool on PATH.
+- Procyon: download its upstream decompiler JAR and set REVERSE_LENS_PROCYON_JAR.
+- PyLingual: clone https://github.com/syssec-utd/pylingual, then run uv tool install ./pylingual from the cloned directory. The local command uses --out-dir and accepts .pyc files. Its local pipeline may have control-flow quality regressions relative to the hosted service.
+- pyinstxtractor-ng: install its Windows or Linux release and place pyinstxtractor-ng on PATH. ReverseLens copies the target executable to a disposable staging directory before invoking the extractor.
+- angr: install in an isolated runner environment with py -m pip install -e ".\desktop-runner[native-analysis]". This is a heavyweight optional dependency.
+- Reko: install the upstream Windows package/CLI and place reko on PATH.
+
+Check which adapters are ready:
+
+    py -m reverselens_desktop source-engines
+
+### Benchmark all engines against an application
+
+    py -m reverselens_desktop source-benchmark --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App-Benchmark"
+
+Include native analysis and binary triage:
+
+    py -m reverselens_desktop source-benchmark --path "C:\Program Files\Vendor\App" --out "D:\ReverseLens\App-Benchmark" --native --analysis
+
+To compare recovered output against original source that you have permission to use:
+
+    py -m reverselens_desktop source-benchmark --path "D:\ReverseLens\Fixtures\sample.exe" --out "D:\ReverseLens\Sample-Benchmark" --native --ground-truth "D:\ReverseLens\Fixtures\original-source"
+
+The output includes engine-benchmark.json and engine-benchmark.md. Metrics include status, elapsed time where measured, input count, generated source files and output bytes. With ground truth, a token-multiset precision/recall/F1 score is calculated for matching language extensions. It is a lexical similarity proxy, not semantic correctness or proof of exact source recovery.
+
+For defensible comparisons, use the same input corpus, engine versions, settings, hardware, power mode and timeouts. Only compare engines that support the same input format; an Android resource decoder and a native decompiler are not competing on the same task.

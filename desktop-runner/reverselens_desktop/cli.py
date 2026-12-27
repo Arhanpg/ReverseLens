@@ -31,6 +31,7 @@ from .lifecycle import (
 )
 from .registry import DesktopCatalog, DesktopTarget, RegistryValidationError, load_catalog
 from .source_recovery import SourceRecoveryError, run_source_recovery
+from .source_benchmark import run_source_benchmark
 
 
 def _module_available(name: str) -> bool:
@@ -280,6 +281,15 @@ def build_parser() -> argparse.ArgumentParser:
     source_cmd.add_argument("--analysis", action="store_true", help="Run optional DIE, FLOSS and capa triage.")
     sub.add_parser("source-engines", help="Show installed source-recovery tools and candidates.")
 
+    benchmark_cmd = sub.add_parser("source-benchmark", help="Benchmark source-recovery engines on a local application/corpus.")
+    benchmark_cmd.add_argument("--path", required=True, help="Application folder, package, or executable path.")
+    benchmark_cmd.add_argument("--out", required=True, help="Benchmark output directory outside the application directory.")
+    benchmark_cmd.add_argument("--ground-truth", help="Optional directory containing known original source files for lexical comparison.")
+    benchmark_cmd.add_argument("--max-files", type=int, default=20000)
+    benchmark_cmd.add_argument("--max-total-mb", type=int, default=4096)
+    benchmark_cmd.add_argument("--native", action="store_true", help="Include Ghidra, Rizin, angr and Reko native analysis.")
+    benchmark_cmd.add_argument("--analysis", action="store_true", help="Include Detect It Easy, FLOSS and capa binary triage.")
+
     inspect_cmd = sub.add_parser("inspect", help="Inspect an already-running desktop application.")
     inspect_cmd.add_argument("--app", required=True, help="Application ID, alias, or display name.")
     inspect_cmd.add_argument("--process", help="Optional comma-separated process name override.")
@@ -359,6 +369,7 @@ def main(argv: list[str] | None = None) -> int:
             catalog_path = Path(__file__).resolve().parents[1] / "config" / "source_engines.yaml"
             catalog = yaml.safe_load(catalog_path.read_text(encoding="utf-8"))
             rows = []
+            import importlib.util
             for engine in catalog.get("engines", []):
                 commands = engine.get("commands", [])
                 found_command = next((cmd for cmd in commands if shutil.which(cmd)), None)
@@ -367,17 +378,36 @@ def main(argv: list[str] | None = None) -> int:
                     ghidra_support = Path(os.environ["GHIDRA_HOME"]) / "support"
                     if (ghidra_support / "analyzeHeadless.bat").is_file() or (ghidra_support / "analyzeHeadless").is_file():
                         missing = []
-                missing_env = [key for key in engine.get("environment", []) if not os.getenv(key)]
+                missing_required_commands = [
+                    cmd for cmd in engine.get("required_commands", []) if shutil.which(cmd) is None
+                ]
+                missing_env = []
+                for key in engine.get("environment", []):
+                    value = os.getenv(key)
+                    if not value or (key.endswith("_JAR") and not Path(value).expanduser().is_file()):
+                        missing_env.append(key)
+                missing_modules = [
+                    module for module in engine.get("python_modules", [])
+                    if importlib.util.find_spec(module) is None
+                ]
                 available_status = engine["status"] in {"integrated", "integrated_optional"}
                 rows.append({
                     "engine_id": engine["engine_id"], "name": engine["name"], "status": engine["status"],
-                    "ready": available_status and not missing and not missing_env,
+                    "ready": available_status and not missing and not missing_required_commands and not missing_env and not missing_modules,
                     "found_command": found_command, "missing_commands": missing,
-                    "missing_environment": missing_env,
+                    "missing_required_commands": missing_required_commands,
+                    "missing_environment": missing_env, "missing_python_modules": missing_modules,
                     "purpose": engine.get("purpose", engine.get("output", "")),
                     "limitations": engine.get("limitations", []),
                 })
             result = {"schema_version": catalog.get("schema_version"), "engines": rows}
+        elif args.command == "source-benchmark":
+            result = run_source_benchmark(
+                Path(args.path).expanduser(), Path(args.out).expanduser(),
+                ground_truth=Path(args.ground_truth).expanduser() if args.ground_truth else None,
+                max_files=args.max_files, max_total_mb=args.max_total_mb,
+                native=args.native, analysis=args.analysis,
+            )
         elif args.command == "inspect":
             target: DesktopTarget | None = None
             try:

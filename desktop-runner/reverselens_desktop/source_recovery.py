@@ -4,9 +4,9 @@ import hashlib, html, json, os, shutil, stat, subprocess, time, zipfile
 from pathlib import Path, PurePosixPath
 
 class SourceRecoveryError(ValueError): pass
-SOURCE={".c",".h",".cpp",".cc",".cs",".vb",".java",".kt",".js",".mjs",".ts",".tsx",".html",".css",".py",".pyi",".go",".rs",".swift",".m",".mm",".php",".rb",".sh",".ps1",".sql",".qml",".lua"}
+SOURCE={".c",".h",".cpp",".cc",".cs",".vb",".java",".kt",".js",".mjs",".ts",".tsx",".html",".css",".py",".pyi",".go",".rs",".swift",".m",".mm",".php",".rb",".sh",".ps1",".sql",".qml",".lua",".smali",".jsx",".mjs",".kts"}
 ARCHIVES={".zip",".jar",".war",".ear",".aar",".apk",".aab",".apks",".apkm",".xapk",".nupkg",".whl",".pyz",".appx",".msix",".vsix"}
-NATIVE={".exe",".dll",".sys",".ocx",".so",".dylib"}
+NATIVE={".exe",".dll",".sys",".ocx",".so",".dylib",".elf"}
 MAX_FILES=20000
 
 def _within(p, root):
@@ -21,15 +21,32 @@ def _hash(p):
         for b in iter(lambda:f.read(1024*1024),b""): h.update(b)
     return h.hexdigest()
 
+def _is_native_path(path):
+    if path.suffix.lower() in NATIVE:
+        return True
+    try:
+        with path.open("rb") as stream:
+            magic=stream.read(4)
+        return (
+            magic == b"MZ" or magic == b"\x7fELF"
+            or magic in {
+                bytes((0xfe, 0xed, 0xfa, 0xce)),
+                bytes((0xfe, 0xed, 0xfa, 0xcf)),
+                bytes((0xce, 0xfa, 0xed, 0xfe)),
+                bytes((0xcf, 0xfa, 0xed, 0xfe)),
+            }
+        )
+    except OSError:
+        return False
+
 def _kind(p):
     s=p.suffix.lower()
     if s in SOURCE:return "source"
     if s==".map":return "source-map"
     if s in ARCHIVES or s==".asar":return "archive"
     if s in {".class",".pyc",".dex"}:return "bytecode"
-    if s in NATIVE:return "native-binary"
+    if _is_native_path(p):return "native-binary"
     return "other"
-
 def _scan(root,out,origin,max_files,max_bytes):
     rows=[]; archives=[]; total=copybytes=0; errors=[]
     stack=[root]
@@ -87,21 +104,37 @@ def _which(*names):
         if p:return p
 
 def _run(cmd,timeout=300):
+    started=time.perf_counter()
     try:
         r=subprocess.run(cmd,shell=False,capture_output=True,text=True,errors="replace",timeout=timeout,check=False)
-        return {"code":r.returncode,"stdout":r.stdout[:2000000],"stderr":r.stderr[-3000:]}
-    except subprocess.TimeoutExpired:return {"code":None,"status":"timed_out"}
-    except OSError as ex:return {"code":None,"status":"failed","error":str(ex)}
+        return {"code":r.returncode,"stdout":r.stdout[:2000000],"stderr":r.stderr[-3000:],
+                "duration_seconds":round(time.perf_counter()-started,4)}
+    except subprocess.TimeoutExpired:
+        return {"code":None,"status":"timed_out","duration_seconds":round(time.perf_counter()-started,4)}
+    except OSError as ex:
+        return {"code":None,"status":"failed","error":str(ex),"duration_seconds":round(time.perf_counter()-started,4)}
 
 def _tools():
+    import importlib.util
     t={k:_which(*v) for k,v in {
         "ilspy":("ilspycmd","ilspycmd.exe"),"jadx":("jadx","jadx.bat","jadx.exe"),
-        "asar":("asar","asar.cmd"),"pycdc":("pycdc","pycdc.exe"),"rizin":("rizin","rz"),
-        "die":("diec",),"floss":("floss",),"capa":("capa",),"java":("java",)}.items()}
-    for k,env in (("vineflower","REVERSE_LENS_VINEFLOWER_JAR"),("cfr","REVERSE_LENS_CFR_JAR")):
-        v=os.getenv(env);t[k]=v if v and Path(v).is_file() else None
-    gh=os.getenv("GHIDRA_HOME");paths=[Path(gh)/"support"/"analyzeHeadless.bat",Path(gh)/"support"/"analyzeHeadless"] if gh else []
-    t["ghidra"]=next((str(p) for p in paths if p.is_file()),None) or _which("analyzeHeadless.bat","analyzeHeadless")
+        "asar":("asar","asar.cmd","asar.exe"),"pycdc":("pycdc","pycdc.exe"),"rizin":("rizin","rizin.exe","rz"),
+        "apktool":("apktool","apktool.bat","apktool.exe"),
+        "pylingual":("pylingual","pylingual.exe"),
+        "pyinstxtractor-ng":("pyinstxtractor-ng","pyinstxtractor-ng.exe"),
+        "reko":("reko","reko.exe"),
+        "die":("diec","diec.exe"),"floss":("floss","floss.exe"),"capa":("capa","capa.exe"),
+        "java":("java","java.exe")}.items()}
+    for key,env in (("vineflower","REVERSE_LENS_VINEFLOWER_JAR"),("cfr","REVERSE_LENS_CFR_JAR"),("procyon","REVERSE_LENS_PROCYON_JAR")):
+        value=os.getenv(env)
+        t[key]=str(Path(value).expanduser()) if value and Path(value).expanduser().is_file() else None
+    try:
+        t["angr"]="python-module:angr" if importlib.util.find_spec("angr") else None
+    except (ImportError, ValueError):
+        t["angr"]=None
+    gh=os.getenv("GHIDRA_HOME")
+    paths=[Path(gh)/"support"/"analyzeHeadless.bat",Path(gh)/"support"/"analyzeHeadless"] if gh else []
+    t["ghidra"]=next((str(path) for path in paths if path.is_file()),None) or _which("analyzeHeadless.bat","analyzeHeadless")
     return t
 
 def _decompile(files,out,t,native):
@@ -112,7 +145,7 @@ def _decompile(files,out,t,native):
             for i,p in enumerate(candidates):
                 d=out/key/f"{i+1:02d}-{_slug(p.stem)}";d.mkdir(parents=True,exist_ok=True)
                 r=_run(command(p,d),timeout);found=list(d.rglob("*"+ext)) if ext else [x for x in d.rglob("*") if x.is_file()]
-                rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and found else r.get("status","partial"),"files":len(found),"output":str(d),"stderr":r.get("stderr","")})
+                rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and found else r.get("status","partial"),"files":len(found),"output":str(d),"duration_seconds":r.get("duration_seconds"),"stderr":r.get("stderr","")})
         result[key]={"status":"unavailable" if not t.get(key) else "succeeded" if any(x["status"]=="succeeded" for x in rows) else "not_applicable" if not candidates else "partial","results":rows}
     # .NET managed assemblies -> reconstructed C#.
     managed=[]
@@ -140,17 +173,17 @@ def _decompile(files,out,t,native):
         for i,p in enumerate(pyc):
             d=out/"pycdc"/f"{i+1:02d}-{_slug(p.stem)}.py";d.parent.mkdir(parents=True,exist_ok=True);r=_run([t["pycdc"],str(p)])
             d.write_text(r.get("stdout",""),encoding="utf-8")
-            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and d.stat().st_size else "partial","output":str(d)})
+            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and d.stat().st_size else "partial","output":str(d),"duration_seconds":r.get("duration_seconds")})
     result["pycdc"]={"status":"unavailable" if not t.get("pycdc") else "succeeded" if any(x["status"]=="succeeded" for x in rows) else "not_applicable" if not pyc else "partial","results":rows}
     # Electron ASAR -> unpacked JS/HTML/resources.
     asars=[p for p in files if p.suffix.lower()==".asar"][:8];rows=[]
     if t.get("asar"):
         for i,p in enumerate(asars):
             d=out/"asar"/f"{i+1:02d}-{_slug(p.stem)}";d.mkdir(parents=True,exist_ok=True);r=_run([t["asar"],"extract",str(p),str(d)])
-            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and any(d.rglob("*")) else "partial","files":sum(x.is_file() for x in d.rglob("*")),"output":str(d)})
+            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and any(d.rglob("*")) else "partial","files":sum(x.is_file() for x in d.rglob("*")),"output":str(d),"duration_seconds":r.get("duration_seconds")})
     result["asar"]={"status":"unavailable" if not t.get("asar") else "succeeded" if any(x["status"]=="succeeded" for x in rows) else "not_applicable" if not asars else "partial","results":rows}
     # Native executable pseudocode is opt-in.
-    bins=[p for p in files if p.suffix.lower() in NATIVE][:4]
+    bins=[p for p in files if _is_native_path(p)][:4]
     if native and t.get("ghidra"):
         script=Path(__file__).resolve().parents[2]/"scripts"/"ghidra"/"ExportFunctions.java";rows=[]
         if script.is_file():
@@ -158,7 +191,7 @@ def _decompile(files,out,t,native):
                 d=out/"ghidra"/f"{i+1:02d}-{_slug(p.stem)}";project=d/"project";export=d/"functions.json";project.mkdir(parents=True,exist_ok=True)
                 cmd=[t["ghidra"],str(project),"ReverseLens_"+_slug(p.stem),"-import",str(p),"-scriptPath",str(script.parent),"-postScript",script.name,str(export),"300","-deleteProject"]
                 if t["ghidra"].lower().endswith((".bat",".cmd")):cmd=[os.getenv("COMSPEC","cmd.exe"),"/d","/s","/c",subprocess.list2cmdline(cmd)]
-                r=_run(cmd,900);rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and export.is_file() else "partial","output":str(export) if export.is_file() else None})
+                r=_run(cmd,900);rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and export.is_file() else "partial","output":str(export) if export.is_file() else None,"duration_seconds":r.get("duration_seconds")})
         result["ghidra"]={"status":"succeeded" if any(x["status"]=="succeeded" for x in rows) else "partial" if bins else "not_applicable","results":rows}
     else:result["ghidra"]={"status":"not_requested"}
     if native and t.get("rizin"):
@@ -167,13 +200,15 @@ def _decompile(files,out,t,native):
             d=out/"rizin"/f"{i+1:02d}-{_slug(p.stem)}.c";r=_run([t["rizin"],"-q","-A","-c","s entry0; pdg",str(p)],300);text=r.get("stdout","")
             if text.strip():
                 d.parent.mkdir(parents=True,exist_ok=True);d.write_text("/* Rizin + rz-ghidra pseudocode; not original source. */\n"+text,encoding="utf-8")
-            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and text.strip() else r.get("status","partial"),"output":str(d) if text.strip() else None})
+            rows.append({"input":str(p),"status":"succeeded" if r["code"]==0 and text.strip() else r.get("status","partial"),"output":str(d) if text.strip() else None,"duration_seconds":r.get("duration_seconds")})
         result["rizin"]={"status":"succeeded" if any(x["status"]=="succeeded" for x in rows) else "not_applicable" if not bins else "partial","results":rows,"requires_plugin":"rz-ghidra"}
     else:result["rizin"]={"status":"not_requested"}
+    from .source_recovery_addons import run_additional_engines
+    result.update(run_additional_engines(files,out/"additional",t,native=native))
     return result
 
 def _triage(files,out,t):
-    result={};bins=[p for p in files if p.suffix.lower() in NATIVE][:5]
+    result={};bins=[p for p in files if _is_native_path(p)][:5]
     for k,args in (("die",["--json"]),("floss",["--json"]),("capa",["-j"])):
         if not t.get(k):result[k]={"status":"unavailable"};continue
         rows=[]
@@ -186,7 +221,7 @@ def _triage(files,out,t):
 
 def _browser(out,rows):
     links=[(r["copied_source"],r["name"],r["path"],r["kind"]) for r in rows if r.get("copied_source")]
-    for folder in (out/"recovered",out/"decompiled",out/"extracted",out/"asar",out/"ghidra",out/"rizin"):
+    for folder in (out/"recovered",out/"decompiled",out/"extracted",out/"asar",out/"ghidra",out/"rizin",out/"additional"):
         if folder.exists():
             links.extend((p.relative_to(out).as_posix(),p.name,p.relative_to(out).as_posix(),"reconstructed/extracted") for p in folder.rglob("*") if p.is_file() and p.suffix.lower() in SOURCE|{".txt",".json"})
     body="".join(f'<tr data-q="{html.escape(n+" "+path+" "+kind,quote=True)}"><td>{html.escape(kind)}</td><td><a href="{html.escape(h,quote=True)}">{html.escape(n)}</a></td><td><code>{html.escape(path)}</code></td></tr>' for h,n,path,kind in links[:12000])
@@ -261,7 +296,7 @@ def run_source_recovery(input_path:Path,output_dir:Path,*,max_files:int=MAX_FILE
     triage=_triage(files,out/"analysis",tools) if analysis else {"status":"not_requested"}
     maps=_extract_source_maps(files,out)
     original=sum(r["kind"]=="source" for r in rows);copied_count=sum(bool(r.get("copied_source")) for r in rows)
-    reconstructed=sum(1 for f in (out/"decompiled",out/"extracted",out/"asar",out/"ghidra",out/"rizin") if f.exists() for p in f.rglob("*") if p.is_file() and p.suffix.lower() in SOURCE)
+    reconstructed=sum(1 for f in (out/"decompiled",out/"extracted",out/"asar",out/"ghidra",out/"rizin",out/"additional") if f.exists() for p in f.rglob("*") if p.is_file() and p.suffix.lower() in SOURCE)
     result={"status":"succeeded" if copied_count or reconstructed or any(r.get("files_extracted") for r in archive_reports) else "partial","input":str(source),"application_root":str(root),"files_inventoried":len(rows),"bytes_scanned":scanned,"original_source_detected":original,"original_source_copied":copied_count,"reconstructed_source_files":reconstructed,"archive_extraction":archive_reports,"source_maps":maps,"tools":{k:"available" if v else "unavailable" for k,v in tools.items()},"decompilers":dec,"binary_triage":triage,"errors":errors[:200],"started_at":started,"finished_at":time.time(),"limitations":["Exact source is available only when source ships with the application or is embedded in source maps.","Decompiler output is reconstructed; comments, names and project metadata may be lost.","Native pseudocode is not original C/C++/Rust/Go source.","Protected or obfuscated code may remain unavailable; target is scanned read-only."]}
     (out/"file-inventory.json").write_text(json.dumps(rows,indent=2),encoding="utf-8");(out/"manifest.json").write_text(json.dumps(result,indent=2),encoding="utf-8")
     (out/"source-recovery.md").write_text("# ReverseLens source-recovery report\n\n"+json.dumps(result,indent=2)+"\n",encoding="utf-8")

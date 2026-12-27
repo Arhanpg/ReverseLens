@@ -121,30 +121,6 @@ engines:
     environment: []
     output: "Rule-based capability hypotheses"
     limitations: ["Triage hypotheses; not source reconstruction."]
-  - engine_id: apktool
-    name: Apktool
-    category: android-resource-extractor
-    status: candidate
-    repository: "https://github.com/iBotPeaches/Apktool"
-    commands: ["apktool"]
-    environment: []
-    limitations: ["Candidate only; not invoked by source-extract."]
-  - engine_id: pyinstxtractor
-    name: pyinstxtractor
-    category: python-package-extractor
-    status: candidate
-    repository: "https://github.com/extremecoders-re/pyinstxtractor"
-    commands: ["pyinstxtractor"]
-    environment: []
-    limitations: ["Candidate for PyInstaller bundles; not integrated."]
-  - engine_id: pylingual
-    name: PyLingual
-    category: python-decompiler
-    status: candidate
-    repository: "https://github.com/syssec-utd/pylingual"
-    commands: []
-    environment: []
-    limitations: ["Candidate only; requires version-pinned evaluation."]
   - engine_id: recaf
     name: Recaf
     category: jvm-analysis
@@ -161,11 +137,98 @@ engines:
     commands: []
     environment: []
     limitations: ["Licensed product; not a bundled open-source dependency."]
+
+  - engine_id: apktool
+    name: Apktool
+    category: android-resource-and-smali
+    status: integrated_optional
+    repository: "https://github.com/iBotPeaches/Apktool"
+    license: Apache-2.0
+    commands: ["apktool", "apktool.bat", "apktool.exe"]
+    required_commands: ["java"]
+    environment: []
+    formats: ["APK"]
+    output: "Decoded Android resources, binary XML, manifest and Smali bytecode"
+    limitations:
+      - "Complements JADX: it does not reconstruct Java source from DEX."
+      - "Requires Java and the Apktool JAR/wrapper."
+  - engine_id: procyon
+    name: Procyon Java Decompiler
+    category: jvm-decompiler
+    status: integrated_optional
+    repository: "https://github.com/mstrobel/procyon"
+    license: Apache-2.0
+    commands: ["java", "java.exe"]
+    environment: ["REVERSE_LENS_PROCYON_JAR"]
+    formats: ["JVM .class", "JAR"]
+    output: "Alternative reconstructed Java source"
+    limitations:
+      - "Requires Java and a local Procyon decompiler JAR."
+      - "A secondary comparison engine; decompiler fidelity varies by compiler and bytecode features."
+  - engine_id: pylingual
+    name: PyLingual
+    category: python-bytecode-decompiler
+    status: integrated_optional
+    repository: "https://github.com/syssec-utd/pylingual"
+    license: GPL-3.0
+    commands: ["pylingual", "pylingual.exe"]
+    environment: []
+    formats: ["CPython .pyc", "Python 3.6+"]
+    output: "Reconstructed Python source using a local bytecode-to-source pipeline"
+    limitations:
+      - "The local pipeline can have control-flow accuracy regressions compared with the hosted service."
+      - "Requires uv-managed installation/model assets and target-version handling."
+  - engine_id: pyinstxtractor-ng
+    name: PyInstaller Extractor Next Generation
+    category: python-package-extractor
+    status: integrated_optional
+    repository: "https://github.com/pyinstxtractor/pyinstxtractor-ng"
+    license: GPL-3.0
+    commands: ["pyinstxtractor-ng", "pyinstxtractor-ng.exe"]
+    environment: []
+    formats: ["Windows PE PyInstaller executable", "Linux ELF PyInstaller executable"]
+    output: "Extracted PyInstaller archive and contained Python bytecode"
+    limitations:
+      - "The extractor copies the input into a disposable output staging directory before running."
+      - "Extraction is followed by pycdc/PyLingual only when those tools are installed."
+  - engine_id: angr
+    name: angr Binary Analysis Platform
+    category: native-binary-analysis
+    status: integrated_optional
+    repository: "https://github.com/angr/angr"
+    license: BSD-2-Clause
+    commands: []
+    python_modules: ["angr"]
+    environment: []
+    formats: ["Supported native PE/ELF/Mach-O binaries"]
+    output: "Control-flow graph, function inventory and bounded decompiler pseudocode"
+    limitations:
+      - "Heavy optional Python dependency; install in an isolated environment."
+      - "CFG recovery and pseudocode are analysis evidence, not exact original source."
+      - "Analysis is bounded by per-file timeouts and a pseudocode function limit."
   - engine_id: reko
     name: Reko
     category: native-decompiler
-    status: candidate
+    status: integrated_optional
     repository: "https://github.com/uxmal/reko"
-    commands: []
+    license: GPL-2.0
+    commands: ["reko", "reko.exe"]
     environment: []
-    limitations: ["Candidate; CLI and format coverage must be verified first."]
+    formats: ["Supported native PE/ELF and architecture-specific executable formats"]
+    output: "Independent machine-code decompilation and disassembly"
+    limitations:
+      - "Requires the Reko command-line front end."
+      - "C output is reconstructed machine-code interpretation, not original C/C++/Rust/Go."
+  - engine_id: retdec
+    name: RetDec
+    category: native-decompiler
+    status: candidate
+    repository: "https://github.com/avast/retdec"
+    license: "See upstream and third-party license files"
+    commands: ["retdec-decompiler", "retdec-decompiler.exe"]
+    environment: []
+    formats: ["ELF", "PE", "Mach-O", "COFF", "raw machine code"]
+    output: "Potential C / Python-like reconstructed output"
+    limitations:
+      - "Candidate only: upstream declares limited-maintenance mode; no adapter is enabled by default."
+      - "Re-evaluate toolchain, release assets and transitive licenses before integration."
