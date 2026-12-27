@@ -44,6 +44,14 @@ bash scripts/desktop-app-lab.sh capcut --duration 30 --keep
 bash scripts/desktop-app-lab.sh capcut --preinstalled-only --procmon
 ```
 
+## Video editor batch runner
+
+For a sequential CapCut/Filmora/OpenShot/Shotcut/Kdenlive pass with WinGet preflight and same-session ownership-aware cleanup, run from the repository root:
+
+    .\\scripts\\desktop-video-editor-batch.ps1
+
+See [the AntiGravity audit runbook](../docs/phase-10/ANTIGRAVITY_VIDEO_EDITOR_AUDIT_RUNBOOK.md) for the manual/preinstalled-only batch, multi-stage capture and cleanup ownership details.
+
 ## Evidence Quality and Reports
 
 Every session separates tool execution from analytical completeness. Review manifest.json and reports/coverage-assessment.md for process discovery, visual capture, semantic UI Automation coverage, loaded binary metadata, profiled workflow coverage and quality gaps. reports/binary-analysis.md explains the limits of PE metadata. A successful WinApp/pywinauto/PE command is not proof that an editor's timeline, effects, project format or export behavior was reverse-engineered.
