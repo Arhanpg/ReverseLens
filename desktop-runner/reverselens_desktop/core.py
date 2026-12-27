@@ -119,68 +119,156 @@ def _try_write_json_stdout(raw_stdout: str, target_path: Path) -> bool:
 
 
 def winapp_capture(process_name: str, output_dir: Path, duration_seconds: int) -> dict[str, Any]:
+    """Capture a layered, read-only WinApp CLI evidence set.
+
+    This deliberately separates command execution from evidence quality. A zero exit
+    code means the command ran; it does not imply the UI was semantically understood.
+    """
     exe = find_executable("winapp.exe", "winapp")
     if not exe:
         return {"status": "unavailable", "reason": "winapp_cli_not_installed"}
+
     output_dir.mkdir(parents=True, exist_ok=True)
     app = _safe_name(process_name)
-    screenshot_path = output_dir / "screenshot.png"
-    recording_path = output_dir / "recording.mp4"
-    commands = {
-        "status": [exe, "ui", "status", "-a", app, "--json"],
-        "inspect": [exe, "ui", "inspect", "-a", app, "--depth", "8", "--json"],
-        "screenshot": [exe, "ui", "screenshot", "-a", app, "--output", str(screenshot_path), "--json"],
-        "record": [
-            exe, "ui", "record", "-a", app,
-            "--duration-sec", str(max(1, min(duration_seconds, 60))),
-            "--fps", "10", "--max-edge", "1600",
-            "--output", str(recording_path), "--json",
-        ],
-    }
-    results: dict[str, Any] = {}
     logs_dir = output_dir / "logs"
     logs_dir.mkdir(parents=True, exist_ok=True)
+    duration = max(1, min(duration_seconds, 60))
+    recording_path = output_dir / "recording.mp4"
+
+    # Observe several independent UIA facets. No actions are invoked and no values
+    # are changed. Search queries are bounded and avoid capturing entire text buffers.
+    commands: dict[str, list[str]] = {
+        "status": [exe, "ui", "status", "-a", app, "--json"],
+        "inspect": [exe, "ui", "inspect", "-a", app, "--depth", "12", "--json"],
+        "inspect-interactive": [exe, "ui", "inspect", "-a", app, "--interactive", "--json"],
+        "list-windows": [exe, "ui", "list-windows", "-a", app],
+        "search-buttons": [exe, "ui", "search", "--type", "Button", "-a", app, "--max", "100"],
+        "search-menu-items": [exe, "ui", "search", "--type", "MenuItem", "-a", app, "--max", "100"],
+        "search-tabs": [exe, "ui", "search", "--type", "TabItem", "-a", app, "--max", "100"],
+        "search-editors": [exe, "ui", "search", "--type", "Edit", "-a", app, "--max", "100"],
+        "search-sliders": [exe, "ui", "search", "--type", "Slider", "-a", app, "--max", "100"],
+        "search-panes": [exe, "ui", "search", "--type", "Pane", "-a", app, "--max", "150"],
+        "screenshot": [
+            exe, "ui", "screenshot", "-a", app,
+            "--output", str(output_dir / "screenshot.png"), "--json",
+        ],
+        "record": [
+            exe, "ui", "record", "-a", app,
+            "--duration-sec", str(duration), "--fps", "8", "--max-edge", "1600",
+            "--frames", "--output", str(recording_path), "--json",
+        ],
+    }
+
+    results: dict[str, Any] = {}
+    structured: dict[str, Any] = {}
     for name, command in commands.items():
-        timeout = max(90, duration_seconds + 45) if name == "record" else 90
+        timeout = max(90, duration + 60) if name == "record" else 45
         raw = run_command(command, timeout=timeout)
         stdout_text = raw.get("stdout", "")
         stdout_path = logs_dir / f"{name}.stdout.txt"
         stderr_path = logs_dir / f"{name}.stderr.txt"
         stdout_path.write_text(stdout_text, encoding="utf-8")
         stderr_path.write_text(raw.get("stderr", ""), encoding="utf-8")
+
         entry: dict[str, Any] = {
-            "return_code": raw["return_code"],
+            "status": "succeeded" if raw.get("return_code") == 0 else (
+                "timed_out" if raw.get("return_code") == 124 else "failed"
+            ),
+            "return_code": raw.get("return_code"),
             "stdout_artifact": stdout_path.relative_to(output_dir).as_posix(),
             "stderr_artifact": stderr_path.relative_to(output_dir).as_posix(),
+            "stdout_bytes": len(stdout_text.encode("utf-8", errors="replace")),
         }
-        if name == "status" and raw["return_code"] == 0:
-            if _try_write_json_stdout(stdout_text, output_dir / "status.json"):
-                entry["structured_artifact"] = "status.json"
-        elif name == "inspect" and raw["return_code"] == 0:
-            if _try_write_json_stdout(stdout_text, output_dir / "ui-tree.json"):
-                entry["structured_artifact"] = "ui-tree.json"
+        if name in {"status", "inspect", "inspect-interactive"} and raw.get("return_code") == 0:
+            artifact_name = {
+                "status": "status.json",
+                "inspect": "ui-tree.json",
+                "inspect-interactive": "interactive-elements.json",
+            }[name]
+            if _try_write_json_stdout(stdout_text, output_dir / artifact_name):
+                entry["structured_artifact"] = artifact_name
+                try:
+                    structured[name] = json.loads((output_dir / artifact_name).read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    pass
+        elif name.startswith("search-") and raw.get("return_code") == 0:
+            # Search results may be human-readable in some CLI builds. Preserve them
+            # locally and keep a small machine-readable summary in the manifest.
+            search_file = output_dir / f"{name}.txt"
+            search_file.write_text(stdout_text, encoding="utf-8")
+            entry["search_artifact"] = search_file.relative_to(output_dir).as_posix()
+            entry["match_count_estimate"] = sum(
+                1 for line in stdout_text.splitlines() if line.strip() and not line.lstrip().startswith(("Found ", "No "))
+            )
+
         results[name] = entry
 
-    files = sorted(p.name for p in output_dir.iterdir() if p.is_file())
-    expected_files = {"screenshot.png", "recording.mp4"}
-    missing_files = sorted(expected_files - set(files))
-    command_failures = [name for name, result in results.items() if result["return_code"] != 0]
+    all_files = sorted(p.relative_to(output_dir).as_posix() for p in output_dir.rglob("*") if p.is_file())
+    file_sizes = {
+        relative: (output_dir / relative).stat().st_size
+        for relative in all_files
+    }
+    required_files = ["screenshot.png", "recording.mp4"]
+    missing_files = [name for name in required_files if not file_sizes.get(name)]
+    command_failures = [name for name, result in results.items() if result["status"] != "succeeded"]
+    search_names = [name for name in results if name.startswith("search-")]
+    search_counts = {
+        name.removeprefix("search-"): int(results[name].get("match_count_estimate", 0))
+        for name in search_names
+    }
+    semantic_search_count = sum(search_counts.values())
+    tree_text = json.dumps(structured.get("inspect", {}), ensure_ascii=False)
+    interactive_text = json.dumps(structured.get("inspect-interactive", {}), ensure_ascii=False)
+    tree_node_estimate = max(
+        structured.get("inspect", {}).get("elementCount", 0) if isinstance(structured.get("inspect"), dict) else 0,
+        tree_text.count('"controlType"'),
+        tree_text.count('"control_type"'),
+    )
+    interactive_node_estimate = max(
+        structured.get("inspect-interactive", {}).get("elementCount", 0) if isinstance(structured.get("inspect-interactive"), dict) else 0,
+        interactive_text.count('"controlType"'),
+        interactive_text.count('"control_type"'),
+    )
     notes = [
-        "UI Automation exposes accessible controls and properties, not private application source.",
-        "GPU-rendered canvas surfaces may expose little or no semantic UIA tree.",
-        "Some screenshot and recording paths require an unlocked interactive desktop.",
+        "WinApp CLI records UI Automation observations; it does not recover proprietary source code or undocumented internals.",
+        "UIA element counts are estimates when the installed CLI output schema does not expose a stable count field.",
+        "Custom-drawn/GPU timeline and preview canvases may expose little semantic UIA metadata; use frame captures and operator checkpoints.",
+        "Search stdout, raw UI trees, screenshots and recordings may contain visible project names or paths; keep raw artifacts local and redact before sharing.",
+        "Search and inspect calls are read-only. No click, invoke, keyboard, drag, export, sign-in or publishing action is performed.",
     ]
     if missing_files:
-        notes.append("Expected capture outputs were not created: " + ", ".join(missing_files))
+        notes.append("Missing or empty visual capture outputs: " + ", ".join(missing_files))
     if command_failures:
-        notes.append("WinApp CLI commands with non-zero exit status: " + ", ".join(command_failures))
+        notes.append("Commands did not complete successfully: " + ", ".join(command_failures))
+
+    quality_gaps: list[str] = []
+    if tree_node_estimate == 0 and interactive_node_estimate == 0:
+        quality_gaps.append("no_machine_readable_ui_tree")
+    if semantic_search_count == 0:
+        quality_gaps.append("no_semantic_search_matches")
+    if "screenshot.png" in missing_files:
+        quality_gaps.append("screenshot_missing")
+    if "recording.mp4" in missing_files:
+        quality_gaps.append("recording_missing")
+    # A low UIA score does not fail the entire desktop capture: it records a partial
+    # accessibility view rather than pretending custom-rendered surfaces are decoded.
+    status = "succeeded" if not command_failures and not missing_files else "partial"
     return {
-        "status": "succeeded" if not command_failures and not missing_files else "partial",
+        "status": status,
         "tool": "Microsoft WinApp CLI",
         "tool_version": _version(exe),
         "commands": results,
-        "files": files,
+        "files": all_files,
+        "file_sizes_bytes": file_sizes,
         "missing_expected_files": missing_files,
+        "ui_coverage": {
+            "tree_node_estimate": tree_node_estimate,
+            "interactive_node_estimate": interactive_node_estimate,
+            "search_match_estimates": search_counts,
+            "semantic_search_match_total": semantic_search_count,
+            "accessibility_status": "observed" if tree_node_estimate or interactive_node_estimate or semantic_search_count else "limited_or_unavailable",
+            "quality_gaps": quality_gaps,
+        },
         "notes": notes,
     }
 
