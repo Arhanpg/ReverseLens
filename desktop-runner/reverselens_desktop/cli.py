@@ -298,7 +298,7 @@ def build_parser() -> argparse.ArgumentParser:
     batch_cmd.add_argument("--path-map", help="Optional JSON file mapping application_id to explicit install directory or exe.")
     batch_cmd.add_argument("--native", action="store_true", help="Enable opt-in native analysis (Ghidra, Rizin, angr, Reko).")
     batch_cmd.add_argument("--analysis", action="store_true", help="Enable optional binary triage (DIE, FLOSS, capa).")
-    batch_cmd.add_argument("--preinstalled-only", action="store_true", help="Explicit read-only mode: never install, uninstall, launch, or modify apps.")
+    batch_cmd.add_argument("--preinstalled-only", required=True, action="store_true", help="Required acknowledgement: source-batch is always read-only and never installs, launches, or modifies applications.")
     batch_cmd.add_argument("--max-files", type=int, default=20000)
     batch_cmd.add_argument("--max-total-mb", type=int, default=4096)
 
