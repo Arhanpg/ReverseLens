@@ -106,6 +106,8 @@ def write_session_reports(
         f"- **pywinauto status:** `{pyw_res.get('status', 'not_selected')}`",
         f"- **pywinauto window count:** `{pyw_res.get('window_count', 'n/a')}`",
         f"- **pywinauto control count:** `{pyw_res.get('control_count', 'n/a')}`",
+        f"- **pywinauto actionable controls:** `{pyw_res.get('meaningful_control_count', 'n/a')}`",
+        f"- **pywinauto control types:** `{pyw_res.get('control_type_counts', {})}`",
         f"- **WinApp UI tree nodes:** `{winapp_res.get('ui_coverage', {}).get('tree_node_count', 'n/a')}`",
         f"- **Interactive elements:** `{winapp_res.get('ui_coverage', {}).get('interactive_node_count', 'n/a')}`",
         f"- **Typed search matches:** `{winapp_res.get('ui_coverage', {}).get('semantic_search_match_total', 'n/a')}`",
@@ -123,7 +125,7 @@ def write_session_reports(
     coverage_lines = [
         f"# Evidence Coverage Assessment — {display}",
         "",
-        f"- **Overall analysis status:** \`{manifest.get('overall_status', 'partial')}\`",
+        f"- **Overall analysis status:** `{manifest.get('overall_status', 'partial')}`",
         f"- **Quality gaps:** {', '.join(manifest.get('quality_gaps', [])) or 'None reported'}",
         "",
         "| Evidence layer | Status | Details |",
@@ -135,7 +137,7 @@ def write_session_reports(
             f"{key}={value}" for key, value in details.items()
             if key != "status"
         ) if isinstance(details, dict) else ""
-        coverage_lines.append(f"| \`{layer}\` | \`{status}\` | {detail_text} |")
+        coverage_lines.append(f"| `{layer}` | `{status}` | {detail_text} |")
     coverage_lines.extend([
         "",
         "A succeeded engine status means the adapter completed its required capture steps. It does not prove that the application workflow was fully understood.",
@@ -149,8 +151,8 @@ def write_session_reports(
     binary_lines = [
         f"# Loaded Binary and Dependency Analysis — {display}",
         "",
-        f"- **PE adapter status:** \`{pe_result.get('status', 'not_selected')}\`",
-        f"- **Loaded executable/DLL files inspected:** \`{pe_result.get('files_inspected', 'n/a')}\`",
+        f"- **PE adapter status:** `{pe_result.get('status', 'not_selected')}`",
+        f"- **Loaded executable/DLL files inspected:** `{pe_result.get('files_inspected', 'n/a')}`",
         f"- **Warning:** {pe_result.get('warning', 'PE metadata does not establish runtime behavior.')}",
         "",
         "The detailed local pe-inventory.json artifact records file hashes, PE headers, section entropy, version metadata, imports/imported symbols, exports, resource types and debug/PDB records where those structures exist.",
