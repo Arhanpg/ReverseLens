@@ -3,7 +3,7 @@
 ## Product and architecture
 - [x] Separate Windows host runner; do not run UI Automation from the Linux worker.
 - [x] Register WinApp CLI, pywinauto, PE metadata and optional Procmon engines.
-- [x] Expand central single-source-of-truth catalog to 23 desktop targets across 5 categories (`desktop-runner/config/desktop_targets.yaml`).
+- [x] Expand central single-source-of-truth catalog to 25 desktop targets across 5 categories (`desktop-runner/config/desktop_targets.yaml`).
 - [x] Add 10 specialized test profiles (`desktop-runner/config/test_profiles.yaml`).
 - [x] Add JSON schemas for catalog and test profiles and integrate them into `validate_phase0.py`.
 - [x] Replace hardcoded 3-app CLI wrappers (`desktop-app-lab.ps1` / `.sh`) with universal registry-driven interface.
