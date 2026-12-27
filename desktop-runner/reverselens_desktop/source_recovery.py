@@ -817,7 +817,7 @@ def _reconstruction_summary(
             "reconstructed_source_files": reconstructed_source_files,
         }
 
-    applicable = ready = attempted = failed = timed_out = not_requested = unavailable = 0
+    applicable = ready = attempted = failed = timed_out = not_requested = unavailable = not_applicable = 0
     for details in decompilers.values():
         if not isinstance(details, dict):
             continue
@@ -825,13 +825,16 @@ def _reconstruction_summary(
         engine_status = str(details.get("status") or "unknown")
         results = details.get("results") if isinstance(details.get("results"), list) else []
         if input_count > 0:
-            applicable += 1
-            if engine_status == "unavailable":
-                unavailable += 1
-            elif engine_status == "not_requested":
-                not_requested += 1
+            if engine_status in {"not_applicable", "unsupported", "unsupported_format"}:
+                not_applicable += 1
             else:
-                ready += 1
+                applicable += 1
+                if engine_status == "unavailable":
+                    unavailable += 1
+                elif engine_status == "not_requested":
+                    not_requested += 1
+                else:
+                    ready += 1
         attempted_rows = [
             row for row in results
             if isinstance(row, dict) and row.get("status") not in {"unavailable", "not_applicable", "not_requested"}
@@ -867,6 +870,7 @@ def _reconstruction_summary(
         "engines_ready": ready,
         "engines_unavailable": unavailable,
         "engines_not_requested": not_requested,
+        "engines_not_applicable": not_applicable,
         "engines_attempted": attempted,
         "engines_failed": failed,
         "engines_timed_out": timed_out,
