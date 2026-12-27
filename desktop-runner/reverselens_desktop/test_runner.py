@@ -232,7 +232,7 @@ def run_auto_test(
 
         selected_engines = list(engine_ids or [
             "appium-wincore", "winapp-cli", "pywinauto", "pefile",
-            "lief", "ilspycmd", "ffprobe",
+            "lief", "ilspycmd", "ffmpeg", "ffprobe",
         ])
         if capture_procmon and "sysinternals-procmon" not in selected_engines:
             selected_engines.append("sysinternals-procmon")
