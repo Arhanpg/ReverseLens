@@ -48,6 +48,86 @@ def test_zip_extraction_rejects_traversal(tmp_path: Path) -> None:
     assert result["skipped"]
 
 
+def test_zip_extraction_respects_file_budget(tmp_path: Path) -> None:
+    package = tmp_path / "bounded.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("A.class", b"A")
+        archive.writestr("B.class", b"BB")
+        archive.writestr("C.class", b"CCC")
+    output = tmp_path / "bounded"
+
+    result = extract_zip(package, output, max_files=1, max_bytes=64)
+
+    assert result["files_extracted"] == 1
+    assert result["status"] == "partial"
+    assert result["truncated"] is True
+    assert result["limit_reason"] == "file_limit_reached"
+    assert (output / "A.class").is_file()
+    assert not (output / "B.class").exists()
+
+
+def test_extracted_archive_members_are_inventoried_and_counted(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("com/example/Widget.class", b"\\xca\\xfe\\xba\\xbe" + b"\\x00" * 8)
+    output = tmp_path / "report"
+
+    result = run_source_recovery(app, output, max_files=100, max_total_mb=64, decompile=False)
+
+    inventory = json.loads((output / "file-inventory.json").read_text(encoding="utf-8"))
+    extracted_rows = [row for row in inventory if row["origin"].startswith("archive-")]
+    assert result["files_inventoried"] == 2
+    assert result["archive_files_extracted"] == 1
+    assert result["kind_counts"]["bytecode"] == 1
+    assert result["scan_completeness"]["status"] == "complete"
+    assert any(row["name"] == "Widget.class" for row in extracted_rows)
+    assert list((output / "extracted").rglob("Widget.class"))
+
+
+def test_archive_extraction_uses_remaining_batch_file_budget(tmp_path: Path) -> None:
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("A.class", b"A")
+        archive.writestr("B.class", b"B")
+        archive.writestr("C.class", b"C")
+    output = tmp_path / "report"
+
+    result = run_source_recovery(app, output, max_files=2, max_total_mb=64, decompile=False)
+
+    assert result["files_inventoried"] == 2
+    assert result["archive_files_extracted"] == 1
+    assert result["scan_completeness"]["status"] == "partial"
+    assert result["scan_completeness"]["scan_limit_reached"] is True
+    assert "archive_file_limit_reached" in result["scan_completeness"]["limit_markers"]
+
+
+def test_reconstruction_status_reports_missing_compatible_tools(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop import source_recovery
+
+    app = tmp_path / "application"
+    app.mkdir()
+    (app / "Main.class").write_bytes(b"\\xca\\xfe\\xba\\xbe" + b"\\x00" * 32)
+    unavailable_tools = {
+        "ilspy": None, "jadx": None, "asar": None, "pycdc": None, "rizin": None,
+        "apktool": None, "pylingual": None, "pyinstxtractor-ng": None, "reko": None,
+        "die": None, "floss": None, "capa": None, "java": None,
+        "vineflower": None, "cfr": None, "procyon": None, "angr": None, "ghidra": None,
+    }
+    monkeypatch.setattr(source_recovery, "_tools", lambda: unavailable_tools)
+
+    result = run_source_recovery(app, tmp_path / "report", max_files=100, max_total_mb=64)
+
+    assert result["reconstructed_source_files"] == 0
+    assert result["reconstruction_status"] == "blocked_missing_dependencies"
+    assert result["reconstruction"]["engines_applicable"] >= 1
+    assert result["reconstruction"]["engines_ready"] == 0
+    assert result["scan_completeness"]["status"] == "complete"
+
+
 def test_output_cannot_be_inside_application(tmp_path: Path) -> None:
     app = tmp_path / "application"
     app.mkdir()
