@@ -22,8 +22,8 @@ class DummyElement:
     def click(self):
         self.clicked += 1
 
-    def send_keys(self, value):
-        self.sent.append(value)
+    def send_keys(self, *values):
+        self.sent.extend(values)
 
 
 class DummySwitch:
