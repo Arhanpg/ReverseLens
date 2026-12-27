@@ -36,19 +36,43 @@ from .wincore import attach_wincore_session
 
 def _read_application_version(session_dir: Path) -> str | None:
     inventory = session_dir / "pefile" / "pe-inventory.json"
-    if not inventory.is_file():
-        return None
+    if inventory.is_file():
+        try:
+            data = json.loads(inventory.read_text(encoding="utf-8"))
+            rows = data.get("files", []) if isinstance(data, dict) else []
+            for row in rows:
+                version_info = row.get("version_info", {})
+                if isinstance(version_info, dict):
+                    value = version_info.get("ProductVersion") or version_info.get("FileVersion")
+                    if value:
+                        return str(value)[:120]
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    # Fallback to the executable file-version resource via pywin32. The path is
+    # obtained from the target process inventory captured by psutil, not guessed.
+    process_inventory = session_dir / "process-inventory.json"
     try:
-        data = json.loads(inventory.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return None
-    rows = data.get("files", []) if isinstance(data, dict) else []
-    for row in rows:
-        version_info = row.get("version_info", {})
-        if isinstance(version_info, dict):
-            value = version_info.get("ProductVersion") or version_info.get("FileVersion")
-            if value:
-                return str(value)[:120]
+        payload = json.loads(process_inventory.read_text(encoding="utf-8"))
+        initial = payload.get("initial", {}) if isinstance(payload, dict) else {}
+        processes = initial.get("primary_matches", []) if isinstance(initial, dict) else []
+        executable = next(
+            (row.get("executable") for row in processes if isinstance(row, dict) and row.get("executable")),
+            None,
+        )
+        if executable:
+            import win32api
+            info = win32api.GetFileVersionInfo(str(executable), "\\\\")
+            ms = info.get("FileVersionMS", 0)
+            ls = info.get("FileVersionLS", 0)
+            parts = (
+                win32api.HIWORD(ms), win32api.LOWORD(ms),
+                win32api.HIWORD(ls), win32api.LOWORD(ls),
+            )
+            if any(parts):
+                return ".".join(str(value) for value in parts)
+    except (ImportError, OSError, KeyError, ValueError, TypeError, json.JSONDecodeError):
+        pass
     return None
 
 
