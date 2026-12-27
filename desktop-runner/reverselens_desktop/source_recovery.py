@@ -817,16 +817,20 @@ def _reconstruction_summary(
             "reconstructed_source_files": reconstructed_source_files,
         }
 
-    applicable = ready = attempted = failed = timed_out = 0
+    applicable = ready = attempted = failed = timed_out = not_requested = unavailable = 0
     for details in decompilers.values():
         if not isinstance(details, dict):
             continue
         input_count = int(details.get("inputs_detected", details.get("inputs_attempted", 0)) or 0)
-        status = str(details.get("status") or "unknown")
+        engine_status = str(details.get("status") or "unknown")
         results = details.get("results") if isinstance(details.get("results"), list) else []
         if input_count > 0:
             applicable += 1
-            if status != "unavailable":
+            if engine_status == "unavailable":
+                unavailable += 1
+            elif engine_status == "not_requested":
+                not_requested += 1
+            else:
                 ready += 1
         attempted_rows = [
             row for row in results
@@ -835,21 +839,25 @@ def _reconstruction_summary(
         attempted += len(attempted_rows)
         failed += sum(1 for row in attempted_rows if row.get("status") in {"failed", "error"})
         timed_out += sum(1 for row in attempted_rows if row.get("status") in {"timed_out", "timeout"})
-        if not results and int(details.get("inputs_attempted", 0) or 0) > 0 and status != "unavailable":
+        if not results and int(details.get("inputs_attempted", 0) or 0) > 0 and engine_status not in {"unavailable", "not_requested"}:
             attempted += int(details.get("inputs_attempted", 0) or 0)
-        if status == "timed_out":
+        if engine_status == "timed_out":
             timed_out += 1
-        elif status == "failed":
+        elif engine_status == "failed":
             failed += 1
 
     if reconstructed_source_files:
         status = "partial_output" if failed or timed_out else "output_generated"
     elif attempted:
         status = "attempted_no_output"
-    elif applicable and ready == 0:
-        status = "blocked_missing_dependencies"
     elif applicable == 0:
         status = "no_compatible_inputs"
+    elif unavailable and ready == 0:
+        status = "blocked_missing_dependencies"
+    elif ready == 0 and not_requested:
+        status = "not_requested"
+    elif ready == 0:
+        status = "blocked_missing_dependencies"
     else:
         status = "not_run"
 
@@ -857,6 +865,8 @@ def _reconstruction_summary(
         "status": status,
         "engines_applicable": applicable,
         "engines_ready": ready,
+        "engines_unavailable": unavailable,
+        "engines_not_requested": not_requested,
         "engines_attempted": attempted,
         "engines_failed": failed,
         "engines_timed_out": timed_out,
