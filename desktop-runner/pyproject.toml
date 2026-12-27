@@ -11,6 +11,14 @@ dependencies = ["requests>=2.32,<3", "psutil>=6.0,<8", "pywinauto>=0.6.9,<1", "p
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
+automation = ["Appium-Python-Client>=6.0,<7"]
+static-analysis = ["lief>=0.17,<1"]
+webview = ["playwright>=1.55,<2"]
+all-desktop = [
+  "Appium-Python-Client>=6.0,<7",
+  "lief>=0.17,<1",
+  "playwright>=1.55,<2",
+]
 
 [project.scripts]
 reverselens-desktop = "reverselens_desktop.cli:main"
