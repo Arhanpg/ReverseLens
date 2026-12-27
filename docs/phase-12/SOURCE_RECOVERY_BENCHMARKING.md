@@ -75,7 +75,8 @@ Check tool readiness:
 
     py -m reverselens_desktop source-engines
 
-Run sequential multi-app discovery and benchmarking (recommended for all installed apps):
+Run sequential multi-app discovery and benchmarking after the optional tools have been installed:
+
 
     py -m reverselens_desktop source-batch --all-installed --out "D:\ReverseLens-Reports\source-recovery-batch" --native --analysis --preinstalled-only
 
@@ -132,3 +133,33 @@ New tests verify:
 - unmeasured timing and absent ground truth are reported honestly.
 
 The CI suite uses synthetic fixtures and does not install every third-party engine. Real vendor application decompilation remains an environment-dependent acceptance test.
+
+## Reading results and deciding what to test next
+
+A batch may legitimately report `source_recovery_status=succeeded` while `reconstructed_source_files=0`. That means inventory or package extraction succeeded; it does **not** mean a decompiler reconstructed code.
+
+Use the following explicit report fields:
+
+- `reconstruction_status`: `blocked_missing_dependencies`, `no_compatible_inputs`, `not_requested`, `not_run`, `attempted_no_output`, `output_generated`, or `partial_output`.
+- `reconstruction.engines_applicable`, `engines_ready`, `engines_unavailable`, `engines_not_requested`, `engines_attempted`, `engines_failed`, and `engines_timed_out`.
+- `scan_completeness.status`: `complete` or `partial`, with the limit markers and archive truncation count.
+- `archive_files_extracted` and `archive_bytes_extracted` describe package extraction, not reconstructed source.
+
+ZIP/JAR members are inventoried after extraction and routed to compatible engines. Extracted members consume the same aggregate file and uncompressed-byte budgets as the original application scan. The scan explicitly opts into reading the extracted report subtree; the ordinary application scan still excludes generated report content.
+
+### Recommended staged pilot
+
+Do not add more applications or decompiler integrations merely to increase the number of benchmark rows. First configure the existing tools and run a small set of applications with distinct, useful format coverage:
+
+1. **Visual Studio Code:** test Electron ASAR extraction when an `app.asar` package is actually discovered.
+2. **Android Studio:** test Vineflower, CFR and Procyon against JVM JAR/class inputs. Use JADX and Apktool only on a separately supplied, authorized APK/AAB/DEX; Android Studio itself is not an Android app package.
+3. **OpenShot:** test compatible Python bytecode and native binaries after the extracted-archive routing fix.
+4. **Filmora or CapCut:** test native analysis/decompilation with Ghidra, Rizin, angr or Reko and the separate DIE/FLOSS/capa triage tools.
+5. **Blender:** add as a follow-on native/Python target if the first four do not exercise a needed package family.
+
+Only introduce another application after the pilot demonstrates a missing runtime, package format or workflow. Only introduce another engine after an actual compatible input shows that the installed integrations cannot recover the required evidence.
+
+For every pilot, verify the tool version, real input count, process exit code, logs, non-empty output, syntactic/readability checks and—where you own the source—ground-truth comparison. Compare only engines within the same format family. Exact shipped source, reconstructed source and native pseudocode must remain separate evidence categories.
+
+The all-applications scan should be run after the pilot confirms the tools are ready; use a fresh output directory and increase scan limits only where the report explicitly says coverage was truncated.
+
