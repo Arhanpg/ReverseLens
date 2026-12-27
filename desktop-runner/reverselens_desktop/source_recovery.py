@@ -919,11 +919,10 @@ def run_source_recovery(
     budget_files_used = len(rows)
     budget_bytes_used = scanned
     if extract_archives:
-        if sum(1 for path in archives if path.suffix.lower() != ".asar") > 40:
+        zip_archives = [path for path in archives if path.suffix.lower() != ".asar"]
+        if len(zip_archives) > 40:
             errors.append("archive_count_limit_reached")
-        for i, p in enumerate(archives[:40]):
-            if p.suffix.lower() == ".asar":
-                continue
+        for i, p in enumerate(zip_archives[:40]):
             remaining_files = max_files - budget_files_used
             remaining_bytes = max_bytes - budget_bytes_used
             if remaining_files <= 0:
