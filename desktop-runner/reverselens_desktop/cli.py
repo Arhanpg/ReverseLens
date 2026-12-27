@@ -16,6 +16,9 @@ from .core import (
     run_inspection,
     windows_build_number,
 )
+from .engine_registry import engine_availability, load_engine_registry
+from .test_runner import run_auto_test
+from .wincore import wincore_capture
 from .discovery import wait_for_target_processes
 from .evidence import generate_session_id, write_json, write_session_log
 from .lifecycle import (
@@ -51,25 +54,62 @@ def doctor() -> dict[str, Any]:
         return {"status": "unsupported_platform", "message": "Run this package on the Windows host."}
     winapp = find_executable("winapp.exe", "winapp")
     procmon = find_executable("Procmon64.exe", "Procmon.exe", "procmon64.exe", "procmon.exe")
+    appium = find_executable("appium.cmd", "appium.exe", "appium")
     build = windows_build_number()
     catalog_count = 0
     registry_error = None
+    engines = []
     try:
-        catalog_count = len(load_catalog().targets)
+        catalog = load_catalog()
+        catalog_count = len(catalog.targets)
+        engines = engine_availability()
     except RegistryValidationError as exc:
         registry_error = str(exc)
+
+    appium_client = _module_available("appium")
+    wincore_driver = False
+    if appium:
+        try:
+            import subprocess
+            result = subprocess.run(
+                [appium, "driver", "list", "--installed"],
+                capture_output=True,
+                text=True,
+                errors="replace",
+                timeout=30,
+                check=False,
+                shell=False,
+            )
+            wincore_driver = result.returncode == 0 and "wincore" in (result.stdout + result.stderr).lower()
+        except Exception:
+            wincore_driver = False
+
+    required_ready = bool(appium and appium_client and wincore_driver and registry_error is None)
     return {
-        "status": "ready" if winapp and registry_error is None else "partial",
+        "status": "ready" if required_ready else "partial",
         "platform": os.name,
         "windows_build": build,
         "procmon_os_supported": bool(build is not None and build >= PROCMon_MINIMUM_BUILD),
-        "winapp_cli": winapp or "missing - install Microsoft.WinAppCli",
+        "primary_automation": {
+            "appium_cli": appium or "missing",
+            "appium_python_client": appium_client,
+            "wincore_driver_installed": wincore_driver,
+            "required_for_unattended_ui_testing": True,
+        },
+        "winapp_cli": winapp or "optional - not installed",
         "procmon": procmon or "optional - not installed",
         "pywinauto": _module_available("pywinauto"),
         "pefile": _module_available("pefile"),
+        "lief": _module_available("lief"),
+        "playwright": _module_available("playwright"),
+        "ffmpeg": find_executable("ffmpeg.exe", "ffmpeg"),
+        "ffprobe": find_executable("ffprobe.exe", "ffprobe"),
+        "tesseract": find_executable("tesseract.exe", "tesseract"),
+        "ilspycmd": find_executable("ilspycmd.exe", "ilspycmd"),
         "registered_applications": catalog_count,
+        "engine_availability": engines,
         "registry_error": registry_error,
-        "note": "Current Procmon 4.21 is documented for Windows 11 build 22000+; the adapter is disabled on older builds.",
+        "note": "A locked desktop cannot be automated. Keep Appium bound to 127.0.0.1; WinCore uses UIA3 and MSAA fallback, with WebView2 support when enabled.",
     }
 
 
@@ -215,6 +255,28 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub.add_parser("validate-registry", help="Validate desktop_targets.yaml and test_profiles.yaml.")
 
+    sub.add_parser("engines", help="List desktop automation and static-analysis engines with availability.")
+
+    auto_cmd = sub.add_parser("auto-test", help="Unattended desktop capture and version-pinned workflow scenario.")
+    auto_cmd.add_argument("--app", required=True, help="Registered application ID or alias.")
+    auto_cmd.add_argument("--out", default="desktop-reports", help="Root output directory for session bundles.")
+    auto_cmd.add_argument("--duration", type=int, default=20, help="WinApp recording duration in seconds (1-180).")
+    auto_cmd.add_argument("--scenario", help="Version-pinned YAML scenario. Defaults to config/generated_scenarios/<app-id>.yaml.")
+    auto_cmd.add_argument("--procmon", action="store_true", help="Opt into a bounded Process Monitor trace.")
+    auto_cmd.add_argument("--keep", action="store_true", help="Keep an application installed by this session.")
+    auto_cmd.add_argument("--preinstalled-only", action="store_true", help="Never install/uninstall; test an existing app only.")
+    auto_cmd.add_argument("--no-install-if-missing", dest="install_if_missing", action="store_false",
+                          help="Do not install a verified WinGet package when absent.")
+    auto_cmd.set_defaults(install_if_missing=True)
+    auto_cmd.add_argument("--engines", help="Comma-separated engine IDs to execute.")
+    auto_cmd.add_argument("--webview", action="store_true", help="Enable WinCore WebView2/Chromium hybrid contexts for this scenario.")
+    auto_cmd.add_argument("--strict-l3", action="store_true", help="Return nonzero unless an L3 editing workflow is fully verified.")
+
+    smoke_cmd = sub.add_parser("wincore-smoke", help="Attach WinCore to a harmless already-running Windows test app.")
+    smoke_cmd.add_argument("--process", default="notepad", help="Process name to attach (CI uses Notepad).")
+    smoke_cmd.add_argument("--out", default="desktop-reports/wincore-smoke", help="Smoke-test evidence directory.")
+    smoke_cmd.add_argument("--webview", action="store_true", help="Enable WebView mode.")
+
     inspect_cmd = sub.add_parser("inspect", help="Inspect an already-running desktop application.")
     inspect_cmd.add_argument("--app", required=True, help="Application ID, alias, or display name.")
     inspect_cmd.add_argument("--process", help="Optional comma-separated process name override.")
@@ -257,6 +319,23 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "list":
             catalog = load_catalog()
             result = list_applications(catalog, category=args.category)
+        elif args.command == "engines":
+            result = {
+                "engines": engine_availability(),
+                "registry": [
+                    {
+                        "engine_id": engine.engine_id,
+                        "name": engine.name,
+                        "category": engine.category,
+                        "role": engine.role,
+                        "status": engine.status,
+                        "priority": engine.priority,
+                        "capabilities": list(engine.capabilities),
+                        "limitations": list(engine.limitations),
+                    }
+                    for engine in load_engine_registry().engines
+                ],
+            }
         elif args.command == "info":
             catalog = load_catalog()
             target = catalog.get(args.app)
@@ -298,11 +377,36 @@ def main(argv: list[str] | None = None) -> int:
                 engine_ids=engines,
                 interactive=not args.non_interactive,
             )
+        elif args.command == "auto-test":
+            catalog = load_catalog()
+            target = catalog.get(args.app)
+            engines = [e.strip() for e in (args.engines or "").split(",") if e.strip()] or None
+            result = run_auto_test(
+                target,
+                output_root=Path(args.out).expanduser().resolve(),
+                scenario_path=Path(args.scenario).expanduser().resolve() if args.scenario else None,
+                duration_seconds=args.duration,
+                capture_procmon=args.procmon,
+                keep_installed=args.keep,
+                preinstalled_only=args.preinstalled_only,
+                install_if_missing=args.install_if_missing,
+                engine_ids=engines,
+                webview_enabled=args.webview,
+            )
+            if args.strict_l3 and not result.get("conclusion_allowed"):
+                result["strict_l3_failed"] = True
+        elif args.command == "wincore-smoke":
+            if not is_windows():
+                result = {"status": "unsupported_platform"}
+            else:
+                result = wincore_capture([args.process], Path(args.out).expanduser().resolve(), webview_enabled=args.webview)
         else:
             parser.error(f"Unknown command: {args.command}")
             return 2
 
         print(json.dumps(result, indent=2))
+        if result.get("strict_l3_failed"):
+            return 3
         return 0 if result.get("status") not in {"failed", "unsupported_platform"} else 1
     except (DesktopRunnerError, RegistryValidationError, KeyError) as exc:
         print(f"ReverseLens Desktop: {exc}", file=sys.stderr)
