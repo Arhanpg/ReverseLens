@@ -1,0 +1,197 @@
+schema_version: "1.0.0"
+updated_at: "2026-12-27"
+engines:
+  - engine_id: appium-wincore
+    name: Appium WinCore
+    category: desktop-automation
+    role: primary_ui_automation
+    status: integrated
+    priority: P0
+    platforms: [windows]
+    adapter: reverselens_desktop.wincore:wincore_capture
+    installation:
+      method: appium_extension
+      commands:
+        - "npm install --global appium@latest"
+        - "appium driver install wincore"
+      requirements: ["Node.js >=24.15.0", "Appium 4", "Appium-Python-Client >=6", "unlocked interactive desktop"]
+    capabilities: [uia3, msaa_fallback, raw_view_tree, screenshots, keyboard, mouse, invoke_pattern, webview2_cdp]
+    supported_apps: [win32, uwp, winforms, wpf, webview2, chromium]
+    outputs: [page-source.xml, appium-screenshot.png, windows.json, control-summary.json, driver-session.json]
+    limitations:
+      - "Only controls exposed by UIA/MSAA or supported Chromium WebViews can be automated."
+      - "A locked desktop, service session or disconnected interactive session is unsupported."
+      - "Attach mode does not inject WebView2 remote debugging into an already-running app."
+    evidence_url: https://appium.github.io/appium-wincore-driver/latest/
+  - engine_id: winapp-cli
+    name: Microsoft WinApp CLI
+    category: desktop-observation
+    role: passive_ui_observer
+    status: integrated
+    priority: P0
+    platforms: [windows]
+    adapter: reverselens_desktop.core:winapp_capture
+    installation:
+      method: winget
+      package_id: Microsoft.winappcli
+    capabilities: [uia_tree, typed_search, screenshots, frame_recording, windows]
+    limitations:
+      - "Observation only; the default adapter does not click, type, drag or assert workflows."
+  - engine_id: pywinauto
+    name: pywinauto
+    category: desktop-observation
+    role: secondary_uia_observer
+    status: integrated
+    priority: P0
+    platforms: [windows]
+    adapter: reverselens_desktop.core:pywinauto_capture
+    installation:
+      method: python_package
+      package: "pywinauto>=0.6.9"
+    capabilities: [uia_backend, win32_backend, windows, controls]
+    limitations:
+      - "UIA provider quality varies by framework; owner-drawn canvases may be opaque."
+  - engine_id: pefile
+    name: pefile
+    category: binary-analysis
+    role: pe_metadata
+    status: integrated
+    priority: P0
+    platforms: [windows]
+    adapter: reverselens_desktop.core:inspect_pe_modules
+    installation:
+      method: python_package
+      package: "pefile>=2024.8.26"
+    capabilities: [headers, imports, exports, resources, versions, debug_metadata]
+    limitations:
+      - "PE metadata is not source-code decompilation."
+  - engine_id: lief
+    name: LIEF
+    category: binary-analysis
+    role: deep_pe_parser
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.static_engines:lief_capture
+    installation:
+      method: python_package
+      package: "lief>=0.17,<1"
+    capabilities: [pe_imports, pe_exports, resources, debug, authenticode]
+    limitations:
+      - "Static parsing only; it does not establish runtime behavior."
+  - engine_id: ilspycmd
+    name: ILSpyCmd
+    category: binary-analysis
+    role: dotnet_decompiler
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.static_engines:ilspy_capture
+    installation:
+      method: dotnet_tool
+      commands:
+        - "dotnet tool install --global ilspycmd"
+    capabilities: [dotnet_metadata, csharp_like_decompilation, pdb_generation]
+    limitations:
+      - "Only managed .NET assemblies can be decompiled; native DLLs are out of scope."
+      - "Decompiled output is reconstructed code, not the original source tree."
+  - engine_id: ghidra-headless
+    name: Ghidra Headless Analyzer
+    category: binary-analysis
+    role: native_disassembler_decompiler
+    status: integrated_optional
+    priority: P2
+    platforms: [windows]
+    adapter: reverselens_desktop.static_engines:ghidra_capture
+    installation:
+      method: official_manual_install
+      environment: GHIDRA_HOME
+    capabilities: [pe_analysis, functions, imports, references, pseudocode]
+    limitations:
+      - "Heavy optional analysis; run only on the primary executable and a small bounded DLL selection."
+      - "Decompiler pseudocode is an interpretation of machine code, not original source."
+  - engine_id: tesseract-ocr
+    name: Tesseract OCR
+    category: desktop-observation
+    role: screenshot_text_recognition
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.ocr:tesseract_capture
+    installation:
+      method: winget_or_manual
+      package_id: UB-Mannheim.TesseractOCR
+    capabilities: [ocr, text_boxes, coordinates]
+    limitations:
+      - "OCR is a locator hint only; low-confidence or duplicate labels must not be clicked."
+  - engine_id: playwright-cdp
+    name: Playwright CDP
+    category: desktop-automation
+    role: chromium_webview_automation
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.webview:playwright_capture
+    installation:
+      method: python_package
+      package: "playwright>=1.55,<2"
+    capabilities: [chromium_dom, accessibility_snapshot, screenshot, cdp]
+    limitations:
+      - "Only works when the app exposes an authenticated local CDP endpoint; it is not a universal native desktop driver."
+  - engine_id: sysinternals-procmon
+    name: Sysinternals Process Monitor
+    category: runtime-observation
+    role: process_file_registry_trace
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.core:procmon_capture
+    installation:
+      method: official_sysinternals
+    capabilities: [process_events, filesystem_events, registry_events]
+    limitations:
+      - "Capture must be bounded and filtered to the target process; raw PML files may contain private paths."
+  - engine_id: ffmpeg
+    name: FFmpeg
+    category: media-fixtures
+    role: synthetic_fixture_generator
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.media:ffmpeg_capture
+    installation:
+      method: winget_verified_or_official_manual
+      package_id: Gyan.FFmpeg
+      expected_publisher: Gyan
+      license: GPL-3.0
+    capabilities: [synthetic_video, synthetic_audio, synthetic_image, transcoding, frame_extraction]
+    limitations:
+      - "The Gyan WinGet package is a portable build; verify the installed executable is on PATH."
+      - "GPL-3.0 implications must be reviewed before redistributing FFmpeg binaries or a product that incorporates them."
+  - engine_id: ffprobe
+    name: FFprobe
+    category: media-validation
+    role: media_output_validator
+    status: integrated_optional
+    priority: P1
+    platforms: [windows]
+    adapter: reverselens_desktop.media:ffprobe_capture
+    installation:
+      method: winget_or_manual
+    capabilities: [container, codecs, stream_metadata, duration, frame_rate]
+    limitations:
+      - "Validates media files, not editing intent or visual quality."
+  - engine_id: flaui
+    name: FlaUI
+    category: desktop-automation
+    role: secondary_uia_driver
+    status: candidate
+    priority: P2
+    platforms: [windows]
+    adapter: null
+    installation:
+      method: dotnet_package
+      package: FlaUI.UIA3
+    capabilities: [uia2, uia3, win32, wpf, winforms, store_apps]
+    limitations:
+      - "Candidate adapter only; the repository does not ship a FlaUI sidecar yet."

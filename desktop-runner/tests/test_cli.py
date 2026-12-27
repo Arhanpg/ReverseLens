@@ -88,3 +88,39 @@ def test_bash_wrapper_syntax():
     if "execvpe(/bin/bash) failed" in (res.stdout + res.stderr):
         pytest.skip("WSL bash stub has no installed distro")
     assert res.returncode == 0, res.stdout + res.stderr
+
+
+def test_cli_parses_unattended_auto_test_and_strict_l3():
+    parser = cli.build_parser()
+    args = parser.parse_args([
+        "auto-test",
+        "--app", "capcut",
+        "--duration", "30",
+        "--strict-l3",
+        "--webview",
+        "--engines", "appium-wincore,winapp-cli,ffprobe",
+    ])
+    assert args.command == "auto-test"
+    assert args.app == "capcut"
+    assert args.duration == 30
+    assert args.strict_l3 is True
+    assert args.webview is True
+    assert args.install_if_missing is True
+    assert args.engines == "appium-wincore,winapp-cli,ffprobe"
+
+
+def test_cli_parses_no_install_if_missing():
+    parser = cli.build_parser()
+    args = parser.parse_args([
+        "auto-test", "--app", "premiere-pro",
+        "--preinstalled-only", "--no-install-if-missing",
+    ])
+    assert args.preinstalled_only is True
+    assert args.install_if_missing is False
+
+
+def test_cli_parses_wincore_smoke():
+    parser = cli.build_parser()
+    args = parser.parse_args(["wincore-smoke", "--process", "notepad"])
+    assert args.command == "wincore-smoke"
+    assert args.process == "notepad"

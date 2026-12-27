@@ -92,6 +92,33 @@ These are valuable products for the Video Editor Agent's research matrix, but th
 | Final Cut Pro | macOS nonlinear editor | Research reference only; not a Windows desktop target. |
 | Apple Motion / Compressor | macOS motion graphics / encoding | Research reference only; not Windows install targets. |
 
+## Autonomous Engine Stack and Workflow Acceptance
+
+The desktop runner now has a separate engine catalog at \`desktop-runner/config/desktop_engines.yaml\`. The primary interactive engine is Appium WinCore; the passive WinApp CLI/pywinauto adapters remain complementary. LIEF/pefile, ILSpyCmd, optional Ghidra, Tesseract, Playwright CDP, Procmon and FFprobe each have separate roles. Use \`py -m reverselens_desktop engines\` to inspect availability and exact adapter status.
+
+| Engine | Primary purpose | Does this prove editor behavior? |
+|---|---|---|
+| Appium WinCore | Native UIA3/MSAA automation and scenario execution | Only when a declared workflow scenario and its assertions pass |
+| WinApp CLI | Passive UI tree, typed searches, screenshots and recording | No |
+| pywinauto | Independent UIA/Win32 control inventory | No |
+| pefile + LIEF | Loaded PE metadata, dependencies, symbols and resources | No |
+| ILSpyCmd | Managed .NET decompilation | Only for the managed components it reconstructs |
+| Ghidra Headless | Bounded native disassembly/decompiler pseudocode | Only for the functions actually analyzed; not original source |
+| Playwright CDP | DOM/WebView2/Chromium content | Only for the tested webview workflow |
+| Tesseract | Screenshot text coordinates/confidence | No; OCR is only a locator hypothesis |
+| FFprobe | Export media stream/codec/duration/dimensions/fps | Verifies media properties, not visual/editor intent |
+
+### Unattended app/version scenarios
+
+- Scenarios belong in \`desktop-runner/config/generated_scenarios/<app-id>.yaml\` and are pinned to a detected application version.
+- The first \`auto-test\` pass may generate a scenario-authoring brief instead of passing the app. AntiGravity must inspect the actual page-source XML/screenshot, author selectors for that app/version, and rerun.
+- The finite scenario interpreter does not execute arbitrary shell/PowerShell. It fails closed on ambiguous locators and rejects file assertions outside the disposable workspace.
+- A mutating scenario must declare all scratch/synthetic/no-upload/no-publish safety flags.
+- The default batch command is \`scripts/desktop-video-editor-batch.ps1\`; it calls \`auto-test\` with no manual Enter prompt and records session IDs, maturity, conclusion flag and cleanup ownership.
+- Only an \`editing_workflow\` scenario with all required feature evidence, synthetic import, a timeline operation, save/reopen and a successful local FFprobe export can reach L3. A capture-only or UI-smoke result always remains below L3.
+
+See [Desktop automation engine architecture](DESKTOP_AUTOMATION_ENGINE_ARCHITECTURE.md) and [AntiGravity unattended audit runbook](ANTIGRAVITY_VIDEO_EDITOR_AUDIT_RUNBOOK.md).
+
 ## Reliability Rules for Real Desktop Reverse Engineering
 
 The goal of a desktop audit is not to maximize line counts or dump every UI node. The goal is to create a traceable evidence set from which an analyst can independently verify application capabilities and workflows.

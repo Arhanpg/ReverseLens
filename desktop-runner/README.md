@@ -8,12 +8,110 @@ This component runs on the **Windows host**, not inside the Linux Docker worker.
 - `config/test_profiles.yaml` — **10 application-specific test profiles**.
 - Full verified matrix: [`../docs/phase-10/APPLICATION_TEST_MATRIX.md`](../docs/phase-10/APPLICATION_TEST_MATRIX.md).
 
-## Engines
+## Desktop engine registry
 
-1. **Microsoft WinApp CLI (`winapp-cli`)**: status, deep UIA tree, interactive elements, top-level windows, focused element, typed control searches (buttons, menu items, tabs, editors, sliders, panes and scrollable controls), screenshot, MP4 recording and timestamped frame bundle. Raw stdout/stderr and per-command status are retained; semantic coverage is scored separately from command success.
-2. **pywinauto (`pywinauto`)**: independent UIA/Win32 window (`windows.json`) and control (`controls.json`) inventory.
-3. **PE metadata inspector (`pefile`)**: SHA-256, architecture, headers, image base, entry point RVA, subsystem, section sizes/entropy, imported DLLs and symbols, exports, version-resource strings, resource types, certificate/CLR indicators and debug/PDB metadata where present (`pe-inventory.json`). It examines loaded executable/DLL modules only and is not a source-code decompiler.
-4. **Sysinternals Process Monitor (`sysinternals-procmon`)**: optional bounded, explicit opt-in PML trace (`capture.pml`). Windows 11 build 22000+ only; unfiltered/system-wide unless operator applies filters.
+The source of truth is `config/desktop_engines.yaml`. Use `py -m reverselens_desktop engines` to see which dependencies are installed and which adapters are ready.
+
+| Engine | Role | When it is used |
+|---|---|---|
+| **Appium WinCore** | Primary interactive desktop automation: UIA3, MSAA fallback, HWND attach, screenshots, controls, keyboard and mouse actions | Required for automated native desktop workflow scenarios |
+| **Microsoft WinApp CLI** | Independent passive UI Automation tree/search/recording observer | Baseline, additional UIA evidence and screenshots/frames |
+| **pywinauto** | Independent Windows UIA/Win32 window and control inventory | Cross-check control coverage and Windows dialogs |
+| **LIEF** | Independent PE parser: imports/exports/resources/sections/signatures | Bounded loaded-binary analysis |
+| **pefile** | PE headers, import/export symbols, versions and debug metadata | Bounded loaded-binary analysis |
+| **ILSpyCmd** | Decompiles managed .NET assemblies only | Optional when CLR assemblies are discovered |
+| **Ghidra Headless** | Native disassembly and machine-code-derived function pseudocode | Heavy, explicit opt-in on the primary executable only |
+| **Playwright CDP** | DOM/accessibility inspection of an app-owned Chromium/WebView2 endpoint | Optional; not a universal native desktop driver |
+| **Tesseract OCR** | Text/coordinate hints from screenshots | Optional; OCR never authorizes a click by itself |
+| **FFprobe** | Container, stream, codec, duration, dimensions and frame-rate validation | Required for an L3 local-export oracle |
+| **Sysinternals Process Monitor** | Bounded process/file/registry runtime events | Explicit opt-in; sensitive paths must be reviewed |
+
+FlaUI is catalogued as a candidate, not an executable adapter. Do not describe candidate tools as integrated.
+
+### What the engines do not prove
+
+- Appium/WinCore automates only controls exposed by UIA/MSAA or supported Chromium/WebView surfaces. Custom-drawn GPU timelines can still be opaque.
+- Playwright CDP works only when the application exposes a local Chromium/WebView2 debugging endpoint; it does not inspect every native UI component.
+- LIEF/pefile are static parsers. ILSpy reconstructs code from managed assemblies. Ghidra produces a machine-code interpretation. None recovers an application's original proprietary source tree or developer intent.
+- More files, generated lines, UIA nodes or loaded DLLs do not increase evidence maturity by themselves.
+
+## Automated setup
+
+Run this in Windows PowerShell on an unlocked Windows desktop:
+
+```powershell
+.\scripts\setup-desktop-automation.ps1
+```
+
+The setup checks Node.js compatibility, verifies the OpenJS publisher before installing Node.js if needed, installs Appium 4 and the WinCore extension, and installs ReverseLens automation/static/webview Python extras. Optional tools:
+
+```powershell
+.\scripts\setup-desktop-automation.ps1 -InstallWinAppCli -InstallTesseract -InstallIlSpy -InstallMediaTools
+```
+
+`-InstallMediaTools` verifies and installs the exact WinGet package `Gyan.FFmpeg` from publisher Gyan, providing both `ffmpeg` and `ffprobe`. Its current WinGet manifest declares GPL-3.0; review redistribution obligations before bundling it.
+
+Ghidra remains a manual opt-in. Install it from its official distribution after checking system requirements and set `GHIDRA_HOME`.
+
+Verify:
+
+```powershell
+py -m reverselens_desktop doctor
+py -m reverselens_desktop engines
+```
+
+Appium/WinCore requires Windows, Node.js 24.15+ (or a supported 26+ release), Appium 4, the WinCore extension and an unlocked interactive session. Appium binds to loopback only. See [the Appium WinCore guide](https://appium.github.io/appium-wincore-driver/latest/getting-started/).
+
+## AntiGravity autonomous end-to-end task
+
+Use [ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md](../docs/phase-10/ANTIGRAVITY_AUTONOMOUS_DESKTOP_TEST_TASK.md) as the complete IDE-agent instruction. It runs discovery for each app, authors a version-pinned YAML workflow from the real UIA tree/screenshot, executes the scenario unattended, performs up to three evidence-led repairs, and reports L3/blocked/failed/not-run per app. It must never invent controls or declare success from passive capture.
+
+## Unattended automated tests
+
+The old `run` command is a lifecycle/passive-capture mode. Use `auto-test` for unattended scenarios:
+
+```powershell
+py -m reverselens_desktop auto-test --app capcut --duration 30
+```
+
+It installs a verified WinGet app only when absent (unless preinstalled-only), launches it, captures UI/binary evidence, generates synthetic media in a disposable session workspace, and looks for a version-pinned YAML scenario at `config/generated_scenarios/<application-id>.yaml`.
+
+When no scenario exists, it writes `automation/scenario-authoring-brief.md` containing the real UIA tree, screenshot, app version and video-editor profile objectives. AntiGravity/Codex should use that evidence to author a version-specific scenario, save it under `config/generated_scenarios/`, then rerun `auto-test`. This is intentional: selectors are learned from the actual app/version rather than invented.
+
+Mutating scenarios are declarative YAML (no arbitrary shell or PowerShell execution), require a disposable-workspace safety block, and fail closed if a locator matches zero or multiple controls. They can assert controls, click, send keys/shortcuts, wait for UI states, verify project files and run FFprobe assertions on local exports.
+
+For an editing workflow to reach **L3**, the scenario must pass required feature evidence, synthetic-media import, a timeline operation, project save/reopen and an exported local media file that passes FFprobe. A missing scenario, blocked selector, missing FFmpeg, UIA-only capture or unverified export remains below L3.
+
+### Batch test five applications with no manual Enter prompts
+
+```powershell
+.\scripts\desktop-video-editor-batch.ps1
+```
+
+Default apps: CapCut, Filmora, OpenShot, Shotcut and Kdenlive. For each app the batch records the pre-test WinGet inventory, runs `auto-test`, captures session ownership and workflow result, and writes CSV/JSON/Markdown readiness summaries. It runs one app at a time.
+
+For apps already licensed/installed:
+
+```powershell
+.\scripts\desktop-video-editor-batch.ps1 -PreinstalledOnly -Applications @("premiere-pro", "davinci-resolve", "after-effects", "clipchamp", "blender")
+```
+
+To make the batch fail unless every app reaches L3:
+
+```powershell
+.\scripts\desktop-video-editor-batch.ps1 -StrictL3
+```
+
+A first pass with no app-specific scenario is expected to be `not_run`/partial; it generates the scenario-authoring brief. AntiGravity then authors and validates the scenario from the observed app/version and reruns that target. Do not change the app's testing status to passed just because the capture job succeeded.
+
+The Python orchestrator is also available:
+
+```powershell
+py scripts/run_desktop_deep_analysis.py --apps capcut filmora openshot shotcut kdenlive
+py scripts/run_desktop_deep_analysis.py --apps premiere-pro davinci-resolve --preinstalled-only
+```
+
+Use `--strict-l3` to return nonzero if any requested session does not reach L3. Ghidra is opt-in via `--ghidra` because it can take substantially longer.
 
 ## Quick Start
 

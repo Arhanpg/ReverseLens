@@ -244,9 +244,44 @@ def validate_all(root: Path = ROOT) -> list[str]:
     # Validate the single-source-of-truth desktop target catalog and test profiles.
     desktop_profiles_path = root / "desktop-runner" / "config" / "test_profiles.yaml"
     desktop_catalog_path = root / "desktop-runner" / "config" / "desktop_targets.yaml"
+    desktop_engines_path = root / "desktop-runner" / "config" / "desktop_engines.yaml"
     profiles_schema = schemas.get("desktop-test-profiles.schema.json")
     catalog_schema = schemas.get("desktop-target-catalog.schema.json")
     known_profile_ids: set[str] = set()
+    desktop_engine_ids: set[str] = set()
+
+    if desktop_engines_path.is_file():
+        try:
+            desktop_engines_data = yaml.safe_load(desktop_engines_path.read_text(encoding="utf-8"))
+            if not isinstance(desktop_engines_data, dict) or desktop_engines_data.get("schema_version") != "1.0.0":
+                errors.append("desktop-runner/config/desktop_engines.yaml: invalid schema_version/root")
+            else:
+                raw_desktop_engines = desktop_engines_data.get("engines")
+                if not isinstance(raw_desktop_engines, list) or not raw_desktop_engines:
+                    errors.append("desktop-runner/config/desktop_engines.yaml: engines must be a non-empty list")
+                else:
+                    for index, item in enumerate(raw_desktop_engines):
+                        if not isinstance(item, dict):
+                            errors.append(f"desktop engine entry {index} must be a mapping")
+                            continue
+                        engine_id = item.get("engine_id")
+                        if not isinstance(engine_id, str) or not engine_id:
+                            errors.append(f"desktop engine entry {index} has no engine_id")
+                            continue
+                        if engine_id in desktop_engine_ids:
+                            errors.append(f"Duplicate desktop engine_id: {engine_id}")
+                        desktop_engine_ids.add(engine_id)
+                        if item.get("status") not in {"integrated", "integrated_optional", "candidate", "deprecated"}:
+                            errors.append(f"Desktop engine {engine_id} has invalid status {item.get('status')!r}")
+                        if item.get("status") in {"integrated", "integrated_optional"} and not item.get("adapter"):
+                            errors.append(f"Integrated desktop engine {engine_id} is missing adapter")
+                        installation = item.get("installation")
+                        if not isinstance(installation, dict) or not isinstance(installation.get("method"), str):
+                            errors.append(f"Desktop engine {engine_id} is missing installation.method")
+        except Exception as exc:
+            errors.append(f"desktop-runner/config/desktop_engines.yaml: {exc}")
+    else:
+        errors.append("desktop-runner/config/desktop_engines.yaml is missing")
     if desktop_profiles_path.is_file() and profiles_schema:
         try:
             profiles_data = yaml.safe_load(desktop_profiles_path.read_text(encoding="utf-8"))
@@ -256,10 +291,15 @@ def validate_all(root: Path = ROOT) -> list[str]:
             )
             if isinstance(profiles_data, dict) and isinstance(profiles_data.get("profiles"), list):
                 for p in profiles_data["profiles"]:
-                    if isinstance(p, dict) and isinstance(p.get("profile_id"), str):
+                    if not isinstance(p, dict):
+                        continue
+                    if isinstance(p.get("profile_id"), str):
                         if p["profile_id"] in known_profile_ids:
                             errors.append(f"Duplicate desktop test profile_id: {p['profile_id']}")
                         known_profile_ids.add(p["profile_id"])
+                    for engine_id in (p.get("required_engines") or []) + (p.get("optional_engines") or []):
+                        if engine_id not in desktop_engine_ids:
+                            errors.append(f"Desktop profile {p.get('profile_id')} references unknown desktop engine {engine_id}")
         except Exception as exc:
             errors.append(f"desktop-runner/config/test_profiles.yaml: {exc}")
 
@@ -282,9 +322,14 @@ def validate_all(root: Path = ROOT) -> list[str]:
                     seen_app_ids.add(str(aid))
                     if t.get("category") not in cats:
                         errors.append(f"Desktop target {aid} references unknown category {t.get('category')}")
-                    for eid in (t.get("analysis") or {}).get("engines") or []:
-                        if engine_ids and eid not in engine_ids:
-                            errors.append(f"Desktop target {aid} references unknown engine {eid}")
+                    target_engine_ids = (
+                        (t.get("analysis") or {}).get("engines") or []
+                    ) + (
+                        (t.get("analysis") or {}).get("optional_engines") or []
+                    )
+                    for eid in target_engine_ids:
+                        if eid not in desktop_engine_ids:
+                            errors.append(f"Desktop target {aid} references unknown desktop engine {eid}")
                     pid = (t.get("test_profile") or {}).get("profile_id")
                     if known_profile_ids and pid not in known_profile_ids:
                         errors.append(f"Desktop target {aid} references unknown profile_id {pid}")

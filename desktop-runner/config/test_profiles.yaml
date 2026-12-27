@@ -6,10 +6,17 @@ profiles:
     description: Profiled, evidence-first inspection of timeline editors, compositors and media production tools using disposable synthetic media.
     required_app_state: Unlocked interactive desktop with a blank or disposable project open, synthetic video/audio/image assets available, and no personal projects loaded.
     required_engines:
+      - appium-wincore
       - winapp-cli
       - pywinauto
       - pefile
+      - ffmpeg
+      - ffprobe
     optional_engines:
+      - lief
+      - ilspycmd
+      - tesseract-ocr
+      - playwright-cdp
       - sysinternals-procmon
     recommended_duration_seconds: 30
     required_screenshots:
