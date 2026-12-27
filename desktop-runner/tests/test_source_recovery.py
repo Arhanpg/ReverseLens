@@ -86,6 +86,45 @@ def test_extracted_archive_members_are_inventoried_and_counted(tmp_path: Path) -
     assert list((output / "extracted").rglob("Widget.class"))
 
 
+def test_extracted_archive_members_reach_decompiler_inputs(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop import source_recovery
+
+    app = tmp_path / "application"
+    app.mkdir()
+    package = app / "library.jar"
+    with zipfile.ZipFile(package, "w") as archive:
+        archive.writestr("com/example/Widget.class", b"\xca\xfe\xba\xbe" + b"\x00" * 16)
+
+    captured: list[str] = []
+
+    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None):
+        captured.extend(path.name for path in files)
+        return {
+            "fake-jvm": {
+                "status": "unavailable",
+                "inputs_detected": sum(path.suffix.lower() == ".class" for path in files),
+                "inputs_attempted": 0,
+                "results": [],
+            }
+        }
+
+    monkeypatch.setattr(source_recovery, "_tools", lambda: {})
+    monkeypatch.setattr(source_recovery, "_decompile", fake_decompile)
+
+    result = run_source_recovery(
+        app,
+        tmp_path / "report",
+        max_files=100,
+        max_total_mb=64,
+        decompile=True,
+    )
+
+    assert "Widget.class" in captured
+    assert result["archive_files_extracted"] == 1
+    assert result["reconstruction_status"] == "blocked_missing_dependencies"
+    assert result["reconstruction"]["engines_applicable"] == 1
+
+
 def test_archive_extraction_uses_remaining_batch_file_budget(tmp_path: Path) -> None:
     app = tmp_path / "application"
     app.mkdir()
