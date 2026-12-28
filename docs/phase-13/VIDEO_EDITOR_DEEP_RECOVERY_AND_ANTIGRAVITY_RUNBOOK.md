@@ -224,7 +224,19 @@ py -m reverselens_desktop source-extract --path "C:\Program Files\Wondershare\Wo
 
 Use the actual installation path discovered locally. The output must be outside the application root. Do not point this command at an entire drive or a Windows/system directory.
 
-### 6.5 Interactive app and browser tests
+### 6.5 Full installed-application source sweep
+
+After the pilot is reviewed and its output/engine budgets are stable, run the source engines across **every installed application represented in `desktop-runner/config/desktop_targets.yaml`**. The batch runner discovers installed targets and skips absent targets with an explicit status; `--preinstalled-only` ensures this sweep does not install or uninstall anything.
+
+```powershell
+$stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+$allInstalledOut = Join-Path $reportRoot "source-all-installed-$stamp"
+py -m reverselens_desktop source-batch --all-installed --out $allInstalledOut --native --analysis --preinstalled-only --max-files 20000 --max-total-mb 4096 --max-engine-inputs 1000 --max-native-inputs 12
+```
+
+This is a sequential pass across the current ReverseLens target catalog, not a claim that it discovers every arbitrary Windows program. Expand the catalog first for any additional application you want included. Each app's manifest must show install/discovery status, engines applicable/ready/attempted, per-input results, omitted counts, scan completeness and source-vs-evidence totals. Preserve the pilot and full-sweep outputs in separate fresh directories.
+
+### 6.6 Interactive app and browser tests
 
 Install desktop automation dependencies:
 
