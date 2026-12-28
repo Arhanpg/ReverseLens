@@ -129,7 +129,7 @@ def test_extracted_archive_members_reach_decompiler_inputs(monkeypatch, tmp_path
 
     captured: list[str] = []
 
-    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None):
+    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None, max_engine_inputs=1000, max_native_inputs=12):
         captured.extend(path.name for path in files)
         return {
             "fake-jvm": {
@@ -368,3 +368,300 @@ def test_source_benchmark_refuses_reused_output_with_stale_files(tmp_path: Path)
 
     with pytest.raises(SourceRecoveryError, match="Use a fresh --out directory"):
         run_source_benchmark(app, output)
+
+def test_benchmark_marks_zero_byte_or_json_only_output_as_no_usable_source(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import _aggregate_engine
+
+    output = tmp_path / "engine-output"
+    output.mkdir()
+    (output / "engine-result.json").write_text('{"status":"ok"}', encoding="utf-8")
+    (output / "empty.py").write_bytes(b"")
+
+    row = _aggregate_engine(
+        "fake-native",
+        {
+            "status": "succeeded",
+            "inputs_detected": 1,
+            "results": [{
+                "input": "Editor.exe",
+                "status": "succeeded",
+                "output": str(output),
+                "duration_seconds": 0.1,
+            }],
+        },
+        None,
+    )
+
+    assert row["quality_status"] == "evidence_only"
+    assert row["source_files_emitted"] == 0
+    assert row["evidence_files_emitted"] == 1
+    assert row["inputs_with_usable_output"] == 1
+
+
+def test_benchmark_downgrades_success_without_nonempty_output(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import _aggregate_engine
+
+    output = tmp_path / "empty-output"
+    output.mkdir()
+    (output / "empty.py").write_bytes(b"")
+
+    row = _aggregate_engine(
+        "fake-java",
+        {
+            "status": "succeeded",
+            "inputs_detected": 1,
+            "results": [{
+                "input": "Main.class",
+                "status": "succeeded",
+                "output": str(output),
+            }],
+        },
+        None,
+    )
+
+    assert row["quality_status"] == "empty"
+    assert row["inputs_with_no_usable_output"] == 1
+    assert row["source_files_emitted"] == 0
+
+
+def test_benchmark_aggregates_mixed_per_input_output_as_partial(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import _aggregate_engine
+
+    recovered = tmp_path / "recovered"
+    empty = tmp_path / "empty"
+    recovered.mkdir()
+    empty.mkdir()
+    (recovered / "Main.java").write_text("class Main {}", encoding="utf-8")
+    (empty / "empty.java").write_bytes(b"")
+
+    row = _aggregate_engine(
+        "vineflower",
+        {
+            "status": "succeeded",
+            "inputs_detected": 2,
+            "results": [
+                {"input": "A.class", "status": "succeeded", "output": str(recovered)},
+                {"input": "B.class", "status": "empty", "output": str(empty)},
+            ],
+        },
+        None,
+    )
+
+    assert row["quality_status"] == "partial_output"
+    assert row["inputs_with_usable_output"] == 1
+    assert row["inputs_with_no_usable_output"] == 1
+    assert row["source_files_emitted"] == 1
+
+def test_project_inspector_parses_mlt_and_osp_without_modifying_inputs(tmp_path: Path) -> None:
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    mlt = samples / "timeline.mlt"
+    mlt.write_text(
+        '<mlt><producer id="p1"/><playlist id="playlist1"><entry producer="p1"/></playlist>'
+        '<tractor id="main"><track producer="playlist1"/><transition id="t1"/></tractor></mlt>',
+        encoding="utf-8",
+    )
+    osp = samples / "project.osp"
+    osp.write_text(json.dumps({
+        "clips": [{"id": "clip-1"}],
+        "layers": [{"id": "layer-1"}],
+        "effects": [{"id": "effect-1"}],
+    }), encoding="utf-8")
+    before = {path.name: path.read_bytes() for path in (mlt, osp)}
+
+    report = inspect_video_projects(samples, tmp_path / "report")
+
+    assert report["status"] == "succeeded"
+    assert report["parsed"] == 2
+    by_name = {row["file"]: row for row in report["reports"]}
+    assert by_name["timeline.mlt"]["element_counts"]["producer"] == 1
+    assert by_name["project.osp"]["project_feature_counts"]["clips"] == 1
+    assert {path.name: path.read_bytes() for path in (mlt, osp)} == before
+    assert (tmp_path / "report" / "project-format-inspection.json").is_file()
+
+
+def test_project_inspector_identifies_gzipped_prproj_and_blend_header(tmp_path: Path) -> None:
+    import gzip
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    prproj = samples / "sample.prproj"
+    prproj.write_bytes(gzip.compress(b"<PremiereData><Sequence/><Clip/></PremiereData>"))
+    blend = samples / "sample.blend"
+    blend.write_bytes(b"BLENDER" + b"305" + b"v" + b"\x00" * 32)
+
+    report = inspect_video_projects(samples, tmp_path / "report")
+    by_name = {row["file"]: row for row in report["reports"]}
+
+    assert by_name["sample.prproj"]["status"] == "parsed"
+    assert by_name["sample.prproj"]["container"] == "gzip"
+    assert by_name["sample.blend"]["status"] == "identified"
+    assert by_name["sample.blend"]["blender_version_bytes"] == "305"
+
+
+def test_project_inspector_summarizes_drp_without_extracting_archive(tmp_path: Path) -> None:
+    import zipfile
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    project = samples / "sample.drp"
+    with zipfile.ZipFile(project, "w") as archive:
+        archive.writestr("Project.xml", "<Project/>")
+        archive.writestr("Media/clip.mov", b"not-real-media")
+
+    report = inspect_video_projects(project, tmp_path / "report")
+    row = report["reports"][0]
+
+    assert row["parser"] == "zip-container"
+    assert row["member_count"] == 2
+    assert row["archive_extracted"] is False
+    assert row["member_names_disclosed"] is False
+
+
+def test_project_inspector_treats_unknown_wfp_as_opaque(tmp_path: Path) -> None:
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    sample = samples / "sample.wfp"
+    sample.write_bytes(b"private-project-format\x00\x01")
+    report = inspect_video_projects(sample, tmp_path / "report")
+    assert report["reports"][0]["status"] == "opaque"
+
+
+def test_project_inspector_rejects_nested_output_and_oversize_inputs(tmp_path: Path) -> None:
+    from reverselens_desktop.video_project_inspection import (
+        VideoProjectInspectionError, inspect_video_projects,
+    )
+
+    sample_root = tmp_path / "samples"
+    sample_root.mkdir()
+    (sample_root / "large.osp").write_text("x" * 2048, encoding="utf-8")
+    with pytest.raises(VideoProjectInspectionError, match="outside"):
+        inspect_video_projects(sample_root, sample_root / "report", max_bytes=1024)
+    report = inspect_video_projects(sample_root, tmp_path / "report", max_bytes=1024)
+    assert report["reports"][0]["status"] == "skipped_oversize"
+
+
+def test_project_inspector_cli_is_registered() -> None:
+    from reverselens_desktop.cli import build_parser
+
+    args = build_parser().parse_args([
+        "project-inspect", "--path", "sample.osp", "--out", "reports"
+    ])
+    assert args.command == "project-inspect"
+    assert args.max_files == 1000
+
+
+def test_native_pseudocode_is_counted_as_evidence_not_recovered_source(tmp_path: Path) -> None:
+    from reverselens_desktop.source_benchmark import _aggregate_engine
+
+    output = tmp_path / "ghidra"
+    output.mkdir()
+    (output / "entry.c").write_text("/* pseudocode */ int main() { return 0; }", encoding="utf-8")
+    (output / "functions.json").write_text('{"functions": 1}', encoding="utf-8")
+
+    row = _aggregate_engine(
+        "ghidra",
+        {
+            "status": "succeeded",
+            "inputs_detected": 1,
+            "results": [{
+                "input": "Editor.exe",
+                "status": "succeeded",
+                "output": str(output),
+            }],
+        },
+        None,
+    )
+
+    assert row["quality_status"] == "evidence_only"
+    assert row["source_files_emitted"] == 0
+    assert row["pseudocode_files_emitted"] == 1
+    assert row["evidence_files_emitted"] == 2
+
+
+def test_additional_engine_budget_reports_omitted_apks(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop import source_recovery_addons
+
+    apks = []
+    for name in ("first.apk", "second.apk", "third.apk"):
+        path = tmp_path / name
+        path.write_bytes(b"synthetic-apk")
+        apks.append(path)
+
+    def fake_run(command, *, timeout=300, cwd=None):
+        target = Path(command[command.index("-o") + 1])
+        target.mkdir(parents=True, exist_ok=True)
+        (target / "classes.smali").write_text(".class public LFixture;", encoding="utf-8")
+        return {
+            "return_code": 0,
+            "stdout": "",
+            "stderr": "",
+            "duration_seconds": 0.01,
+        }
+
+    monkeypatch.setattr(source_recovery_addons, "_run", fake_run)
+    report = source_recovery_addons.run_additional_engines(
+        apks, tmp_path / "out", {"apktool": "apktool"}, max_engine_inputs=2
+    )
+
+    assert report["apktool"]["status"] == "partial"
+    assert report["apktool"]["inputs_detected"] == 3
+    assert report["apktool"]["inputs_attempted"] == 2
+    assert report["apktool"]["inputs_omitted"] == 1
+    assert report["apktool"]["input_limit"] == 2
+
+
+def test_source_extract_cli_exposes_explicit_engine_budgets() -> None:
+    from reverselens_desktop.cli import build_parser
+
+    args = build_parser().parse_args([
+        "source-extract", "--path", "C:/Apps/Editor", "--out", "C:/Reports/run"
+    ])
+
+    assert args.max_engine_inputs == 1000
+    assert args.max_native_inputs == 12
+
+
+def test_source_recovery_rejects_invalid_per_engine_budget(tmp_path: Path) -> None:
+    app = tmp_path / "app"
+    app.mkdir()
+    with pytest.raises(SourceRecoveryError, match="Per-engine input limit"):
+        run_source_recovery(app, tmp_path / "report", max_engine_inputs=0)
+
+
+def test_native_triage_budget_reports_omitted_binaries(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop.source_recovery import _triage
+
+    files = []
+    for name in ("Editor.exe", "Renderer.exe", "Helper.dll"):
+        path = tmp_path / name
+        path.write_bytes(b"MZ synthetic fixture")
+        files.append(path)
+
+    def fake_run(command, timeout=300):
+        return {
+            "code": 0,
+            "stdout": '{"triage": "fixture"}',
+            "stderr": "",
+            "duration_seconds": 0.01,
+        }
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery._run", fake_run)
+    report = _triage(
+        files,
+        tmp_path / "reports",
+        {"die": "die"},
+        max_native_inputs=1,
+    )
+
+    assert report["die"]["status"] == "partial"
+    assert report["die"]["inputs_detected"] == 3
+    assert report["die"]["inputs_attempted"] == 1
+    assert report["die"]["inputs_omitted"] == 2
+    assert report["die"]["input_limit"] == 1

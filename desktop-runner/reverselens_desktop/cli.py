@@ -33,6 +33,7 @@ from .registry import DesktopCatalog, DesktopTarget, RegistryValidationError, lo
 from .source_recovery import SourceRecoveryError, check_source_engines, run_source_recovery
 from .source_benchmark import run_source_benchmark
 from .source_batch import run_source_batch
+from .video_project_inspection import VideoProjectInspectionError, inspect_video_projects
 
 
 def _module_available(name: str) -> bool:
@@ -275,6 +276,10 @@ def build_parser() -> argparse.ArgumentParser:
     source_cmd.add_argument("--out", required=True, help="Output directory outside the application directory.")
     source_cmd.add_argument("--max-files", type=int, default=20000)
     source_cmd.add_argument("--max-total-mb", type=int, default=4096)
+    source_cmd.add_argument("--max-engine-inputs", type=int, default=1000,
+                            help="Maximum inputs per compatible managed/bytecode engine (1..10000).")
+    source_cmd.add_argument("--max-native-inputs", type=int, default=12,
+                            help="Maximum primary native binaries per native engine (1..1000).")
     source_cmd.add_argument("--no-extract-archives", dest="extract_archives", action="store_false")
     source_cmd.set_defaults(extract_archives=True, decompile=True)
     source_cmd.add_argument("--no-decompile", dest="decompile", action="store_false")
@@ -288,8 +293,16 @@ def build_parser() -> argparse.ArgumentParser:
     benchmark_cmd.add_argument("--ground-truth", help="Optional directory containing known original source files for lexical comparison.")
     benchmark_cmd.add_argument("--max-files", type=int, default=20000)
     benchmark_cmd.add_argument("--max-total-mb", type=int, default=4096)
+    benchmark_cmd.add_argument("--max-engine-inputs", type=int, default=1000)
+    benchmark_cmd.add_argument("--max-native-inputs", type=int, default=12)
     benchmark_cmd.add_argument("--native", action="store_true", help="Include Ghidra, Rizin, angr and Reko native analysis.")
     benchmark_cmd.add_argument("--analysis", action="store_true", help="Include Detect It Easy, FLOSS and capa binary triage.")
+
+    project_cmd = sub.add_parser("project-inspect", help="Read-only inspect disposable video-editor project samples.")
+    project_cmd.add_argument("--path", required=True, help="A disposable project file or folder of disposable project samples.")
+    project_cmd.add_argument("--out", required=True, help="Output folder outside the inspected project directory.")
+    project_cmd.add_argument("--max-files", type=int, default=1000)
+    project_cmd.add_argument("--max-bytes", type=int, default=64 * 1024 * 1024)
 
     batch_cmd = sub.add_parser("source-batch", help="Discover installed desktop apps and run source-benchmark sequentially.")
     batch_cmd.add_argument("--all-installed", action="store_true", help="Discover and benchmark all installed apps from desktop_targets.yaml.")
@@ -301,6 +314,8 @@ def build_parser() -> argparse.ArgumentParser:
     batch_cmd.add_argument("--preinstalled-only", required=True, action="store_true", help="Required acknowledgement: source-batch is always read-only and never installs, launches, or modifies applications.")
     batch_cmd.add_argument("--max-files", type=int, default=20000)
     batch_cmd.add_argument("--max-total-mb", type=int, default=4096)
+    batch_cmd.add_argument("--max-engine-inputs", type=int, default=1000)
+    batch_cmd.add_argument("--max-native-inputs", type=int, default=12)
 
     inspect_cmd = sub.add_parser("inspect", help="Inspect an already-running desktop application.")
     inspect_cmd.add_argument("--app", required=True, help="Application ID, alias, or display name.")
@@ -372,11 +387,17 @@ def main(argv: list[str] | None = None) -> int:
             result = run_source_recovery(
                 Path(args.path).expanduser(), Path(args.out).expanduser(),
                 max_files=args.max_files, max_total_mb=args.max_total_mb,
+                max_engine_inputs=args.max_engine_inputs, max_native_inputs=args.max_native_inputs,
                 extract_archives=args.extract_archives, decompile=args.decompile,
                 native=args.native, analysis=args.analysis,
             )
         elif args.command == "source-engines":
             result = check_source_engines()
+        elif args.command == "project-inspect":
+            result = inspect_video_projects(
+                Path(args.path).expanduser(), Path(args.out).expanduser(),
+                max_files=args.max_files, max_bytes=args.max_bytes,
+            )
         elif args.command == "source-batch":
             app_list = [a.strip() for a in (args.apps or "").split(",") if a.strip()] or None
             result = run_source_batch(
@@ -389,12 +410,15 @@ def main(argv: list[str] | None = None) -> int:
                 preinstalled_only=args.preinstalled_only,
                 max_files=args.max_files,
                 max_total_mb=args.max_total_mb,
+                max_engine_inputs=args.max_engine_inputs,
+                max_native_inputs=args.max_native_inputs,
             )
         elif args.command == "source-benchmark":
             result = run_source_benchmark(
                 Path(args.path).expanduser(), Path(args.out).expanduser(),
                 ground_truth=Path(args.ground_truth).expanduser() if args.ground_truth else None,
                 max_files=args.max_files, max_total_mb=args.max_total_mb,
+                max_engine_inputs=args.max_engine_inputs, max_native_inputs=args.max_native_inputs,
                 native=args.native, analysis=args.analysis,
             )
         elif args.command == "inspect":
@@ -462,7 +486,7 @@ def main(argv: list[str] | None = None) -> int:
         if result.get("strict_l3_failed"):
             return 3
         return 0 if result.get("status") not in {"failed", "unsupported_platform"} else 1
-    except (DesktopRunnerError, RegistryValidationError, SourceRecoveryError, KeyError) as exc:
+    except (DesktopRunnerError, RegistryValidationError, SourceRecoveryError, VideoProjectInspectionError, KeyError) as exc:
         print(f"ReverseLens Desktop: {exc}", file=sys.stderr)
         return 2
     except KeyboardInterrupt:

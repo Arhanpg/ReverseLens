@@ -155,7 +155,17 @@ def _files(directory: Path, suffixes: set[str] | None = None) -> list[Path]:
     ]
 
 
-def _summary(engine_id: str, rows: list[dict[str, Any]], *, available: bool, selected: int, role: str) -> dict[str, Any]:
+def _summary(
+    engine_id: str,
+    rows: list[dict[str, Any]],
+    *,
+    available: bool,
+    selected: int,
+    role: str,
+    detected: int | None = None,
+    omitted: int = 0,
+    input_limit: int | None = None,
+) -> dict[str, Any]:
     statuses = [row.get("status") for row in rows]
     status = (
         "unavailable" if not available else
@@ -166,12 +176,16 @@ def _summary(engine_id: str, rows: list[dict[str, Any]], *, available: bool, sel
         "failed" if statuses and all(item == "failed" for item in statuses) else
         "partial"
     )
+    if omitted and available and rows:
+        status = "partial"
     return {
         "engine_id": engine_id,
         "role": role,
         "status": status,
-        "inputs_detected": selected,
+        "inputs_detected": detected if detected is not None else selected,
         "inputs_attempted": len(rows),
+        "inputs_omitted": omitted,
+        "input_limit": input_limit,
         "duration_seconds": round(sum(float(row.get("duration_seconds", 0.0)) for row in rows), 4),
         "output_file_count": sum(int(row.get("output_file_count", 0)) for row in rows),
         "output_bytes": sum(int(row.get("output_bytes", 0)) for row in rows),
@@ -198,13 +212,20 @@ def run_additional_engines(
     *,
     native: bool = False,
     primary_process_names: list[str] | None = None,
+    max_engine_inputs: int = 1000,
+    max_native_inputs: int = 12,
 ) -> dict[str, Any]:
-    """Run six complementary engine adapters and return normalized benchmark records."""
+    """Run six complementary engine adapters with explicit per-family input budgets."""
+    if not 1 <= max_engine_inputs <= 10000:
+        raise ValueError("max_engine_inputs must be between 1 and 10000")
+    if not 1 <= max_native_inputs <= 1000:
+        raise ValueError("max_native_inputs must be between 1 and 1000")
     output_dir.mkdir(parents=True, exist_ok=True)
     results: dict[str, Any] = {}
 
     # 1. Apktool: Android resources, binary XML and smali (complements JADX Java output).
-    apk_candidates = [path for path in files if path.suffix.lower() == ".apk"][:8]
+    apk_all = [path for path in files if path.suffix.lower() == ".apk"]
+    apk_candidates = apk_all[:max_engine_inputs]
     rows: list[dict[str, Any]] = []
     for index, source in enumerate(apk_candidates if tools.get("apktool") else []):
         target = output_dir / "apktool" / f"{index + 1:02d}-{_slug(source.stem)}"
@@ -225,11 +246,13 @@ def run_additional_engines(
         })
     results["apktool"] = _summary(
         "apktool", rows, available=bool(tools.get("apktool")), selected=len(apk_candidates),
+        detected=len(apk_all), omitted=len(apk_all) - len(apk_candidates), input_limit=max_engine_inputs,
         role="android_resource_and_smali_decoder",
     )
 
     # 2. Procyon: an independent Java decompiler for JVM artifacts.
-    java_candidates = [path for path in files if path.suffix.lower() in {".jar", ".class"}][:10]
+    java_all = [path for path in files if path.suffix.lower() in {".jar", ".class"}]
+    java_candidates = java_all[:max_engine_inputs]
     rows = []
     for index, source in enumerate(java_candidates if tools.get("procyon") and tools.get("java") else []):
         target = output_dir / "procyon" / f"{index + 1:02d}-{_slug(source.stem)}"
@@ -256,11 +279,13 @@ def run_additional_engines(
         })
     results["procyon"] = _summary(
         "procyon", rows, available=bool(tools.get("procyon") and tools.get("java")),
-        selected=len(java_candidates), role="jvm_java_decompiler_alternative",
+        selected=len(java_candidates), detected=len(java_all), omitted=len(java_all) - len(java_candidates),
+        input_limit=max_engine_inputs, role="jvm_java_decompiler_alternative",
     )
 
     # 3. PyLingual: alternative CPython bytecode reconstruction pipeline.
-    pyc_candidates = [path for path in files if path.suffix.lower() == ".pyc"][:30]
+    pyc_all = [path for path in files if path.suffix.lower() == ".pyc"]
+    pyc_candidates = pyc_all[:max_engine_inputs]
     rows = []
     for index, source in enumerate(pyc_candidates if tools.get("pylingual") else []):
         target = output_dir / "pylingual" / f"{index + 1:02d}-{_slug(source.stem)}"
@@ -279,13 +304,15 @@ def run_additional_engines(
         })
     results["pylingual"] = _summary(
         "pylingual", rows, available=bool(tools.get("pylingual")),
-        selected=len(pyc_candidates), role="python_bytecode_decompiler_alternative",
+        selected=len(pyc_candidates), detected=len(pyc_all), omitted=len(pyc_all) - len(pyc_candidates),
+        input_limit=max_engine_inputs, role="python_bytecode_decompiler_alternative",
     )
 
     # 4. PyInstaller Extractor NG (prioritizes MEI cookie and primary app EXEs).
+    pyinstaller_detected = sum(1 for path in files if _is_pyinstaller_candidate(path))
     pyinstaller_candidates = _prioritize_binaries(
         files, _is_pyinstaller_candidate, primary_process_names,
-        limit=8, check_pyinstaller_cookie=True,
+        limit=max_engine_inputs, check_pyinstaller_cookie=True,
     )
     rows = []
     for index, source in enumerate(pyinstaller_candidates if tools.get("pyinstxtractor-ng") else []):
@@ -321,7 +348,9 @@ def run_additional_engines(
             })
     results["pyinstxtractor-ng"] = _summary(
         "pyinstxtractor-ng", rows, available=bool(tools.get("pyinstxtractor-ng")),
-        selected=len(pyinstaller_candidates), role="pyinstaller_package_extractor",
+        selected=len(pyinstaller_candidates), detected=pyinstaller_detected,
+        omitted=pyinstaller_detected - len(pyinstaller_candidates), input_limit=max_engine_inputs,
+        role="pyinstaller_package_extractor",
     )
 
     # Feed newly extracted PyInstaller .pyc files into both Python decompilers.
@@ -330,8 +359,10 @@ def run_additional_engines(
         for path in _files(Path(row["output"]), {".pyc"})
     ]
     if extracted_pyc:
+        extracted_pyc_all = extracted_pyc
+        extracted_pyc_selected = extracted_pyc_all[:max_engine_inputs]
         pycdc_rows = []
-        for index, source in enumerate(extracted_pyc[:30]):
+        for index, source in enumerate(extracted_pyc_selected):
             target = output_dir / "pycdc-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}.py"
             run = (
                 _run([tools["pycdc"], str(source)], timeout=180)
@@ -353,10 +384,12 @@ def run_additional_engines(
             })
         results["pycdc-pyinstaller"] = _summary(
             "pycdc-pyinstaller", pycdc_rows, available=bool(tools.get("pycdc")),
-            selected=len(extracted_pyc[:30]), role="python_bytecode_decompiler_on_pyinstaller_payload",
+            selected=len(extracted_pyc_selected), detected=len(extracted_pyc_all),
+            omitted=len(extracted_pyc_all) - len(extracted_pyc_selected), input_limit=max_engine_inputs,
+            role="python_bytecode_decompiler_on_pyinstaller_payload",
         )
         pylingual_rows = []
-        for index, source in enumerate(extracted_pyc[:30]):
+        for index, source in enumerate(extracted_pyc_selected):
             target = output_dir / "pylingual-pyinstaller" / f"{index + 1:02d}-{_slug(source.stem)}"
             target.mkdir(parents=True, exist_ok=True)
             run = (
@@ -376,11 +409,16 @@ def run_additional_engines(
             })
         results["pylingual-pyinstaller"] = _summary(
             "pylingual-pyinstaller", pylingual_rows, available=bool(tools.get("pylingual")),
-            selected=len(extracted_pyc[:30]), role="pylingual_on_pyinstaller_payload",
+            selected=len(extracted_pyc_selected), detected=len(extracted_pyc_all),
+            omitted=len(extracted_pyc_all) - len(extracted_pyc_selected), input_limit=max_engine_inputs,
+            role="pylingual_on_pyinstaller_payload",
         )
 
     # 5. angr: control-flow graph and bounded function pseudocode in a child process.
-    native_candidates = _prioritize_binaries(files, _is_native_binary, primary_process_names, limit=3)
+    native_detected = sum(1 for path in files if _is_native_binary(path))
+    native_candidates = _prioritize_binaries(
+        files, _is_native_binary, primary_process_names, limit=max_native_inputs
+    )
     rows = []
     if native and tools.get("angr"):
         script = r'''
@@ -471,7 +509,9 @@ except Exception as ex:
             })
     results["angr"] = _summary(
         "angr", rows, available=bool(tools.get("angr")), selected=len(native_candidates) if native else 0,
-        role="native_cfg_symbolic_and_pseudocode_analysis",
+        detected=native_detected if native else 0,
+        omitted=max(0, native_detected - len(native_candidates)) if native else 0,
+        input_limit=max_native_inputs, role="native_cfg_symbolic_and_pseudocode_analysis",
     )
     if not native:
         results["angr"]["status"] = "not_requested"
@@ -504,7 +544,9 @@ except Exception as ex:
             })
     results["reko"] = _summary(
         "reko", rows, available=bool(tools.get("reko")), selected=len(native_candidates) if native else 0,
-        role="native_multi_architecture_decompiler",
+        detected=native_detected if native else 0,
+        omitted=max(0, native_detected - len(native_candidates)) if native else 0,
+        input_limit=max_native_inputs, role="native_multi_architecture_decompiler",
     )
     if not native:
         results["reko"]["status"] = "not_requested"

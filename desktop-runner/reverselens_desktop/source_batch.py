@@ -432,6 +432,8 @@ def run_source_batch(
     preinstalled_only: bool = True,
     max_files: int = 20_000,
     max_total_mb: int = 4_096,
+    max_engine_inputs: int = 1000,
+    max_native_inputs: int = 12,
     catalog: DesktopCatalog | None = None,
     registry_entries: list[dict[str, Any]] | None = None,
     shortcut_entries: list[dict[str, Any]] | None = None,
@@ -447,6 +449,10 @@ def run_source_batch(
         )
     if not 1 <= max_files <= 100_000 or not 64 <= max_total_mb <= 32_768:
         raise SourceRecoveryError("Batch scan limits must be max-files 1..100000 and max-total-mb 64..32768.")
+    if not 1 <= max_engine_inputs <= 10_000:
+        raise SourceRecoveryError("Per-engine input limit must be between 1 and 10000.")
+    if not 1 <= max_native_inputs <= 1000:
+        raise SourceRecoveryError("Native-analysis input limit must be between 1 and 1000.")
 
     if apps:
         targets = []
@@ -529,6 +535,8 @@ def run_source_batch(
             "engines_skipped": [],
             "engines_unknown": [],
             "engine_statuses": {},
+            "engine_quality_statuses": {},
+            "engine_inputs_omitted": {},
             "output_directory": None,
             "error": disc.get("reason"),
             "limitations": [
@@ -548,6 +556,8 @@ def run_source_batch(
                 app_out,
                 max_files=max_files,
                 max_total_mb=max_total_mb,
+                max_engine_inputs=max_engine_inputs,
+                max_native_inputs=max_native_inputs,
                 native=native,
                 analysis=analysis,
                 primary_process_names=list(target.processes.primary),
@@ -569,6 +579,8 @@ def run_source_batch(
 
             executed, unsupported, unavailable, failed, timed_out, skipped, unknown = [], [], [], [], [], [], []
             engine_statuses: dict[str, str] = {}
+            engine_quality_statuses: dict[str, str] = {}
+            engine_inputs_omitted: dict[str, int] = {}
             for eng in report.get("engines", []):
                 if not isinstance(eng, dict):
                     continue
@@ -577,6 +589,10 @@ def run_source_batch(
                     continue
                 st = str(eng.get("status") or "unknown")
                 engine_statuses[eid] = st
+                if eng.get("quality_status"):
+                    engine_quality_statuses[eid] = str(eng["quality_status"])
+                if int(eng.get("inputs_omitted", 0) or 0):
+                    engine_inputs_omitted[eid] = int(eng["inputs_omitted"])
                 if st in {"succeeded", "partial", "empty"}:
                     executed.append(eid)
                 elif st in {"not_applicable", "unsupported", "unsupported_format"}:
@@ -599,6 +615,8 @@ def run_source_batch(
             entry["engines_skipped"] = sorted(set(skipped))
             entry["engines_unknown"] = sorted(set(unknown))
             entry["engine_statuses"] = engine_statuses
+            entry["engine_quality_statuses"] = engine_quality_statuses
+            entry["engine_inputs_omitted"] = engine_inputs_omitted
         except Exception as exc:
             entry["duration_seconds"] = round(time.perf_counter() - t0, 4)
             entry["benchmark_status"] = "failed"
@@ -616,6 +634,8 @@ def run_source_batch(
         "analysis_enabled": analysis,
         "max_files": max_files,
         "max_total_mb": max_total_mb,
+        "max_engine_inputs": max_engine_inputs,
+        "max_native_inputs": max_native_inputs,
         "started_at": started_iso,
         "finished_at": finished_iso,
         "total_duration_seconds": round(time.perf_counter() - started_perf, 4),

@@ -505,6 +505,8 @@ def _decompile(
     native: bool,
     *,
     primary_process_names: list[str] | None = None,
+    max_engine_inputs: int = 1000,
+    max_native_inputs: int = 12,
 ) -> dict[str, Any]:
     out.mkdir(parents=True, exist_ok=True)
     logs_root = out / "_logs"
@@ -512,8 +514,9 @@ def _decompile(
 
     def run_group(key: str, candidates: list[Path], command, ext: str | None, timeout: int = 300) -> None:
         rows: list[dict[str, Any]] = []
+        selected = candidates[:max_engine_inputs]
         if t.get(key):
-            for i, p in enumerate(candidates):
+            for i, p in enumerate(selected):
                 d = out / key / f"{i + 1:02d}-{_slug(p.stem)}"
                 d.mkdir(parents=True, exist_ok=True)
                 r = _run(command(p, d), timeout)
@@ -531,9 +534,16 @@ def _decompile(
                     "duration_seconds": r.get("duration_seconds"),
                     "stderr": r.get("stderr", ""),
                 })
+        aggregate = _aggregate_status(rows, available=bool(t.get(key)), has_candidates=bool(candidates))
+        omitted = max(0, len(candidates) - len(selected))
+        if omitted and t.get(key):
+            aggregate = "partial"
         result[key] = {
-            "status": _aggregate_status(rows, available=bool(t.get(key)), has_candidates=bool(candidates)),
+            "status": aggregate,
             "inputs_detected": len(candidates),
+            "inputs_attempted": len(rows),
+            "inputs_omitted": omitted,
+            "input_limit": max_engine_inputs,
             "results": rows,
         }
 
@@ -556,10 +566,10 @@ def _decompile(
                         pe.close()
     except ImportError:
         pass
-    run_group("ilspy", managed[:10], lambda p, d: [t["ilspy"], "-p", "-o", str(d), str(p)], ".cs")
+    run_group("ilspy", managed, lambda p, d: [t["ilspy"], "-p", "-o", str(d), str(p)], ".cs")
 
     # JVM: both Vineflower and CFR.
-    jvm = [p for p in files if p.suffix.lower() in {".jar", ".war", ".ear", ".class"}][:10]
+    jvm = [p for p in files if p.suffix.lower() in {".jar", ".war", ".ear", ".class"}]
     for k in ("vineflower", "cfr"):
         if t.get(k) and t.get("java"):
             run_group(
@@ -575,11 +585,12 @@ def _decompile(
             result[k] = {"status": "unavailable", "inputs_detected": len(jvm), "results": []}
 
     # Android APK/DEX/AAB -> reconstructed Java and smali.
-    android = [p for p in files if p.suffix.lower() in {".apk", ".dex", ".aab", ".apks", ".apkm", ".xapk", ".aar"}][:8]
+    android = [p for p in files if p.suffix.lower() in {".apk", ".dex", ".aab", ".apks", ".apkm", ".xapk", ".aar"}]
     run_group("jadx", android, lambda p, d: [t["jadx"], "--output-dir", str(d), str(p)], ".java", 600)
 
     # Python bytecode -> approximate .py (never writes empty 0-byte .py on failure).
-    pyc = [p for p in files if p.suffix.lower() == ".pyc"][:20]
+    pyc_all = [p for p in files if p.suffix.lower() == ".pyc"]
+    pyc = pyc_all[:max_engine_inputs]
     rows: list[dict[str, Any]] = []
     if t.get("pycdc"):
         for i, p in enumerate(pyc):
@@ -604,14 +615,21 @@ def _decompile(
                 "duration_seconds": r.get("duration_seconds"),
                 "stderr": r.get("stderr", ""),
             })
+    pycdc_status = _aggregate_status(rows, available=bool(t.get("pycdc")), has_candidates=bool(pyc_all))
+    if len(pyc_all) > len(pyc) and t.get("pycdc"):
+        pycdc_status = "partial"
     result["pycdc"] = {
-        "status": _aggregate_status(rows, available=bool(t.get("pycdc")), has_candidates=bool(pyc)),
-        "inputs_detected": len(pyc),
+        "status": pycdc_status,
+        "inputs_detected": len(pyc_all),
+        "inputs_attempted": len(rows),
+        "inputs_omitted": len(pyc_all) - len(pyc),
+        "input_limit": max_engine_inputs,
         "results": rows,
     }
 
     # Electron ASAR -> unpacked JS/HTML/resources.
-    asars = [p for p in files if p.suffix.lower() == ".asar"][:8]
+    asars_all = [p for p in files if p.suffix.lower() == ".asar"]
+    asars = asars_all[:max_engine_inputs]
     rows = []
     if t.get("asar"):
         for i, p in enumerate(asars):
@@ -632,14 +650,22 @@ def _decompile(
                 "duration_seconds": r.get("duration_seconds"),
                 "stderr": r.get("stderr", ""),
             })
+    asar_status = _aggregate_status(rows, available=bool(t.get("asar")), has_candidates=bool(asars_all))
+    if len(asars_all) > len(asars) and t.get("asar"):
+        asar_status = "partial"
     result["asar"] = {
-        "status": _aggregate_status(rows, available=bool(t.get("asar")), has_candidates=bool(asars)),
-        "inputs_detected": len(asars),
+        "status": asar_status,
+        "inputs_detected": len(asars_all),
+        "inputs_attempted": len(rows),
+        "inputs_omitted": len(asars_all) - len(asars),
+        "input_limit": max_engine_inputs,
         "results": rows,
     }
 
     # Native executable pseudocode is opt-in and prioritizes primary app EXEs.
-    bins = prioritize_native_binaries(files, primary_process_names, limit=4)
+    native_detected = sum(1 for path in files if _kind(path) == "native-binary")
+    bins = prioritize_native_binaries(files, primary_process_names, limit=max_native_inputs)
+    native_omitted = max(0, native_detected - len(bins))
     if native and t.get("ghidra"):
         script = Path(__file__).resolve().parents[2] / "scripts" / "ghidra" / "ExportFunctions.java"
         rows = []
@@ -667,15 +693,21 @@ def _decompile(
                     "duration_seconds": r.get("duration_seconds"),
                     "stderr": r.get("stderr", ""),
                 })
+        ghidra_status = _aggregate_status(rows, available=True, has_candidates=bool(native_detected))
+        if native_omitted and rows:
+            ghidra_status = "partial"
         result["ghidra"] = {
-            "status": _aggregate_status(rows, available=True, has_candidates=bool(bins)),
-            "inputs_detected": len(bins),
+            "status": ghidra_status,
+            "inputs_detected": native_detected,
+            "inputs_attempted": len(rows),
+            "inputs_omitted": native_omitted,
+            "input_limit": max_native_inputs,
             "results": rows,
         }
     elif native:
-        result["ghidra"] = {"status": "unavailable", "inputs_detected": len(bins), "results": []}
+        result["ghidra"] = {"status": "unavailable", "inputs_detected": native_detected, "inputs_attempted": 0, "inputs_omitted": native_omitted, "input_limit": max_native_inputs, "results": []}
     else:
-        result["ghidra"] = {"status": "not_requested", "inputs_detected": len(bins), "results": []}
+        result["ghidra"] = {"status": "not_requested", "inputs_detected": native_detected, "inputs_attempted": 0, "inputs_omitted": native_omitted, "input_limit": max_native_inputs, "results": []}
 
     if native and t.get("rizin"):
         rows = []
@@ -698,19 +730,29 @@ def _decompile(
                 "duration_seconds": r.get("duration_seconds"),
                 "stderr": r.get("stderr", ""),
             })
+        rizin_status = _aggregate_status(rows, available=True, has_candidates=bool(native_detected))
+        if native_omitted and rows:
+            rizin_status = "partial"
         result["rizin"] = {
-            "status": _aggregate_status(rows, available=True, has_candidates=bool(bins)),
-            "inputs_detected": len(bins),
+            "status": rizin_status,
+            "inputs_detected": native_detected,
+            "inputs_attempted": len(rows),
+            "inputs_omitted": native_omitted,
+            "input_limit": max_native_inputs,
             "results": rows,
             "requires_plugin": "rz-ghidra",
         }
     elif native:
-        result["rizin"] = {"status": "unavailable", "inputs_detected": len(bins), "results": [], "requires_plugin": "rz-ghidra"}
+        result["rizin"] = {"status": "unavailable", "inputs_detected": native_detected, "inputs_attempted": 0, "inputs_omitted": native_omitted, "input_limit": max_native_inputs, "results": [], "requires_plugin": "rz-ghidra"}
     else:
-        result["rizin"] = {"status": "not_requested", "inputs_detected": len(bins), "results": [], "requires_plugin": "rz-ghidra"}
+        result["rizin"] = {"status": "not_requested", "inputs_detected": native_detected, "inputs_attempted": 0, "inputs_omitted": native_omitted, "input_limit": max_native_inputs, "results": [], "requires_plugin": "rz-ghidra"}
 
     from .source_recovery_addons import run_additional_engines
-    result.update(run_additional_engines(files, out / "additional", t, native=native, primary_process_names=primary_process_names))
+    result.update(run_additional_engines(
+        files, out / "additional", t, native=native,
+        primary_process_names=primary_process_names,
+        max_engine_inputs=max_engine_inputs, max_native_inputs=max_native_inputs,
+    ))
     return result
 
 
@@ -720,12 +762,22 @@ def _triage(
     t: dict[str, str | None],
     *,
     primary_process_names: list[str] | None = None,
+    max_native_inputs: int = 12,
 ) -> dict[str, Any]:
     result: dict[str, Any] = {}
-    bins = prioritize_native_binaries(files, primary_process_names, limit=5)
+    native_detected = sum(1 for path in files if _kind(path) == "native-binary")
+    bins = prioritize_native_binaries(files, primary_process_names, limit=max_native_inputs)
+    omitted = max(0, native_detected - len(bins))
     for k, args in (("die", ["--json"]), ("floss", ["--json"]), ("capa", ["-j"])):
         if not t.get(k):
-            result[k] = {"status": "unavailable", "inputs_detected": len(bins), "results": []}
+            result[k] = {
+                "status": "unavailable",
+                "inputs_detected": native_detected,
+                "inputs_attempted": 0,
+                "inputs_omitted": omitted,
+                "input_limit": max_native_inputs,
+                "results": [],
+            }
             continue
         rows: list[dict[str, Any]] = []
         for i, p in enumerate(bins):
@@ -743,9 +795,15 @@ def _triage(
                 "artifact": str(d) if has_out else None,
                 "stderr": r.get("stderr", ""),
             })
+        status = _aggregate_status(rows, available=True, has_candidates=bool(native_detected))
+        if omitted and rows:
+            status = "partial"
         result[k] = {
-            "status": _aggregate_status(rows, available=True, has_candidates=bool(bins)),
-            "inputs_detected": len(bins),
+            "status": status,
+            "inputs_detected": native_detected,
+            "inputs_attempted": len(rows),
+            "inputs_omitted": omitted,
+            "input_limit": max_native_inputs,
             "results": rows,
             "purpose": "binary triage, not source decompilation",
         }
@@ -844,6 +902,8 @@ def _reconstruction_summary(
     reconstructed_source_files: int,
     *,
     requested: bool,
+    native_pseudocode_files: int = 0,
+    native_analysis_files: int = 0,
 ) -> dict[str, Any]:
     """Separate real decompiler execution from inventory and package extraction."""
     if not requested:
@@ -855,6 +915,8 @@ def _reconstruction_summary(
             "engines_failed": 0,
             "engines_timed_out": 0,
             "reconstructed_source_files": reconstructed_source_files,
+            "native_pseudocode_files": native_pseudocode_files,
+            "native_analysis_files": native_analysis_files,
         }
 
     applicable = ready = attempted = failed = timed_out = not_requested = unavailable = not_applicable = 0
@@ -891,6 +953,8 @@ def _reconstruction_summary(
 
     if reconstructed_source_files:
         status = "partial_output" if failed or timed_out else "output_generated"
+    elif native_pseudocode_files or native_analysis_files:
+        status = "evidence_only"
     elif attempted:
         status = "attempted_no_output"
     elif applicable == 0:
@@ -915,9 +979,11 @@ def _reconstruction_summary(
         "engines_failed": failed,
         "engines_timed_out": timed_out,
         "reconstructed_source_files": reconstructed_source_files,
+        "native_pseudocode_files": native_pseudocode_files,
+        "native_analysis_files": native_analysis_files,
         "interpretation": (
             "Inventory and package extraction are not code reconstruction. "
-            "Only decompiler-emitted source/pseudocode files count here."
+            "Native pseudocode and binary-analysis evidence are reported separately and never counted as reconstructed source."
         ),
     }
 
@@ -933,6 +999,8 @@ def run_source_recovery(
     native: bool = False,
     analysis: bool = False,
     primary_process_names: list[str] | None = None,
+    max_engine_inputs: int = 1000,
+    max_native_inputs: int = 12,
 ) -> dict[str, Any]:
     raw = input_path.expanduser()
     if raw.is_symlink():
@@ -948,6 +1016,10 @@ def run_source_recovery(
         raise SourceRecoveryError("Output directory must be outside the application directory.")
     if not 1 <= max_files <= 100000 or not 64 <= max_total_mb <= 32768:
         raise SourceRecoveryError("Scan limits outside safe range.")
+    if not 1 <= max_engine_inputs <= 10000:
+        raise SourceRecoveryError("Per-engine input limit must be between 1 and 10000.")
+    if not 1 <= max_native_inputs <= 1000:
+        raise SourceRecoveryError("Native-analysis input limit must be between 1 and 1000.")
     out.mkdir(parents=True, exist_ok=True)
     started = time.time()
 
@@ -1013,7 +1085,11 @@ def run_source_recovery(
 
     tools = _tools()
     dec = (
-        _decompile(files, out / "decompiled", tools, native, primary_process_names=primary_process_names)
+        _decompile(
+            files, out / "decompiled", tools, native,
+            primary_process_names=primary_process_names,
+            max_engine_inputs=max_engine_inputs, max_native_inputs=max_native_inputs,
+        )
         if decompile
         else {"status": "not_requested"}
     )
@@ -1052,7 +1128,10 @@ def run_source_recovery(
         files.extend(d / row["path"] for row in extra if (d / row["path"]).is_file())
 
     triage = (
-        _triage(files, out / "analysis", tools, primary_process_names=primary_process_names)
+        _triage(
+            files, out / "analysis", tools,
+            primary_process_names=primary_process_names, max_native_inputs=max_native_inputs,
+        )
         if analysis
         else {"status": "not_requested"}
     )
@@ -1063,10 +1142,21 @@ def run_source_recovery(
     archive_bytes_extracted = sum(int(r.get("bytes_extracted", 0) or 0) for r in archive_reports)
     # Count only decompiler-emitted files (exclude raw extracted archive copies and _logs).
     reconstructed = 0
+    native_pseudocode_files = 0
+    native_analysis_files = 0
     dec_dir = out / "decompiled"
+    native_engine_dirs = {"ghidra", "rizin", "angr", "reko"}
     if dec_dir.exists():
         for p in dec_dir.rglob("*"):
-            if p.is_file() and "_logs" not in p.parts and p.suffix.lower() in SOURCE:
+            if not p.is_file() or "_logs" in p.parts or p.stat().st_size == 0:
+                continue
+            relative_parts = set(p.relative_to(dec_dir).parts)
+            if native_engine_dirs.intersection(relative_parts):
+                native_analysis_files += 1
+                if p.suffix.lower() in {".c", ".h"}:
+                    native_pseudocode_files += 1
+                continue
+            if p.suffix.lower() in SOURCE:
                 reconstructed += 1
 
     kind_counts: dict[str, int] = {}
@@ -1078,6 +1168,8 @@ def run_source_recovery(
         dec if isinstance(dec, dict) else {},
         reconstructed,
         requested=decompile,
+        native_pseudocode_files=native_pseudocode_files,
+        native_analysis_files=native_analysis_files,
     )
     limit_markers = {
         "file_limit_reached", "scan_size_limit_reached",
@@ -1105,6 +1197,8 @@ def run_source_recovery(
         "status": "succeeded" if copied_count or reconstructed or archive_files_extracted or maps["embedded_source_files_written"] else "partial",
         "input": str(source),
         "application_root": str(root),
+        "max_engine_inputs": max_engine_inputs,
+        "max_native_inputs": max_native_inputs,
         "source_revision": source_revision_metadata(),
         "files_inventoried": len(rows),
         "kind_counts": kind_counts,
@@ -1114,6 +1208,8 @@ def run_source_recovery(
         "archive_files_extracted": archive_files_extracted,
         "archive_bytes_extracted": archive_bytes_extracted,
         "reconstructed_source_files": reconstructed,
+        "native_pseudocode_files": native_pseudocode_files,
+        "native_analysis_files": native_analysis_files,
         "reconstruction_status": reconstruction["status"],
         "reconstruction": reconstruction,
         "scan_completeness": scan_completeness,
