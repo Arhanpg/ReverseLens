@@ -633,3 +633,35 @@ def test_source_recovery_rejects_invalid_per_engine_budget(tmp_path: Path) -> No
     app.mkdir()
     with pytest.raises(SourceRecoveryError, match="Per-engine input limit"):
         run_source_recovery(app, tmp_path / "report", max_engine_inputs=0)
+
+
+def test_native_triage_budget_reports_omitted_binaries(monkeypatch, tmp_path: Path) -> None:
+    from reverselens_desktop.source_recovery import _triage
+
+    files = []
+    for name in ("Editor.exe", "Renderer.exe", "Helper.dll"):
+        path = tmp_path / name
+        path.write_bytes(b"MZ synthetic fixture")
+        files.append(path)
+
+    def fake_run(command, timeout=300):
+        return {
+            "code": 0,
+            "stdout": '{"triage": "fixture"}',
+            "stderr": "",
+            "duration_seconds": 0.01,
+        }
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery._run", fake_run)
+    report = _triage(
+        files,
+        tmp_path / "reports",
+        {"die": "die"},
+        max_native_inputs=1,
+    )
+
+    assert report["die"]["status"] == "partial"
+    assert report["die"]["inputs_detected"] == 3
+    assert report["die"]["inputs_attempted"] == 1
+    assert report["die"]["inputs_omitted"] == 2
+    assert report["die"]["input_limit"] == 1

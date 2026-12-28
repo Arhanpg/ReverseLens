@@ -765,10 +765,19 @@ def _triage(
     max_native_inputs: int = 12,
 ) -> dict[str, Any]:
     result: dict[str, Any] = {}
+    native_detected = sum(1 for path in files if _kind(path) == "native-binary")
     bins = prioritize_native_binaries(files, primary_process_names, limit=max_native_inputs)
+    omitted = max(0, native_detected - len(bins))
     for k, args in (("die", ["--json"]), ("floss", ["--json"]), ("capa", ["-j"])):
         if not t.get(k):
-            result[k] = {"status": "unavailable", "inputs_detected": len(bins), "results": []}
+            result[k] = {
+                "status": "unavailable",
+                "inputs_detected": native_detected,
+                "inputs_attempted": 0,
+                "inputs_omitted": omitted,
+                "input_limit": max_native_inputs,
+                "results": [],
+            }
             continue
         rows: list[dict[str, Any]] = []
         for i, p in enumerate(bins):
@@ -786,9 +795,15 @@ def _triage(
                 "artifact": str(d) if has_out else None,
                 "stderr": r.get("stderr", ""),
             })
+        status = _aggregate_status(rows, available=True, has_candidates=bool(native_detected))
+        if omitted and rows:
+            status = "partial"
         result[k] = {
-            "status": _aggregate_status(rows, available=True, has_candidates=bool(bins)),
-            "inputs_detected": len(bins),
+            "status": status,
+            "inputs_detected": native_detected,
+            "inputs_attempted": len(rows),
+            "inputs_omitted": omitted,
+            "input_limit": max_native_inputs,
             "results": rows,
             "purpose": "binary triage, not source decompilation",
         }
