@@ -28,6 +28,27 @@ FEATURE_KEYS = {
     "subtitles", "resources", "files", "producers", "playlists",
     "tractors", "chains",
 }
+XML_FEATURE_ALIASES = {
+    "clip": "clips",
+    "material": "materials",
+    "track": "tracks",
+    "layer": "layers",
+    "effect": "effects",
+    "filter": "filters",
+    "transition": "transitions",
+    "keyframe": "keyframes",
+    "segment": "segments",
+    "video": "videos",
+    "audio": "audios",
+    "subtitle": "subtitles",
+    "resource": "resources",
+    "file": "files",
+    "producer": "producers",
+    "playlist": "playlists",
+    "tractor": "tractors",
+    "chain": "chains",
+}
+ZSTD_MAGIC = b"\x28\xb5\x2f\xfd"
 MAX_FILE_COUNT = 10000
 MAX_FILE_BYTES = 128 * 1024 * 1024
 
@@ -65,18 +86,21 @@ def _feature_counts(node: Any) -> dict[str, int]:
 def _inspect_xml(payload: bytes) -> dict[str, Any]:
     root = ET.fromstring(payload)
     tags: Counter[str] = Counter()
+    feature_counts: Counter[str] = Counter()
     for element in root.iter():
         tag = element.tag.rsplit("}", 1)[-1] if isinstance(element.tag, str) else "unknown"
         tags[tag] += 1
+        lowered = tag.lower()
+        canonical = XML_FEATURE_ALIASES.get(lowered, lowered)
+        if canonical in FEATURE_KEYS:
+            feature_counts[canonical] += 1
     return {
         "parser": "xml",
         "status": "parsed",
         "root_element": root.tag.rsplit("}", 1)[-1],
         "element_count": sum(tags.values()),
         "element_counts": dict(sorted(tags.items())),
-        "project_feature_counts": {
-            key: tags[key] for key in sorted(FEATURE_KEYS) if tags[key]
-        },
+        "project_feature_counts": dict(sorted(feature_counts.items())),
     }
 
 
@@ -148,6 +172,50 @@ def _inspect_archive(path: Path, max_bytes: int) -> dict[str, Any]:
     }
 
 
+def _parse_blender_header(header: bytes) -> dict[str, Any] | None:
+    if not header.startswith(b"BLENDER") or len(header) < 12:
+        return None
+    # Blender 5.0+ uses a 17-byte header: BLENDER17-01v0503 (version after v/V).
+    v5 = re.match(rb"^BLENDER\d{2}-[0-9A-Za-z]{2}[vV](\d{4})", header)
+    if v5:
+        return {
+            "blender_version_bytes": v5.group(1).decode("ascii"),
+            "blender_header_format": "blender-5-17byte",
+        }
+    # Classic Blender (<5.0) 12-byte header: BLENDER-v305 or BLENDER_v402.
+    classic = re.match(rb"^BLENDER[-_][vV](\d{3})", header)
+    if classic:
+        return {
+            "blender_version_bytes": classic.group(1).decode("ascii"),
+            "blender_header_format": "blender-classic-12byte",
+        }
+    # Preserve fallback for legacy synthetic BLENDER<ver>... headers.
+    return {
+        "blender_version_bytes": header[7:10].decode("ascii", errors="replace"),
+        "blender_header_format": "blender-legacy-prefix",
+    }
+
+
+def _read_blender_header_prefix(path: Path, prefix: bytes, max_bytes: int) -> tuple[bytes, str | None]:
+    if prefix.startswith(ZSTD_MAGIC):
+        try:
+            from compression import zstd  # Python 3.14+ stdlib
+        except ImportError:
+            return b"", "zstd"
+        try:
+            decompressor = zstd.ZstdDecompressor()
+            chunk = decompressor.decompress(prefix, max_length=min(max_bytes, 4096))
+            return chunk, "zstd"
+        except Exception:
+            return b"", "zstd"
+    if prefix.startswith(b"\x1f\x8b"):
+        try:
+            return _read_bounded_gzip(path, max_bytes)[:4096], "gzip"
+        except (OSError, EOFError, gzip.BadGzipFile, VideoProjectInspectionError):
+            return b"", "gzip"
+    return prefix[:64], None
+
+
 def inspect_project_file(path: Path, *, max_bytes: int = 64 * 1024 * 1024) -> dict[str, Any]:
     """Inspect one file and return a path-minimal structural summary."""
     if path.is_symlink():
@@ -175,10 +243,27 @@ def inspect_project_file(path: Path, *, max_bytes: int = 64 * 1024 * 1024) -> di
         }
 
         if suffix == ".blend":
-            if prefix.startswith(b"BLENDER") and len(prefix) >= 12:
-                version = prefix[7:10].decode("ascii", errors="replace")
-                return {**common, "parser": "blender-header", "status": "identified",
-                        "blender_version_bytes": version, "binary_parsed": False}
+            header_bytes, container = _read_blender_header_prefix(path, prefix, max_bytes)
+            parsed_header = _parse_blender_header(header_bytes)
+            if parsed_header is not None:
+                info = {
+                    **common,
+                    "parser": "blender-header",
+                    "status": "identified",
+                    **parsed_header,
+                    "binary_parsed": False,
+                }
+                if container:
+                    info["container"] = container
+                return info
+            if container in {"zstd", "gzip"}:
+                return {
+                    **common,
+                    "parser": "blender-header",
+                    "status": "identified",
+                    "container": container,
+                    "binary_parsed": False,
+                }
             return {**common, "parser": "blender-header", "status": "opaque"}
 
         if suffix == ".aep":
@@ -342,7 +427,16 @@ def inspect_video_projects(
         "|---|---|---|---|---|",
     ]
     for item in reports:
-        summary = item.get("project_feature_counts") or item.get("element_counts") or item.get("member_extension_counts") or {}
+        summary = (
+            item.get("project_feature_counts")
+            or item.get("element_counts")
+            or item.get("member_extension_counts")
+            or {
+                key: item[key]
+                for key in ("blender_version_bytes", "container", "event_count", "cue_count")
+                if key in item
+            }
+        )
         parser = item.get("parser", "n/a")
         lines.append(
             f"| {item.get('file', '')} | {item.get('format', '')} | {item.get('status', '')} | "

@@ -665,3 +665,106 @@ def test_native_triage_budget_reports_omitted_binaries(monkeypatch, tmp_path: Pa
     assert report["die"]["inputs_attempted"] == 1
     assert report["die"]["inputs_omitted"] == 2
     assert report["die"]["input_limit"] == 1
+
+
+def test_project_inspector_supports_blender5_zstd_and_17byte_header_and_classic(tmp_path: Path) -> None:
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    uncompressed_v5 = samples / "v5_raw.blend"
+    uncompressed_v5.write_bytes(b"BLENDER17-01v0503REND\x00\x00\x00")
+    classic_v4 = samples / "v4_classic.blend"
+    classic_v4.write_bytes(b"BLENDER-v402REND\x00\x00\x00")
+    try:
+        from compression import zstd
+        zstd_v5 = samples / "v5_zstd.blend"
+        zstd_v5.write_bytes(zstd.compress(b"BLENDER17-01v0503REND\x00\x00\x00"))
+        has_zstd = True
+    except ImportError:
+        has_zstd = False
+
+    report = inspect_video_projects(samples, tmp_path / "report")
+    by_name = {row["file"]: row for row in report["reports"]}
+
+    assert by_name["v5_raw.blend"]["status"] == "identified"
+    assert by_name["v5_raw.blend"]["blender_version_bytes"] == "0503"
+    assert by_name["v5_raw.blend"]["blender_header_format"] == "blender-5-17byte"
+    assert by_name["v4_classic.blend"]["status"] == "identified"
+    assert by_name["v4_classic.blend"]["blender_version_bytes"] == "402"
+    assert by_name["v4_classic.blend"]["blender_header_format"] == "blender-classic-12byte"
+    if has_zstd:
+        assert by_name["v5_zstd.blend"]["status"] == "identified"
+        assert by_name["v5_zstd.blend"]["container"] == "zstd"
+        assert by_name["v5_zstd.blend"]["blender_version_bytes"] == "0503"
+        assert by_name["v5_zstd.blend"]["blender_header_format"] == "blender-5-17byte"
+
+
+def test_project_inspector_normalizes_mlt_singular_tags_and_md_summary(tmp_path: Path) -> None:
+    from reverselens_desktop.video_project_inspection import inspect_video_projects
+
+    samples = tmp_path / "samples"
+    samples.mkdir()
+    (samples / "timeline.mlt").write_text(
+        '<mlt><producer id="p1"/><playlist id="pl1"/><tractor id="tr0">'
+        '<track producer="pl1"/><transition id="t1"/><filter id="f1"/></tractor></mlt>',
+        encoding="utf-8",
+    )
+    (samples / "captions.srt").write_text("1\n00:00:00,000 --> 00:00:01,000\nHi\n", encoding="utf-8")
+    (samples / "edit.edl").write_text("TITLE: T\n001 AX V C 00:00:00:00 00:00:01:00 00:00:00:00 00:00:01:00\n", encoding="utf-8")
+
+    out = tmp_path / "report"
+    report = inspect_video_projects(samples, out)
+    by_name = {row["file"]: row for row in report["reports"]}
+
+    assert by_name["timeline.mlt"]["project_feature_counts"] == {
+        "filters": 1,
+        "playlists": 1,
+        "producers": 1,
+        "tracks": 1,
+        "tractors": 1,
+        "transitions": 1,
+    }
+    md = (out / "project-format-inspection.md").read_text(encoding="utf-8")
+    assert '"cue_count": 1' in md
+    assert '"event_count": 1' in md
+
+
+def test_source_recovery_excludes_source_maps_from_copied_source_and_asar_from_reconstructed(
+    monkeypatch, tmp_path: Path
+) -> None:
+    app = tmp_path / "electron_app"
+    app.mkdir()
+    (app / "index.js").write_text("console.log('orig');\n", encoding="utf-8")
+    (app / "index.js.map").write_text('{"version":3,"sources":[],"mappings":""}', encoding="utf-8")
+    (app / "app.asar").write_bytes(b"\x04\x00\x00\x00")
+    out = tmp_path / "out"
+
+    def fake_run(cmd, timeout=300):
+        dest = Path(cmd[3])
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "bundle.js").write_text("console.log('from-asar');\n", encoding="utf-8")
+        (dest / "meta.json").write_text('{"name":"demo"}', encoding="utf-8")
+        return {"code": 0, "stdout": "", "stderr": "", "duration_seconds": 0.01}
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery._run", fake_run)
+    monkeypatch.setattr(
+        "reverselens_desktop.source_recovery._tools",
+        lambda: {
+            "ilspy": None, "jadx": None, "vineflower": None, "cfr": None,
+            "pycdc": None, "asar": "fake-asar", "ghidra": None, "rizin": None,
+            "java": None, "die": None, "floss": None, "capa": None,
+            "apktool": None, "procyon": None, "pylingual": None,
+            "pyinstxtractor-ng": None, "angr": None, "reko": None,
+        },
+    )
+
+    result = run_source_recovery(app, out, decompile=True)
+
+    assert result["status"] == "succeeded"
+    assert result["original_source_copied"] == result["original_source_detected"]
+    assert result["source_maps_copied"] == 1
+    assert result["reconstructed_source_files"] == 0
+    assert result["asar_extracted_files"] == 2
+    assert result["asar_extracted_source_files"] == 1
+    assert result["reconstruction_status"] == "package_extracted"

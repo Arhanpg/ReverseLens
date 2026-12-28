@@ -904,6 +904,8 @@ def _reconstruction_summary(
     requested: bool,
     native_pseudocode_files: int = 0,
     native_analysis_files: int = 0,
+    asar_extracted_files: int = 0,
+    asar_extracted_source_files: int = 0,
 ) -> dict[str, Any]:
     """Separate real decompiler execution from inventory and package extraction."""
     if not requested:
@@ -917,6 +919,8 @@ def _reconstruction_summary(
             "reconstructed_source_files": reconstructed_source_files,
             "native_pseudocode_files": native_pseudocode_files,
             "native_analysis_files": native_analysis_files,
+            "asar_extracted_files": asar_extracted_files,
+            "asar_extracted_source_files": asar_extracted_source_files,
         }
 
     applicable = ready = attempted = failed = timed_out = not_requested = unavailable = not_applicable = 0
@@ -955,6 +959,8 @@ def _reconstruction_summary(
         status = "partial_output" if failed or timed_out else "output_generated"
     elif native_pseudocode_files or native_analysis_files:
         status = "evidence_only"
+    elif asar_extracted_files or asar_extracted_source_files:
+        status = "package_extracted"
     elif attempted:
         status = "attempted_no_output"
     elif applicable == 0:
@@ -981,8 +987,10 @@ def _reconstruction_summary(
         "reconstructed_source_files": reconstructed_source_files,
         "native_pseudocode_files": native_pseudocode_files,
         "native_analysis_files": native_analysis_files,
+        "asar_extracted_files": asar_extracted_files,
+        "asar_extracted_source_files": asar_extracted_source_files,
         "interpretation": (
-            "Inventory and package extraction are not code reconstruction. "
+            "Inventory and package extraction (including Electron ASAR) are not code reconstruction. "
             "Native pseudocode and binary-analysis evidence are reported separately and never counted as reconstructed source."
         ),
     }
@@ -1138,12 +1146,15 @@ def run_source_recovery(
     maps = _extract_source_maps(files, out)
 
     original = sum(r["kind"] == "source" for r in rows)
-    copied_count = sum(bool(r.get("copied_source")) for r in rows)
+    copied_count = sum(r["kind"] == "source" and bool(r.get("copied_source")) for r in rows)
+    source_maps_copied = sum(r["kind"] == "source-map" and bool(r.get("copied_source")) for r in rows)
     archive_bytes_extracted = sum(int(r.get("bytes_extracted", 0) or 0) for r in archive_reports)
-    # Count only decompiler-emitted files (exclude raw extracted archive copies and _logs).
+    # Count only decompiler-emitted files (exclude raw extracted archive/ASAR copies and _logs).
     reconstructed = 0
     native_pseudocode_files = 0
     native_analysis_files = 0
+    asar_extracted_files = 0
+    asar_extracted_source_files = 0
     dec_dir = out / "decompiled"
     native_engine_dirs = {"ghidra", "rizin", "angr", "reko"}
     if dec_dir.exists():
@@ -1151,6 +1162,11 @@ def run_source_recovery(
             if not p.is_file() or "_logs" in p.parts or p.stat().st_size == 0:
                 continue
             relative_parts = set(p.relative_to(dec_dir).parts)
+            if "asar" in relative_parts:
+                asar_extracted_files += 1
+                if p.suffix.lower() in SOURCE:
+                    asar_extracted_source_files += 1
+                continue
             if native_engine_dirs.intersection(relative_parts):
                 native_analysis_files += 1
                 if p.suffix.lower() in {".c", ".h"}:
@@ -1170,6 +1186,8 @@ def run_source_recovery(
         requested=decompile,
         native_pseudocode_files=native_pseudocode_files,
         native_analysis_files=native_analysis_files,
+        asar_extracted_files=asar_extracted_files,
+        asar_extracted_source_files=asar_extracted_source_files,
     )
     limit_markers = {
         "file_limit_reached", "scan_size_limit_reached",
@@ -1194,7 +1212,7 @@ def run_source_recovery(
     }
 
     result: dict[str, Any] = {
-        "status": "succeeded" if copied_count or reconstructed or archive_files_extracted or maps["embedded_source_files_written"] else "partial",
+        "status": "succeeded" if copied_count or reconstructed or archive_files_extracted or asar_extracted_files or maps["embedded_source_files_written"] else "partial",
         "input": str(source),
         "application_root": str(root),
         "max_engine_inputs": max_engine_inputs,
@@ -1205,8 +1223,11 @@ def run_source_recovery(
         "bytes_scanned": scanned,
         "original_source_detected": original,
         "original_source_copied": copied_count,
+        "source_maps_copied": source_maps_copied,
         "archive_files_extracted": archive_files_extracted,
         "archive_bytes_extracted": archive_bytes_extracted,
+        "asar_extracted_files": asar_extracted_files,
+        "asar_extracted_source_files": asar_extracted_source_files,
         "reconstructed_source_files": reconstructed,
         "native_pseudocode_files": native_pseudocode_files,
         "native_analysis_files": native_analysis_files,
