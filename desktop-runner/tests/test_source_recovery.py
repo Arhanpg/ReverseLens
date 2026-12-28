@@ -129,7 +129,7 @@ def test_extracted_archive_members_reach_decompiler_inputs(monkeypatch, tmp_path
 
     captured: list[str] = []
 
-    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None):
+    def fake_decompile(files, output_dir, tools, native, *, primary_process_names=None, max_engine_inputs=1000, max_native_inputs=12):
         captured.extend(path.name for path in files)
         return {
             "fake-jvm": {
