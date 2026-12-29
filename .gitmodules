@@ -1,0 +1,28 @@
+[submodule "upstream/blender"]
+	path = third_party/upstream/blender
+	url = https://github.com/blender/blender.git
+	shallow = true
+[submodule "upstream/openshot-qt"]
+	path = third_party/upstream/openshot-qt
+	url = https://github.com/OpenShot/openshot-qt.git
+	shallow = true
+[submodule "upstream/shotcut"]
+	path = third_party/upstream/shotcut
+	url = https://github.com/mltframework/shotcut.git
+	shallow = true
+[submodule "upstream/vscode"]
+	path = third_party/upstream/vscode
+	url = https://github.com/microsoft/vscode.git
+	shallow = true
+[submodule "upstream/ffmpeg"]
+	path = third_party/upstream/ffmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+	shallow = true
+[submodule "upstream/mlt"]
+	path = third_party/upstream/mlt
+	url = https://github.com/mltframework/mlt.git
+	shallow = true
+[submodule "upstream/opentimelineio"]
+	path = third_party/upstream/opentimelineio
+	url = https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git
+	shallow = true

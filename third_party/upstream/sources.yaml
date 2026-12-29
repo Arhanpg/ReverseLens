@@ -1,0 +1,85 @@
+schema_version: "1.0.0"
+updated_at: "2026-12-29"
+purpose: >-
+  Pinned references to official upstream source repositories used for compatibility
+  study, project-format analysis, adapter development, and reproducible testing.
+checkout_policy:
+  default_clone: "git clone does not fetch submodule contents unless requested"
+  initialize_one: "git submodule update --init --depth 1 -- <path>"
+  preserve_upstream_history: true
+  vendor_source_into_reverse_lens: false
+  note: >-
+    These entries are upstream source acquisitions, not source recovered from
+    installed binaries. Submodules point to exact upstream commits. Each upstream
+    repository retains its own license and notices.
+sources:
+  - id: blender
+    name: Blender
+    repository: https://github.com/blender/blender.git
+    tag: v5.3.0
+    commit: 02f0899d78e374b63e7181d9061e1f7ab03419cc
+    path: third_party/upstream/blender
+    license: GPL-3.0-or-later
+    installed_version: "5.3.0"
+    version_match: exact
+    focus: [video-sequencer, bpy-api, project-model, render-pipeline]
+  - id: openshot-qt
+    name: OpenShot
+    repository: https://github.com/OpenShot/openshot-qt.git
+    tag: v4.3.0
+    commit: 12c34afa09043273b3def37302f664c11497806b
+    path: third_party/upstream/openshot-qt
+    license: GPL-3.0-or-later
+    installed_version: "4.3.0"
+    version_match: exact
+    focus: [timeline-model, project-json, python-ui, libopenshot-integration]
+  - id: shotcut
+    name: Shotcut
+    repository: https://github.com/mltframework/shotcut.git
+    tag: v26.11.15
+    commit: a95318e778bb1552118c0e7087012b24cae7bddc
+    path: third_party/upstream/shotcut
+    license: GPL-3.0-or-later
+    installed_version: "26.11.15"
+    version_match: exact
+    focus: [timeline-ui, filters, transitions, mlt-integration]
+  - id: vscode
+    name: Visual Studio Code
+    repository: https://github.com/microsoft/vscode.git
+    tag: "1.151.1"
+    commit: 5333c1dd678257d8b3d71cbd683e0923ad2d3d0d
+    path: third_party/upstream/vscode
+    license: MIT
+    installed_version: "1.151.1"
+    version_match: exact
+    focus: [workbench, editor, extension-host, webview]
+  - id: ffmpeg
+    name: FFmpeg
+    repository: https://github.com/FFmpeg/FFmpeg.git
+    tag: n8.1.2
+    commit: 38b88335f99e76ed89ff3c93f877fdefce736c13
+    path: third_party/upstream/ffmpeg
+    license: LGPL-2.1-or-later; GPL-2.0-or-later when GPL components are enabled
+    installed_version: "8.1.2"
+    version_match: exact
+    focus: [demuxing, muxing, filters, codecs, transcoding]
+  - id: mlt
+    name: MLT Framework
+    repository: https://github.com/mltframework/mlt.git
+    tag: v7.42.0
+    commit: 11e84ecf42e1a7bc885953afa58ba35d228a76ad
+    path: third_party/upstream/mlt
+    license: LGPL-2.1-or-later
+    installed_version: null
+    version_match: pinned_reference
+    focus: [timeline-engine, filters, transitions, rendering]
+  - id: opentimelineio
+    name: OpenTimelineIO
+    repository: https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git
+    tag: v0.18.1
+    commit: 44236713c1db295a6ffc66189ae98dbdfd0cb9c4
+    path: third_party/upstream/opentimelineio
+    license: Apache-2.0
+    installed_version: null
+    version_match: pinned_reference
+    focus: [timeline-schema, interchange, adapters]
