@@ -215,3 +215,8 @@ The target evidence system combines five methods: package metadata, multi-tool s
 The dossier flow freezes app/build identity and hashes, separates static/runtime/vendor/analyst claims, reproduces high-impact findings where feasible and publishes only authorized, sanitized artifacts. Third-party binaries/builds are isolated and treated as untrusted.
 
 See [Authorized product intelligence and tool benchmark architecture](docs/AUTHORIZED_PRODUCT_INTELLIGENCE_AND_TOOL_BENCHMARK_ARCHITECTURE_2026-12-30.md).
+
+
+## Shared ecosystem contract schemas
+
+This repository's future cross-agent handoffs should adopt these contracts as appropriate: Authorized analysis and provenance: TaskEnvelope, EvidenceRecord, ArtifactRef, RightsEnvelope, EvaluationRun. See the [v1.0.0 JSON Schemas](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), the [repository adoption matrix](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/SHARED_CONTRACT_ADOPTION_MATRIX_2026-12-30.md), and [validation status](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/CONTRACT_VALIDATION_STATUS_2026-12-30.md). **Schema publication is not runtime integration**; this repository is not contract-ready until it implements and passes its own consumer tests.
