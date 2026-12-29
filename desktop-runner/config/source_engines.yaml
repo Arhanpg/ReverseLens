@@ -22,7 +22,10 @@ engines:
     environment: []
     formats: [".NET PE/CLI assemblies", ".dll", ".exe"]
     output: "Reconstructed C# source"
-    limitations: ["Requires managed CLR assemblies.", "Comments and original formatting are not recovered."]
+    limitations:
+      - "Requires managed CLR assemblies."
+      - "Comments and original formatting are not recovered."
+      - "On .NET 8 SDK hosts, install ilspycmd 9.1.0.7988 (latest ilspycmd requires .NET 9/10 SDK)."
   - engine_id: jadx
     name: JADX
     category: android-decompiler
@@ -62,7 +65,10 @@ engines:
     environment: []
     formats: [".pyc"]
     output: "Reconstructed Python source"
-    limitations: ["Bytecode-version support varies.", "PyInstaller extraction is not included."]
+    limitations:
+      - "Bytecode-version support varies; verify pyc_magic/bytecode_version and ast.parse() syntax_valid."
+      - "No official Windows release binary; build from upstream with CMake and MSVC on Windows."
+      - "PyInstaller extraction is not included."
   - engine_id: electron-asar
     name: "@electron/asar"
     category: package-extractor
@@ -82,7 +88,10 @@ engines:
     environment: ["GHIDRA_HOME"]
     formats: ["PE", "ELF", "Mach-O"]
     output: "Disassembly and machine-code-derived function pseudocode"
-    limitations: ["Opt-in only.", "Not original C/C++/Rust/Go source."]
+    limitations:
+      - "Opt-in only."
+      - "Ghidra 12.2+ requires JDK 25+ (64-bit); source-engines verifies JDK compatibility."
+      - "Not original C/C++/Rust/Go source."
   - engine_id: rizin
     name: "Rizin + rz-ghidra"
     category: native-decompiler
@@ -93,7 +102,10 @@ engines:
     environment: []
     formats: ["PE", "ELF", "Mach-O"]
     output: "Best-effort entry-point function pseudocode"
-    limitations: ["Requires rz-ghidra plugin.", "Limited native-binary batch."]
+    limitations:
+      - "Pseudocode (pdg) requires the rz-ghidra plugin; static Windows Rizin releases do not bundle it."
+      - "Without rz-ghidra, Rizin supports CFG/analysis (aflj) only."
+      - "Limited native-binary batch."
   - engine_id: detect-it-easy
     name: "Detect It Easy (DIE)"
     category: binary-triage
@@ -218,6 +230,7 @@ engines:
     output: "Independent machine-code decompilation and disassembly"
     limitations:
       - "Requires the Reko command-line front end."
+      - "Adapter stages a disposable copy so Reko's <name>.reko output never mutates the target install."
       - "C output is reconstructed machine-code interpretation, not original C/C++/Rust/Go."
   - engine_id: retdec
     name: RetDec

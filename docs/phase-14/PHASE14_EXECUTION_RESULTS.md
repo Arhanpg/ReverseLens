@@ -81,12 +81,24 @@ Head-to-head 3-engine pilot (**5 selected, 916 omitted**, 56 s):
 
 ## 5. Validation & Remaining Blockers
 
-- `pytest desktop-runner/tests -q`: **126 passed in 34.38s**
-- `compileall`, `validate-registry` (**25 apps, 10 profiles**), `validate_phase0.py` (**21 schemas, 29 engines, 18 fixtures**): **all passed**
+- `pytest desktop-runner/tests -q`: **134 passed in 30.71s** (includes 8 new Phase 14 unit tests in `test_phase14_engines.py` + `test_reko_stages_disposable_copy_and_preserves_input_dir`)
+- `compileall`, `validate-registry` (**25 apps, 10 profiles**), `validate_phase0.py` (**21 schemas, 29 engines, 18 fixtures**), PowerShell parser check on `scripts/setup-source-recovery.ps1` (**0 parse errors**): **all passed**
+- **Live engine-gating & metadata checks:**
+  - JDK 25 positive check: `ghidra` reports `ready=True`, `tool_version=12.2`; `rizin` reports `rz_ghidra_available=False` with honest warning note.
+  - JDK 21 negative check: `ghidra` reports `ready=False`, `missing_prerequisites=["ghidra_12.2_requires_jdk_25_plus (found JDK 21)"]`.
+  - Live `pycdc` fixture check: `syntax_valid_count=2` (`3495` → `3.11`, `3531` → `3.12`, both `syntax_valid=True`).
 - **Explicit remaining blockers (not hidden):**
   - `rz-ghidra` plugin is source-only on GitHub (not bundled in `rizin` static Windows zip), so Rizin runs CFG/analysis (`aflj`) without `pdg` pseudocode.
   - No standalone user APK/DEX/AAB was supplied for `JADX`/`Apktool` (Android Studio is an IDE, not an APK).
   - `ilspycmd` latest requires .NET SDK 9/10; pinned cleanly to .NET 8-compatible `9.1.0.7988`.
-  - `Ghidra 12.2` requires JDK 25+ (documented; installed Temurin `25.0.5.102`).
+  - `Ghidra 12.2` requires JDK 25+ (documented and now enforced by `check_source_engines()`).
   - `kdenlive` remains blocked by prior `download.kde.org` TLS CA error (`0x80072f0d`, never bypassed); GUI/Appium L3 remains `0 / 25`.
   - Large full-app sweeps of `OpenShot` (`3,642` omitted `.pyc`), `Android Studio` (`916` omitted JARs), and heavy native EXEs remain intentionally bounded.
+
+## 6. Actual Code, Config & Provisioning Changes in This PR
+
+- `desktop-runner/reverselens_desktop/source_recovery.py`: `stdin=subprocess.DEVNULL` in `_run()`; `detect_pyc_version()` (accurate CPython 3.6–3.14 magics), `check_python_syntax()` (`ast.parse()`), `parse_java_major()` / `detect_java_major()`, `detect_ghidra_version()` / `check_ghidra_java_compatibility()`, `detect_rz_ghidra()`, `detect_dotnet_sdks()`; enriched `check_source_engines()` and `pycdc` result rows.
+- `desktop-runner/reverselens_desktop/source_recovery_addons.py`: `stdin=subprocess.DEVNULL` in `_run()`; **Reko** disposable read-only staging; `pyc_magic`, `bytecode_version`, `syntax_valid`, `syntax_error`, `syntax_valid_count` on **PyLingual** rows.
+- `desktop-runner/config/source_engines.yaml`: updated accurate limitations for `ilspy`, `pycdc`, `ghidra`, `rizin`, and `reko`.
+- `scripts/setup-source-recovery.ps1`: added `-InstallJDK25`, `-InstallDotNet8`, `-InstallAngrVenv`, `-ToolsRoot`, automatic `ilspycmd 9.1.0.7988` pinning on .NET 8 SDK hosts, and explicit Phase 14 env setup output.
+- `desktop-runner/tests/test_source_recovery.py` & `desktop-runner/tests/test_phase14_engines.py`: 9 new deterministic regression/unit tests.

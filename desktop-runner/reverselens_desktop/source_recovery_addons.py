@@ -37,7 +37,7 @@ def _run(command: list[str], *, timeout: int = 300, cwd: Path | None = None) -> 
     started = time.perf_counter()
     try:
         result = subprocess.run(
-            invocation, cwd=str(cwd) if cwd else None, capture_output=True,
+            invocation, cwd=str(cwd) if cwd else None, stdin=subprocess.DEVNULL, capture_output=True,
             text=True, errors="replace", timeout=timeout, shell=False, check=False,
         )
         return {
@@ -284,19 +284,33 @@ def run_additional_engines(
     )
 
     # 3. PyLingual: alternative CPython bytecode reconstruction pipeline.
+    from .source_recovery import check_python_syntax, detect_pyc_version
     pyc_all = [path for path in files if path.suffix.lower() == ".pyc"]
     pyc_candidates = pyc_all[:max_engine_inputs]
     rows = []
     for index, source in enumerate(pyc_candidates if tools.get("pylingual") else []):
+        pyc_meta = detect_pyc_version(source)
         target = output_dir / "pylingual" / f"{index + 1:02d}-{_slug(source.stem)}"
         target.mkdir(parents=True, exist_ok=True)
         run = _run([tools["pylingual"], "--quiet", "--out-dir", str(target), str(source)], timeout=900)
         emitted = _files(target, {".py"})
+        syntax_valid = False
+        syntax_error: str | None = None
+        if emitted:
+            try:
+                sample_text = emitted[0].read_text(encoding="utf-8", errors="replace")
+                syntax_valid, syntax_error = check_python_syntax(sample_text)
+            except OSError as exc:
+                syntax_error = str(exc)
         rows.append({
             "input": str(source),
             "status": _row_status(run, bool(emitted)),
             "return_code": run.get("return_code"),
             "duration_seconds": run["duration_seconds"],
+            "pyc_magic": pyc_meta.get("pyc_magic"),
+            "bytecode_version": pyc_meta.get("bytecode_version"),
+            "syntax_valid": syntax_valid,
+            "syntax_error": syntax_error,
             "output": str(target),
             "output_file_count": len(emitted),
             "output_bytes": sum(path.stat().st_size for path in emitted),
@@ -307,6 +321,7 @@ def run_additional_engines(
         selected=len(pyc_candidates), detected=len(pyc_all), omitted=len(pyc_all) - len(pyc_candidates),
         input_limit=max_engine_inputs, role="python_bytecode_decompiler_alternative",
     )
+    results["pylingual"]["syntax_valid_count"] = sum(1 for row in rows if row.get("syntax_valid"))
 
     # 4. PyInstaller Extractor NG (prioritizes MEI cookie and primary app EXEs).
     pyinstaller_detected = sum(1 for path in files if _is_pyinstaller_candidate(path))
