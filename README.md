@@ -208,6 +208,10 @@ submodule.
 See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for cross-repository interfaces, governance and validation gates.
 
 
-## Research-grade architecture
+## Research-grade product-intelligence architecture
 
-See [the domain-specific architecture and reproducible benchmark plan](docs/AUTHORIZED_PRODUCT_INTELLIGENCE_AND_TOOL_BENCHMARK_ARCHITECTURE_2026-12-30.md). Planned experiments are explicitly marked pending; no unrun benchmark is represented as a result.
+The target evidence system combines five methods: package metadata, multi-tool static inspection, authorized runtime testing, a linked evidence graph and hypothesis-driven reproduction. Static reconstruction is never described as original source; a screenshot is not proof of an entire workflow; and a tool-derived finding retains tool/version and limitations.
+
+The dossier flow freezes app/build identity and hashes, separates static/runtime/vendor/analyst claims, reproduces high-impact findings where feasible and publishes only authorized, sanitized artifacts. Third-party binaries/builds are isolated and treated as untrusted.
+
+See [Authorized product intelligence and tool benchmark architecture](docs/AUTHORIZED_PRODUCT_INTELLIGENCE_AND_TOOL_BENCHMARK_ARCHITECTURE_2026-12-30.md).
