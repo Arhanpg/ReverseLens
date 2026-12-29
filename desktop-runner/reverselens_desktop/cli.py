@@ -34,6 +34,8 @@ from .source_recovery import SourceRecoveryError, check_source_engines, run_sour
 from .source_benchmark import run_source_benchmark
 from .source_batch import run_source_batch
 from .video_project_inspection import VideoProjectInspectionError, inspect_video_projects
+from .blender_vse import BlenderVSEAdapter
+from .editor_adapter import MediaExpectation, ProjectSpec
 
 
 def _module_available(name: str) -> bool:
@@ -271,6 +273,53 @@ def build_parser() -> argparse.ArgumentParser:
     smoke_cmd.add_argument("--out", default="desktop-reports/wincore-smoke", help="Smoke-test evidence directory.")
     smoke_cmd.add_argument("--webview", action="store_true", help="Enable WebView mode.")
 
+    # Blender VSE integration commands (Phase 16 reference editor adapter).
+    bl_check = sub.add_parser("blender-check", help="Check Blender executable, version, API profile and capabilities.")
+    bl_check.add_argument("--blender-executable", default=None, help="Optional explicit Blender executable path.")
+
+    bl_inspect = sub.add_parser("blender-inspect", help="Read-only inspect a local .blend project (--disable-autoexec).")
+    bl_inspect.add_argument("--project", required=True, help="Local .blend project file to inspect.")
+    bl_inspect.add_argument("--blender-executable", default=None, help="Optional explicit Blender executable path.")
+    bl_inspect.add_argument("--timeout", type=int, default=180)
+
+    bl_create = sub.add_parser("blender-create", help="Create a new blank disposable Blender VSE project.")
+    bl_create.add_argument("--project", required=True, help="Destination .blend file path.")
+    bl_create.add_argument("--width", type=int, default=1280)
+    bl_create.add_argument("--height", type=int, default=720)
+    bl_create.add_argument("--fps", type=int, default=30)
+    bl_create.add_argument("--frame-start", type=int, default=1)
+    bl_create.add_argument("--frame-end", type=int, default=150)
+    bl_create.add_argument("--overwrite", action="store_true", help="Allow overwriting an existing disposable project.")
+    bl_create.add_argument("--blender-executable", default=None)
+    bl_create.add_argument("--timeout", type=int, default=180)
+
+    bl_run = sub.add_parser("blender-run", help="Run a JSON Blender VSE edit plan, verify fresh reopen, and optionally render.")
+    bl_run.add_argument("--project", required=True, help="Destination or existing .blend project path.")
+    bl_run.add_argument("--plan", required=True, help="JSON file containing a list of VSE operations.")
+    bl_run.add_argument("--open-existing", action="store_true", help="Open an existing disposable .blend instead of creating a new one.")
+    bl_run.add_argument("--render", default=None, help="Optional local MP4 export path.")
+    bl_run.add_argument("--overwrite", action="store_true")
+    bl_run.add_argument("--no-verify-reopen", action="store_true")
+    bl_run.add_argument("--out-json", default=None, help="Optional structured JSON result output path.")
+    bl_run.add_argument("--blender-executable", default=None)
+    bl_run.add_argument("--timeout", type=int, default=300)
+
+    bl_render = sub.add_parser("blender-render", help="Render a disposable .blend project to local MP4 and validate via FFprobe.")
+    bl_render.add_argument("--project", required=True, help="Disposable .blend project path.")
+    bl_render.add_argument("--output", required=True, help="Destination local MP4 export path.")
+    bl_render.add_argument("--width", type=int, default=1280)
+    bl_render.add_argument("--height", type=int, default=720)
+    bl_render.add_argument("--fps", type=float, default=30.0)
+    bl_render.add_argument("--duration", type=float, default=None, help="Expected duration in seconds (optional).")
+    bl_render.add_argument("--blender-executable", default=None)
+    bl_render.add_argument("--timeout", type=int, default=300)
+
+    bl_e2e = sub.add_parser("blender-e2e", help="Run full synthetic Blender VSE end-to-end test (fixtures -> edit -> reopen -> render -> FFprobe).")
+    bl_e2e.add_argument("--workspace", required=True, help="Disposable output workspace directory.")
+    bl_e2e.add_argument("--out-json", default=None, help="Optional structured JSON result output path.")
+    bl_e2e.add_argument("--blender-executable", default=None)
+    bl_e2e.add_argument("--timeout", type=int, default=300)
+
     source_cmd = sub.add_parser("source-extract", help="Inventory application files and reconstruct recoverable source.")
     source_cmd.add_argument("--path", required=True, help="Application directory, package, or executable path.")
     source_cmd.add_argument("--out", required=True, help="Output directory outside the application directory.")
@@ -478,6 +527,52 @@ def main(argv: list[str] | None = None) -> int:
                 result = {"status": "unsupported_platform"}
             else:
                 result = wincore_capture([args.process], Path(args.out).expanduser().resolve(), webview_enabled=args.webview)
+        elif args.command == "blender-check":
+            result = BlenderVSEAdapter(args.blender_executable).check_availability()
+        elif args.command == "blender-inspect":
+            result = BlenderVSEAdapter(args.blender_executable, timeout_seconds=args.timeout).inspect_project(args.project)
+        elif args.command == "blender-create":
+            spec = ProjectSpec(
+                width=args.width, height=args.height, fps=args.fps,
+                frame_start=args.frame_start, frame_end=args.frame_end,
+                overwrite=args.overwrite,
+            )
+            result = BlenderVSEAdapter(args.blender_executable, timeout_seconds=args.timeout).create_project(args.project, spec)
+        elif args.command == "blender-run":
+            plan_data = json.loads(Path(args.plan).expanduser().read_text(encoding="utf-8"))
+            ops = plan_data.get("operations", plan_data) if isinstance(plan_data, dict) else plan_data
+            if not isinstance(ops, list):
+                raise DesktopRunnerError("Plan JSON must be a list of operations or an object with 'operations'.")
+            spec_raw = plan_data.get("project_spec") if isinstance(plan_data, dict) else None
+            spec = ProjectSpec(**{**spec_raw, "overwrite": bool(args.overwrite or spec_raw.get("overwrite", False))}) if isinstance(spec_raw, dict) else ProjectSpec(overwrite=args.overwrite)
+            result = BlenderVSEAdapter(args.blender_executable, timeout_seconds=args.timeout).run_plan(
+                args.project,
+                ops,
+                spec=spec,
+                open_existing=args.open_existing,
+                render_path=args.render,
+                render_timeout_seconds=args.timeout,
+                verify_reopen_after_save=not args.no_verify_reopen,
+            )
+            if args.out_json:
+                out_json = Path(args.out_json).expanduser().resolve()
+                out_json.parent.mkdir(parents=True, exist_ok=True)
+                out_json.write_text(json.dumps(result, indent=2), encoding="utf-8")
+        elif args.command == "blender-render":
+            exp = MediaExpectation(
+                width=args.width, height=args.height, fps=args.fps, duration_seconds=args.duration,
+            )
+            result = BlenderVSEAdapter(args.blender_executable, timeout_seconds=args.timeout).render_and_validate(
+                args.project, args.output, expectation=exp, timeout_seconds=args.timeout,
+            )
+        elif args.command == "blender-e2e":
+            result = BlenderVSEAdapter(args.blender_executable, timeout_seconds=args.timeout).run_synthetic_e2e(
+                args.workspace, render_timeout_seconds=args.timeout,
+            )
+            if args.out_json:
+                out_json = Path(args.out_json).expanduser().resolve()
+                out_json.parent.mkdir(parents=True, exist_ok=True)
+                out_json.write_text(json.dumps(result, indent=2), encoding="utf-8")
         else:
             parser.error(f"Unknown command: {args.command}")
             return 2
