@@ -1,13 +1,16 @@
 """Read-only local source inventory and package-specific decompilation."""
 from __future__ import annotations
 
+import ast
 import hashlib
 import html
 import importlib.util
 import json
 import os
+import re
 import shutil
 import stat
+import struct
 import subprocess
 import time
 import zipfile
@@ -15,6 +18,165 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 import yaml
+
+# Official CPython .pyc magic numbers (lower 16 bits, little-endian).
+PYC_MAGIC_VERSIONS: dict[int, str] = {
+    3360: "3.6", 3361: "3.6", 3370: "3.6", 3371: "3.6", 3379: "3.6",
+    3390: "3.7", 3391: "3.7", 3392: "3.7", 3393: "3.7", 3394: "3.7",
+    3400: "3.8", 3401: "3.8", 3410: "3.8", 3411: "3.8", 3412: "3.8", 3413: "3.8",
+    3420: "3.9", 3421: "3.9", 3422: "3.9", 3423: "3.9", 3424: "3.9", 3425: "3.9",
+    3430: "3.10", 3431: "3.10", 3432: "3.10", 3433: "3.10", 3434: "3.10", 3435: "3.10", 3436: "3.10", 3437: "3.10", 3438: "3.10", 3439: "3.10",
+    3450: "3.11", 3460: "3.11", 3470: "3.11", 3475: "3.11", 3480: "3.11", 3485: "3.11", 3490: "3.11", 3491: "3.11", 3492: "3.11", 3493: "3.11", 3494: "3.11", 3495: "3.11",
+    3500: "3.12", 3510: "3.12", 3520: "3.12", 3530: "3.12", 3531: "3.12",
+    3550: "3.13", 3560: "3.13", 3570: "3.13", 3571: "3.13",
+    3600: "3.14", 3610: "3.14", 3620: "3.14", 3627: "3.14",
+}
+
+
+def detect_pyc_version(path: Path) -> dict[str, Any]:
+    """Read CPython .pyc magic bytes without executing or modifying the file."""
+    try:
+        with path.open("rb") as stream:
+            header = stream.read(4)
+    except OSError as exc:
+        return {"pyc_magic": None, "bytecode_version": "unreadable", "error": str(exc)}
+    if len(header) < 2:
+        return {"pyc_magic": None, "bytecode_version": "truncated"}
+    magic = struct.unpack("<H", header[:2])[0]
+    return {
+        "pyc_magic": magic,
+        "bytecode_version": PYC_MAGIC_VERSIONS.get(magic, f"unknown-{magic}"),
+    }
+
+
+def check_python_syntax(code: str) -> tuple[bool, str | None]:
+    """Validate emitted Python source text with ast.parse (never executes code)."""
+    if not code.strip():
+        return False, "empty_output"
+    try:
+        ast.parse(code)
+        return True, None
+    except SyntaxError as exc:
+        return False, f"SyntaxError line {exc.lineno}: {exc.msg}"
+
+
+def parse_java_major(version_text: str) -> int | None:
+    """Parse Java major version from `java -version` output (8, 17, 21, 25, ...)."""
+    match = re.search(r'version\s+"(?P<ver>[0-9]+(?:\.[0-9]+)*)', version_text)
+    if not match:
+        return None
+    parts = [int(p) for p in match.group("ver").split(".") if p.isdigit()]
+    if not parts:
+        return None
+    return parts[1] if parts[0] == 1 and len(parts) > 1 else parts[0]
+
+
+def detect_java_major() -> int | None:
+    """Probe JAVA_HOME/bin/java (preferred) or PATH java without interactive stdin."""
+    java_home = os.getenv("JAVA_HOME")
+    candidates: list[str] = []
+    if java_home:
+        for exe in ("java.exe", "java"):
+            candidate = Path(java_home) / "bin" / exe
+            if candidate.is_file():
+                candidates.append(str(candidate))
+    which_java = shutil.which("java")
+    if which_java:
+        candidates.append(which_java)
+    for cmd in candidates:
+        try:
+            proc = subprocess.run(
+                [cmd, "-version"],
+                stdin=subprocess.DEVNULL,
+                capture_output=True,
+                text=True,
+                errors="replace",
+                timeout=10,
+                shell=False,
+                check=False,
+            )
+            major = parse_java_major((proc.stderr or "") + "\n" + (proc.stdout or ""))
+            if major is not None:
+                return major
+        except (OSError, subprocess.TimeoutExpired):
+            continue
+    return None
+
+
+def detect_ghidra_version(ghidra_home: Path | None) -> str | None:
+    """Read application.version from Ghidra/application.properties."""
+    if not ghidra_home:
+        return None
+    props = ghidra_home / "Ghidra" / "application.properties"
+    if not props.is_file():
+        return None
+    try:
+        for line in props.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("application.version="):
+                return line.split("=", 1)[1].strip() or None
+    except OSError:
+        return None
+    return None
+
+
+def check_ghidra_java_compatibility(ghidra_version: str | None, java_major: int | None) -> tuple[bool, str | None]:
+    """Ghidra 12.x requires JDK 25+ (64-bit); prevent interactive stdin hangs."""
+    if not ghidra_version:
+        return True, None
+    match = re.match(r"^(\d+)", ghidra_version.strip())
+    if not match:
+        return True, None
+    ghidra_major = int(match.group(1))
+    if ghidra_major >= 12 and (java_major is None or java_major < 25):
+        found = "none" if java_major is None else f"JDK {java_major}"
+        return False, f"ghidra_{ghidra_version}_requires_jdk_25_plus (found {found})"
+    return True, None
+
+
+def detect_rz_ghidra(rizin_cmd: str | None) -> bool:
+    """Return True only if Rizin exposes the rz-ghidra `pdg` decompiler command."""
+    if not rizin_cmd:
+        return False
+    try:
+        proc = subprocess.run(
+            [rizin_cmd, "-q", "-c", "pdg?"],
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            text=True,
+            errors="replace",
+            timeout=10,
+            shell=False,
+            check=False,
+        )
+        combined = ((proc.stdout or "") + "\n" + (proc.stderr or "")).lower()
+        if "error while executing command" in combined or "unknown command" in combined:
+            return False
+        return proc.returncode == 0 and ("pdg" in combined or "ghidra" in combined)
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+
+
+def detect_dotnet_sdks() -> list[str]:
+    """Return installed .NET SDK versions from `dotnet --list-sdks`."""
+    dotnet = shutil.which("dotnet")
+    if not dotnet:
+        return []
+    try:
+        proc = subprocess.run(
+            [dotnet, "--list-sdks"],
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            text=True,
+            errors="replace",
+            timeout=10,
+            shell=False,
+            check=False,
+        )
+        if proc.returncode != 0:
+            return []
+        return [line.split()[0] for line in (proc.stdout or "").splitlines() if line.strip()]
+    except (OSError, subprocess.TimeoutExpired):
+        return []
 
 
 class SourceRecoveryError(ValueError):
@@ -337,7 +499,7 @@ def _run(cmd: list[str], timeout: int = 300) -> dict[str, Any]:
     started = time.perf_counter()
     try:
         r = subprocess.run(
-            invocation, shell=False, capture_output=True, text=True,
+            invocation, shell=False, stdin=subprocess.DEVNULL, capture_output=True, text=True,
             errors="replace", timeout=timeout, check=False,
         )
         return {
@@ -414,13 +576,20 @@ def check_source_engines(catalog_path: Path | None = None) -> dict[str, Any]:
     """Single-source-of-truth readiness checker for config/source_engines.yaml."""
     c_path = catalog_path or (Path(__file__).resolve().parents[1] / "config" / "source_engines.yaml")
     catalog = yaml.safe_load(c_path.read_text(encoding="utf-8"))
+    java_major = detect_java_major()
+    dotnet_sdks = detect_dotnet_sdks()
     rows: list[dict[str, Any]] = []
     for engine in catalog.get("engines", []):
         commands = engine.get("commands", [])
         found_command = next((cmd for cmd in commands if shutil.which(cmd)), None)
         missing = [] if found_command or not commands else list(commands)
+        missing_prerequisites: list[str] = []
+        notes: list[str] = []
+        ghidra_version: str | None = None
+        rz_ghidra_available: bool | None = None
         if engine["engine_id"] == "ghidra" and os.getenv("GHIDRA_HOME"):
-            ghidra_support = Path(os.environ["GHIDRA_HOME"]) / "support"
+            ghidra_home = Path(os.environ["GHIDRA_HOME"]).expanduser()
+            ghidra_support = ghidra_home / "support"
             if (ghidra_support / "analyzeHeadless.bat").is_file() or (ghidra_support / "analyzeHeadless").is_file():
                 missing = []
                 found_command = str(
@@ -428,6 +597,16 @@ def check_source_engines(catalog_path: Path | None = None) -> dict[str, Any]:
                     if (ghidra_support / "analyzeHeadless.bat").is_file()
                     else ghidra_support / "analyzeHeadless"
                 )
+            ghidra_version = detect_ghidra_version(ghidra_home)
+            compat_ok, compat_reason = check_ghidra_java_compatibility(ghidra_version, java_major)
+            if not compat_ok and compat_reason:
+                missing_prerequisites.append(compat_reason)
+        if engine["engine_id"] == "rizin" and found_command:
+            rz_ghidra_available = detect_rz_ghidra(shutil.which(found_command) or found_command)
+            if not rz_ghidra_available:
+                notes.append("rz-ghidra plugin not detected: Rizin CFG/analysis (aflj) works, but pdg pseudocode is unavailable.")
+        if engine["engine_id"] == "ilspy" and not dotnet_sdks:
+            notes.append(".NET SDK not detected; installing or updating ilspycmd requires a .NET SDK (use ilspycmd 9.1.x for .NET 8).")
         missing_required_commands = [
             cmd for cmd in engine.get("required_commands", []) if shutil.which(cmd) is None
         ]
@@ -451,22 +630,41 @@ def check_source_engines(catalog_path: Path | None = None) -> dict[str, Any]:
             except (ImportError, ValueError):
                 missing_modules.append(module)
         available_status = engine["status"] in {"integrated", "integrated_optional"}
-        rows.append({
+        row: dict[str, Any] = {
             "engine_id": engine["engine_id"],
             "name": engine["name"],
             "category": engine.get("category"),
             "status": engine["status"],
-            "ready": available_status and not missing and not missing_required_commands and not missing_env and not missing_modules,
+            "ready": (
+                available_status
+                and not missing
+                and not missing_required_commands
+                and not missing_env
+                and not missing_modules
+                and not missing_prerequisites
+            ),
             "found_command": found_command,
             "missing_commands": missing,
             "missing_required_commands": missing_required_commands,
             "missing_environment": missing_env,
             "missing_python_modules": missing_modules,
+            "missing_prerequisites": missing_prerequisites,
             "formats": engine.get("formats", []),
             "purpose": engine.get("purpose", engine.get("output", "")),
             "limitations": engine.get("limitations", []),
-        })
-    return {"schema_version": catalog.get("schema_version"), "engines": rows}
+        }
+        if ghidra_version is not None:
+            row["tool_version"] = ghidra_version
+        if rz_ghidra_available is not None:
+            row["rz_ghidra_available"] = rz_ghidra_available
+        if notes:
+            row["notes"] = notes
+        rows.append(row)
+    return {
+        "schema_version": catalog.get("schema_version"),
+        "runtime": {"java_major": java_major, "dotnet_sdks": dotnet_sdks},
+        "engines": rows,
+    }
 
 
 def _aggregate_status(rows: list[dict[str, Any]], *, available: bool, has_candidates: bool) -> str:
@@ -594,19 +792,27 @@ def _decompile(
     rows: list[dict[str, Any]] = []
     if t.get("pycdc"):
         for i, p in enumerate(pyc):
+            pyc_meta = detect_pyc_version(p)
             d = out / "pycdc" / f"{i + 1:02d}-{_slug(p.stem)}.py"
             r = _run([t["pycdc"], str(p)])
             stdout_log, stderr_log = _write_logs(logs_root / "pycdc", f"{i + 1:02d}-{_slug(p.stem)}", r)
             stdout_text = r.get("stdout", "")
             wrote = False
+            syntax_valid = False
+            syntax_error: str | None = None
             if r.get("code") == 0 and stdout_text.strip():
                 d.parent.mkdir(parents=True, exist_ok=True)
                 d.write_text(stdout_text, encoding="utf-8")
                 wrote = True
+                syntax_valid, syntax_error = check_python_syntax(stdout_text)
             rows.append({
                 "input": str(p),
                 "status": _row_status(r, wrote),
                 "return_code": r.get("code"),
+                "pyc_magic": pyc_meta.get("pyc_magic"),
+                "bytecode_version": pyc_meta.get("bytecode_version"),
+                "syntax_valid": syntax_valid,
+                "syntax_error": syntax_error,
                 "files": int(wrote),
                 "output_bytes": d.stat().st_size if wrote else 0,
                 "output": str(d) if wrote else None,
@@ -623,6 +829,7 @@ def _decompile(
         "inputs_detected": len(pyc_all),
         "inputs_attempted": len(rows),
         "inputs_omitted": len(pyc_all) - len(pyc),
+        "syntax_valid_count": sum(1 for row in rows if row.get("syntax_valid")),
         "input_limit": max_engine_inputs,
         "results": rows,
     }
