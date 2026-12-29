@@ -517,12 +517,31 @@ except Exception as ex:
         results["angr"]["status"] = "not_requested"
 
     # 6. Reko: a second native decompiler with an independent analysis pipeline.
+    # Reko writes <input>.reko/ beside the input file, so stage a disposable copy
+    # inside target to keep the application directory strictly read-only.
     rows = []
     if native and tools.get("reko"):
         for index, source in enumerate(native_candidates):
             target = output_dir / "reko" / f"{index + 1:02d}-{_slug(source.stem)}"
             target.mkdir(parents=True, exist_ok=True)
-            run = _run([tools["reko"], "decompile", str(source)], timeout=900, cwd=target)
+            staged_input = target / source.name
+            try:
+                shutil.copy2(source, staged_input)
+                run = _run([tools["reko"], "decompile", str(staged_input)], timeout=900, cwd=target)
+            except OSError as exc:
+                rows.append({
+                    "input": str(source), "status": "failed", "return_code": None,
+                    "duration_seconds": 0.0, "output": str(target),
+                    "output_file_count": 0, "output_bytes": 0, "c_source_count": 0,
+                    "transcript": None, "error": str(exc),
+                })
+                continue
+            finally:
+                try:
+                    if staged_input.exists():
+                        staged_input.unlink()
+                except OSError:
+                    pass
             emitted = _files(target, {".c", ".h"})
             transcript = None
             if run.get("stdout", "").strip():
@@ -539,7 +558,7 @@ except Exception as ex:
                 "output_bytes": sum(path.stat().st_size for path in emitted) + (transcript.stat().st_size if transcript else 0),
                 "c_source_count": len(emitted),
                 "transcript": str(transcript) if transcript else None,
-                "note": "The documented CLI output is captured as a transcript; no C file is assumed unless the CLI emits one.",
+                "note": "Reko runs against a disposable staged copy so its <name>.reko output never mutates the target install.",
                 "stderr": run.get("stderr", ""),
             })
     results["reko"] = _summary(

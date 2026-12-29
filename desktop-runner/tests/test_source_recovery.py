@@ -768,3 +768,28 @@ def test_source_recovery_excludes_source_maps_from_copied_source_and_asar_from_r
     assert result["asar_extracted_files"] == 2
     assert result["asar_extracted_source_files"] == 1
     assert result["reconstruction_status"] == "package_extracted"
+
+
+def test_reko_stages_disposable_copy_and_preserves_input_dir(monkeypatch, tmp_path: Path) -> None:
+    app = tmp_path / "app"
+    app.mkdir()
+    exe = app / "sample.exe"
+    exe.write_bytes(b"MZ" + b"\x00" * 64)
+    out = tmp_path / "report"
+
+    def fake_run(command, *, timeout=300, cwd=None):
+        staged = Path(command[2])
+        assert staged.parent != app
+        assert staged.is_file()
+        reko_dir = staged.with_suffix(".reko")
+        reko_dir.mkdir(parents=True, exist_ok=True)
+        (reko_dir / "sample_text.c").write_text("int fn(void) { return 1; }\n", encoding="utf-8")
+        return {"return_code": 0, "stdout": "decompiled ok\n", "stderr": "", "duration_seconds": 0.01}
+
+    monkeypatch.setattr("reverselens_desktop.source_recovery_addons._run", fake_run)
+    report = run_additional_engines([exe], out, {"reko": "fake-reko"}, native=True)
+
+    assert report["reko"]["status"] == "succeeded"
+    assert report["reko"]["results"][0]["c_source_count"] == 1
+    assert not (app / "sample.reko").exists()
+    assert not (Path(report["reko"]["results"][0]["output"]) / "sample.exe").exists()
