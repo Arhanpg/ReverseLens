@@ -201,3 +201,8 @@ ReverseLens is licensed under [Apache-2.0](LICENSE). Third-party tools and upstr
 their own licences. The parent-project licence does not relicense or replace those terms; see
 [THIRD_PARTY_UPSTREAMS.md](THIRD_PARTY_UPSTREAMS.md) and the licence files in each initialized
 submodule.
+
+
+## Ecosystem architecture alignment
+
+See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for cross-repository interfaces, governance and validation gates.
