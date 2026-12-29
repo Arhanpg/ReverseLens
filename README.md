@@ -206,3 +206,8 @@ submodule.
 ## Ecosystem architecture alignment
 
 See [the research-backed ecosystem alignment](docs/ECOSYSTEM_ALIGNMENT_2026-12.md) for cross-repository interfaces, governance and validation gates.
+
+
+## Research-grade architecture
+
+See [the domain-specific architecture and reproducible benchmark plan](docs/AUTHORIZED_PRODUCT_INTELLIGENCE_AND_TOOL_BENCHMARK_ARCHITECTURE_2026-12-30.md). Planned experiments are explicitly marked pending; no unrun benchmark is represented as a result.
