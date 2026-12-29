@@ -40,34 +40,18 @@ for integration research but was not asserted to match a local installation.
 ## Blender integration target
 
 The first implementation target is the installed Blender 5.3.0 release pinned by
-`third_party/upstream/sources.yaml`. ReverseLens now includes a read-only inspector
-in `desktop-runner/reverselens_desktop/blender_project.py`. It opens a supplied
-`.blend` file in a separate Blender process with automatic script execution
-disabled and returns a path-minimised JSON inventory of scenes, sequencer strips,
-frame ranges and render settings. It never saves the target project. Run it with:
+`third_party/upstream/sources.yaml`. ReverseLens includes:
+
+- **Read-only inspector:** `desktop-runner/reverselens_desktop/blender_project.py` (`--disable-autoexec`, never saves target project).
+- **Shared editor contract:** `desktop-runner/reverselens_desktop/editor_adapter.py`.
+- **Full reference VSE adapter:** `desktop-runner/reverselens_desktop/blender_vse.py` — discovery, version/API-profile check, project creation, media import (video, audio, image, sequence, SRT-as-text), timeline editing (move/trim/split/reorder/transform/gap+overlap detection), modifiers (`BRIGHT_CONTRAST`, `COLOR_BALANCE`, etc.), transitions (`CROSS`, `GAMMA_CROSS`, `WIPE`), text strips, keyframes (`opacity`, `volume`, `position`, `scale`), fresh-process reopen verification, local MP4 render, and FFprobe validation via `media.probe_media()`.
+
+See [BLENDER_VSE_INTEGRATION.md](BLENDER_VSE_INTEGRATION.md) for the complete CLI reference, feature matrix, and live integration test command.
 
 ```powershell
-py -m reverselens_desktop.blender_project "C:\\path\\to\\project.blend"
+py -m reverselens_desktop blender-check
+py -m reverselens_desktop blender-e2e --workspace "C:\Temp\rl-blender-e2e"
 ```
-
-The existing Phase 14 headless VSE proof remains a separate workflow acceptance
-baseline, not evidence that a general-purpose editor automation adapter is
-already complete. Extend the version-aware integration around Blender's Python
-API and keep the following editing operations separately testable:
-
-- create a disposable `.blend` project and scene;
-- import synthetic video, audio and image strips;
-- inspect track/channel, frame range and strip types;
-- split/trim clips and set supported transforms/effect properties;
-- add a text strip and configure title properties;
-- save and reopen in a fresh Blender process;
-- render to a local output path and validate streams, duration, resolution and
-  frame rate with FFprobe.
-
-Do not copy Blender source files into ReverseLens' own package. The submodule is
-for study/build/reference; runtime integration should use a compatible installed
-Blender executable and its documented Python API unless a separately reviewed
-library integration is justified.
 
 ## Next adapters
 

@@ -261,3 +261,16 @@ To compare recovered output against original source that you have permission to 
 The output includes engine-benchmark.json and engine-benchmark.md. Metrics include status, elapsed time where measured, input count, generated source files and output bytes. With ground truth, a token-multiset precision/recall/F1 score is calculated for matching language extensions. It is a lexical similarity proxy, not semantic correctness or proof of exact source recovery.
 
 For defensible comparisons, use the same input corpus, engine versions, settings, hardware, power mode and timeouts. Only compare engines that support the same input format; an Android resource decoder and a native decompiler are not competing on the same task.
+
+## Blender VSE Reference Editor Adapter (Phase 16)
+
+`reverselens_desktop.blender_vse` implements the shared `VideoEditorAdapter` contract (`reverselens_desktop.editor_adapter`) through an installed Blender executable and its documented `bpy` API (`--disable-autoexec` on reopen/inspect). It reuses `blender_project.inspect_blend_project()`, `media.generate_synthetic_fixtures()`, and `media.probe_media()`.
+
+    py -m reverselens_desktop blender-check
+    py -m reverselens_desktop blender-inspect --project "C:\Temp\demo.blend"
+    py -m reverselens_desktop blender-create --project "C:\Temp\demo.blend" --width 1280 --height 720 --fps 30
+    py -m reverselens_desktop blender-run --project "C:\Temp\demo.blend" --plan "C:\Temp\plan.json" --render "C:\Temp\out.mp4" --overwrite
+    py -m reverselens_desktop blender-render --project "C:\Temp\demo.blend" --output "C:\Temp\out.mp4" --duration 4.0
+    py -m reverselens_desktop blender-e2e --workspace "C:\Temp\rl-blender-e2e" --out-json "C:\Temp\rl-blender-e2e\result.json"
+
+Full feature matrix, compatibility notes, and gated live integration test instructions: [`../docs/upstream-sources/BLENDER_VSE_INTEGRATION.md`](../docs/upstream-sources/BLENDER_VSE_INTEGRATION.md).
