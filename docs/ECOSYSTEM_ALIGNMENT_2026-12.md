@@ -46,3 +46,8 @@ Use deterministic reference clips/screens with labelled boundaries and evidence 
 ## Current status
 
 The repository's existing engine maturity and phase status remain authoritative. This is an integration proposal, not a claim that the above creator-forensics path is already implemented.
+
+
+## Independent phase execution
+
+The repository-specific implementation sequence, upstream/downstream dependencies, standalone release gate and Boss handoff criteria are maintained in [Independent Execution Plan](INDEPENDENT_EXECUTION_PLAN_2026-12-31.md). This plan supplements the existing architecture alignment and does not mark any phase complete.
