@@ -230,3 +230,10 @@ Follow the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-
 ## Ecosystem execution plan
 
 Follow the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phase ordering and Boss readiness. The additive [Phase 15 Boss integration checklist](docs/PHASE_15_BOSS_INTEGRATION_CHECKLIST.md) is not started until standalone phases pass.
+
+
+## Project-owned skill
+
+- [skills/authorized-software-intelligence/SKILL.md](skills/authorized-software-intelligence/SKILL.md) — Authorized software intelligence skill.
+- [SkillManifest](skills/authorized-software-intelligence/skill-manifest.json) — draft metadata; implementation/evaluation state remains documented/planned until tested.
+- Generic skill dependencies and cross-repository routing are documented in [the ecosystem skill matrix](https://github.com/Arhanpg/Skills.md-/blob/main/docs/ECOSYSTEM_SKILL_ROUTING_MATRIX_2026-12-31.md).
