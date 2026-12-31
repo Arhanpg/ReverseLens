@@ -83,3 +83,21 @@ Do not start Boss integration until the repository provides:
 ## Phase tracking record
 
 Track each phase with one of: **NOT STARTED, IN PROGRESS, BLOCKED, PASS, FAIL**. A phase can be marked PASS only with commit SHA, exact test commands, environment/tool versions and retained test evidence. Keep planned work separate from verified functionality.
+
+
+### Phase 16 — SkillPack, engine-routing evaluation and capability registry
+
+**Status:** PLANNED after Phase 15 Boss child-agent conformance.
+
+Deliverables:
+- Add SkillManifest for authorized software intelligence and engine-specific workflow overlays.
+- Compose SkillPacks per target class (Android, web, Windows desktop, native binary) and analysis stage (static, dynamic, source recovery).
+- Resolve actual engine capabilities, licence/runtime constraints, authorization and network-zone policies separately from the skill instructions.
+- Add engine-selection positive/negative fixtures; unknown engine must not route to an unsupported or imported tool.
+- Bind benchmark/evaluation results to exact tool, version, target build, test corpus and artifact hashes.
+- Publish read-only skill/capability discovery for Boss after conformance.
+
+Exit criteria:
+- Skill selection is reproducible and cannot cross target-authority, workspace or network boundaries.
+- Every invoked engine is live-ready, licensed for the use and explicitly permitted for the target.
+- Capability and evaluation state are not inferred from the skill file.
