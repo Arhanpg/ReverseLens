@@ -69,3 +69,17 @@ A phase remains `PLANNED` until the owner approves it. It can become `PASS` only
 ## 5. Relationship to ecosystem architecture
 
 Use the shared SkillManifest and SkillPack definitions in [New-Architecture-](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/skills/v1), the shared domain contracts in [schemas/ecosystem/v1](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), and the ecosystem adoption guide in [Skills.md-](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md). Keep this repository's domain algorithms and data authoritative here; Boss only orchestrates the verified interface.
+
+
+
+## 6. MoneyPrinterTurbo and Monid system-analysis extension (proposed)
+
+For MoneyPrinterTurbo trace typed input → provider registry → stock/generated asset/TTS → task manager → download/validation → renderer → artifact. For Monid trace agent skill/MCP/CLI → Discover → Inspect → Run → run ID/status → normalized output/cost. Public sources confirm this gateway loop but do not reveal every underlying scraper's browser/API extraction internals.
+
+### ReverseLens phases 21–26 (append-only)
+- **Phase 21:** Map endpoint catalogue and provider adapters, schemas, docs, auth and price source for social collection.
+- **Phase 22:** Trace provider run lifecycle, sync/async paths, external IDs, idempotency, output retrieval and error taxonomy.
+- **Phase 23:** Inspect normalization, deduplication, timestamp semantics, comment/transcript retrieval and engagement metric quality.
+- **Phase 24:** Analyze media-generation flow, asset selection, duration/aspect validation, subtitle/audio composition and renderer bottlenecks.
+- **Phase 25:** Threat-model provider credentials, signed download URLs, path handling, rights provenance, prompt injection and unbounded collection.
+- **Phase 26:** Produce reproducible performance/security findings and owner-specific implementation proposals with file/line/source evidence.
