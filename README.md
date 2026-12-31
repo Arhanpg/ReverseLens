@@ -220,3 +220,8 @@ See [Authorized product intelligence and tool benchmark architecture](docs/AUTHO
 ## Shared ecosystem contract schemas
 
 This repository's future cross-agent handoffs should adopt these contracts as appropriate: Authorized analysis and provenance: TaskEnvelope, EvidenceRecord, ArtifactRef, RightsEnvelope, EvaluationRun. See the [v1.0.0 JSON Schemas](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), the [repository adoption matrix](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/SHARED_CONTRACT_ADOPTION_MATRIX_2026-12-30.md), and [validation status](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/CONTRACT_VALIDATION_STATUS_2026-12-30.md). **Schema publication is not runtime integration**; this repository is not contract-ready until it implements and passes its own consumer tests.
+
+
+## Repository execution plan
+
+Follow the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for phase-by-phase standalone development, prerequisites, exit criteria and Boss integration readiness.
