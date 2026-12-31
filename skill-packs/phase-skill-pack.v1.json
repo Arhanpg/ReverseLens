@@ -15,6 +15,13 @@
   },
   "skills": [
     {
+      "skill_id": "authorized-software-intelligence",
+      "version_range": "^0.1.0",
+      "requirement": "REQUIRED",
+      "precedence": 120,
+      "reason": "The repository-owned domain skill is the canonical operating rubric for this agent's core work."
+    },
+    {
       "skill_id": "general.repository-onboarding",
       "version_range": "^0.1.0",
       "requirement": "REQUIRED",
@@ -98,5 +105,5 @@
   ],
   "capability_refs": [],
   "tool_allowlist": [],
-  "notes": "Additive phase overlay. These phase_ids are lifecycle overlays mapped by docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md; they do not renumber or replace the repository's existing numbered roadmap. SkillManifest entries describe instructions, not callable services. Confirm skill versions, owner approvals and runtime availability before execution. Contract adoption and evaluation remain pending until repository-local conformance tests pass."
+  "notes": "Additive phase overlay. These phase_ids are lifecycle overlays mapped by docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md; they do not renumber or replace the repository's existing numbered roadmap. SkillManifest entries describe instructions, not callable services. Confirm skill versions, owner approvals and runtime availability before execution. Contract adoption and evaluation remain pending until repository-local conformance tests pass. The pack explicitly composes the repository-owned domain SKILL.md entrypoint(s); these instructions do not grant additional executable capabilities. Check each skill's lifecycle and evaluation state before claiming operational readiness."
 }
