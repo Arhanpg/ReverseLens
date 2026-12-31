@@ -1,0 +1,71 @@
+# ReverseLens — post-roadmap architecture extensions (2027)
+
+**Status:** PROPOSED, append-only architecture horizon.  
+**Current canonical roadmap:** the repository's existing roadmap and `docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md`.  
+**Current programme scope:** Authorized multi-engine software and product intelligence.
+
+## 1. Preservation rule
+
+Do not renumber, delete, reorder or silently redefine any existing phase. The additions below are proposed after the current canonical phase sequence (ending at Phase 14 where numbered) and must be approved as the next roadmap increment before implementation. They do not mark any phase complete. Existing architecture decisions remain binding unless changed through a new ADR with evidence and owner approval.
+
+The companion `skill-packs/phase-skill-pack.v1.json` is a workflow overlay. Its `PHASE_AUDIT`, `PHASE_DESIGN`, `PHASE_IMPLEMENTATION`, `PHASE_VERIFICATION`, `PHASE_RELEASE` and `BOSS_HANDOFF_READINESS` identifiers are lifecycle steps, not replacements for these numeric phases.
+
+## 2. Proposed append-only horizon
+
+### Phase 15 — Evidence graph and build identity
+
+Bind every observation to exact app/build/version, tool version, environment, target authorization and immutable evidence reference.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+### Phase 16 — Reproducible analysis harness
+
+Create deterministic replay fixtures for static/dynamic inspection, parser outputs and analysis hypotheses. Separate observations, tool inferences and analyst conclusions.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+### Phase 17 — Sandbox and authorization boundary
+
+Harden target isolation, filesystem/network restrictions, credential handling, sensitive-data redaction and proof of authorized scope. No stealth, persistence or unauthorized access.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+### Phase 18 — Bounded multi-engine execution
+
+Add task manifests, checkpoints, idempotent tool calls, resource isolation, cancellation and clear partial-failure semantics across inspection engines.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+### Phase 19 — Evaluation and drift telemetry
+
+Measure parser accuracy, false inference rate, evidence coverage, engine drift, latency and reproducibility across pinned benchmark builds.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+### Phase 20 — Versioned research capability adapter
+
+Publish only tested analysis operations with declared scopes, input/output schemas, artifact lineage and cancellation. The owner repository remains the execution authority.
+
+**Exit evidence:** versioned design/contract where relevant, implementation or governance artifact, positive and negative tests, failure/recovery checks, exact commit and reproducible verification record.
+
+## 3. Execution protocol
+
+For each proposed phase:
+1. Audit the latest commit, canonical roadmap, source tree and actual test/runtime evidence.
+2. Confirm prerequisites, phase scope, ownership and compatibility impact.
+3. Load required skills from the local SkillPack and verify the exact SkillManifest version and owner path.
+4. Design the change and acceptance matrix before implementation.
+5. Implement in the repository's existing architecture; avoid adding a new service when a library, CLI, schema or worker is sufficient.
+6. Run unit, integration, contract, negative, security/rights, cancellation/recovery and domain evaluation tests appropriate to the change.
+7. Update status, architecture decisions, migration/rollback, runbooks and evidence.
+8. Evaluate Boss readiness separately. A successful standalone phase does not imply `BOSS_READY`.
+
+## 4. Release and stop conditions
+
+A phase remains `PLANNED` until the owner approves it. It can become `PASS` only with the exact commit SHA, environment/toolchain, test commands, outputs and retained evidence. Stop on an unresolved authorization/rights issue, schema incompatibility, destructive migration without rollback, unbounded retry/resource use, missing approval, or a material regression.
+
+**No automatic deployment, publication, spend, merge or destructive data action is authorized by this proposal.**
+
+## 5. Relationship to ecosystem architecture
+
+Use the shared SkillManifest and SkillPack definitions in [New-Architecture-](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/skills/v1), the shared domain contracts in [schemas/ecosystem/v1](https://github.com/Arhanpg/New-Architecture-/tree/main/schemas/ecosystem/v1), and the ecosystem adoption guide in [Skills.md-](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md). Keep this repository's domain algorithms and data authoritative here; Boss only orchestrates the verified interface.
