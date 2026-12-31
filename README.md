@@ -225,3 +225,8 @@ This repository's future cross-agent handoffs should adopt these contracts as ap
 ## Repository execution plan
 
 Follow the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for phase-by-phase standalone development, prerequisites, exit criteria and Boss integration readiness.
+
+
+## Ecosystem execution plan
+
+Follow the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phase ordering and Boss readiness. The additive [Phase 15 Boss integration checklist](docs/PHASE_15_BOSS_INTEGRATION_CHECKLIST.md) is not started until standalone phases pass.
