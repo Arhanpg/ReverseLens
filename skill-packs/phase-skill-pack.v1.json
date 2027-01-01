@@ -90,6 +90,41 @@
       "requirement": "RECOMMENDED",
       "precedence": 80,
       "reason": "Apply when the phase changes the related boundary or deliverable."
+    },
+    {
+      "skill_id": "ecc.python-patterns",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.security-review",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.web-perimeter-owasp-2025-audit",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.production-audit",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.workspace-surface-audit",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",
