@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "pack_id": "reverselens.phase-skills",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "display_name": "ReverseLens Phase Skill Pack",
   "owner_repository": "Arhanpg/ReverseLens",
   "activation": {
@@ -125,6 +125,13 @@
       "requirement": "OPTIONAL",
       "precedence": 60,
       "reason": "Optional pinned ECC source guidance for authorized software/application analysis. Confirm applicable stack and inspect the complete source before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "security.skill-supply-chain-review",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 80,
+      "reason": "Review third-party analysis engines, scanner binaries, dependencies, license notices, publisher/integrity, sandbox profile and update chain before approval."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",

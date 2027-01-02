@@ -83,3 +83,20 @@ For MoneyPrinterTurbo trace typed input → provider registry → stock/generate
 - **Phase 24:** Analyze media-generation flow, asset selection, duration/aspect validation, subtitle/audio composition and renderer bottlenecks.
 - **Phase 25:** Threat-model provider credentials, signed download URLs, path handling, rights provenance, prompt injection and unbounded collection.
 - **Phase 26:** Produce reproducible performance/security findings and owner-specific implementation proposals with file/line/source evidence.
+
+
+## ReverseLens phases 27–28 — authorized web-security research and evidence
+
+### Phase 27 — Passive-first web security evidence workflow
+
+For authorized web targets, distinguish passive observation, configuration checks, authenticated functional testing and active security testing as separate operation classes. Require a current authorization record with exact host/path/method scope, environment, time window, request budget and prohibited actions. Begin with passive capture and static analysis. Any active scanner must be explicitly selected, version-pinned, isolated and bounded; no tool may infer authorization from target reachability.
+
+**Source reference:** Shannon (AGPL-3.0) was inspected only as a web security testing architecture reference. No source code, exploit payload library, scripts or agent prompts are copied or installed.
+
+### Phase 28 — Security finding evidence and reproducibility
+
+Separate raw request/response or scan output from normalized observations, triaged findings and confirmed vulnerabilities. Every finding retains target authorization ID, tool/adapter/version, request method/path, timestamp, evidence artifact/hash, reproduction preconditions, severity rationale, confidence, reviewer status and remediation guidance. Unknown or unverified findings stay observations, not confirmed vulnerabilities. Preserve redaction and secret-handling boundaries.
+
+**Exit evidence:** scope deny/allow cases, redirects/SSRF/private-IP tests, request budget and timeout enforcement, non-destructive default behavior, reproducible finding fixtures, evidence hash validation and false-positive review.
+
+The phases are planned extensions of the existing authorized software-intelligence roadmap. They do not authorize intrusive scans, exploitation, persistence, credential attacks, production testing or destructive payloads.
